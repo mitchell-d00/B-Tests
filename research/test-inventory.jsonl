@@ -59,6 +59,7 @@
 {"path": "docs/OOCC_CLAIMS_AND_REQUIRED_TESTS.md", "collection": "docs", "role": "documentation", "title": "OOCC claims and required tests"}
 {"path": "docs/OOCC_CORRECTION_EVALUATION.md", "collection": "docs", "role": "documentation", "title": "OOCC/CAD correction evaluation"}
 {"path": "docs/OOCC_CORRECTION_RESULTS.md", "collection": "docs", "role": "documentation", "title": "Execution history and current-result links"}
+{"path": "docs/OOCC_REVISABILITY_PROBE.md", "collection": "docs", "role": "documentation", "title": "Proposed OOCC claim revisability probes"}
 {"path": "docs/RESPONSE_TO_BEYOND_GUARDED_RETRIEVAL.md", "collection": "docs", "role": "documentation", "title": "Response to Beyond Guarded Retrieval — implementation and acceptance map"}
 {"path": "docs/SINGLE_PROJECT_HUMAN_EXPORT.md", "collection": "docs", "role": "documentation", "title": "Single-project human export — 16 November 2026"}
 {"path": "docs/UNFLAGGED_DISCOVERY.md", "collection": "docs", "role": "documentation", "title": "Unflagged archive-discovery test — 16 November 2026"}
@@ -1373,5 +1374,6 @@
 {"path": "tools/build_critical_paper.py", "collection": "tools", "role": "runnable_script"}
 {"path": "tools/build_test_index.py", "collection": "tools", "role": "runnable_script"}
 {"path": "tools/kill_harness.py", "collection": "tools", "role": "runnable_script"}
+{"path": "tools/revisability_probe.py", "collection": "tools", "role": "runnable_script"}
 {"path": "tools/score_scaling.py", "collection": "tools", "role": "runnable_script"}
 {"path": "tools/verify_oocc_claim_roadmap.py", "collection": "tools", "role": "runnable_script"}

@@ -58,6 +58,10 @@ successful retries with the same code are both preserved.
 
 The revision adds [34 source-linked claim/test families](docs/OOCC_CLAIMS_AND_REQUIRED_TESTS.md), a [machine-readable roadmap](research/oocc_claim_tests_v1.json), and McPhetridge's engineering recommendations. Each entry separates the attributed claim, current evidence, required comparison, adversarial cases, metrics, prerequisites and proposal credit. Gelhaus's already proposed experiments are credited; this roadmap is **not 34 completed tests or 34 demonstrated defects**. Native OOCC and new model trials remain **NOT_RUN**. The [first edition](docs/papers/archive/testing-oocc-v1.0/TESTING_OOCC.md) and its hashes are preserved.
 
+The [proposed claim revisability probes](docs/OOCC_REVISABILITY_PROBE.md) cover
+numeral minimality, handle break-even, and Holographic Return. Native OOCC
+testing remains **NOT_RUN** pending runnable implementation code.
+
 [Revision verification and exact commands](evaluation/public-claims/2026-11-20/PAPER_V1_3.md). The paper, catalogue and archive can be checked with `python -m tools.verify_oocc_claim_roadmap`; this verifies artifact consistency, not semantic correctness.
 
 **OOCC checkpoint counts are author-reported, not independently reproduced here.** The supplied papers can be inspected; the underlying checkpoint databases, verifiers and retrieval runs were not executed by this review. No standalone public runnable packet for those checkpoints was obtained. The public MPLPB paraphrase replication is a different experiment. A reported pass, a published artifact and an independently reproduced result are separate evidence states. See [checkpoint attribution and verification limits](docs/paper/TESTING_OOCC.md#71-checkpoint-claims-and-verification-status).

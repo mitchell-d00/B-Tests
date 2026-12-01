@@ -6,7 +6,7 @@ on which revision, and under which conditions.
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **195 Python test definitions** in **22 files**, **1377 repository files** and **16 archives** with **2353 listed member files**.
+Found **195 Python test definitions** in **22 files**, **1379 repository files** and **16 archives** with **2353 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -320,7 +320,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
 | [comparative-tests/executable-gates](../comparative-tests/executable-gates) | 12 | 0 | [README.md](../comparative-tests/executable-gates/README.md) · [REPRODUCTION.md](../comparative-tests/executable-gates/REPRODUCTION.md) · [probes/results.json](../comparative-tests/executable-gates/probes/results.json) |
-| [docs](../docs) | 19 | 0 |  |
+| [docs](../docs) | 20 | 0 |  |
 | [docs/paper](../docs/paper) | 18 | 1 |  |
 | [docs/papers](../docs/papers) | 45 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
@@ -342,7 +342,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [research_lab](../research_lab) | 21 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
 | [tests](../tests) | 19 | 0 |  |
-| [tools](../tools) | 5 | 0 |  |
+| [tools](../tools) | 6 | 0 |  |
 
 ## Runnable scripts and workflow entry points
 
@@ -415,6 +415,7 @@ Read the linked evidence for results and limitations. For example, search only W
 - [tools/build_critical_paper.py](../tools/build_critical_paper.py)
 - [tools/build_test_index.py](../tools/build_test_index.py)
 - [tools/kill_harness.py](../tools/kill_harness.py)
+- [tools/revisability_probe.py](../tools/revisability_probe.py)
 - [tools/score_scaling.py](../tools/score_scaling.py)
 - [tools/verify_oocc_claim_roadmap.py](../tools/verify_oocc_claim_roadmap.py)
 
