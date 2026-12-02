@@ -25,6 +25,18 @@ and proposed tests. AI readers can start with [test-index.json](research/test-in
 and search the [full file and case inventory](research/test-inventory.jsonl).
 GitHub Actions refreshes the index after changes reach `main`.
 
+## Rejection Without Erasure · 2 December 2026
+
+**Mitchell D. McPhetridge, version 1.1.** Exact recoverability, retained failures
+and the scope of an information-loss argument. The new author-directed public
+artifact audit matched **22/22 checks**; its reproduction ZIP replays offline.
+The earlier hosted restore and private live score replay retain separate scopes.
+No native OOCC comparison or universal historical-completeness claim is made.
+
+[Paper (PDF)](evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure_McPhetridge.pdf) ·
+[Readable manuscript](evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure.md) ·
+[Reproduction package and checksums](evaluation/rejection-without-erasure-2026-12-02/README.md).
+
 ## Probabilistic Polite Compliance and MoxCOP
 
 The November 24 live replication retained 840 separate A/B inference histories,

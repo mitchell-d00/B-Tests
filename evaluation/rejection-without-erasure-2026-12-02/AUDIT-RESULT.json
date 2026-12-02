@@ -1,0 +1,109 @@
+{
+  "scope": "Local public synthetic recovery and verifier audit; no new hosted restore or private live replay",
+  "checks_matched": 22,
+  "checks_planned": 22,
+  "checks": [
+    {
+      "check": "published_checkpoint_pins",
+      "matched": true
+    },
+    {
+      "check": "freeze_and_later_copy_equal",
+      "matched": true
+    },
+    {
+      "check": "hosted_artifact_digest",
+      "matched": true
+    },
+    {
+      "check": "hosted_member_digests",
+      "matched": true
+    },
+    {
+      "check": "retained_hosted_ten_checks",
+      "matched": true
+    },
+    {
+      "check": "hosted_archive_contains_same_checkpoint",
+      "matched": true
+    },
+    {
+      "check": "all_five_checkpoint_members_match",
+      "matched": true
+    },
+    {
+      "check": "restored_snapshot_exact",
+      "matched": true
+    },
+    {
+      "check": "changed_database_rejected",
+      "matched": true
+    },
+    {
+      "check": "first_return_retry_denied",
+      "matched": true
+    },
+    {
+      "check": "judge_continuation",
+      "matched": true
+    },
+    {
+      "check": "exact_release_recovered",
+      "matched": true
+    },
+    {
+      "check": "repeat_reveal_denied",
+      "matched": true
+    },
+    {
+      "check": "original_and_first_receipts_preserved",
+      "matched": true
+    },
+    {
+      "check": "synthetic_score_round_trip_exact",
+      "matched": true
+    },
+    {
+      "check": "wrong_return_digest_denied",
+      "matched": true
+    },
+    {
+      "check": "wrong_run_denied",
+      "matched": true
+    },
+    {
+      "check": "missing_grade_denied",
+      "matched": true
+    },
+    {
+      "check": "non_boolean_grade_denied",
+      "matched": true
+    },
+    {
+      "check": "public_live_receipts_agree",
+      "matched": true
+    },
+    {
+      "check": "published_aggregate_arithmetic",
+      "matched": true
+    },
+    {
+      "check": "missed_efficiency_gate_retained",
+      "matched": true
+    }
+  ],
+  "published_totals": {
+    "traces": {
+      "returns": 8,
+      "judgment_correct": 8,
+      "exact_citation_set": 8,
+      "trace_reads": 10
+    },
+    "inline": {
+      "returns": 8,
+      "judgment_correct": 8,
+      "exact_citation_set": 8,
+      "trace_reads": 10
+    }
+  }
+}
