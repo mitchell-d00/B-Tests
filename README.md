@@ -37,6 +37,8 @@ No native OOCC comparison or universal historical-completeness claim is made.
 [Readable manuscript](evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure.md) ·
 [Reproduction package and checksums](evaluation/rejection-without-erasure-2026-12-02/README.md).
 
+[Why MPLPB retains superseded source content](docs/MPLPB_REVISION_RETENTION.md).
+
 ## Probabilistic Polite Compliance and MoxCOP
 
 The November 24 live replication retained 840 separate A/B inference histories,
