@@ -18,6 +18,8 @@ runnable native OOCC controller or M6. The cited OOCC repository returned
 [What was tested and who wrote what](docs/COMPARISON_SCOPE.md) ·
 [Machine-readable comparison scope](research/comparison-scope.json)
 
+[Mitchell D. McPhetridge’s 17-paper collection](docs/papers/archive/author-collection-2026-12-02/README.md)
+
 ## Find a test or experiment
 
 The [test and archive index](docs/TEST_INDEX.md) lists suites, runners, evidence,

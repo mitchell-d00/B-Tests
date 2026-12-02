@@ -1,5 +1,7 @@
 # Mitchell D. McPhetridge paper archive
 
+[Browse Mitchell D. McPhetridge’s December 2 collection of 17 papers](author-collection-2026-12-02/README.md).
+
 This inventory covers identified author papers available from the supplied
 attachments, current MPLPB docs, existing B-Tests papers and two linked public
 author repositories. Missing available editions are copied unchanged. Existing

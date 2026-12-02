@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+[Browse the 17 papers supplied by Mitchell D. McPhetridge on December 2](archive/author-collection-2026-12-02/README.md).
+
 See [comparison scope and the cross-paper audit](../COMPARISON_SCOPE.md) for the prompt arms,
 native runs, software attribution, and unrun conditions.
 
