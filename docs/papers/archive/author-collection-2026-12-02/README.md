@@ -6,7 +6,7 @@ file is linked in place. Related repository editions and evidence are linked
 for readers who want the current scope, corrections or reproduction materials.
 
 [File checksums](SHA256SUMS) · [Broader archive and edition history](../README.md)
-· [Comparison scope](../../COMPARISON_SCOPE.md)
+· [Comparison scope](../../../COMPARISON_SCOPE.md)
 
 | Paper | Supplied file | Related record |
 | --- | --- | --- |
