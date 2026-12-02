@@ -12,6 +12,7 @@ current attribution and which experiments actually ran.
 
 | Paper / edition | Available formats |
 |---|---|
+| The Dangers of Prompt-Level Governance | [MD](../dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.md) · [PDF](../dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.pdf) |
 | combined-current | [MD](combined-current/Combined_MPLPB.md) · [TXT](combined-current/Combined_MPLPB.txt) · [PDF](combined-current/Combined_MPLPB.pdf) |
 | combined-v1 | [MD](combined-v1/Combined_MPLPB_v1.md) · [PDF](combined-v1/Combined_MPLPB_v1.pdf) |
 | combined-v2 | [MD](combined-v2/Combined_MPLPB_v2.md) · [PDF](combined-v2/Combined_MPLPB_v2.pdf) |
