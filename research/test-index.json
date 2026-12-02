@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1379,
-    "collections": 28,
+    "files": 1388,
+    "collections": 29,
     "test_source_files": 22,
     "python_test_definitions": 195,
-    "archives": 16,
-    "archive_member_files": 2353
+    "archives": 17,
+    "archive_member_files": 2400
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -212,6 +212,14 @@
         "evaluation/public-papers/RESULTS.md"
       ],
       "records_with_case_or_status": 1
+    },
+    {
+      "path": "evaluation/rejection-without-erasure-2026-12-02",
+      "files": 9,
+      "entry_points": [
+        "evaluation/rejection-without-erasure-2026-12-02/README.md"
+      ],
+      "records_with_case_or_status": 0
     },
     {
       "path": "evaluation/witness-section19",
