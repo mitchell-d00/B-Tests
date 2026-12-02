@@ -1,0 +1,17 @@
+{
+  "frozen_utc": "2026-12-02T09:00:56.172385+00:00",
+  "purpose": "Audit public source recoverability, not model accuracy or native OOCC comparison",
+  "auditor": "Codex, preparing a manuscript for Mitchell D. McPhetridge",
+  "entrypoint": "python audit.py",
+  "audit_sha256": "bfa6caa6cc56ae09c4eddf4c6f1b5cc722189f98087dd1fb3bf4147634b61485",
+  "source_manifest_sha256": "6aa45e48ff3793e73f504ec6ac7fb54fe91d8189a017946a933b3ac0a1bb6597",
+  "acceptance": "All named checks in the frozen audit pass. Keep failure outputs and any correction separate. No hosted-environment impersonation. No private score replay.",
+  "scope_excluded": [
+    "independent historical truth",
+    "private raw live scores and logs",
+    "new GitHub-hosted restore",
+    "private role separation",
+    "native OOCC execution"
+  ],
+  "prior_attempt": "AUDIT-ATTEMPT-1.txt; pre-execution syntax correction only"
+}
