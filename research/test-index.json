@@ -10,7 +10,7 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1397,
+    "files": 1418,
     "collections": 29,
     "test_source_files": 22,
     "python_test_definitions": 195,
@@ -66,7 +66,7 @@
     },
     {
       "path": "docs",
-      "files": 20,
+      "files": 21,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -78,11 +78,12 @@
     },
     {
       "path": "docs/papers",
-      "files": 54,
+      "files": 74,
       "entry_points": [
         "docs/papers/README.md",
         "docs/papers/archive/README.md",
-        "docs/papers/benjamin-gelhaus/README.md"
+        "docs/papers/benjamin-gelhaus/README.md",
+        "docs/papers/archive/author-collection-2026-12-02/README.md"
       ],
       "records_with_case_or_status": 4
     },

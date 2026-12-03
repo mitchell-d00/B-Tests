@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+[Browse the 17 papers supplied by Mitchell D. McPhetridge on December 2](archive/author-collection-2026-12-02/README.md).
+
 See [comparison scope and the cross-paper audit](../COMPARISON_SCOPE.md) for the prompt arms,
 native runs, software attribution, and unrun conditions.
 
@@ -8,6 +10,7 @@ native runs, software attribution, and unrun conditions.
 - **Probabilistic Polite Compliance Is Not Deterministic Enforcement**, Mitchell D. McPhetridge. [PDF](../../evaluation/ppc-live/paper/Probabilistic-Polite-Compliance.pdf) · [Live replication and evidence](../../evaluation/ppc-live/2026-11-24/README.md).
 - **The Residual of Logic**, Mitchell D. McPhetridge. [Manuscript](archive/mplpb-residual-experiment/The_Residual_of_Logic.txt).
 
+- **The Dangers of Prompt-Level Governance**, Mitchell D. McPhetridge, 2 December 2026. What prompt trials, executable gates, and external readbacks establish, with a proposed matched experiment. [PDF](dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.pdf) · [Markdown](dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.md).
 - **Rejection Without Erasure**, Mitchell D. McPhetridge, 2 December 2026, version 1.1. Exact recoverability and the formal deletion premise, with a 22-check public-artifact audit. [PDF](../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure_McPhetridge.pdf) · [Manuscript](../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure.md) · [Word](../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure_McPhetridge.docx) · [Reproduction ZIP and scope](../../evaluation/rejection-without-erasure-2026-12-02/README.md).
 - **Testing OOCC: Claims, Required Tests, and a Roadmap to Verified Behavior (v1.4)**, Mitchell D. McPhetridge, 23 November 2026, scope and attribution clarification. [MD](../paper/TESTING_OOCC.md) · [TXT](../paper/TESTING_OOCC.txt) · [PDF](../paper/TESTING_OOCC.pdf) · [Explicit comparisons and retained probes](../../evaluation/public-claims/2026-11-20/RESULTS.md) · [34 required test families](../OOCC_CLAIMS_AND_REQUIRED_TESTS.md) · [Revision verification](../../evaluation/public-claims/2026-11-20/PAPER_V1_3.md).
 - **[Complete available Mitchell paper archive](archive/README.md)**: existing papers indexed without duplication; missing MPLPB editions, the field-access response, earlier project papers and the distinct supplied map-response PDF preserved with source paths/revisions/hashes. Availability gaps are explicit in the manifest.

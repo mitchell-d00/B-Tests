@@ -1,5 +1,7 @@
 # Mitchell D. McPhetridge paper archive
 
+[Browse Mitchell D. McPhetridge’s December 2 collection of 17 papers](author-collection-2026-12-02/README.md).
+
 This inventory covers identified author papers available from the supplied
 attachments, current MPLPB docs, existing B-Tests papers and two linked public
 author repositories. Missing available editions are copied unchanged. Existing
@@ -15,6 +17,7 @@ current attribution and which experiments actually ran.
 | Rejection Without Erasure (2 December 2026, v1.1) | [Manuscript](../../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure.md) · [PDF](../../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure_McPhetridge.pdf) |
 | Probabilistic Polite Compliance Is Not Deterministic Enforcement | [PDF](../../../evaluation/ppc-live/paper/Probabilistic-Polite-Compliance.pdf) |
 | Comparative Experiments, supplied text variant with earlier OOCC repository reference | [TXT](comparative-experiments-supplied/MPLPB_AND_OOCC_CAD_COMPARATIVE_EXPERIMENTS.txt) |
+| The Dangers of Prompt-Level Governance | [MD](../dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.md) · [PDF](../dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.pdf) |
 | combined-current | [MD](combined-current/Combined_MPLPB.md) · [TXT](combined-current/Combined_MPLPB.txt) · [PDF](combined-current/Combined_MPLPB.pdf) |
 | combined-v1 | [MD](combined-v1/Combined_MPLPB_v1.md) · [PDF](combined-v1/Combined_MPLPB_v1.pdf) |
 | combined-v2 | [MD](combined-v2/Combined_MPLPB_v2.md) · [PDF](combined-v2/Combined_MPLPB_v2.pdf) |

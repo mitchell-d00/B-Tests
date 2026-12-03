@@ -31,6 +31,8 @@ package drives MPLPB’s own writer and reader. Native OOCC/CAD and M6 remain
 [Comparison scope](docs/COMPARISON_SCOPE.md) ·
 [Machine-readable scope](research/comparison-scope.json)
 
+[Mitchell D. McPhetridge’s 17-paper collection](docs/papers/archive/author-collection-2026-12-02/README.md)
+
 ## Find a test or experiment
 
 The [test and archive index](docs/TEST_INDEX.md) lists suites, runners, evidence,
@@ -66,6 +68,8 @@ No native OOCC comparison or universal historical-completeness claim is made.
 [Paper (PDF)](evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure_McPhetridge.pdf) ·
 [Readable manuscript](evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure.md) ·
 [Reproduction package and checksums](evaluation/rejection-without-erasure-2026-12-02/README.md).
+
+[Why MPLPB retains superseded source content](docs/MPLPB_REVISION_RETENTION.md).
 
 ## Probabilistic Polite Compliance and MoxCOP
 
