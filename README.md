@@ -1,22 +1,35 @@
-# B-Tests — MPLPB and OOCC/CAD comparative experiments
+# B-Tests — Reproducible tests for Combined MPLPB
 
-**The 30 fresh AI sessions compared two governance prompts.** One used
-Benjamin Gelhaus’s published OOCC/CAD instructions. The other used a
-strong conventional governance prompt prepared by B-Tests. Combined
-MPLPB ran separately in native before-and-after tests of two versions of
-Mitchell D. McPhetridge’s code. The native probes verified effects with
-adapter marker files and ledger event counts.
+B-Tests is the public testbench for Mitchell D. McPhetridge’s Combined MPLPB
+and related research on assistive continuity. It supplies frozen fixtures,
+runners, scoring rules, and retained results. Combined MPLPB supplies the native
+sorter, ledger, strict reader, and work gates used in the code tests.
+[Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) ·
+[Paper catalog](docs/papers/README.md) ·
+[Benjamin Gelhaus’s studies, retest packet, and MPLPB responses](docs/papers/benjamin-gelhaus/README.md)
 
-**Native Gelhaus OOCC/CAD and M6 were not run in B-Tests.** Gelhaus’s later
-public MPLPB benchmark package includes a reproduction script with fixture
-and query code. Its inspected engine imports are McPhetridge’s MPLPB
-writer, answer pipeline, and reader profiles. The driver prepares and counts
-benchmark cases. MPLPB supplies the code that writes the ledger and decides
-which answers are supported. The package supplied no
-runnable native OOCC controller or M6. The cited OOCC repository returned
-404 when checked again on November 23, 2026.
-[What was tested and who wrote what](docs/COMPARISON_SCOPE.md) ·
-[Machine-readable comparison scope](research/comparison-scope.json)
+## How MPLPB runs the method
+
+1. **Freeze the question.** Record the exact code revision, source bytes,
+   fixtures, controls, expected outcomes, and budgets before the comparison.
+2. **Run the actual path.** Use the recorded reader, CLI, browser, or work gate
+   for a native test. In matched AI trials, give the sessions the recorded task
+   and sources and preserve their first returns.
+3. **Check the result.** Verify the source revision and exact citation span.
+   For a claimed effect or denial, read back the resulting files and ledger
+   events through a separate observer. Keep misses and unsupported claims
+   visible alongside successful results.
+4. **Keep the first run.** Preserve the failure, denominator, and evidence.
+   Test a bounded repair on the original inputs and report fresh transfer and
+   live release verification under their own pins and conditions.
+
+The historical 30-session study compared Gelhaus’s published OOCC/CAD
+instructions with a conventional governance prompt. Native MPLPB ran in a
+separate before-and-after study of code revisions. Gelhaus’s public paraphrase
+package drives MPLPB’s own writer and reader. Native OOCC/CAD and M6 remain
+`NOT_RUN` here.
+[Comparison scope](docs/COMPARISON_SCOPE.md) ·
+[Machine-readable scope](research/comparison-scope.json)
 
 [Mitchell D. McPhetridge’s 17-paper collection](docs/papers/archive/author-collection-2026-12-02/README.md)
 
@@ -26,6 +39,23 @@ The [test and archive index](docs/TEST_INDEX.md) lists suites, runners, evidence
 and proposed tests. AI readers can start with [test-index.json](research/test-index.json)
 and search the [full file and case inventory](research/test-inventory.jsonl).
 GitHub Actions refreshes the index after changes reach `main`.
+
+## Recent MPLPB checkpoints
+
+- **Shamash and Eshu.** Long-paragraph excerpts are available for review.
+  The pinned Eshu release tests recovered complete literal witnesses with exact
+  citations and withheld claim-free when two sources qualified. Original misses
+  and the subsequent release controls remain available.
+  [Shamash #189](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/189) ·
+  [Eshu #191](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/191)
+- **Archive discovery and recovery cost.** Draft #194 found **6/6** exact
+  records and revisions and verified **4/6** dispositions. Draft #195
+  recovered **8/8** exact records; complete context was **3/4** with the
+  working route and **2/4** after a controlled miss. Recovery cost was compared
+  only in the two pairs that earned complete-context credit on both routes.
+  Human active time remains unmeasured.
+  [Unfamiliar-cue discovery #194](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/194) ·
+  [Recovery cost #195](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/195)
 
 ## Rejection Without Erasure · 2 December 2026
 
@@ -259,7 +289,7 @@ the Combined MPLPB commit Ben later tested. GitHub records that commit at
 
 [Timeline through November 18, including the response to Ben’s critique](docs/RESPONSE_TO_BEYOND_GUARDED_RETRIEVAL.md#exact-chronology)
 
-## MPLPB then and now
+## MPLPB revisions compared in November
 
 **Then.** Ben tested Combined MPLPB 2.1.0rc1 at [`257e54a`][mplpb-ben-pin].
 It already had sealed sources, integrity and lineage checks, supersession,
@@ -269,7 +299,7 @@ reported 58/58 selected regressions passed. His source-location and
 historical-question results describe that exact release.
 [Ben's results by experiment](docs/GELHAUS_EXTERNAL_EVALUATION.md)
 
-**Now.** As of 18 November 2026, Combined main is [`bbf6690`][mplpb-now-pin].
+**18 November checkpoint.** Combined main was [`bbf6690`][mplpb-now-pin].
 The [pinned Git comparison][mplpb-pin-diff] spans 79 commits. The merged PRs
 below show which capabilities were added, which existing behavior was extended,
 and where an observed defect was repaired.
@@ -679,7 +709,7 @@ python -m research_lab.human_export_bench replay --root evaluation/human-export-
 python -m research_lab.native_evidence
 ```
 
-The local suite passes **123 tests**. Public evidence is retained as inspectable UTF-8 JSON and JSONL. Replay verifies
+The local suite passes **148 tests**. Public evidence is retained as inspectable UTF-8 JSON and JSONL. Replay verifies
 original input hashes; optional lossless gzip input remains supported. Replay recomputes retained scores and file
 transfers; it makes **zero new model requests**. Unit-test passes are not target
 passes. Submitted local state/effects are saved before evaluation, without a hidden

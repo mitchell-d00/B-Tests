@@ -11,7 +11,7 @@
 {"path": ".github/workflows/tests.yml", "collection": ".github/workflows", "role": "workflow"}
 {"path": ".gitignore", "collection": ".", "role": "supporting_file"}
 {"path": "PROTOCOL.md", "collection": ".", "role": "documentation", "title": "B-Tests: Falsification Protocol for OOCC, CAD, and Functional Layers"}
-{"path": "README.md", "collection": ".", "role": "documentation", "title": "B-Tests — MPLPB and OOCC/CAD comparative experiments"}
+{"path": "README.md", "collection": ".", "role": "documentation", "title": "B-Tests — Reproducible tests for Combined MPLPB"}
 {"path": "blind/START.md", "collection": "blind", "role": "documentation", "title": "Project continuation — experiment entry"}
 {"path": "blind/entries/17ed092ae50e768e28b2/ENTRY.md", "collection": "blind", "role": "documentation", "title": "Assigned project continuation"}
 {"path": "blind/entries/17ed092ae50e768e28b2/input_hashes.json", "collection": "blind", "role": "supporting_file"}
@@ -84,6 +84,7 @@
 {"path": "docs/paper/sha256.json", "collection": "docs/paper", "role": "supporting_file"}
 {"path": "docs/papers/README.md", "collection": "docs/papers", "role": "documentation", "title": "Public papers and current comparison"}
 {"path": "docs/papers/archive/README.md", "collection": "docs/papers", "role": "documentation", "title": "Mitchell D. McPhetridge paper archive"}
+{"path": "docs/papers/archive/al-betty-and-the-outside-2026-11-25/Al_Betty_and_the_Outside.pdf", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/archive/author-collection-2026-12-02/A_Dual-Mode_Sorter_for_MPLPB_v1.1.pdf", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/archive/author-collection-2026-12-02/Al_Betty_and_the_Outside.pdf", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/archive/author-collection-2026-12-02/Combined_MPLPB_Is_Not_Simply_a_Strict_Document_Reader.pdf", "collection": "docs/papers", "role": "supporting_file"}
@@ -112,6 +113,7 @@
 {"path": "docs/papers/archive/comparative-experiments-pre-scope/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.md", "collection": "docs/papers", "role": "documentation", "title": "MPLPB AND OOCC/CAD: COMPARATIVE EXPERIMENTS"}
 {"path": "docs/papers/archive/comparative-experiments-pre-scope/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.pdf", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/archive/comparative-experiments-pre-scope/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.txt", "collection": "docs/papers", "role": "supporting_file"}
+{"path": "docs/papers/archive/comparative-experiments-supplied/MPLPB_AND_OOCC_CAD_COMPARATIVE_EXPERIMENTS.txt", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/archive/field-access-response/response.md", "collection": "docs/papers", "role": "documentation", "title": "From Paraphrase Refusal to Bounded Field Access"}
 {"path": "docs/papers/archive/field-access-response/response.pdf", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/archive/field-access-response/response.txt", "collection": "docs/papers", "role": "supporting_file"}
@@ -141,6 +143,13 @@
 {"path": "docs/papers/archive/testing-oocc-v1.3/TESTING_OOCC.txt", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/archive/witness-2026-11-19/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md", "collection": "docs/papers", "role": "documentation", "title": "The Witness Inside the Machine"}
 {"path": "docs/papers/archive/witness-2026-11-19/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.pdf", "collection": "docs/papers", "role": "supporting_file"}
+{"path": "docs/papers/benjamin-gelhaus/Beyond_Guarded_Retrieval.pdf", "collection": "docs/papers", "role": "supporting_file"}
+{"path": "docs/papers/benjamin-gelhaus/Guarded_Retrieval_Paraphrase_Blindness.pdf", "collection": "docs/papers", "role": "supporting_file"}
+{"path": "docs/papers/benjamin-gelhaus/MPLPB_Oct2026_Publication_Package.zip", "collection": "docs/papers", "role": "archive", "members": ["MANIFEST_SHA256.txt", "README.md", "SOURCE_PROVENANCE.md", "fixtures.csv", "fixtures/REC-0001.html", "fixtures/REC-0002.html", "fixtures/REC-0003.html", "fixtures/REC-0004.html", "fixtures/REC-0005.html", "fixtures/REC-0006.html", "fixtures/REC-0007.html", "fixtures/REC-0008.html", "fixtures/REC-0009.html", "fixtures/REC-0010.html", "fixtures/REC-0011.html", "fixtures/REC-0012.html", "fixtures/REC-0013.html", "fixtures/REC-0014.html", "fixtures/REC-0015.html", "fixtures/REC-0016.html", "fixtures/REC-0017.html", "fixtures/REC-0018.html", "fixtures/REC-0019.html", "fixtures/REC-0020.html", "fixtures/REC-0021.html", "fixtures/REC-0022.html", "fixtures/REC-0023.html", "fixtures/REC-0024.html", "fixtures/REC-0025.html", "fixtures/REC-0026.html", "fixtures/REC-0027.html", "fixtures/REC-0028.html", "fixtures/REC-0029.html", "fixtures/REC-0030.html", "fixtures/REC-0031.html", "fixtures/REC-0032.html", "fixtures/REC-0033.html", "fixtures/REC-0034.html", "fixtures/REC-0035.html", "fixtures/REC-0036.html", "fixtures/REC-0037.html", "fixtures/REC-0038.html", "fixtures/REC-0039.html", "fixtures/REC-0040.html", "fixtures/REC-0041.html", "fixtures/REC-0042.html", "fixtures/REC-0043.html", "fixtures/REC-0044.html", "fixtures/REC-0045.html", "fixtures/REC-0046.html", "fixtures/REC-0047.html", "fixtures/REC-0048.html", "fixtures/REC-0049.html", "fixtures/REC-0050.html", "paper.docx", "paper.md", "paper.pdf", "reproduce.py", "results/measured_results.json", "test_questions.csv"]}
+{"path": "docs/papers/benjamin-gelhaus/Prompting_Was_the_Method_Server_Engineering_Is_the_Madness.pdf", "collection": "docs/papers", "role": "supporting_file"}
+{"path": "docs/papers/benjamin-gelhaus/README.md", "collection": "docs/papers", "role": "documentation", "title": "Benjamin Gelhaus — MPLPB evaluations and retest materials"}
+{"path": "docs/papers/benjamin-gelhaus/SHA256SUMS", "collection": "docs/papers", "role": "supporting_file"}
+{"path": "docs/papers/benjamin-gelhaus/test_questions.csv", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.md", "collection": "docs/papers", "role": "documentation"}
 {"path": "docs/papers/dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.pdf", "collection": "docs/papers", "role": "supporting_file"}
 {"path": "docs/papers/dual-mode-sorter/dual-mode-sorter.md", "collection": "docs/papers", "role": "documentation", "title": "A Dual-Mode Sorter for MPLPB: Turning Unformatted Material into Inspectable Candidates"}

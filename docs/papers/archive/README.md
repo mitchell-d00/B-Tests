@@ -5,13 +5,18 @@
 This inventory covers identified author papers available from the supplied
 attachments, current MPLPB docs, existing B-Tests papers and two linked public
 author repositories. Missing available editions are copied unchanged. Existing
-byte-identical files are indexed in place, with no original deleted or overwritten.
+matching editions are indexed in place. Some supplied PDFs have different
+container bytes or extraction glyphs while carrying the same text.
 Distinct editions remain distinct; copies are not independent research results.
 The [comparison scope and paper audit](../../COMPARISON_SCOPE.md) records the
 current attribution and which experiments actually ran.
 
 | Paper / edition | Available formats |
 |---|---|
+| Al, Betty, and the Outside (25 November 2026) | [PDF](al-betty-and-the-outside-2026-11-25/Al_Betty_and_the_Outside.pdf) |
+| Rejection Without Erasure (2 December 2026, v1.1) | [Manuscript](../../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure.md) · [PDF](../../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure_McPhetridge.pdf) |
+| Probabilistic Polite Compliance Is Not Deterministic Enforcement | [PDF](../../../evaluation/ppc-live/paper/Probabilistic-Polite-Compliance.pdf) |
+| Comparative Experiments, supplied text variant with earlier OOCC repository reference | [TXT](comparative-experiments-supplied/MPLPB_AND_OOCC_CAD_COMPARATIVE_EXPERIMENTS.txt) |
 | The Dangers of Prompt-Level Governance | [MD](../dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.md) · [PDF](../dangers-of-prompt-level-governance/The_Dangers_of_Prompt_Level_Governance.pdf) |
 | combined-current | [MD](combined-current/Combined_MPLPB.md) · [TXT](combined-current/Combined_MPLPB.txt) · [PDF](combined-current/Combined_MPLPB.pdf) |
 | combined-v1 | [MD](combined-v1/Combined_MPLPB_v1.md) · [PDF](combined-v1/Combined_MPLPB_v1.pdf) |
@@ -21,7 +26,8 @@ current attribution and which experiments actually ran.
 | WHEN_THE_MAP_BECOMES_THE_AUTHORITY | [MD](../../paper/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.md) · [TXT](../../paper/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.txt) · [PDF](../../paper/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.pdf) |
 | PROBABILISTIC_PROMPTS_AND_MPLPB_CONTRACTS | [MD](../../paper/PROBABILISTIC_PROMPTS_AND_MPLPB_CONTRACTS.md) · [TXT](../../paper/PROBABILISTIC_PROMPTS_AND_MPLPB_CONTRACTS.txt) · [PDF](../../paper/PROBABILISTIC_PROMPTS_AND_MPLPB_CONTRACTS.pdf) |
 | MPLPB_MIXED_DUMP | [MD](../../paper/MPLPB_MIXED_DUMP.md) · [TXT](../../paper/MPLPB_MIXED_DUMP.txt) · [PDF](../../paper/MPLPB_MIXED_DUMP.pdf) |
-| THE_WITNESS_INSIDE_THE_MACHINE_REVISED | [MD](witness-2026-11-19/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md) · [PDF](witness-2026-11-19/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.pdf) |
+| The Witness Inside the Machine (19 November original) | [MD](witness-2026-11-19/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md) · [PDF](witness-2026-11-19/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.pdf) |
+| The Witness Inside the Machine (22 November empirical revision) | [MD](../../paper/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md) · [PDF](../../paper/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.pdf) |
 | TESTING_OOCC v1.4 (scope and attribution clarification) | [MD](../../paper/TESTING_OOCC.md) · [TXT](../../paper/TESTING_OOCC.txt) · [PDF](../../paper/TESTING_OOCC.pdf) |
 | TESTING_OOCC v1.3 (preserved) | [MD](testing-oocc-v1.3/TESTING_OOCC.md) · [TXT](testing-oocc-v1.3/TESTING_OOCC.txt) · [PDF](testing-oocc-v1.3/TESTING_OOCC.pdf) |
 | Comparative Experiments before the November 23 clarification | [MD](comparative-experiments-pre-scope/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.md) · [TXT](comparative-experiments-pre-scope/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.txt) · [PDF](comparative-experiments-pre-scope/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.pdf) |
@@ -39,8 +45,8 @@ See the [M6 attribution erratum](../../paper/TESTING_OOCC_ERRATA.md). Preserved 
 [Original paths, pinned revisions, Git blob identities and SHA-256](manifest.json)
 provide the reverse map. Copied papers retain original relative links; follow
 the recorded source repository/path when a relative link depends on that context.
-Ben's third-party PDFs are cited by source hashes in the study, not republished
-as Mitchell-authored works. No old file is renamed as a new result.
+The [Benjamin Gelhaus collection](../benjamin-gelhaus/README.md) credits his
+papers and links to his public retest materials and the related MPLPB work.
 
 This is not a claim to contain every Mitchell paper ever published. The following
 known titles were found in public indexes, but their pages returned HTTP403 during

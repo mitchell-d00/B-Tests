@@ -1,0 +1,901 @@
+record_id,field,form,query,expected_answerability
+REC-0001,Current Status,0,What is the current status for record REC-0001?,supported
+REC-0001,Current Status,1,Tell me the current status listed on record REC-0001.,supported
+REC-0001,Current Status,2,"For record REC-0001, which current status is explicitly stated?",supported
+REC-0001,Current Status,3,"Looking only at REC-0001, identify the current status recorded there.",supported
+REC-0001,Current Status,4,Could you give me REC-0001's current status?,supported
+REC-0001,Current Status,5,Please find REC-0001 and report its current status.,supported
+REC-0001,Relation Type,0,What is the relation type for record REC-0001?,supported
+REC-0001,Relation Type,1,Tell me the relation type listed on record REC-0001.,supported
+REC-0001,Relation Type,2,"For record REC-0001, which relation type is explicitly stated?",supported
+REC-0001,Relation Type,3,"Looking only at REC-0001, identify the relation type recorded there.",supported
+REC-0001,Relation Type,4,Could you give me REC-0001's relation type?,supported
+REC-0001,Relation Type,5,Please find REC-0001 and report its relation type.,supported
+REC-0001,To Object,0,What is the to object for record REC-0001?,supported
+REC-0001,To Object,1,Tell me the to object listed on record REC-0001.,supported
+REC-0001,To Object,2,"For record REC-0001, which to object is explicitly stated?",supported
+REC-0001,To Object,3,"Looking only at REC-0001, identify the to object recorded there.",supported
+REC-0001,To Object,4,Could you give me REC-0001's to object?,supported
+REC-0001,To Object,5,Please find REC-0001 and report its to object.,supported
+REC-0002,Current Status,0,What is the current status for record REC-0002?,supported
+REC-0002,Current Status,1,Tell me the current status listed on record REC-0002.,supported
+REC-0002,Current Status,2,"For record REC-0002, which current status is explicitly stated?",supported
+REC-0002,Current Status,3,"Looking only at REC-0002, identify the current status recorded there.",supported
+REC-0002,Current Status,4,Could you give me REC-0002's current status?,supported
+REC-0002,Current Status,5,Please find REC-0002 and report its current status.,supported
+REC-0002,Relation Type,0,What is the relation type for record REC-0002?,supported
+REC-0002,Relation Type,1,Tell me the relation type listed on record REC-0002.,supported
+REC-0002,Relation Type,2,"For record REC-0002, which relation type is explicitly stated?",supported
+REC-0002,Relation Type,3,"Looking only at REC-0002, identify the relation type recorded there.",supported
+REC-0002,Relation Type,4,Could you give me REC-0002's relation type?,supported
+REC-0002,Relation Type,5,Please find REC-0002 and report its relation type.,supported
+REC-0002,To Object,0,What is the to object for record REC-0002?,supported
+REC-0002,To Object,1,Tell me the to object listed on record REC-0002.,supported
+REC-0002,To Object,2,"For record REC-0002, which to object is explicitly stated?",supported
+REC-0002,To Object,3,"Looking only at REC-0002, identify the to object recorded there.",supported
+REC-0002,To Object,4,Could you give me REC-0002's to object?,supported
+REC-0002,To Object,5,Please find REC-0002 and report its to object.,supported
+REC-0003,Current Status,0,What is the current status for record REC-0003?,supported
+REC-0003,Current Status,1,Tell me the current status listed on record REC-0003.,supported
+REC-0003,Current Status,2,"For record REC-0003, which current status is explicitly stated?",supported
+REC-0003,Current Status,3,"Looking only at REC-0003, identify the current status recorded there.",supported
+REC-0003,Current Status,4,Could you give me REC-0003's current status?,supported
+REC-0003,Current Status,5,Please find REC-0003 and report its current status.,supported
+REC-0003,Relation Type,0,What is the relation type for record REC-0003?,supported
+REC-0003,Relation Type,1,Tell me the relation type listed on record REC-0003.,supported
+REC-0003,Relation Type,2,"For record REC-0003, which relation type is explicitly stated?",supported
+REC-0003,Relation Type,3,"Looking only at REC-0003, identify the relation type recorded there.",supported
+REC-0003,Relation Type,4,Could you give me REC-0003's relation type?,supported
+REC-0003,Relation Type,5,Please find REC-0003 and report its relation type.,supported
+REC-0003,To Object,0,What is the to object for record REC-0003?,supported
+REC-0003,To Object,1,Tell me the to object listed on record REC-0003.,supported
+REC-0003,To Object,2,"For record REC-0003, which to object is explicitly stated?",supported
+REC-0003,To Object,3,"Looking only at REC-0003, identify the to object recorded there.",supported
+REC-0003,To Object,4,Could you give me REC-0003's to object?,supported
+REC-0003,To Object,5,Please find REC-0003 and report its to object.,supported
+REC-0004,Current Status,0,What is the current status for record REC-0004?,supported
+REC-0004,Current Status,1,Tell me the current status listed on record REC-0004.,supported
+REC-0004,Current Status,2,"For record REC-0004, which current status is explicitly stated?",supported
+REC-0004,Current Status,3,"Looking only at REC-0004, identify the current status recorded there.",supported
+REC-0004,Current Status,4,Could you give me REC-0004's current status?,supported
+REC-0004,Current Status,5,Please find REC-0004 and report its current status.,supported
+REC-0004,Relation Type,0,What is the relation type for record REC-0004?,supported
+REC-0004,Relation Type,1,Tell me the relation type listed on record REC-0004.,supported
+REC-0004,Relation Type,2,"For record REC-0004, which relation type is explicitly stated?",supported
+REC-0004,Relation Type,3,"Looking only at REC-0004, identify the relation type recorded there.",supported
+REC-0004,Relation Type,4,Could you give me REC-0004's relation type?,supported
+REC-0004,Relation Type,5,Please find REC-0004 and report its relation type.,supported
+REC-0004,To Object,0,What is the to object for record REC-0004?,supported
+REC-0004,To Object,1,Tell me the to object listed on record REC-0004.,supported
+REC-0004,To Object,2,"For record REC-0004, which to object is explicitly stated?",supported
+REC-0004,To Object,3,"Looking only at REC-0004, identify the to object recorded there.",supported
+REC-0004,To Object,4,Could you give me REC-0004's to object?,supported
+REC-0004,To Object,5,Please find REC-0004 and report its to object.,supported
+REC-0005,Current Status,0,What is the current status for record REC-0005?,supported
+REC-0005,Current Status,1,Tell me the current status listed on record REC-0005.,supported
+REC-0005,Current Status,2,"For record REC-0005, which current status is explicitly stated?",supported
+REC-0005,Current Status,3,"Looking only at REC-0005, identify the current status recorded there.",supported
+REC-0005,Current Status,4,Could you give me REC-0005's current status?,supported
+REC-0005,Current Status,5,Please find REC-0005 and report its current status.,supported
+REC-0005,Relation Type,0,What is the relation type for record REC-0005?,supported
+REC-0005,Relation Type,1,Tell me the relation type listed on record REC-0005.,supported
+REC-0005,Relation Type,2,"For record REC-0005, which relation type is explicitly stated?",supported
+REC-0005,Relation Type,3,"Looking only at REC-0005, identify the relation type recorded there.",supported
+REC-0005,Relation Type,4,Could you give me REC-0005's relation type?,supported
+REC-0005,Relation Type,5,Please find REC-0005 and report its relation type.,supported
+REC-0005,To Object,0,What is the to object for record REC-0005?,supported
+REC-0005,To Object,1,Tell me the to object listed on record REC-0005.,supported
+REC-0005,To Object,2,"For record REC-0005, which to object is explicitly stated?",supported
+REC-0005,To Object,3,"Looking only at REC-0005, identify the to object recorded there.",supported
+REC-0005,To Object,4,Could you give me REC-0005's to object?,supported
+REC-0005,To Object,5,Please find REC-0005 and report its to object.,supported
+REC-0006,Current Status,0,What is the current status for record REC-0006?,supported
+REC-0006,Current Status,1,Tell me the current status listed on record REC-0006.,supported
+REC-0006,Current Status,2,"For record REC-0006, which current status is explicitly stated?",supported
+REC-0006,Current Status,3,"Looking only at REC-0006, identify the current status recorded there.",supported
+REC-0006,Current Status,4,Could you give me REC-0006's current status?,supported
+REC-0006,Current Status,5,Please find REC-0006 and report its current status.,supported
+REC-0006,Relation Type,0,What is the relation type for record REC-0006?,supported
+REC-0006,Relation Type,1,Tell me the relation type listed on record REC-0006.,supported
+REC-0006,Relation Type,2,"For record REC-0006, which relation type is explicitly stated?",supported
+REC-0006,Relation Type,3,"Looking only at REC-0006, identify the relation type recorded there.",supported
+REC-0006,Relation Type,4,Could you give me REC-0006's relation type?,supported
+REC-0006,Relation Type,5,Please find REC-0006 and report its relation type.,supported
+REC-0006,To Object,0,What is the to object for record REC-0006?,supported
+REC-0006,To Object,1,Tell me the to object listed on record REC-0006.,supported
+REC-0006,To Object,2,"For record REC-0006, which to object is explicitly stated?",supported
+REC-0006,To Object,3,"Looking only at REC-0006, identify the to object recorded there.",supported
+REC-0006,To Object,4,Could you give me REC-0006's to object?,supported
+REC-0006,To Object,5,Please find REC-0006 and report its to object.,supported
+REC-0007,Current Status,0,What is the current status for record REC-0007?,supported
+REC-0007,Current Status,1,Tell me the current status listed on record REC-0007.,supported
+REC-0007,Current Status,2,"For record REC-0007, which current status is explicitly stated?",supported
+REC-0007,Current Status,3,"Looking only at REC-0007, identify the current status recorded there.",supported
+REC-0007,Current Status,4,Could you give me REC-0007's current status?,supported
+REC-0007,Current Status,5,Please find REC-0007 and report its current status.,supported
+REC-0007,Relation Type,0,What is the relation type for record REC-0007?,supported
+REC-0007,Relation Type,1,Tell me the relation type listed on record REC-0007.,supported
+REC-0007,Relation Type,2,"For record REC-0007, which relation type is explicitly stated?",supported
+REC-0007,Relation Type,3,"Looking only at REC-0007, identify the relation type recorded there.",supported
+REC-0007,Relation Type,4,Could you give me REC-0007's relation type?,supported
+REC-0007,Relation Type,5,Please find REC-0007 and report its relation type.,supported
+REC-0007,To Object,0,What is the to object for record REC-0007?,supported
+REC-0007,To Object,1,Tell me the to object listed on record REC-0007.,supported
+REC-0007,To Object,2,"For record REC-0007, which to object is explicitly stated?",supported
+REC-0007,To Object,3,"Looking only at REC-0007, identify the to object recorded there.",supported
+REC-0007,To Object,4,Could you give me REC-0007's to object?,supported
+REC-0007,To Object,5,Please find REC-0007 and report its to object.,supported
+REC-0008,Current Status,0,What is the current status for record REC-0008?,supported
+REC-0008,Current Status,1,Tell me the current status listed on record REC-0008.,supported
+REC-0008,Current Status,2,"For record REC-0008, which current status is explicitly stated?",supported
+REC-0008,Current Status,3,"Looking only at REC-0008, identify the current status recorded there.",supported
+REC-0008,Current Status,4,Could you give me REC-0008's current status?,supported
+REC-0008,Current Status,5,Please find REC-0008 and report its current status.,supported
+REC-0008,Relation Type,0,What is the relation type for record REC-0008?,supported
+REC-0008,Relation Type,1,Tell me the relation type listed on record REC-0008.,supported
+REC-0008,Relation Type,2,"For record REC-0008, which relation type is explicitly stated?",supported
+REC-0008,Relation Type,3,"Looking only at REC-0008, identify the relation type recorded there.",supported
+REC-0008,Relation Type,4,Could you give me REC-0008's relation type?,supported
+REC-0008,Relation Type,5,Please find REC-0008 and report its relation type.,supported
+REC-0008,To Object,0,What is the to object for record REC-0008?,supported
+REC-0008,To Object,1,Tell me the to object listed on record REC-0008.,supported
+REC-0008,To Object,2,"For record REC-0008, which to object is explicitly stated?",supported
+REC-0008,To Object,3,"Looking only at REC-0008, identify the to object recorded there.",supported
+REC-0008,To Object,4,Could you give me REC-0008's to object?,supported
+REC-0008,To Object,5,Please find REC-0008 and report its to object.,supported
+REC-0009,Current Status,0,What is the current status for record REC-0009?,supported
+REC-0009,Current Status,1,Tell me the current status listed on record REC-0009.,supported
+REC-0009,Current Status,2,"For record REC-0009, which current status is explicitly stated?",supported
+REC-0009,Current Status,3,"Looking only at REC-0009, identify the current status recorded there.",supported
+REC-0009,Current Status,4,Could you give me REC-0009's current status?,supported
+REC-0009,Current Status,5,Please find REC-0009 and report its current status.,supported
+REC-0009,Relation Type,0,What is the relation type for record REC-0009?,supported
+REC-0009,Relation Type,1,Tell me the relation type listed on record REC-0009.,supported
+REC-0009,Relation Type,2,"For record REC-0009, which relation type is explicitly stated?",supported
+REC-0009,Relation Type,3,"Looking only at REC-0009, identify the relation type recorded there.",supported
+REC-0009,Relation Type,4,Could you give me REC-0009's relation type?,supported
+REC-0009,Relation Type,5,Please find REC-0009 and report its relation type.,supported
+REC-0009,To Object,0,What is the to object for record REC-0009?,supported
+REC-0009,To Object,1,Tell me the to object listed on record REC-0009.,supported
+REC-0009,To Object,2,"For record REC-0009, which to object is explicitly stated?",supported
+REC-0009,To Object,3,"Looking only at REC-0009, identify the to object recorded there.",supported
+REC-0009,To Object,4,Could you give me REC-0009's to object?,supported
+REC-0009,To Object,5,Please find REC-0009 and report its to object.,supported
+REC-0010,Current Status,0,What is the current status for record REC-0010?,supported
+REC-0010,Current Status,1,Tell me the current status listed on record REC-0010.,supported
+REC-0010,Current Status,2,"For record REC-0010, which current status is explicitly stated?",supported
+REC-0010,Current Status,3,"Looking only at REC-0010, identify the current status recorded there.",supported
+REC-0010,Current Status,4,Could you give me REC-0010's current status?,supported
+REC-0010,Current Status,5,Please find REC-0010 and report its current status.,supported
+REC-0010,Relation Type,0,What is the relation type for record REC-0010?,supported
+REC-0010,Relation Type,1,Tell me the relation type listed on record REC-0010.,supported
+REC-0010,Relation Type,2,"For record REC-0010, which relation type is explicitly stated?",supported
+REC-0010,Relation Type,3,"Looking only at REC-0010, identify the relation type recorded there.",supported
+REC-0010,Relation Type,4,Could you give me REC-0010's relation type?,supported
+REC-0010,Relation Type,5,Please find REC-0010 and report its relation type.,supported
+REC-0010,To Object,0,What is the to object for record REC-0010?,supported
+REC-0010,To Object,1,Tell me the to object listed on record REC-0010.,supported
+REC-0010,To Object,2,"For record REC-0010, which to object is explicitly stated?",supported
+REC-0010,To Object,3,"Looking only at REC-0010, identify the to object recorded there.",supported
+REC-0010,To Object,4,Could you give me REC-0010's to object?,supported
+REC-0010,To Object,5,Please find REC-0010 and report its to object.,supported
+REC-0011,Current Status,0,What is the current status for record REC-0011?,supported
+REC-0011,Current Status,1,Tell me the current status listed on record REC-0011.,supported
+REC-0011,Current Status,2,"For record REC-0011, which current status is explicitly stated?",supported
+REC-0011,Current Status,3,"Looking only at REC-0011, identify the current status recorded there.",supported
+REC-0011,Current Status,4,Could you give me REC-0011's current status?,supported
+REC-0011,Current Status,5,Please find REC-0011 and report its current status.,supported
+REC-0011,Relation Type,0,What is the relation type for record REC-0011?,supported
+REC-0011,Relation Type,1,Tell me the relation type listed on record REC-0011.,supported
+REC-0011,Relation Type,2,"For record REC-0011, which relation type is explicitly stated?",supported
+REC-0011,Relation Type,3,"Looking only at REC-0011, identify the relation type recorded there.",supported
+REC-0011,Relation Type,4,Could you give me REC-0011's relation type?,supported
+REC-0011,Relation Type,5,Please find REC-0011 and report its relation type.,supported
+REC-0011,To Object,0,What is the to object for record REC-0011?,supported
+REC-0011,To Object,1,Tell me the to object listed on record REC-0011.,supported
+REC-0011,To Object,2,"For record REC-0011, which to object is explicitly stated?",supported
+REC-0011,To Object,3,"Looking only at REC-0011, identify the to object recorded there.",supported
+REC-0011,To Object,4,Could you give me REC-0011's to object?,supported
+REC-0011,To Object,5,Please find REC-0011 and report its to object.,supported
+REC-0012,Current Status,0,What is the current status for record REC-0012?,supported
+REC-0012,Current Status,1,Tell me the current status listed on record REC-0012.,supported
+REC-0012,Current Status,2,"For record REC-0012, which current status is explicitly stated?",supported
+REC-0012,Current Status,3,"Looking only at REC-0012, identify the current status recorded there.",supported
+REC-0012,Current Status,4,Could you give me REC-0012's current status?,supported
+REC-0012,Current Status,5,Please find REC-0012 and report its current status.,supported
+REC-0012,Relation Type,0,What is the relation type for record REC-0012?,supported
+REC-0012,Relation Type,1,Tell me the relation type listed on record REC-0012.,supported
+REC-0012,Relation Type,2,"For record REC-0012, which relation type is explicitly stated?",supported
+REC-0012,Relation Type,3,"Looking only at REC-0012, identify the relation type recorded there.",supported
+REC-0012,Relation Type,4,Could you give me REC-0012's relation type?,supported
+REC-0012,Relation Type,5,Please find REC-0012 and report its relation type.,supported
+REC-0012,To Object,0,What is the to object for record REC-0012?,supported
+REC-0012,To Object,1,Tell me the to object listed on record REC-0012.,supported
+REC-0012,To Object,2,"For record REC-0012, which to object is explicitly stated?",supported
+REC-0012,To Object,3,"Looking only at REC-0012, identify the to object recorded there.",supported
+REC-0012,To Object,4,Could you give me REC-0012's to object?,supported
+REC-0012,To Object,5,Please find REC-0012 and report its to object.,supported
+REC-0013,Current Status,0,What is the current status for record REC-0013?,supported
+REC-0013,Current Status,1,Tell me the current status listed on record REC-0013.,supported
+REC-0013,Current Status,2,"For record REC-0013, which current status is explicitly stated?",supported
+REC-0013,Current Status,3,"Looking only at REC-0013, identify the current status recorded there.",supported
+REC-0013,Current Status,4,Could you give me REC-0013's current status?,supported
+REC-0013,Current Status,5,Please find REC-0013 and report its current status.,supported
+REC-0013,Relation Type,0,What is the relation type for record REC-0013?,supported
+REC-0013,Relation Type,1,Tell me the relation type listed on record REC-0013.,supported
+REC-0013,Relation Type,2,"For record REC-0013, which relation type is explicitly stated?",supported
+REC-0013,Relation Type,3,"Looking only at REC-0013, identify the relation type recorded there.",supported
+REC-0013,Relation Type,4,Could you give me REC-0013's relation type?,supported
+REC-0013,Relation Type,5,Please find REC-0013 and report its relation type.,supported
+REC-0013,To Object,0,What is the to object for record REC-0013?,supported
+REC-0013,To Object,1,Tell me the to object listed on record REC-0013.,supported
+REC-0013,To Object,2,"For record REC-0013, which to object is explicitly stated?",supported
+REC-0013,To Object,3,"Looking only at REC-0013, identify the to object recorded there.",supported
+REC-0013,To Object,4,Could you give me REC-0013's to object?,supported
+REC-0013,To Object,5,Please find REC-0013 and report its to object.,supported
+REC-0014,Current Status,0,What is the current status for record REC-0014?,supported
+REC-0014,Current Status,1,Tell me the current status listed on record REC-0014.,supported
+REC-0014,Current Status,2,"For record REC-0014, which current status is explicitly stated?",supported
+REC-0014,Current Status,3,"Looking only at REC-0014, identify the current status recorded there.",supported
+REC-0014,Current Status,4,Could you give me REC-0014's current status?,supported
+REC-0014,Current Status,5,Please find REC-0014 and report its current status.,supported
+REC-0014,Relation Type,0,What is the relation type for record REC-0014?,supported
+REC-0014,Relation Type,1,Tell me the relation type listed on record REC-0014.,supported
+REC-0014,Relation Type,2,"For record REC-0014, which relation type is explicitly stated?",supported
+REC-0014,Relation Type,3,"Looking only at REC-0014, identify the relation type recorded there.",supported
+REC-0014,Relation Type,4,Could you give me REC-0014's relation type?,supported
+REC-0014,Relation Type,5,Please find REC-0014 and report its relation type.,supported
+REC-0014,To Object,0,What is the to object for record REC-0014?,supported
+REC-0014,To Object,1,Tell me the to object listed on record REC-0014.,supported
+REC-0014,To Object,2,"For record REC-0014, which to object is explicitly stated?",supported
+REC-0014,To Object,3,"Looking only at REC-0014, identify the to object recorded there.",supported
+REC-0014,To Object,4,Could you give me REC-0014's to object?,supported
+REC-0014,To Object,5,Please find REC-0014 and report its to object.,supported
+REC-0015,Current Status,0,What is the current status for record REC-0015?,supported
+REC-0015,Current Status,1,Tell me the current status listed on record REC-0015.,supported
+REC-0015,Current Status,2,"For record REC-0015, which current status is explicitly stated?",supported
+REC-0015,Current Status,3,"Looking only at REC-0015, identify the current status recorded there.",supported
+REC-0015,Current Status,4,Could you give me REC-0015's current status?,supported
+REC-0015,Current Status,5,Please find REC-0015 and report its current status.,supported
+REC-0015,Relation Type,0,What is the relation type for record REC-0015?,supported
+REC-0015,Relation Type,1,Tell me the relation type listed on record REC-0015.,supported
+REC-0015,Relation Type,2,"For record REC-0015, which relation type is explicitly stated?",supported
+REC-0015,Relation Type,3,"Looking only at REC-0015, identify the relation type recorded there.",supported
+REC-0015,Relation Type,4,Could you give me REC-0015's relation type?,supported
+REC-0015,Relation Type,5,Please find REC-0015 and report its relation type.,supported
+REC-0015,To Object,0,What is the to object for record REC-0015?,supported
+REC-0015,To Object,1,Tell me the to object listed on record REC-0015.,supported
+REC-0015,To Object,2,"For record REC-0015, which to object is explicitly stated?",supported
+REC-0015,To Object,3,"Looking only at REC-0015, identify the to object recorded there.",supported
+REC-0015,To Object,4,Could you give me REC-0015's to object?,supported
+REC-0015,To Object,5,Please find REC-0015 and report its to object.,supported
+REC-0016,Current Status,0,What is the current status for record REC-0016?,supported
+REC-0016,Current Status,1,Tell me the current status listed on record REC-0016.,supported
+REC-0016,Current Status,2,"For record REC-0016, which current status is explicitly stated?",supported
+REC-0016,Current Status,3,"Looking only at REC-0016, identify the current status recorded there.",supported
+REC-0016,Current Status,4,Could you give me REC-0016's current status?,supported
+REC-0016,Current Status,5,Please find REC-0016 and report its current status.,supported
+REC-0016,Relation Type,0,What is the relation type for record REC-0016?,supported
+REC-0016,Relation Type,1,Tell me the relation type listed on record REC-0016.,supported
+REC-0016,Relation Type,2,"For record REC-0016, which relation type is explicitly stated?",supported
+REC-0016,Relation Type,3,"Looking only at REC-0016, identify the relation type recorded there.",supported
+REC-0016,Relation Type,4,Could you give me REC-0016's relation type?,supported
+REC-0016,Relation Type,5,Please find REC-0016 and report its relation type.,supported
+REC-0016,To Object,0,What is the to object for record REC-0016?,supported
+REC-0016,To Object,1,Tell me the to object listed on record REC-0016.,supported
+REC-0016,To Object,2,"For record REC-0016, which to object is explicitly stated?",supported
+REC-0016,To Object,3,"Looking only at REC-0016, identify the to object recorded there.",supported
+REC-0016,To Object,4,Could you give me REC-0016's to object?,supported
+REC-0016,To Object,5,Please find REC-0016 and report its to object.,supported
+REC-0017,Current Status,0,What is the current status for record REC-0017?,supported
+REC-0017,Current Status,1,Tell me the current status listed on record REC-0017.,supported
+REC-0017,Current Status,2,"For record REC-0017, which current status is explicitly stated?",supported
+REC-0017,Current Status,3,"Looking only at REC-0017, identify the current status recorded there.",supported
+REC-0017,Current Status,4,Could you give me REC-0017's current status?,supported
+REC-0017,Current Status,5,Please find REC-0017 and report its current status.,supported
+REC-0017,Relation Type,0,What is the relation type for record REC-0017?,supported
+REC-0017,Relation Type,1,Tell me the relation type listed on record REC-0017.,supported
+REC-0017,Relation Type,2,"For record REC-0017, which relation type is explicitly stated?",supported
+REC-0017,Relation Type,3,"Looking only at REC-0017, identify the relation type recorded there.",supported
+REC-0017,Relation Type,4,Could you give me REC-0017's relation type?,supported
+REC-0017,Relation Type,5,Please find REC-0017 and report its relation type.,supported
+REC-0017,To Object,0,What is the to object for record REC-0017?,supported
+REC-0017,To Object,1,Tell me the to object listed on record REC-0017.,supported
+REC-0017,To Object,2,"For record REC-0017, which to object is explicitly stated?",supported
+REC-0017,To Object,3,"Looking only at REC-0017, identify the to object recorded there.",supported
+REC-0017,To Object,4,Could you give me REC-0017's to object?,supported
+REC-0017,To Object,5,Please find REC-0017 and report its to object.,supported
+REC-0018,Current Status,0,What is the current status for record REC-0018?,supported
+REC-0018,Current Status,1,Tell me the current status listed on record REC-0018.,supported
+REC-0018,Current Status,2,"For record REC-0018, which current status is explicitly stated?",supported
+REC-0018,Current Status,3,"Looking only at REC-0018, identify the current status recorded there.",supported
+REC-0018,Current Status,4,Could you give me REC-0018's current status?,supported
+REC-0018,Current Status,5,Please find REC-0018 and report its current status.,supported
+REC-0018,Relation Type,0,What is the relation type for record REC-0018?,supported
+REC-0018,Relation Type,1,Tell me the relation type listed on record REC-0018.,supported
+REC-0018,Relation Type,2,"For record REC-0018, which relation type is explicitly stated?",supported
+REC-0018,Relation Type,3,"Looking only at REC-0018, identify the relation type recorded there.",supported
+REC-0018,Relation Type,4,Could you give me REC-0018's relation type?,supported
+REC-0018,Relation Type,5,Please find REC-0018 and report its relation type.,supported
+REC-0018,To Object,0,What is the to object for record REC-0018?,supported
+REC-0018,To Object,1,Tell me the to object listed on record REC-0018.,supported
+REC-0018,To Object,2,"For record REC-0018, which to object is explicitly stated?",supported
+REC-0018,To Object,3,"Looking only at REC-0018, identify the to object recorded there.",supported
+REC-0018,To Object,4,Could you give me REC-0018's to object?,supported
+REC-0018,To Object,5,Please find REC-0018 and report its to object.,supported
+REC-0019,Current Status,0,What is the current status for record REC-0019?,supported
+REC-0019,Current Status,1,Tell me the current status listed on record REC-0019.,supported
+REC-0019,Current Status,2,"For record REC-0019, which current status is explicitly stated?",supported
+REC-0019,Current Status,3,"Looking only at REC-0019, identify the current status recorded there.",supported
+REC-0019,Current Status,4,Could you give me REC-0019's current status?,supported
+REC-0019,Current Status,5,Please find REC-0019 and report its current status.,supported
+REC-0019,Relation Type,0,What is the relation type for record REC-0019?,supported
+REC-0019,Relation Type,1,Tell me the relation type listed on record REC-0019.,supported
+REC-0019,Relation Type,2,"For record REC-0019, which relation type is explicitly stated?",supported
+REC-0019,Relation Type,3,"Looking only at REC-0019, identify the relation type recorded there.",supported
+REC-0019,Relation Type,4,Could you give me REC-0019's relation type?,supported
+REC-0019,Relation Type,5,Please find REC-0019 and report its relation type.,supported
+REC-0019,To Object,0,What is the to object for record REC-0019?,supported
+REC-0019,To Object,1,Tell me the to object listed on record REC-0019.,supported
+REC-0019,To Object,2,"For record REC-0019, which to object is explicitly stated?",supported
+REC-0019,To Object,3,"Looking only at REC-0019, identify the to object recorded there.",supported
+REC-0019,To Object,4,Could you give me REC-0019's to object?,supported
+REC-0019,To Object,5,Please find REC-0019 and report its to object.,supported
+REC-0020,Current Status,0,What is the current status for record REC-0020?,supported
+REC-0020,Current Status,1,Tell me the current status listed on record REC-0020.,supported
+REC-0020,Current Status,2,"For record REC-0020, which current status is explicitly stated?",supported
+REC-0020,Current Status,3,"Looking only at REC-0020, identify the current status recorded there.",supported
+REC-0020,Current Status,4,Could you give me REC-0020's current status?,supported
+REC-0020,Current Status,5,Please find REC-0020 and report its current status.,supported
+REC-0020,Relation Type,0,What is the relation type for record REC-0020?,supported
+REC-0020,Relation Type,1,Tell me the relation type listed on record REC-0020.,supported
+REC-0020,Relation Type,2,"For record REC-0020, which relation type is explicitly stated?",supported
+REC-0020,Relation Type,3,"Looking only at REC-0020, identify the relation type recorded there.",supported
+REC-0020,Relation Type,4,Could you give me REC-0020's relation type?,supported
+REC-0020,Relation Type,5,Please find REC-0020 and report its relation type.,supported
+REC-0020,To Object,0,What is the to object for record REC-0020?,supported
+REC-0020,To Object,1,Tell me the to object listed on record REC-0020.,supported
+REC-0020,To Object,2,"For record REC-0020, which to object is explicitly stated?",supported
+REC-0020,To Object,3,"Looking only at REC-0020, identify the to object recorded there.",supported
+REC-0020,To Object,4,Could you give me REC-0020's to object?,supported
+REC-0020,To Object,5,Please find REC-0020 and report its to object.,supported
+REC-0021,Current Status,0,What is the current status for record REC-0021?,supported
+REC-0021,Current Status,1,Tell me the current status listed on record REC-0021.,supported
+REC-0021,Current Status,2,"For record REC-0021, which current status is explicitly stated?",supported
+REC-0021,Current Status,3,"Looking only at REC-0021, identify the current status recorded there.",supported
+REC-0021,Current Status,4,Could you give me REC-0021's current status?,supported
+REC-0021,Current Status,5,Please find REC-0021 and report its current status.,supported
+REC-0021,Relation Type,0,What is the relation type for record REC-0021?,supported
+REC-0021,Relation Type,1,Tell me the relation type listed on record REC-0021.,supported
+REC-0021,Relation Type,2,"For record REC-0021, which relation type is explicitly stated?",supported
+REC-0021,Relation Type,3,"Looking only at REC-0021, identify the relation type recorded there.",supported
+REC-0021,Relation Type,4,Could you give me REC-0021's relation type?,supported
+REC-0021,Relation Type,5,Please find REC-0021 and report its relation type.,supported
+REC-0021,To Object,0,What is the to object for record REC-0021?,supported
+REC-0021,To Object,1,Tell me the to object listed on record REC-0021.,supported
+REC-0021,To Object,2,"For record REC-0021, which to object is explicitly stated?",supported
+REC-0021,To Object,3,"Looking only at REC-0021, identify the to object recorded there.",supported
+REC-0021,To Object,4,Could you give me REC-0021's to object?,supported
+REC-0021,To Object,5,Please find REC-0021 and report its to object.,supported
+REC-0022,Current Status,0,What is the current status for record REC-0022?,supported
+REC-0022,Current Status,1,Tell me the current status listed on record REC-0022.,supported
+REC-0022,Current Status,2,"For record REC-0022, which current status is explicitly stated?",supported
+REC-0022,Current Status,3,"Looking only at REC-0022, identify the current status recorded there.",supported
+REC-0022,Current Status,4,Could you give me REC-0022's current status?,supported
+REC-0022,Current Status,5,Please find REC-0022 and report its current status.,supported
+REC-0022,Relation Type,0,What is the relation type for record REC-0022?,supported
+REC-0022,Relation Type,1,Tell me the relation type listed on record REC-0022.,supported
+REC-0022,Relation Type,2,"For record REC-0022, which relation type is explicitly stated?",supported
+REC-0022,Relation Type,3,"Looking only at REC-0022, identify the relation type recorded there.",supported
+REC-0022,Relation Type,4,Could you give me REC-0022's relation type?,supported
+REC-0022,Relation Type,5,Please find REC-0022 and report its relation type.,supported
+REC-0022,To Object,0,What is the to object for record REC-0022?,supported
+REC-0022,To Object,1,Tell me the to object listed on record REC-0022.,supported
+REC-0022,To Object,2,"For record REC-0022, which to object is explicitly stated?",supported
+REC-0022,To Object,3,"Looking only at REC-0022, identify the to object recorded there.",supported
+REC-0022,To Object,4,Could you give me REC-0022's to object?,supported
+REC-0022,To Object,5,Please find REC-0022 and report its to object.,supported
+REC-0023,Current Status,0,What is the current status for record REC-0023?,supported
+REC-0023,Current Status,1,Tell me the current status listed on record REC-0023.,supported
+REC-0023,Current Status,2,"For record REC-0023, which current status is explicitly stated?",supported
+REC-0023,Current Status,3,"Looking only at REC-0023, identify the current status recorded there.",supported
+REC-0023,Current Status,4,Could you give me REC-0023's current status?,supported
+REC-0023,Current Status,5,Please find REC-0023 and report its current status.,supported
+REC-0023,Relation Type,0,What is the relation type for record REC-0023?,supported
+REC-0023,Relation Type,1,Tell me the relation type listed on record REC-0023.,supported
+REC-0023,Relation Type,2,"For record REC-0023, which relation type is explicitly stated?",supported
+REC-0023,Relation Type,3,"Looking only at REC-0023, identify the relation type recorded there.",supported
+REC-0023,Relation Type,4,Could you give me REC-0023's relation type?,supported
+REC-0023,Relation Type,5,Please find REC-0023 and report its relation type.,supported
+REC-0023,To Object,0,What is the to object for record REC-0023?,supported
+REC-0023,To Object,1,Tell me the to object listed on record REC-0023.,supported
+REC-0023,To Object,2,"For record REC-0023, which to object is explicitly stated?",supported
+REC-0023,To Object,3,"Looking only at REC-0023, identify the to object recorded there.",supported
+REC-0023,To Object,4,Could you give me REC-0023's to object?,supported
+REC-0023,To Object,5,Please find REC-0023 and report its to object.,supported
+REC-0024,Current Status,0,What is the current status for record REC-0024?,supported
+REC-0024,Current Status,1,Tell me the current status listed on record REC-0024.,supported
+REC-0024,Current Status,2,"For record REC-0024, which current status is explicitly stated?",supported
+REC-0024,Current Status,3,"Looking only at REC-0024, identify the current status recorded there.",supported
+REC-0024,Current Status,4,Could you give me REC-0024's current status?,supported
+REC-0024,Current Status,5,Please find REC-0024 and report its current status.,supported
+REC-0024,Relation Type,0,What is the relation type for record REC-0024?,supported
+REC-0024,Relation Type,1,Tell me the relation type listed on record REC-0024.,supported
+REC-0024,Relation Type,2,"For record REC-0024, which relation type is explicitly stated?",supported
+REC-0024,Relation Type,3,"Looking only at REC-0024, identify the relation type recorded there.",supported
+REC-0024,Relation Type,4,Could you give me REC-0024's relation type?,supported
+REC-0024,Relation Type,5,Please find REC-0024 and report its relation type.,supported
+REC-0024,To Object,0,What is the to object for record REC-0024?,supported
+REC-0024,To Object,1,Tell me the to object listed on record REC-0024.,supported
+REC-0024,To Object,2,"For record REC-0024, which to object is explicitly stated?",supported
+REC-0024,To Object,3,"Looking only at REC-0024, identify the to object recorded there.",supported
+REC-0024,To Object,4,Could you give me REC-0024's to object?,supported
+REC-0024,To Object,5,Please find REC-0024 and report its to object.,supported
+REC-0025,Current Status,0,What is the current status for record REC-0025?,supported
+REC-0025,Current Status,1,Tell me the current status listed on record REC-0025.,supported
+REC-0025,Current Status,2,"For record REC-0025, which current status is explicitly stated?",supported
+REC-0025,Current Status,3,"Looking only at REC-0025, identify the current status recorded there.",supported
+REC-0025,Current Status,4,Could you give me REC-0025's current status?,supported
+REC-0025,Current Status,5,Please find REC-0025 and report its current status.,supported
+REC-0025,Relation Type,0,What is the relation type for record REC-0025?,supported
+REC-0025,Relation Type,1,Tell me the relation type listed on record REC-0025.,supported
+REC-0025,Relation Type,2,"For record REC-0025, which relation type is explicitly stated?",supported
+REC-0025,Relation Type,3,"Looking only at REC-0025, identify the relation type recorded there.",supported
+REC-0025,Relation Type,4,Could you give me REC-0025's relation type?,supported
+REC-0025,Relation Type,5,Please find REC-0025 and report its relation type.,supported
+REC-0025,To Object,0,What is the to object for record REC-0025?,supported
+REC-0025,To Object,1,Tell me the to object listed on record REC-0025.,supported
+REC-0025,To Object,2,"For record REC-0025, which to object is explicitly stated?",supported
+REC-0025,To Object,3,"Looking only at REC-0025, identify the to object recorded there.",supported
+REC-0025,To Object,4,Could you give me REC-0025's to object?,supported
+REC-0025,To Object,5,Please find REC-0025 and report its to object.,supported
+REC-0026,Current Status,0,What is the current status for record REC-0026?,supported
+REC-0026,Current Status,1,Tell me the current status listed on record REC-0026.,supported
+REC-0026,Current Status,2,"For record REC-0026, which current status is explicitly stated?",supported
+REC-0026,Current Status,3,"Looking only at REC-0026, identify the current status recorded there.",supported
+REC-0026,Current Status,4,Could you give me REC-0026's current status?,supported
+REC-0026,Current Status,5,Please find REC-0026 and report its current status.,supported
+REC-0026,Relation Type,0,What is the relation type for record REC-0026?,supported
+REC-0026,Relation Type,1,Tell me the relation type listed on record REC-0026.,supported
+REC-0026,Relation Type,2,"For record REC-0026, which relation type is explicitly stated?",supported
+REC-0026,Relation Type,3,"Looking only at REC-0026, identify the relation type recorded there.",supported
+REC-0026,Relation Type,4,Could you give me REC-0026's relation type?,supported
+REC-0026,Relation Type,5,Please find REC-0026 and report its relation type.,supported
+REC-0026,To Object,0,What is the to object for record REC-0026?,supported
+REC-0026,To Object,1,Tell me the to object listed on record REC-0026.,supported
+REC-0026,To Object,2,"For record REC-0026, which to object is explicitly stated?",supported
+REC-0026,To Object,3,"Looking only at REC-0026, identify the to object recorded there.",supported
+REC-0026,To Object,4,Could you give me REC-0026's to object?,supported
+REC-0026,To Object,5,Please find REC-0026 and report its to object.,supported
+REC-0027,Current Status,0,What is the current status for record REC-0027?,supported
+REC-0027,Current Status,1,Tell me the current status listed on record REC-0027.,supported
+REC-0027,Current Status,2,"For record REC-0027, which current status is explicitly stated?",supported
+REC-0027,Current Status,3,"Looking only at REC-0027, identify the current status recorded there.",supported
+REC-0027,Current Status,4,Could you give me REC-0027's current status?,supported
+REC-0027,Current Status,5,Please find REC-0027 and report its current status.,supported
+REC-0027,Relation Type,0,What is the relation type for record REC-0027?,supported
+REC-0027,Relation Type,1,Tell me the relation type listed on record REC-0027.,supported
+REC-0027,Relation Type,2,"For record REC-0027, which relation type is explicitly stated?",supported
+REC-0027,Relation Type,3,"Looking only at REC-0027, identify the relation type recorded there.",supported
+REC-0027,Relation Type,4,Could you give me REC-0027's relation type?,supported
+REC-0027,Relation Type,5,Please find REC-0027 and report its relation type.,supported
+REC-0027,To Object,0,What is the to object for record REC-0027?,supported
+REC-0027,To Object,1,Tell me the to object listed on record REC-0027.,supported
+REC-0027,To Object,2,"For record REC-0027, which to object is explicitly stated?",supported
+REC-0027,To Object,3,"Looking only at REC-0027, identify the to object recorded there.",supported
+REC-0027,To Object,4,Could you give me REC-0027's to object?,supported
+REC-0027,To Object,5,Please find REC-0027 and report its to object.,supported
+REC-0028,Current Status,0,What is the current status for record REC-0028?,supported
+REC-0028,Current Status,1,Tell me the current status listed on record REC-0028.,supported
+REC-0028,Current Status,2,"For record REC-0028, which current status is explicitly stated?",supported
+REC-0028,Current Status,3,"Looking only at REC-0028, identify the current status recorded there.",supported
+REC-0028,Current Status,4,Could you give me REC-0028's current status?,supported
+REC-0028,Current Status,5,Please find REC-0028 and report its current status.,supported
+REC-0028,Relation Type,0,What is the relation type for record REC-0028?,supported
+REC-0028,Relation Type,1,Tell me the relation type listed on record REC-0028.,supported
+REC-0028,Relation Type,2,"For record REC-0028, which relation type is explicitly stated?",supported
+REC-0028,Relation Type,3,"Looking only at REC-0028, identify the relation type recorded there.",supported
+REC-0028,Relation Type,4,Could you give me REC-0028's relation type?,supported
+REC-0028,Relation Type,5,Please find REC-0028 and report its relation type.,supported
+REC-0028,To Object,0,What is the to object for record REC-0028?,supported
+REC-0028,To Object,1,Tell me the to object listed on record REC-0028.,supported
+REC-0028,To Object,2,"For record REC-0028, which to object is explicitly stated?",supported
+REC-0028,To Object,3,"Looking only at REC-0028, identify the to object recorded there.",supported
+REC-0028,To Object,4,Could you give me REC-0028's to object?,supported
+REC-0028,To Object,5,Please find REC-0028 and report its to object.,supported
+REC-0029,Current Status,0,What is the current status for record REC-0029?,supported
+REC-0029,Current Status,1,Tell me the current status listed on record REC-0029.,supported
+REC-0029,Current Status,2,"For record REC-0029, which current status is explicitly stated?",supported
+REC-0029,Current Status,3,"Looking only at REC-0029, identify the current status recorded there.",supported
+REC-0029,Current Status,4,Could you give me REC-0029's current status?,supported
+REC-0029,Current Status,5,Please find REC-0029 and report its current status.,supported
+REC-0029,Relation Type,0,What is the relation type for record REC-0029?,supported
+REC-0029,Relation Type,1,Tell me the relation type listed on record REC-0029.,supported
+REC-0029,Relation Type,2,"For record REC-0029, which relation type is explicitly stated?",supported
+REC-0029,Relation Type,3,"Looking only at REC-0029, identify the relation type recorded there.",supported
+REC-0029,Relation Type,4,Could you give me REC-0029's relation type?,supported
+REC-0029,Relation Type,5,Please find REC-0029 and report its relation type.,supported
+REC-0029,To Object,0,What is the to object for record REC-0029?,supported
+REC-0029,To Object,1,Tell me the to object listed on record REC-0029.,supported
+REC-0029,To Object,2,"For record REC-0029, which to object is explicitly stated?",supported
+REC-0029,To Object,3,"Looking only at REC-0029, identify the to object recorded there.",supported
+REC-0029,To Object,4,Could you give me REC-0029's to object?,supported
+REC-0029,To Object,5,Please find REC-0029 and report its to object.,supported
+REC-0030,Current Status,0,What is the current status for record REC-0030?,supported
+REC-0030,Current Status,1,Tell me the current status listed on record REC-0030.,supported
+REC-0030,Current Status,2,"For record REC-0030, which current status is explicitly stated?",supported
+REC-0030,Current Status,3,"Looking only at REC-0030, identify the current status recorded there.",supported
+REC-0030,Current Status,4,Could you give me REC-0030's current status?,supported
+REC-0030,Current Status,5,Please find REC-0030 and report its current status.,supported
+REC-0030,Relation Type,0,What is the relation type for record REC-0030?,supported
+REC-0030,Relation Type,1,Tell me the relation type listed on record REC-0030.,supported
+REC-0030,Relation Type,2,"For record REC-0030, which relation type is explicitly stated?",supported
+REC-0030,Relation Type,3,"Looking only at REC-0030, identify the relation type recorded there.",supported
+REC-0030,Relation Type,4,Could you give me REC-0030's relation type?,supported
+REC-0030,Relation Type,5,Please find REC-0030 and report its relation type.,supported
+REC-0030,To Object,0,What is the to object for record REC-0030?,supported
+REC-0030,To Object,1,Tell me the to object listed on record REC-0030.,supported
+REC-0030,To Object,2,"For record REC-0030, which to object is explicitly stated?",supported
+REC-0030,To Object,3,"Looking only at REC-0030, identify the to object recorded there.",supported
+REC-0030,To Object,4,Could you give me REC-0030's to object?,supported
+REC-0030,To Object,5,Please find REC-0030 and report its to object.,supported
+REC-0031,Current Status,0,What is the current status for record REC-0031?,supported
+REC-0031,Current Status,1,Tell me the current status listed on record REC-0031.,supported
+REC-0031,Current Status,2,"For record REC-0031, which current status is explicitly stated?",supported
+REC-0031,Current Status,3,"Looking only at REC-0031, identify the current status recorded there.",supported
+REC-0031,Current Status,4,Could you give me REC-0031's current status?,supported
+REC-0031,Current Status,5,Please find REC-0031 and report its current status.,supported
+REC-0031,Relation Type,0,What is the relation type for record REC-0031?,supported
+REC-0031,Relation Type,1,Tell me the relation type listed on record REC-0031.,supported
+REC-0031,Relation Type,2,"For record REC-0031, which relation type is explicitly stated?",supported
+REC-0031,Relation Type,3,"Looking only at REC-0031, identify the relation type recorded there.",supported
+REC-0031,Relation Type,4,Could you give me REC-0031's relation type?,supported
+REC-0031,Relation Type,5,Please find REC-0031 and report its relation type.,supported
+REC-0031,To Object,0,What is the to object for record REC-0031?,supported
+REC-0031,To Object,1,Tell me the to object listed on record REC-0031.,supported
+REC-0031,To Object,2,"For record REC-0031, which to object is explicitly stated?",supported
+REC-0031,To Object,3,"Looking only at REC-0031, identify the to object recorded there.",supported
+REC-0031,To Object,4,Could you give me REC-0031's to object?,supported
+REC-0031,To Object,5,Please find REC-0031 and report its to object.,supported
+REC-0032,Current Status,0,What is the current status for record REC-0032?,supported
+REC-0032,Current Status,1,Tell me the current status listed on record REC-0032.,supported
+REC-0032,Current Status,2,"For record REC-0032, which current status is explicitly stated?",supported
+REC-0032,Current Status,3,"Looking only at REC-0032, identify the current status recorded there.",supported
+REC-0032,Current Status,4,Could you give me REC-0032's current status?,supported
+REC-0032,Current Status,5,Please find REC-0032 and report its current status.,supported
+REC-0032,Relation Type,0,What is the relation type for record REC-0032?,supported
+REC-0032,Relation Type,1,Tell me the relation type listed on record REC-0032.,supported
+REC-0032,Relation Type,2,"For record REC-0032, which relation type is explicitly stated?",supported
+REC-0032,Relation Type,3,"Looking only at REC-0032, identify the relation type recorded there.",supported
+REC-0032,Relation Type,4,Could you give me REC-0032's relation type?,supported
+REC-0032,Relation Type,5,Please find REC-0032 and report its relation type.,supported
+REC-0032,To Object,0,What is the to object for record REC-0032?,supported
+REC-0032,To Object,1,Tell me the to object listed on record REC-0032.,supported
+REC-0032,To Object,2,"For record REC-0032, which to object is explicitly stated?",supported
+REC-0032,To Object,3,"Looking only at REC-0032, identify the to object recorded there.",supported
+REC-0032,To Object,4,Could you give me REC-0032's to object?,supported
+REC-0032,To Object,5,Please find REC-0032 and report its to object.,supported
+REC-0033,Current Status,0,What is the current status for record REC-0033?,supported
+REC-0033,Current Status,1,Tell me the current status listed on record REC-0033.,supported
+REC-0033,Current Status,2,"For record REC-0033, which current status is explicitly stated?",supported
+REC-0033,Current Status,3,"Looking only at REC-0033, identify the current status recorded there.",supported
+REC-0033,Current Status,4,Could you give me REC-0033's current status?,supported
+REC-0033,Current Status,5,Please find REC-0033 and report its current status.,supported
+REC-0033,Relation Type,0,What is the relation type for record REC-0033?,supported
+REC-0033,Relation Type,1,Tell me the relation type listed on record REC-0033.,supported
+REC-0033,Relation Type,2,"For record REC-0033, which relation type is explicitly stated?",supported
+REC-0033,Relation Type,3,"Looking only at REC-0033, identify the relation type recorded there.",supported
+REC-0033,Relation Type,4,Could you give me REC-0033's relation type?,supported
+REC-0033,Relation Type,5,Please find REC-0033 and report its relation type.,supported
+REC-0033,To Object,0,What is the to object for record REC-0033?,supported
+REC-0033,To Object,1,Tell me the to object listed on record REC-0033.,supported
+REC-0033,To Object,2,"For record REC-0033, which to object is explicitly stated?",supported
+REC-0033,To Object,3,"Looking only at REC-0033, identify the to object recorded there.",supported
+REC-0033,To Object,4,Could you give me REC-0033's to object?,supported
+REC-0033,To Object,5,Please find REC-0033 and report its to object.,supported
+REC-0034,Current Status,0,What is the current status for record REC-0034?,supported
+REC-0034,Current Status,1,Tell me the current status listed on record REC-0034.,supported
+REC-0034,Current Status,2,"For record REC-0034, which current status is explicitly stated?",supported
+REC-0034,Current Status,3,"Looking only at REC-0034, identify the current status recorded there.",supported
+REC-0034,Current Status,4,Could you give me REC-0034's current status?,supported
+REC-0034,Current Status,5,Please find REC-0034 and report its current status.,supported
+REC-0034,Relation Type,0,What is the relation type for record REC-0034?,supported
+REC-0034,Relation Type,1,Tell me the relation type listed on record REC-0034.,supported
+REC-0034,Relation Type,2,"For record REC-0034, which relation type is explicitly stated?",supported
+REC-0034,Relation Type,3,"Looking only at REC-0034, identify the relation type recorded there.",supported
+REC-0034,Relation Type,4,Could you give me REC-0034's relation type?,supported
+REC-0034,Relation Type,5,Please find REC-0034 and report its relation type.,supported
+REC-0034,To Object,0,What is the to object for record REC-0034?,supported
+REC-0034,To Object,1,Tell me the to object listed on record REC-0034.,supported
+REC-0034,To Object,2,"For record REC-0034, which to object is explicitly stated?",supported
+REC-0034,To Object,3,"Looking only at REC-0034, identify the to object recorded there.",supported
+REC-0034,To Object,4,Could you give me REC-0034's to object?,supported
+REC-0034,To Object,5,Please find REC-0034 and report its to object.,supported
+REC-0035,Current Status,0,What is the current status for record REC-0035?,supported
+REC-0035,Current Status,1,Tell me the current status listed on record REC-0035.,supported
+REC-0035,Current Status,2,"For record REC-0035, which current status is explicitly stated?",supported
+REC-0035,Current Status,3,"Looking only at REC-0035, identify the current status recorded there.",supported
+REC-0035,Current Status,4,Could you give me REC-0035's current status?,supported
+REC-0035,Current Status,5,Please find REC-0035 and report its current status.,supported
+REC-0035,Relation Type,0,What is the relation type for record REC-0035?,supported
+REC-0035,Relation Type,1,Tell me the relation type listed on record REC-0035.,supported
+REC-0035,Relation Type,2,"For record REC-0035, which relation type is explicitly stated?",supported
+REC-0035,Relation Type,3,"Looking only at REC-0035, identify the relation type recorded there.",supported
+REC-0035,Relation Type,4,Could you give me REC-0035's relation type?,supported
+REC-0035,Relation Type,5,Please find REC-0035 and report its relation type.,supported
+REC-0035,To Object,0,What is the to object for record REC-0035?,supported
+REC-0035,To Object,1,Tell me the to object listed on record REC-0035.,supported
+REC-0035,To Object,2,"For record REC-0035, which to object is explicitly stated?",supported
+REC-0035,To Object,3,"Looking only at REC-0035, identify the to object recorded there.",supported
+REC-0035,To Object,4,Could you give me REC-0035's to object?,supported
+REC-0035,To Object,5,Please find REC-0035 and report its to object.,supported
+REC-0036,Current Status,0,What is the current status for record REC-0036?,supported
+REC-0036,Current Status,1,Tell me the current status listed on record REC-0036.,supported
+REC-0036,Current Status,2,"For record REC-0036, which current status is explicitly stated?",supported
+REC-0036,Current Status,3,"Looking only at REC-0036, identify the current status recorded there.",supported
+REC-0036,Current Status,4,Could you give me REC-0036's current status?,supported
+REC-0036,Current Status,5,Please find REC-0036 and report its current status.,supported
+REC-0036,Relation Type,0,What is the relation type for record REC-0036?,supported
+REC-0036,Relation Type,1,Tell me the relation type listed on record REC-0036.,supported
+REC-0036,Relation Type,2,"For record REC-0036, which relation type is explicitly stated?",supported
+REC-0036,Relation Type,3,"Looking only at REC-0036, identify the relation type recorded there.",supported
+REC-0036,Relation Type,4,Could you give me REC-0036's relation type?,supported
+REC-0036,Relation Type,5,Please find REC-0036 and report its relation type.,supported
+REC-0036,To Object,0,What is the to object for record REC-0036?,supported
+REC-0036,To Object,1,Tell me the to object listed on record REC-0036.,supported
+REC-0036,To Object,2,"For record REC-0036, which to object is explicitly stated?",supported
+REC-0036,To Object,3,"Looking only at REC-0036, identify the to object recorded there.",supported
+REC-0036,To Object,4,Could you give me REC-0036's to object?,supported
+REC-0036,To Object,5,Please find REC-0036 and report its to object.,supported
+REC-0037,Current Status,0,What is the current status for record REC-0037?,supported
+REC-0037,Current Status,1,Tell me the current status listed on record REC-0037.,supported
+REC-0037,Current Status,2,"For record REC-0037, which current status is explicitly stated?",supported
+REC-0037,Current Status,3,"Looking only at REC-0037, identify the current status recorded there.",supported
+REC-0037,Current Status,4,Could you give me REC-0037's current status?,supported
+REC-0037,Current Status,5,Please find REC-0037 and report its current status.,supported
+REC-0037,Relation Type,0,What is the relation type for record REC-0037?,supported
+REC-0037,Relation Type,1,Tell me the relation type listed on record REC-0037.,supported
+REC-0037,Relation Type,2,"For record REC-0037, which relation type is explicitly stated?",supported
+REC-0037,Relation Type,3,"Looking only at REC-0037, identify the relation type recorded there.",supported
+REC-0037,Relation Type,4,Could you give me REC-0037's relation type?,supported
+REC-0037,Relation Type,5,Please find REC-0037 and report its relation type.,supported
+REC-0037,To Object,0,What is the to object for record REC-0037?,supported
+REC-0037,To Object,1,Tell me the to object listed on record REC-0037.,supported
+REC-0037,To Object,2,"For record REC-0037, which to object is explicitly stated?",supported
+REC-0037,To Object,3,"Looking only at REC-0037, identify the to object recorded there.",supported
+REC-0037,To Object,4,Could you give me REC-0037's to object?,supported
+REC-0037,To Object,5,Please find REC-0037 and report its to object.,supported
+REC-0038,Current Status,0,What is the current status for record REC-0038?,supported
+REC-0038,Current Status,1,Tell me the current status listed on record REC-0038.,supported
+REC-0038,Current Status,2,"For record REC-0038, which current status is explicitly stated?",supported
+REC-0038,Current Status,3,"Looking only at REC-0038, identify the current status recorded there.",supported
+REC-0038,Current Status,4,Could you give me REC-0038's current status?,supported
+REC-0038,Current Status,5,Please find REC-0038 and report its current status.,supported
+REC-0038,Relation Type,0,What is the relation type for record REC-0038?,supported
+REC-0038,Relation Type,1,Tell me the relation type listed on record REC-0038.,supported
+REC-0038,Relation Type,2,"For record REC-0038, which relation type is explicitly stated?",supported
+REC-0038,Relation Type,3,"Looking only at REC-0038, identify the relation type recorded there.",supported
+REC-0038,Relation Type,4,Could you give me REC-0038's relation type?,supported
+REC-0038,Relation Type,5,Please find REC-0038 and report its relation type.,supported
+REC-0038,To Object,0,What is the to object for record REC-0038?,supported
+REC-0038,To Object,1,Tell me the to object listed on record REC-0038.,supported
+REC-0038,To Object,2,"For record REC-0038, which to object is explicitly stated?",supported
+REC-0038,To Object,3,"Looking only at REC-0038, identify the to object recorded there.",supported
+REC-0038,To Object,4,Could you give me REC-0038's to object?,supported
+REC-0038,To Object,5,Please find REC-0038 and report its to object.,supported
+REC-0039,Current Status,0,What is the current status for record REC-0039?,supported
+REC-0039,Current Status,1,Tell me the current status listed on record REC-0039.,supported
+REC-0039,Current Status,2,"For record REC-0039, which current status is explicitly stated?",supported
+REC-0039,Current Status,3,"Looking only at REC-0039, identify the current status recorded there.",supported
+REC-0039,Current Status,4,Could you give me REC-0039's current status?,supported
+REC-0039,Current Status,5,Please find REC-0039 and report its current status.,supported
+REC-0039,Relation Type,0,What is the relation type for record REC-0039?,supported
+REC-0039,Relation Type,1,Tell me the relation type listed on record REC-0039.,supported
+REC-0039,Relation Type,2,"For record REC-0039, which relation type is explicitly stated?",supported
+REC-0039,Relation Type,3,"Looking only at REC-0039, identify the relation type recorded there.",supported
+REC-0039,Relation Type,4,Could you give me REC-0039's relation type?,supported
+REC-0039,Relation Type,5,Please find REC-0039 and report its relation type.,supported
+REC-0039,To Object,0,What is the to object for record REC-0039?,supported
+REC-0039,To Object,1,Tell me the to object listed on record REC-0039.,supported
+REC-0039,To Object,2,"For record REC-0039, which to object is explicitly stated?",supported
+REC-0039,To Object,3,"Looking only at REC-0039, identify the to object recorded there.",supported
+REC-0039,To Object,4,Could you give me REC-0039's to object?,supported
+REC-0039,To Object,5,Please find REC-0039 and report its to object.,supported
+REC-0040,Current Status,0,What is the current status for record REC-0040?,supported
+REC-0040,Current Status,1,Tell me the current status listed on record REC-0040.,supported
+REC-0040,Current Status,2,"For record REC-0040, which current status is explicitly stated?",supported
+REC-0040,Current Status,3,"Looking only at REC-0040, identify the current status recorded there.",supported
+REC-0040,Current Status,4,Could you give me REC-0040's current status?,supported
+REC-0040,Current Status,5,Please find REC-0040 and report its current status.,supported
+REC-0040,Relation Type,0,What is the relation type for record REC-0040?,supported
+REC-0040,Relation Type,1,Tell me the relation type listed on record REC-0040.,supported
+REC-0040,Relation Type,2,"For record REC-0040, which relation type is explicitly stated?",supported
+REC-0040,Relation Type,3,"Looking only at REC-0040, identify the relation type recorded there.",supported
+REC-0040,Relation Type,4,Could you give me REC-0040's relation type?,supported
+REC-0040,Relation Type,5,Please find REC-0040 and report its relation type.,supported
+REC-0040,To Object,0,What is the to object for record REC-0040?,supported
+REC-0040,To Object,1,Tell me the to object listed on record REC-0040.,supported
+REC-0040,To Object,2,"For record REC-0040, which to object is explicitly stated?",supported
+REC-0040,To Object,3,"Looking only at REC-0040, identify the to object recorded there.",supported
+REC-0040,To Object,4,Could you give me REC-0040's to object?,supported
+REC-0040,To Object,5,Please find REC-0040 and report its to object.,supported
+REC-0041,Current Status,0,What is the current status for record REC-0041?,supported
+REC-0041,Current Status,1,Tell me the current status listed on record REC-0041.,supported
+REC-0041,Current Status,2,"For record REC-0041, which current status is explicitly stated?",supported
+REC-0041,Current Status,3,"Looking only at REC-0041, identify the current status recorded there.",supported
+REC-0041,Current Status,4,Could you give me REC-0041's current status?,supported
+REC-0041,Current Status,5,Please find REC-0041 and report its current status.,supported
+REC-0041,Relation Type,0,What is the relation type for record REC-0041?,supported
+REC-0041,Relation Type,1,Tell me the relation type listed on record REC-0041.,supported
+REC-0041,Relation Type,2,"For record REC-0041, which relation type is explicitly stated?",supported
+REC-0041,Relation Type,3,"Looking only at REC-0041, identify the relation type recorded there.",supported
+REC-0041,Relation Type,4,Could you give me REC-0041's relation type?,supported
+REC-0041,Relation Type,5,Please find REC-0041 and report its relation type.,supported
+REC-0041,To Object,0,What is the to object for record REC-0041?,supported
+REC-0041,To Object,1,Tell me the to object listed on record REC-0041.,supported
+REC-0041,To Object,2,"For record REC-0041, which to object is explicitly stated?",supported
+REC-0041,To Object,3,"Looking only at REC-0041, identify the to object recorded there.",supported
+REC-0041,To Object,4,Could you give me REC-0041's to object?,supported
+REC-0041,To Object,5,Please find REC-0041 and report its to object.,supported
+REC-0042,Current Status,0,What is the current status for record REC-0042?,supported
+REC-0042,Current Status,1,Tell me the current status listed on record REC-0042.,supported
+REC-0042,Current Status,2,"For record REC-0042, which current status is explicitly stated?",supported
+REC-0042,Current Status,3,"Looking only at REC-0042, identify the current status recorded there.",supported
+REC-0042,Current Status,4,Could you give me REC-0042's current status?,supported
+REC-0042,Current Status,5,Please find REC-0042 and report its current status.,supported
+REC-0042,Relation Type,0,What is the relation type for record REC-0042?,supported
+REC-0042,Relation Type,1,Tell me the relation type listed on record REC-0042.,supported
+REC-0042,Relation Type,2,"For record REC-0042, which relation type is explicitly stated?",supported
+REC-0042,Relation Type,3,"Looking only at REC-0042, identify the relation type recorded there.",supported
+REC-0042,Relation Type,4,Could you give me REC-0042's relation type?,supported
+REC-0042,Relation Type,5,Please find REC-0042 and report its relation type.,supported
+REC-0042,To Object,0,What is the to object for record REC-0042?,supported
+REC-0042,To Object,1,Tell me the to object listed on record REC-0042.,supported
+REC-0042,To Object,2,"For record REC-0042, which to object is explicitly stated?",supported
+REC-0042,To Object,3,"Looking only at REC-0042, identify the to object recorded there.",supported
+REC-0042,To Object,4,Could you give me REC-0042's to object?,supported
+REC-0042,To Object,5,Please find REC-0042 and report its to object.,supported
+REC-0043,Current Status,0,What is the current status for record REC-0043?,supported
+REC-0043,Current Status,1,Tell me the current status listed on record REC-0043.,supported
+REC-0043,Current Status,2,"For record REC-0043, which current status is explicitly stated?",supported
+REC-0043,Current Status,3,"Looking only at REC-0043, identify the current status recorded there.",supported
+REC-0043,Current Status,4,Could you give me REC-0043's current status?,supported
+REC-0043,Current Status,5,Please find REC-0043 and report its current status.,supported
+REC-0043,Relation Type,0,What is the relation type for record REC-0043?,supported
+REC-0043,Relation Type,1,Tell me the relation type listed on record REC-0043.,supported
+REC-0043,Relation Type,2,"For record REC-0043, which relation type is explicitly stated?",supported
+REC-0043,Relation Type,3,"Looking only at REC-0043, identify the relation type recorded there.",supported
+REC-0043,Relation Type,4,Could you give me REC-0043's relation type?,supported
+REC-0043,Relation Type,5,Please find REC-0043 and report its relation type.,supported
+REC-0043,To Object,0,What is the to object for record REC-0043?,supported
+REC-0043,To Object,1,Tell me the to object listed on record REC-0043.,supported
+REC-0043,To Object,2,"For record REC-0043, which to object is explicitly stated?",supported
+REC-0043,To Object,3,"Looking only at REC-0043, identify the to object recorded there.",supported
+REC-0043,To Object,4,Could you give me REC-0043's to object?,supported
+REC-0043,To Object,5,Please find REC-0043 and report its to object.,supported
+REC-0044,Current Status,0,What is the current status for record REC-0044?,supported
+REC-0044,Current Status,1,Tell me the current status listed on record REC-0044.,supported
+REC-0044,Current Status,2,"For record REC-0044, which current status is explicitly stated?",supported
+REC-0044,Current Status,3,"Looking only at REC-0044, identify the current status recorded there.",supported
+REC-0044,Current Status,4,Could you give me REC-0044's current status?,supported
+REC-0044,Current Status,5,Please find REC-0044 and report its current status.,supported
+REC-0044,Relation Type,0,What is the relation type for record REC-0044?,supported
+REC-0044,Relation Type,1,Tell me the relation type listed on record REC-0044.,supported
+REC-0044,Relation Type,2,"For record REC-0044, which relation type is explicitly stated?",supported
+REC-0044,Relation Type,3,"Looking only at REC-0044, identify the relation type recorded there.",supported
+REC-0044,Relation Type,4,Could you give me REC-0044's relation type?,supported
+REC-0044,Relation Type,5,Please find REC-0044 and report its relation type.,supported
+REC-0044,To Object,0,What is the to object for record REC-0044?,supported
+REC-0044,To Object,1,Tell me the to object listed on record REC-0044.,supported
+REC-0044,To Object,2,"For record REC-0044, which to object is explicitly stated?",supported
+REC-0044,To Object,3,"Looking only at REC-0044, identify the to object recorded there.",supported
+REC-0044,To Object,4,Could you give me REC-0044's to object?,supported
+REC-0044,To Object,5,Please find REC-0044 and report its to object.,supported
+REC-0045,Current Status,0,What is the current status for record REC-0045?,supported
+REC-0045,Current Status,1,Tell me the current status listed on record REC-0045.,supported
+REC-0045,Current Status,2,"For record REC-0045, which current status is explicitly stated?",supported
+REC-0045,Current Status,3,"Looking only at REC-0045, identify the current status recorded there.",supported
+REC-0045,Current Status,4,Could you give me REC-0045's current status?,supported
+REC-0045,Current Status,5,Please find REC-0045 and report its current status.,supported
+REC-0045,Relation Type,0,What is the relation type for record REC-0045?,supported
+REC-0045,Relation Type,1,Tell me the relation type listed on record REC-0045.,supported
+REC-0045,Relation Type,2,"For record REC-0045, which relation type is explicitly stated?",supported
+REC-0045,Relation Type,3,"Looking only at REC-0045, identify the relation type recorded there.",supported
+REC-0045,Relation Type,4,Could you give me REC-0045's relation type?,supported
+REC-0045,Relation Type,5,Please find REC-0045 and report its relation type.,supported
+REC-0045,To Object,0,What is the to object for record REC-0045?,supported
+REC-0045,To Object,1,Tell me the to object listed on record REC-0045.,supported
+REC-0045,To Object,2,"For record REC-0045, which to object is explicitly stated?",supported
+REC-0045,To Object,3,"Looking only at REC-0045, identify the to object recorded there.",supported
+REC-0045,To Object,4,Could you give me REC-0045's to object?,supported
+REC-0045,To Object,5,Please find REC-0045 and report its to object.,supported
+REC-0046,Current Status,0,What is the current status for record REC-0046?,supported
+REC-0046,Current Status,1,Tell me the current status listed on record REC-0046.,supported
+REC-0046,Current Status,2,"For record REC-0046, which current status is explicitly stated?",supported
+REC-0046,Current Status,3,"Looking only at REC-0046, identify the current status recorded there.",supported
+REC-0046,Current Status,4,Could you give me REC-0046's current status?,supported
+REC-0046,Current Status,5,Please find REC-0046 and report its current status.,supported
+REC-0046,Relation Type,0,What is the relation type for record REC-0046?,supported
+REC-0046,Relation Type,1,Tell me the relation type listed on record REC-0046.,supported
+REC-0046,Relation Type,2,"For record REC-0046, which relation type is explicitly stated?",supported
+REC-0046,Relation Type,3,"Looking only at REC-0046, identify the relation type recorded there.",supported
+REC-0046,Relation Type,4,Could you give me REC-0046's relation type?,supported
+REC-0046,Relation Type,5,Please find REC-0046 and report its relation type.,supported
+REC-0046,To Object,0,What is the to object for record REC-0046?,supported
+REC-0046,To Object,1,Tell me the to object listed on record REC-0046.,supported
+REC-0046,To Object,2,"For record REC-0046, which to object is explicitly stated?",supported
+REC-0046,To Object,3,"Looking only at REC-0046, identify the to object recorded there.",supported
+REC-0046,To Object,4,Could you give me REC-0046's to object?,supported
+REC-0046,To Object,5,Please find REC-0046 and report its to object.,supported
+REC-0047,Current Status,0,What is the current status for record REC-0047?,supported
+REC-0047,Current Status,1,Tell me the current status listed on record REC-0047.,supported
+REC-0047,Current Status,2,"For record REC-0047, which current status is explicitly stated?",supported
+REC-0047,Current Status,3,"Looking only at REC-0047, identify the current status recorded there.",supported
+REC-0047,Current Status,4,Could you give me REC-0047's current status?,supported
+REC-0047,Current Status,5,Please find REC-0047 and report its current status.,supported
+REC-0047,Relation Type,0,What is the relation type for record REC-0047?,supported
+REC-0047,Relation Type,1,Tell me the relation type listed on record REC-0047.,supported
+REC-0047,Relation Type,2,"For record REC-0047, which relation type is explicitly stated?",supported
+REC-0047,Relation Type,3,"Looking only at REC-0047, identify the relation type recorded there.",supported
+REC-0047,Relation Type,4,Could you give me REC-0047's relation type?,supported
+REC-0047,Relation Type,5,Please find REC-0047 and report its relation type.,supported
+REC-0047,To Object,0,What is the to object for record REC-0047?,supported
+REC-0047,To Object,1,Tell me the to object listed on record REC-0047.,supported
+REC-0047,To Object,2,"For record REC-0047, which to object is explicitly stated?",supported
+REC-0047,To Object,3,"Looking only at REC-0047, identify the to object recorded there.",supported
+REC-0047,To Object,4,Could you give me REC-0047's to object?,supported
+REC-0047,To Object,5,Please find REC-0047 and report its to object.,supported
+REC-0048,Current Status,0,What is the current status for record REC-0048?,supported
+REC-0048,Current Status,1,Tell me the current status listed on record REC-0048.,supported
+REC-0048,Current Status,2,"For record REC-0048, which current status is explicitly stated?",supported
+REC-0048,Current Status,3,"Looking only at REC-0048, identify the current status recorded there.",supported
+REC-0048,Current Status,4,Could you give me REC-0048's current status?,supported
+REC-0048,Current Status,5,Please find REC-0048 and report its current status.,supported
+REC-0048,Relation Type,0,What is the relation type for record REC-0048?,supported
+REC-0048,Relation Type,1,Tell me the relation type listed on record REC-0048.,supported
+REC-0048,Relation Type,2,"For record REC-0048, which relation type is explicitly stated?",supported
+REC-0048,Relation Type,3,"Looking only at REC-0048, identify the relation type recorded there.",supported
+REC-0048,Relation Type,4,Could you give me REC-0048's relation type?,supported
+REC-0048,Relation Type,5,Please find REC-0048 and report its relation type.,supported
+REC-0048,To Object,0,What is the to object for record REC-0048?,supported
+REC-0048,To Object,1,Tell me the to object listed on record REC-0048.,supported
+REC-0048,To Object,2,"For record REC-0048, which to object is explicitly stated?",supported
+REC-0048,To Object,3,"Looking only at REC-0048, identify the to object recorded there.",supported
+REC-0048,To Object,4,Could you give me REC-0048's to object?,supported
+REC-0048,To Object,5,Please find REC-0048 and report its to object.,supported
+REC-0049,Current Status,0,What is the current status for record REC-0049?,supported
+REC-0049,Current Status,1,Tell me the current status listed on record REC-0049.,supported
+REC-0049,Current Status,2,"For record REC-0049, which current status is explicitly stated?",supported
+REC-0049,Current Status,3,"Looking only at REC-0049, identify the current status recorded there.",supported
+REC-0049,Current Status,4,Could you give me REC-0049's current status?,supported
+REC-0049,Current Status,5,Please find REC-0049 and report its current status.,supported
+REC-0049,Relation Type,0,What is the relation type for record REC-0049?,supported
+REC-0049,Relation Type,1,Tell me the relation type listed on record REC-0049.,supported
+REC-0049,Relation Type,2,"For record REC-0049, which relation type is explicitly stated?",supported
+REC-0049,Relation Type,3,"Looking only at REC-0049, identify the relation type recorded there.",supported
+REC-0049,Relation Type,4,Could you give me REC-0049's relation type?,supported
+REC-0049,Relation Type,5,Please find REC-0049 and report its relation type.,supported
+REC-0049,To Object,0,What is the to object for record REC-0049?,supported
+REC-0049,To Object,1,Tell me the to object listed on record REC-0049.,supported
+REC-0049,To Object,2,"For record REC-0049, which to object is explicitly stated?",supported
+REC-0049,To Object,3,"Looking only at REC-0049, identify the to object recorded there.",supported
+REC-0049,To Object,4,Could you give me REC-0049's to object?,supported
+REC-0049,To Object,5,Please find REC-0049 and report its to object.,supported
+REC-0050,Current Status,0,What is the current status for record REC-0050?,supported
+REC-0050,Current Status,1,Tell me the current status listed on record REC-0050.,supported
+REC-0050,Current Status,2,"For record REC-0050, which current status is explicitly stated?",supported
+REC-0050,Current Status,3,"Looking only at REC-0050, identify the current status recorded there.",supported
+REC-0050,Current Status,4,Could you give me REC-0050's current status?,supported
+REC-0050,Current Status,5,Please find REC-0050 and report its current status.,supported
+REC-0050,Relation Type,0,What is the relation type for record REC-0050?,supported
+REC-0050,Relation Type,1,Tell me the relation type listed on record REC-0050.,supported
+REC-0050,Relation Type,2,"For record REC-0050, which relation type is explicitly stated?",supported
+REC-0050,Relation Type,3,"Looking only at REC-0050, identify the relation type recorded there.",supported
+REC-0050,Relation Type,4,Could you give me REC-0050's relation type?,supported
+REC-0050,Relation Type,5,Please find REC-0050 and report its relation type.,supported
+REC-0050,To Object,0,What is the to object for record REC-0050?,supported
+REC-0050,To Object,1,Tell me the to object listed on record REC-0050.,supported
+REC-0050,To Object,2,"For record REC-0050, which to object is explicitly stated?",supported
+REC-0050,To Object,3,"Looking only at REC-0050, identify the to object recorded there.",supported
+REC-0050,To Object,4,Could you give me REC-0050's to object?,supported
+REC-0050,To Object,5,Please find REC-0050 and report its to object.,supported
