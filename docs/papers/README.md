@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+[Research arc, 2024–2026](../research/arc-2024-2026/README.md): connected chronology, 193-entry Scholar bibliography, public tests 001/002, pinned source archives, claim audit and offline verification. [Download the same file set](../research/mcphetridge-research-arc-2024-2026.zip).
+
 [Browse the 17 papers supplied by Mitchell D. McPhetridge on December 2](archive/author-collection-2026-12-02/README.md).
 
 See [comparison scope and the cross-paper audit](../COMPARISON_SCOPE.md) for the prompt arms,

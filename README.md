@@ -8,6 +8,8 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 [Paper catalog](docs/papers/README.md) ·
 [Benjamin Gelhaus’s studies, retest packet, and MPLPB responses](docs/papers/benjamin-gelhaus/README.md)
 
+[Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) — dated papers, public tests 001/002, repository snapshots and an offline evidence verifier.
+
 ## How MPLPB runs the method
 
 1. **Freeze the question.** Record the exact code revision, source bytes,
