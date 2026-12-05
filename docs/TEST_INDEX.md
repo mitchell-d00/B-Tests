@@ -6,7 +6,7 @@ on which revision, and under which conditions.
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **195 Python test definitions** in **22 files**, **1418 repository files** and **18 archives** with **2460 listed member files**.
+Found **195 Python test definitions** in **22 files**, **1421 repository files** and **19 archives** with **2474 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -320,7 +320,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
 | [comparative-tests/executable-gates](../comparative-tests/executable-gates) | 12 | 0 | [README.md](../comparative-tests/executable-gates/README.md) · [REPRODUCTION.md](../comparative-tests/executable-gates/REPRODUCTION.md) · [probes/results.json](../comparative-tests/executable-gates/probes/results.json) |
-| [docs](../docs) | 21 | 0 |  |
+| [docs](../docs) | 23 | 0 |  |
 | [docs/paper](../docs/paper) | 18 | 1 |  |
 | [docs/papers](../docs/papers) | 74 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [archive/author-collection-2026-12-02/README.md](../docs/papers/archive/author-collection-2026-12-02/README.md) |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
@@ -339,7 +339,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
-| [research](../research) | 18 | 3 |  |
+| [research](../research) | 19 | 3 |  |
 | [research_lab](../research_lab) | 21 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
 | [tests](../tests) | 19 | 0 |  |

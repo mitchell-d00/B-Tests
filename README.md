@@ -10,6 +10,8 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 
 ## How MPLPB runs the method
 
+**Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** The [research overview and goals](docs/RESEARCH_OVERVIEW.md) apply this principle to traceable outcomes, retained failures, checkable continuation and bounded repairs.
+
 1. **Freeze the question.** Record the exact code revision, source bytes,
    fixtures, controls, expected outcomes, and budgets before the comparison.
 2. **Run the actual path.** Use the recorded reader, CLI, browser, or work gate
