@@ -6,7 +6,7 @@ on which revision, and under which conditions.
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **195 Python test definitions** in **22 files**, **1478 repository files** and **32 archives** with **2958 listed member files**.
+Found **195 Python test definitions** in **22 files**, **1522 repository files** and **44 archives** with **5909 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -320,9 +320,10 @@ Read the linked evidence for results and limitations. For example, search only W
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
 | [comparative-tests/executable-gates](../comparative-tests/executable-gates) | 12 | 0 | [README.md](../comparative-tests/executable-gates/README.md) · [REPRODUCTION.md](../comparative-tests/executable-gates/REPRODUCTION.md) · [probes/results.json](../comparative-tests/executable-gates/probes/results.json) |
-| [docs](../docs) | 21 | 0 |  |
+| [docs](../docs) | 23 | 0 |  |
+| [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
 | [docs/paper](../docs/paper) | 18 | 1 |  |
-| [docs/papers](../docs/papers) | 74 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [archive/author-collection-2026-12-02/README.md](../docs/papers/archive/author-collection-2026-12-02/README.md) |
+| [docs/papers](../docs/papers) | 111 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 2 more in JSON |
 | [docs/research](../docs/research) | 60 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [arc-2024-2026/validation/README.md](../docs/research/arc-2024-2026/validation/README.md) |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
@@ -340,7 +341,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
-| [research](../research) | 18 | 3 |  |
+| [research](../research) | 19 | 3 |  |
 | [research_lab](../research_lab) | 21 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
 | [tests](../tests) | 19 | 0 |  |
@@ -361,6 +362,7 @@ Read the linked evidence for results and limitations. For example, search only W
 - [comparative-tests/dispatch-enforcement/run_controls.py](../comparative-tests/dispatch-enforcement/run_controls.py)
 - [comparative-tests/executable-gates/probes/git_probe.sh](../comparative-tests/executable-gates/probes/git_probe.sh)
 - [comparative-tests/executable-gates/verify.py](../comparative-tests/executable-gates/verify.py)
+- [docs/papers/reproduction-set-2026-12-05/verify.py](../docs/papers/reproduction-set-2026-12-05/verify.py)
 - [docs/research/arc-2024-2026/verify.py](../docs/research/arc-2024-2026/verify.py)
 - [evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py)
 - [evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py)

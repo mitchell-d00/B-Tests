@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1478,
-    "collections": 30,
+    "files": 1522,
+    "collections": 31,
     "test_source_files": 22,
     "python_test_definitions": 195,
-    "archives": 32,
-    "archive_member_files": 2958
+    "archives": 44,
+    "archive_member_files": 5909
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -66,8 +66,16 @@
     },
     {
       "path": "docs",
-      "files": 21,
+      "files": 23,
       "entry_points": [],
+      "records_with_case_or_status": 0
+    },
+    {
+      "path": "docs/maintenance",
+      "files": 4,
+      "entry_points": [
+        "docs/maintenance/tidy-2026-12-05/README.md"
+      ],
       "records_with_case_or_status": 0
     },
     {
@@ -78,12 +86,14 @@
     },
     {
       "path": "docs/papers",
-      "files": 74,
+      "files": 111,
       "entry_points": [
         "docs/papers/README.md",
         "docs/papers/archive/README.md",
         "docs/papers/benjamin-gelhaus/README.md",
-        "docs/papers/archive/author-collection-2026-12-02/README.md"
+        "docs/papers/reproduction-set-2026-12-05/README.md",
+        "docs/papers/archive/author-collection-2026-12-02/README.md",
+        "docs/papers/reproduction-set-2026-12-05/validation/README.md"
       ],
       "records_with_case_or_status": 4
     },
@@ -267,7 +277,7 @@
     },
     {
       "path": "research",
-      "files": 18,
+      "files": 19,
       "entry_points": [],
       "records_with_case_or_status": 3
     },
@@ -1248,6 +1258,7 @@
     "comparative-tests/dispatch-enforcement/run_controls.py",
     "comparative-tests/executable-gates/probes/git_probe.sh",
     "comparative-tests/executable-gates/verify.py",
+    "docs/papers/reproduction-set-2026-12-05/verify.py",
     "docs/research/arc-2024-2026/verify.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py",
