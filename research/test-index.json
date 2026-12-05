@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1418,
-    "collections": 29,
+    "files": 1478,
+    "collections": 30,
     "test_source_files": 22,
     "python_test_definitions": 195,
-    "archives": 18,
-    "archive_member_files": 2460
+    "archives": 32,
+    "archive_member_files": 2958
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -86,6 +86,15 @@
         "docs/papers/archive/author-collection-2026-12-02/README.md"
       ],
       "records_with_case_or_status": 4
+    },
+    {
+      "path": "docs/research",
+      "files": 60,
+      "entry_points": [
+        "docs/research/arc-2024-2026/README.md",
+        "docs/research/arc-2024-2026/validation/README.md"
+      ],
+      "records_with_case_or_status": 0
     },
     {
       "path": "evaluation",
@@ -1239,6 +1248,7 @@
     "comparative-tests/dispatch-enforcement/run_controls.py",
     "comparative-tests/executable-gates/probes/git_probe.sh",
     "comparative-tests/executable-gates/verify.py",
+    "docs/research/arc-2024-2026/verify.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_components.py",
