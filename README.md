@@ -30,8 +30,7 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 The historical 30-session study compared Gelhaus’s published OOCC/CAD
 instructions with a conventional governance prompt. Native MPLPB ran in a
 separate before-and-after study of code revisions. Gelhaus’s public paraphrase
-package drives MPLPB’s own writer and reader. Native OOCC/CAD and M6 remain
-`NOT_RUN` here.
+package drives MPLPB’s own writer and reader. **The public OOCC/CAD instruction treatment was tested; MPLPB ran as native software.** The matching **native Gelhaus OOCC/CAD controller and M6** remain `NOT_RUN` because runnable implementation/access was unavailable. That label does not apply to MPLPB’s completed native tests. [System, test type and status](docs/COMPARISON_STATUS_GUIDE.md).
 [Comparison scope](docs/COMPARISON_SCOPE.md) ·
 [Machine-readable scope](research/comparison-scope.json)
 

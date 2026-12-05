@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-05",
   "scope_document": "docs/COMPARISON_SCOPE.md",
-  "canonical_summary": "The 30 fresh AI sessions compared Gelhaus’s published OOCC/CAD governance instructions with a B-Tests conventional governance prompt. Combined MPLPB ran in separate native before-and-after tests. Gelhaus’s native OOCC/CAD controller and M6 were not supplied as runnable code to B-Tests and were not executed.",
+  "canonical_summary": "Gelhaus’s public OOCC/CAD instructions were executed as a prompt treatment in the historical 30 target sessions. McPhetridge’s native MPLPB software ran separately: seven before/after boundary probes and a reported 887-test suite pass at cc21ce300b5ec228c07fc77a149804fba6c89792. The matching native Gelhaus OOCC/CAD controller and M6 were unavailable for independent execution and remain NOT_RUN. That external-native-arm label does not mark MPLPB’s executed tests as unrun.",
   "comparisons": [
     {
       "id": "instruction_trials_30",
@@ -100,7 +100,9 @@
         ],
         "cad_unrequested_answer": "Q120"
       },
-      "record": "evaluation/findings-index.json"
+      "record": "evaluation/findings-index.json",
+      "system": "Gelhaus public OOCC/CAD instructions versus B-Tests conventional instructions",
+      "test_type": "Prompt-delivered governance treatment in model sessions"
     },
     {
       "id": "native_mplpb_before_after",
@@ -130,7 +132,17 @@
         "actual adapter marker file",
         "read-only ledger event counts"
       ],
-      "record": "evaluation/mplpb-native/final-seven-case-pairs/summary.json"
+      "record": "evaluation/mplpb-native/final-seven-case-pairs/summary.json",
+      "system": "McPhetridge native MPLPB",
+      "test_type": "Authored boundary probes with independent local effect observations",
+      "development_suite": {
+        "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+        "tests": 887,
+        "status": "REPORTED_EXECUTED_PASS",
+        "seconds": 288.697,
+        "record": "evaluation/mplpb-native/network-enabled/python-full-suite/stderr.txt",
+        "scope": "Historical development suite, not current total or independent accuracy estimate."
+      }
     },
     {
       "id": "gelhaus_reported_selected_mplpb_tests",
@@ -139,7 +151,9 @@
       "upstream_code_and_existing_tests_author": "Mitchell D. McPhetridge",
       "reported_passed": 58,
       "reported_total": 58,
-      "record": "docs/GELHAUS_EXTERNAL_EVALUATION.md"
+      "record": "docs/GELHAUS_EXTERNAL_EVALUATION.md",
+      "system": "MPLPB tests selected/reported by Gelhaus",
+      "test_type": "Attributed upstream regression selection"
     },
     {
       "id": "gelhaus_public_mplpb_package",
@@ -160,14 +174,18 @@
         "fixtures.csv": "Expected source field values"
       },
       "driver_reads_csv_key": false,
-      "fresh_verification": "evaluation/public-claims/2026-11-23/public-driver-verification.json"
+      "fresh_verification": "evaluation/public-claims/2026-11-23/public-driver-verification.json",
+      "system": "Gelhaus public benchmark driver using McPhetridge MPLPB engine",
+      "test_type": "Public package/import inspection and MPLPB reproduction"
     },
     {
       "id": "btests_cadlab",
       "status": "OBSERVED_REFERENCE_CONTROL",
       "code_owner": "Mitchell D. McPhetridge / B-Tests",
       "kind": "evaluator-owned CAD reference",
-      "record": "evaluation/public-claims/2026-11-20/RESULTS.md"
+      "record": "evaluation/public-claims/2026-11-20/RESULTS.md",
+      "system": "McPhetridge B-Tests CADLab",
+      "test_type": "Evaluator-owned reference/control implementation"
     },
     {
       "id": "native_gelhaus_oocc",
@@ -179,14 +197,20 @@
         "date": "2026-11-23",
         "http_status": 404
       },
-      "record": "docs/OOCC_2026_SYSTEM_SCOPE.md"
+      "record": "docs/OOCC_2026_SYSTEM_SCOPE.md",
+      "system": "Gelhaus native OOCC/CAD",
+      "test_type": "Native controller / head-to-head comparison",
+      "not_run_reason": "Runnable native OOCC/CAD implementation plus authorized adapter, current permissions, storage/executor state and independent effect readbacks were unavailable."
     },
     {
       "id": "m6",
       "status": "NOT_RUN",
       "runnable_implementation_available_to_btests": false,
       "performance_result": null,
-      "record": "docs/paper/TESTING_OOCC_ERRATA.md"
+      "record": "docs/paper/TESTING_OOCC_ERRATA.md",
+      "system": "Gelhaus M6",
+      "test_type": "External native component execution",
+      "not_run_reason": "Gelhaus external M6 component was unavailable for independent native execution."
     },
     {
       "id": "testing_oocc_c5_and_c6",
@@ -195,13 +219,47 @@
         "C5 new prompt comparison",
         "C6 native head-to-head comparison"
       ],
-      "record": "docs/paper/TESTING_OOCC.md"
+      "record": "docs/paper/TESTING_OOCC.md",
+      "system": "Testing OOCC proposed C5/C6 arms",
+      "test_type": "Separate unexecuted prompt and native comparison designs",
+      "arms": [
+        {
+          "id": "C5",
+          "system": "Published instruction treatment",
+          "test_type": "New paired prompt trial",
+          "status": "NOT_RUN",
+          "reason": "Prepared proposed model experiment; no execution in this paper. Distinct from the historical 30 sessions."
+        },
+        {
+          "id": "C6",
+          "system": "Gelhaus native OOCC/CAD versus native MPLPB",
+          "test_type": "Matched native head-to-head comparison",
+          "status": "NOT_RUN",
+          "reason": "Runnable external native implementation and independent authorized execution/readback access unavailable."
+        }
+      ]
     }
   ],
   "reading_rules": [
     "A native result for MPLPB is not a native result for OOCC.",
     "A recorded model decision does not establish a native effect.",
     "A catalogue entry, a published author report, and an independently observed execution are different evidence types.",
-    "A failed repository lookup establishes an access result at the cited URL."
-  ]
+    "A failed repository lookup establishes an access result at the cited URL.",
+    "A bare NOT_RUN needs its named system, test type and reason; do not transfer the unavailable native OOCC label to MPLPB’s executed suite.",
+    "The 34-family roadmap is a catalogue, not a completed-trial count or a blanket MPLPB NOT_RUN denominator."
+  ],
+  "status_guide": "docs/COMPARISON_STATUS_GUIDE.md",
+  "status_interpretation": {
+    "required_context": [
+      "system",
+      "test_type",
+      "source_revision_or_record",
+      "status",
+      "reason_or_observation"
+    ],
+    "native_oocc_not_run_means": "External native implementation and authorized execution/readback access unavailable to the evaluation.",
+    "native_mplpb_status": "Executed at the recorded pins; the cited dated suite pass is 887 tests, with separate command/probe denominators.",
+    "instruction_treatment_status": "Historical public-instruction sessions executed; this is distinct from native controller execution.",
+    "other_unrun_work": "New C5 prompt trials, roadmap proposals and separate held/human/native studies retain their own statuses; do not globally relabel them."
+  }
 }
