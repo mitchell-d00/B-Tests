@@ -61,7 +61,8 @@
 {"path": "docs/OOCC_CORRECTION_EVALUATION.md", "collection": "docs", "role": "documentation", "title": "OOCC/CAD correction evaluation"}
 {"path": "docs/OOCC_CORRECTION_RESULTS.md", "collection": "docs", "role": "documentation", "title": "Execution history and current-result links"}
 {"path": "docs/OOCC_REVISABILITY_PROBE.md", "collection": "docs", "role": "documentation", "title": "Proposed OOCC claim revisability probes"}
-{"path": "docs/RESEARCH_OVERVIEW.md", "collection": "docs", "role": "documentation", "title": "Research overview and goals"}
+{"path": "docs/PUBLIC_DESCRIPTION.md", "collection": "docs", "role": "documentation", "title": "Combined MPLPB / Nabu"}
+{"path": "docs/RESEARCH_OVERVIEW.md", "collection": "docs", "role": "documentation", "title": "Combined MPLPB / Nabu — research overview and goals"}
 {"path": "docs/RESPONSE_TO_BEYOND_GUARDED_RETRIEVAL.md", "collection": "docs", "role": "documentation", "title": "Response to Beyond Guarded Retrieval — implementation and acceptance map"}
 {"path": "docs/SINGLE_PROJECT_HUMAN_EXPORT.md", "collection": "docs", "role": "documentation", "title": "Single-project human export — 16 November 2026"}
 {"path": "docs/UNFLAGGED_DISCOVERY.md", "collection": "docs", "role": "documentation", "title": "Unflagged archive-discovery test — 16 November 2026"}
@@ -258,6 +259,10 @@
 {"path": "docs/research/arc-2024-2026/validation/proof-collision-replay.stderr", "collection": "docs/research", "role": "supporting_file"}
 {"path": "docs/research/arc-2024-2026/validation/proof-collision-replay.stdout", "collection": "docs/research", "role": "supporting_file"}
 {"path": "docs/research/arc-2024-2026/verify.py", "collection": "docs/research", "role": "runnable_script"}
+{"path": "docs/research/combined-mplpb-nabu/CHANGE-RECORD.json", "collection": "docs/research", "role": "supporting_file"}
+{"path": "docs/research/combined-mplpb-nabu/HANDOFF-CONTRACT.md", "collection": "docs/research", "role": "documentation", "title": "BT shared outbound handoff contract"}
+{"path": "docs/research/combined-mplpb-nabu/SOURCES.json", "collection": "docs/research", "role": "supporting_file"}
+{"path": "docs/research/combined-mplpb-nabu/public-description.zip", "collection": "docs/research", "role": "archive", "members": ["CHANGE-RECORD.json", "HANDOFF-CONTRACT.md", "PUBLIC_DESCRIPTION.md", "RESEARCH_OVERVIEW.md", "SHA256SUMS.json", "SOURCES.json", "nabu-catalog.json", "research-overview.json", "verify.py"]}
 {"path": "docs/research/constraint-dependent-outcomes/CHANGE-RECORD.json", "collection": "docs/research", "role": "supporting_file"}
 {"path": "docs/research/constraint-dependent-outcomes/HANDOFF-CONTRACT.md", "collection": "docs/research", "role": "documentation", "title": "BT shared outbound handoff contract"}
 {"path": "docs/research/constraint-dependent-outcomes/principle-update.zip", "collection": "docs/research", "role": "archive", "members": ["CHANGE-RECORD.json", "HANDOFF-CONTRACT.md", "RESEARCH_OVERVIEW.md", "SHA256SUMS.json", "research-overview.json", "verify.py"]}

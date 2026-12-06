@@ -1,6 +1,9 @@
-# Research overview and goals
+# Combined MPLPB / Nabu — research overview and goals
 
 Last reviewed: 2026-12-06.
+
+[Public system description](PUBLIC_DESCRIPTION.md) distinguishes the local
+ledger, Nabu discovery hub and separately adoptable computation tools.
 
 ## Central engineering idea
 
