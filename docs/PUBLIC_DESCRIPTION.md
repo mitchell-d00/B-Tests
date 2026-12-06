@@ -5,9 +5,12 @@ Last reviewed: 2026-12-06.
 **Combined MPLPB / Nabu** is the public name for the integrated local evidence
 and continuity system together with its modular discovery hub. Combined MPLPB
 demonstrates the full system being used to build and maintain MPLPB under user
-direction. Nabu helps a user find and adopt individual tools, methods and roles
-with their documented prerequisites. Names and illustrations are memory aids
-paired with literal functions.
+direction. **Nabu — modular product catalog and user guide** helps users select
+from the growing catalog of tools, games, methods and roles, understand their
+prerequisites, and plan how to combine or construct the tools they need. Its
+cohesive documentation connects a user’s goal to suitable modules, their
+interfaces, dependencies and retained evidence. Names and illustrations are
+memory aids paired with literal functions.
 
 Combined MPLPB provides a closed local ledger with source-bound answers, exact
 citations, and retained tests, failures, repairs and handoffs. Its documented
@@ -30,7 +33,7 @@ page's execution context; a starter or tool name alone executes no code.
 | Component | Literal function and entry | Conditions and scope |
 | --- | --- | --- |
 | Combined MPLPB | Keep eligible source pages, answer bounded queries and retain evidence/continuation. [Repository](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) | The complete generated standalone HTML runs its core engine locally after download, with local browser storage. The native desktop mode uses its local Python server. Optional acquisition/crawlers/model calls have their own setup and network requirements. |
-| Nabu | Find modular components, documented prerequisites and dated evidence. [Public hub](https://nabu-observation-index.games-inc-5395.chatgpt.site/) | Public HTTPS discovery and source links; it does not spawn agents or turn static metadata into a remote engine endpoint. Users choose what to adopt and what work is authorized. |
+| Nabu | Select catalog modules, understand prerequisites, and plan combinations or new tools with dated evidence. [Public hub](https://nabu-observation-index.games-inc-5395.chatgpt.site/) | Public HTTPS discovery and source links; it does not spawn agents or turn static metadata into a remote engine endpoint. Users choose what to adopt and what work is authorized. |
 | Mitchell Tech V120.2 | Scientific calculation, symbolic CAS, graphing, teaching and notebooks. [Repository](https://github.com/mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-) · [calculator](https://mitchell-d00.github.io/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/) | Downloaded `index.html` bundles Nerdamer and needs a modern browser with Blob workers; documented local operations require no API key, account, server or runtime dependency download. Numerical approximation, symbolic conditions and solver completeness retain the calculator's stated limits. |
 
 Local tools and external model interfaces keep their own execution and data
