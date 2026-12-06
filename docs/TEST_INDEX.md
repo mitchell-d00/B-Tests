@@ -6,7 +6,7 @@ on which revision, and under which conditions.
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **195 Python test definitions** in **22 files**, **1522 repository files** and **44 archives** with **5909 listed member files**.
+Found **195 Python test definitions** in **22 files**, **1525 repository files** and **45 archives** with **5915 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -324,7 +324,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
 | [docs/paper](../docs/paper) | 18 | 1 |  |
 | [docs/papers](../docs/papers) | 111 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 2 more in JSON |
-| [docs/research](../docs/research) | 60 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [arc-2024-2026/validation/README.md](../docs/research/arc-2024-2026/validation/README.md) |
+| [docs/research](../docs/research) | 63 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [arc-2024-2026/validation/README.md](../docs/research/arc-2024-2026/validation/README.md) |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
 | [evaluation/critical-bench-1](../evaluation/critical-bench-1) | 20 | 4 | [summary.json](../evaluation/critical-bench-1/summary.json) |
