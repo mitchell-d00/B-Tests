@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+**[Nabu Is a Map, Not a Courtroom — worked use case](../../papers/nabu-map-first-run-2026-12-09/README.md):** structured claim/proof/teaching paper; public introduction through reader diagnosis, frozen repair and protected merge. Includes original paper and operator ZIPs, raw results and offline replays, mirrored in Combined MPLPB.
+
 [Research arc, 2024–2026](../research/arc-2024-2026/README.md): connected chronology, 193-entry Scholar bibliography, public tests 001/002, pinned source archives, claim audit and offline verification. [Download the same file set](../research/mcphetridge-research-arc-2024-2026.zip).
 
 **[December 5 papers with runnable evidence](reproduction-set-2026-12-05/README.md):** four supplied paper editions, two OOCC reviews, pinned source/evidence archives and a single offline verification/replay command; mirrored in Combined MPLPB. [Download the complete ZIP](papers-and-evidence-2026-12-05.zip).
