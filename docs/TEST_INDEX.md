@@ -6,7 +6,7 @@ on which revision, and under which conditions.
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **195 Python test definitions** in **22 files**, **1522 repository files** and **44 archives** with **5909 listed member files**.
+Found **195 Python test definitions** in **22 files**, **1571 repository files** and **49 archives** with **6189 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -341,6 +341,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
+| [papers](../papers) | 49 | 1 | [README.md](../papers/README.md) · [nabu-map-first-run-2026-12-09/README.md](../papers/nabu-map-first-run-2026-12-09/README.md) · [nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json](../papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json) |
 | [research](../research) | 19 | 3 |  |
 | [research_lab](../research_lab) | 21 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
