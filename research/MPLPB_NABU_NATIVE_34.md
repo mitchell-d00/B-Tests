@@ -28,12 +28,12 @@ Use Python 3.8+ on Linux and a new replay output directory. Check the download
 against this complete SHA-256:
 
 ```text
-a53d9ae5041dfda89110f13ece2f1907aad8929179584b5e70f9cf47f0509e43
+f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940
 ```
 
 ```sh
 python -m zipfile -e mplpb-nabu-native-34-evidence.zip native34-evidence
-python native34-evidence/verify_evidence.py mplpb-nabu-native-34-evidence.zip --sha256 a53d9ae5041dfda89110f13ece2f1907aad8929179584b5e70f9cf47f0509e43
+python native34-evidence/verify_evidence.py mplpb-nabu-native-34-evidence.zip --sha256 f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940
 python native34-evidence/replay_bundle.py --output /tmp/new-native34-replay
 ```
 
