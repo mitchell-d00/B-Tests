@@ -12,6 +12,8 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 
 [Worked example: Nabu Is a Map, Not a Courtroom](papers/nabu-map-first-run-2026-12-09/README.md) — public discovery, retained history, reader diagnosis, bounded repair, preservation checks and merge, with a structured paper and offline replays.
 
+**Standalone native acceptance:** [Explore the34 families](research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) · [Run the pinned code](research/MPLPB_NABU_NATIVE_34.md) · [Inspect the evidence](evaluation/mplpb-nabu-native-34/RESULTS.md). Native contracts stand on their own; open original studies stay separate.
+
 ## How MPLPB runs the method
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** The [research overview and goals](docs/RESEARCH_OVERVIEW.md) apply this principle to traceable outcomes, retained failures, checkable continuation and bounded repairs.
