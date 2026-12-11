@@ -35,14 +35,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
-          ref: f39325c8d17b487c9648e9d82673cb8a938e315d
+          ref: bae686de2ac66d22a119ea0837cb459b97f346c9
           path: combined
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
       - name: Confirm pinned native source and unchanged matrix
         run: |
-          test "$(git -C combined rev-parse HEAD)" = 'f39325c8d17b487c9648e9d82673cb8a938e315d'
+          test "$(git -C combined rev-parse HEAD)" = 'bae686de2ac66d22a119ea0837cb459b97f346c9'
           cmp btests/research/mplpb_nabu_tests_34_v1.json combined/evaluation/native-contracts-34/contracts.json
           cmp btests/research_lab/mplpb_native_34.py combined/tools/native_contracts_34.py
       - name: Run the standalone native contracts

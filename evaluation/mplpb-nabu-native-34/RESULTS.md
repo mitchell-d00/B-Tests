@@ -1,3 +1,17 @@
+# Standalone native34: current results and retained qualification chain
+
+Latest native source: `bae686de2ac66d22a119ea0837cb459b97f346c9`.
+All34 native contracts pass onPython3.8/3.10/3.12 with unchanged source aftereach.
+The [repair qualification](REPAIR-QUALIFICATION.md) records141 extracted checks,
+original sealed-file restoration, unchanged22-question acceptance and every
+remaining original requirement. Native passes do not close original studies.
+
+Current immutable per-family receipt: B-Tests `0017ef3b42d411574bb9073cc868fa013fdc3ec9`.
+Original packet f3a5e0... remains preserved, alongside its original source-specific
+results below; its historical seal rejection and repair have separate receipts.
+
+---
+
 # Standalone Combined MPLPB / Nabu native acceptance: 34 contracts
 
 This is a separately runnable native-code acceptance set based on the 34 B-Tests

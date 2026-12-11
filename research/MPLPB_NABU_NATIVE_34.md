@@ -8,7 +8,7 @@ other original protocol. You do not have to join any study to use this set.
 1. **Explore:** [Choose T01–T34](MPLPB_NABU_NATIVE_34_CROSSWALK.md). Each entry links
    its original B-Test family, literal native contract, exact executable controls,
    pinned native receipt and remaining original requirements.
-2. **Run:** [Download the evidence ZIP](../evaluation/mplpb-nabu-native-34/mplpb-nabu-native-34-evidence.zip).
+2. **Run:** [Download the evidence ZIP](../evaluation/mplpb-nabu-native-34/mplpb-nabu-native-34-repair-01-evidence.zip).
    It includes a smaller tracked runtime/test bundle, frozen inputs and replay
    scripts. It does not require cloning the full repository history.
 3. **Inspect:** [Read the qualification and first-failure chain](../evaluation/mplpb-nabu-native-34/RESULTS.md),
@@ -16,7 +16,7 @@ other original protocol. You do not have to join any study to use this set.
    machine-readable [crosswalk](mplpb_nabu_native_34_crosswalk.json).
 
 The final native contracts pass **34/34** on Python 3.8.20, 3.10.22 and 3.12.14
-at `f39325c8d17b487c9648e9d82673cb8a938e315d`, with unchanged source after each run.
+at `bae686de2ac66d22a119ea0837cb459b97f346c9`, with unchanged source after each run.
 The original first **29/34**, later failures, separate repairs and retests remain
 available. Controls overlap; this is not 34 independent studies or universal
 accuracy. The crosswalk explicitly identifies narrower native scope, including
@@ -28,17 +28,17 @@ Use Python 3.8+ on Linux and a new replay output directory. Check the download
 against this complete SHA-256:
 
 ```text
-f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940
+069c5a597b7316a078af1abddb579e95851bf567947eee48204a4d2d6023b44d
 ```
 
 ```sh
-python -m zipfile -e mplpb-nabu-native-34-evidence.zip native34-evidence
-python native34-evidence/verify_evidence.py mplpb-nabu-native-34-evidence.zip --sha256 f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940
+python -m zipfile -e mplpb-nabu-native-34-repair-01-evidence.zip native34-evidence
+python native34-evidence/verify_evidence.py mplpb-nabu-native-34-repair-01-evidence.zip --sha256 069c5a597b7316a078af1abddb579e95851bf567947eee48204a4d2d6023b44d
 python native34-evidence/replay_bundle.py --output /tmp/new-native34-replay
 ```
 
 Verification checks CRC, inventory and every member hash. It does not execute
-behavior. The separate replay runs 127 native invocations plus 11 guard checks
+behavior. The separate replay runs 127 native invocations plus 14 guard checks
 and writes the original log. The packet is a native runtime/test subset, not a
 full repository distribution. No model, device installation or learner is needed.
 
@@ -55,3 +55,5 @@ The runner records each command, source/interpreter pins, process ID, stdout,
 stderr, exit code and observed costs. Zero tests, skips, timeouts or changed
 source cannot silently qualify. Unknown human, monetary and tokenizer costs
 stay null. Open original studies remain open, and all existing holds remain.
+
+The [frozen-protocol repair receipt](../evaluation/mplpb-nabu-native-34/REPAIR-QUALIFICATION.md) preserves the first hosted rejection. The original harness/importer bytes and seals are unchanged; the minimum-version runtime bridge is separately pinned. The original packet remains in this directory under its original filename and hash.

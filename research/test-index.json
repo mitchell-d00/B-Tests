@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1586,
+    "files": 1588,
     "collections": 33,
     "test_source_files": 24,
     "python_test_definitions": 203,
-    "archives": 50,
-    "archive_member_files": 7200
+    "archives": 51,
+    "archive_member_files": 7445
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -148,7 +148,7 @@
     },
     {
       "path": "evaluation/mplpb-nabu-native-34",
-      "files": 6,
+      "files": 8,
       "entry_points": [
         "evaluation/mplpb-nabu-native-34/RESULTS.md",
         "evaluation/mplpb-nabu-native-34/results.json"
@@ -1392,7 +1392,7 @@
     "kind": "Standalone native-code acceptance, separate from original research protocols",
     "contract_count": 34,
     "native_passed": 34,
-    "runtime_commit": "f39325c8d17b487c9648e9d82673cb8a938e315d",
+    "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
     "guide": "research/MPLPB_NABU_NATIVE_34.md",
     "family_crosswalk": "research/mplpb_nabu_native_34_crosswalk.json",
     "original_protocols_executed": 0,
