@@ -12,7 +12,7 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 
 [Worked example: Nabu Is a Map, Not a Courtroom](papers/nabu-map-first-run-2026-12-09/README.md) — public discovery, retained history, reader diagnosis, bounded repair, preservation checks and merge, with a structured paper and offline replays.
 
-[34 native-code acceptance contracts](research/MPLPB_NABU_NATIVE_34.md) — executable Combined MPLPB/Nabu controls with original research requirements and unrun studies kept separate.
+**Standalone native acceptance:** [Explore the34 families](research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) · [Run the pinned code](research/MPLPB_NABU_NATIVE_34.md) · [Inspect the evidence](evaluation/mplpb-nabu-native-34/RESULTS.md). Native contracts stand on their own; open original studies stay separate.
 
 ## How MPLPB runs the method
 

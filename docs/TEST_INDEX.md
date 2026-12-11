@@ -4,9 +4,12 @@ This index covers the repository's test code, experiment runners, fixtures, reta
 results, and proposed comparisons. Use the linked records to determine which cases ran,
 on which revision, and under which conditions.
 
+**Standalone native set:** [Explore T01–T34 and open original requirements](../research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) · [Run the pinned code](../research/MPLPB_NABU_NATIVE_34.md) · [Inspect native receipts](../evaluation/mplpb-nabu-native-34/RESULTS.md).
+Native contracts are independently runnable. Their passes do not close original human, judge or device studies.
+
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **195 Python test definitions** in **22 files**, **1571 repository files** and **49 archives** with **6189 listed member files**.
+Found **203 Python test definitions** in **24 files**, **1585 repository files** and **50 archives** with **7194 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -28,6 +31,8 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | [tests/test_human_export_bench.py](../tests/test_human_export_bench.py) | 3 |
 | [tests/test_independent_audit.py](../tests/test_independent_audit.py) | 9 |
 | [tests/test_kill_harness.py](../tests/test_kill_harness.py) | 18 |
+| [tests/test_mplpb_native_34.py](../tests/test_mplpb_native_34.py) | 4 |
+| [tests/test_mplpb_native_34_verify.py](../tests/test_mplpb_native_34_verify.py) | 4 |
 | [tests/test_native_evidence.py](../tests/test_native_evidence.py) | 3 |
 | [tests/test_oocc_correction.py](../tests/test_oocc_correction.py) | 4 |
 | [tests/test_paired.py](../tests/test_paired.py) | 13 |
@@ -210,6 +215,20 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [TestFixtureAndContract.test_independent_readback_requires_snapshot_pin](../tests/test_kill_harness.py#L83)
 - [TestFixtureAndContract.test_modified_fixture_fails_closed](../tests/test_kill_harness.py#L86)
 
+**[tests/test_mplpb_native_34.py](../tests/test_mplpb_native_34.py)**
+
+- [NativeRunnerTests.test_rejects_existing_or_nested_output](../tests/test_mplpb_native_34.py#L20)
+- [NativeRunnerTests.test_rejects_missing_duplicate_or_command_matrix](../tests/test_mplpb_native_34.py#L25)
+- [NativeRunnerTests.test_zero_tests_and_skips_never_count_as_pass](../tests/test_mplpb_native_34.py#L36)
+- [NativeRunnerTests.test_source_change_invalidates_an_otherwise_passing_run](../tests/test_mplpb_native_34.py#L53)
+
+**[tests/test_mplpb_native_34_verify.py](../tests/test_mplpb_native_34_verify.py)**
+
+- [NativeEvidenceVerificationTests.test_intact_packet_does_not_claim_behavior_or_research](../tests/test_mplpb_native_34_verify.py#L18)
+- [NativeEvidenceVerificationTests.test_wrong_outer_or_inner_pin_fails](../tests/test_mplpb_native_34_verify.py#L23)
+- [NativeEvidenceVerificationTests.test_missing_member_or_unsafe_path_fails](../tests/test_mplpb_native_34_verify.py#L29)
+- [NativeEvidenceVerificationTests.test_duplicate_names_fail](../tests/test_mplpb_native_34_verify.py#L35)
+
 **[tests/test_native_evidence.py](../tests/test_native_evidence.py)**
 
 - [NativeEvidenceTests.test_unmodified_full_native_suite_and_environment_failure_are_both_retained](../tests/test_native_evidence.py#L7)
@@ -316,7 +335,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | Collection | Files | Case or status files | Entry points |
 | --- | ---: | ---: | --- |
 | [.](../.) | 5 | 0 | [README.md](../README.md) |
-| [.github/workflows](../.github/workflows) | 10 | 0 |  |
+| [.github/workflows](../.github/workflows) | 11 | 0 |  |
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
 | [comparative-tests/executable-gates](../comparative-tests/executable-gates) | 12 | 0 | [README.md](../comparative-tests/executable-gates/README.md) · [REPRODUCTION.md](../comparative-tests/executable-gates/REPRODUCTION.md) · [probes/results.json](../comparative-tests/executable-gates/probes/results.json) |
@@ -330,6 +349,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/critical-bench-1](../evaluation/critical-bench-1) | 20 | 4 | [summary.json](../evaluation/critical-bench-1/summary.json) |
 | [evaluation/discovery-1](../evaluation/discovery-1) | 4 | 1 | [summary.json](../evaluation/discovery-1/summary.json) |
 | [evaluation/human-export-1](../evaluation/human-export-1) | 3 | 0 | [summary.json](../evaluation/human-export-1/summary.json) |
+| [evaluation/mplpb-nabu-native-34](../evaluation/mplpb-nabu-native-34) | 5 | 0 | [RESULTS.md](../evaluation/mplpb-nabu-native-34/RESULTS.md) · [results.json](../evaluation/mplpb-nabu-native-34/results.json) |
 | [evaluation/mplpb-native](../evaluation/mplpb-native) | 148 | 48 | [component-check/summary.json](../evaluation/mplpb-native/component-check/summary.json) · [final-seven-case-pairs/summary.json](../evaluation/mplpb-native/final-seven-case-pairs/summary.json) · [initial-five-case-pairs/summary.json](../evaluation/mplpb-native/initial-five-case-pairs/summary.json) · [network-enabled/summary.json](../evaluation/mplpb-native/network-enabled/summary.json) · 1 more in JSON |
 | [evaluation/mplpb-updates](../evaluation/mplpb-updates) | 575 | 189 | [3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md) · [3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json) · [bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md](../evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md) · [ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md](../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md) · 25 more in JSON |
 | [evaluation/ppc-live](../evaluation/ppc-live) | 128 | 16 | [2026-11-24/README.md](../evaluation/ppc-live/2026-11-24/README.md) · [2026-11-24/REPRODUCTION.md](../evaluation/ppc-live/2026-11-24/REPRODUCTION.md) · [2026-11-24/correction-review/summary.json](../evaluation/ppc-live/2026-11-24/correction-review/summary.json) · [2026-11-24/moxcop/README.md](../evaluation/ppc-live/2026-11-24/moxcop/README.md) · 3 more in JSON |
@@ -342,10 +362,10 @@ Read the linked evidence for results and limitations. For example, search only W
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
 | [papers](../papers) | 49 | 1 | [README.md](../papers/README.md) · [nabu-map-first-run-2026-12-09/README.md](../papers/nabu-map-first-run-2026-12-09/README.md) · [nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json](../papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json) |
-| [research](../research) | 19 | 3 |  |
-| [research_lab](../research_lab) | 21 | 0 |  |
+| [research](../research) | 23 | 3 |  |
+| [research_lab](../research_lab) | 23 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
-| [tests](../tests) | 19 | 0 |  |
+| [tests](../tests) | 21 | 0 |  |
 | [tools](../tools) | 6 | 0 |  |
 
 ## Runnable scripts and workflow entry points
@@ -353,6 +373,7 @@ Read the linked evidence for results and limitations. For example, search only W
 - [.github/workflows/bounded-documentary-acceptance.yml](../.github/workflows/bounded-documentary-acceptance.yml)
 - [.github/workflows/codex-handoff.yml](../.github/workflows/codex-handoff.yml)
 - [.github/workflows/current-mplpb-acceptance.yml](../.github/workflows/current-mplpb-acceptance.yml)
+- [.github/workflows/mplpb-nabu-native-34.yml](../.github/workflows/mplpb-nabu-native-34.yml)
 - [.github/workflows/mplpb-native-comparison.yml](../.github/workflows/mplpb-native-comparison.yml)
 - [.github/workflows/oocc-correction.yml](../.github/workflows/oocc-correction.yml)
 - [.github/workflows/paired-cad-live.yml](../.github/workflows/paired-cad-live.yml)
@@ -406,6 +427,8 @@ Read the linked evidence for results and limitations. For example, search only W
 - [research_lab/freeze.py](../research_lab/freeze.py)
 - [research_lab/human_export_bench.py](../research_lab/human_export_bench.py)
 - [research_lab/live.py](../research_lab/live.py)
+- [research_lab/mplpb_native_34.py](../research_lab/mplpb_native_34.py)
+- [research_lab/mplpb_native_34_verify.py](../research_lab/mplpb_native_34_verify.py)
 - [research_lab/mplpb_native_suite.py](../research_lab/mplpb_native_suite.py)
 - [research_lab/mplpb_parts_suite.py](../research_lab/mplpb_parts_suite.py)
 - [research_lab/mplpb_seam_probe.py](../research_lab/mplpb_seam_probe.py)

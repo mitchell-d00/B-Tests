@@ -1,33 +1,57 @@
-# Combined MPLPB / Nabu: 34 native-code contracts
+# Explore, run and inspect the standalone native 34
 
-These are executable native acceptance adaptations of the 34 B-Tests families,
-not a claim that their original research protocols passed. The original catalogue
-is unchanged; its digest and source commit are recorded in the neutral matrix.
-Original research requirements and unrun studies remain separate per family.
+This is Combined MPLPB / Nabu's independently runnable native acceptance set.
+It is separate from original research studies. A native PASS is evidence for its
+stated code contract; it does not close a human, independent-judge, device or
+other original protocol. You do not have to join any study to use this set.
 
-```sh
-python -m research_lab.mplpb_native_34 \
-  --source /path/to/Combined-MPLPB \
-  --output /tmp/native34-new-run
+1. **Explore:** [Choose T01–T34](MPLPB_NABU_NATIVE_34_CROSSWALK.md). Each entry links
+   its original B-Test family, literal native contract, exact executable controls,
+   pinned native receipt and remaining original requirements.
+2. **Run:** [Download the evidence ZIP](../evaluation/mplpb-nabu-native-34/mplpb-nabu-native-34-evidence.zip).
+   It includes a smaller tracked runtime/test bundle, frozen inputs and replay
+   scripts. It does not require cloning the full repository history.
+3. **Inspect:** [Read the qualification and first-failure chain](../evaluation/mplpb-nabu-native-34/RESULTS.md),
+   [per-family receipts](../evaluation/mplpb-nabu-native-34/results.json), and the
+   machine-readable [crosswalk](mplpb_nabu_native_34_crosswalk.json).
+
+The final native contracts pass **34/34** on Python 3.8.20, 3.10.22 and 3.12.14
+at `f39325c8d17b487c9648e9d82673cb8a938e315d`, with unchanged source after each run.
+The original first **29/34**, later failures, separate repairs and retests remain
+available. Controls overlap; this is not 34 independent studies or universal
+accuracy. The crosswalk explicitly identifies narrower native scope, including
+the unimplemented original multi-view graph requirement in T33.
+
+## Run the smaller bundle
+
+Use Python 3.8+ on Linux and a new replay output directory. Check the download
+against this complete SHA-256:
+
+```text
+a53d9ae5041dfda89110f13ece2f1907aad8929179584b5e70f9cf47f0509e43
 ```
 
-Use the Combined revision pinned in the results receipt. The output directory
-must be new and outside the source checkout. The runner saves the complete
-matrix, source inventory/interpreter pins and every per-family stdout/stderr,
-exit status, process ID, time and available resource cost. Zero tests, skips,
-timeouts and failed controls cannot silently become passes. No model is called.
-The runner never writes into the tested checkout or changes a source oracle.
+```sh
+python -m zipfile -e mplpb-nabu-native-34-evidence.zip native34-evidence
+python native34-evidence/verify_evidence.py mplpb-nabu-native-34-evidence.zip --sha256 a53d9ae5041dfda89110f13ece2f1907aad8929179584b5e70f9cf47f0509e43
+python native34-evidence/replay_bundle.py --output /tmp/new-native34-replay
+```
 
-`research/mplpb_nabu_tests_34_v1.json` declares the exact native contracts and
-unittest selectors. Controls exercise real ledger/reader/work/graph production
-paths, plus bounded byte/cost audits, with positive and negative cases. Shared
-controls are disclosed; 34 family passes do not mean 34 independent studies.
-In particular, the inspection-graph adaptation does not certify canonical edge
-synchronization across three independent graph views. Human learning, device
-installation, prospective predictions and independent semantic assessment are
-not established by authored code tests. Their original protocols remain unrun
-by this suite. Existing holds remain unchanged.
+Verification checks CRC, inventory and every member hash. It does not execute
+behavior. The separate replay runs 127 native invocations plus 11 guard checks
+and writes the original log. The packet is a native runtime/test subset, not a
+full repository distribution. No model, device installation or learner is needed.
 
-See the retained native results and exact Combined source pin in
-`evaluation/mplpb-nabu-native-34/RESULTS.md`. The same runner and frozen matrix
-are also published in Combined MPLPB for replay without this checkout.
+## Run per-family receipts from a pinned checkout
+
+```sh
+python -m research_lab.mplpb_native_34 --source /path/to/Combined-MPLPB --output /tmp/new-native34-run
+```
+
+Check out the Combined source pin above first. The equivalent Combined command
+is `python tools/native_contracts_34.py --source . --output /tmp/new-native34-run`.
+Output must be new and outside source. Both runners and frozen matrices match.
+The runner records each command, source/interpreter pins, process ID, stdout,
+stderr, exit code and observed costs. Zero tests, skips, timeouts or changed
+source cannot silently qualify. Unknown human, monetary and tokenizer costs
+stay null. Open original studies remain open, and all existing holds remain.

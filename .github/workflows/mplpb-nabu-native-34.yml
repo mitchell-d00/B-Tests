@@ -1,0 +1,57 @@
+name: Standalone Combined MPLPB Nabu native 34
+on:
+  pull_request:
+    paths:
+      - 'research/MPLPB_NABU_NATIVE_34*'
+      - 'research/mplpb_nabu*34*.json'
+      - 'research_lab/mplpb_native_34*.py'
+      - 'tests/test_mplpb_native_34*.py'
+      - 'evaluation/mplpb-nabu-native-34/**'
+      - '.github/workflows/mplpb-nabu-native-34.yml'
+  push:
+    paths:
+      - 'research/MPLPB_NABU_NATIVE_34*'
+      - 'research/mplpb_nabu*34*.json'
+      - 'research_lab/mplpb_native_34*.py'
+      - 'tests/test_mplpb_native_34*.py'
+      - 'evaluation/mplpb-nabu-native-34/**'
+      - '.github/workflows/mplpb-nabu-native-34.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-34:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.8', '3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          path: btests
+      - uses: actions/checkout@v4
+        with:
+          repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+          ref: f39325c8d17b487c9648e9d82673cb8a938e315d
+          path: combined
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Confirm pinned native source and unchanged matrix
+        run: |
+          test "$(git -C combined rev-parse HEAD)" = 'f39325c8d17b487c9648e9d82673cb8a938e315d'
+          cmp btests/research/mplpb_nabu_tests_34_v1.json combined/evaluation/native-contracts-34/contracts.json
+          cmp btests/research_lab/mplpb_native_34.py combined/tools/native_contracts_34.py
+      - name: Run the standalone native contracts
+        working-directory: btests
+        run: python -m research_lab.mplpb_native_34 --source ../combined --output "$RUNNER_TEMP/native34"
+      - name: Retain per-family results and open original protocol requirements
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: standalone-native34-${{ matrix.python }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/native34/
+          if-no-files-found: warn

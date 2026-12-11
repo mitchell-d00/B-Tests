@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1571,
-    "collections": 32,
-    "test_source_files": 22,
-    "python_test_definitions": 195,
-    "archives": 49,
-    "archive_member_files": 6189
+    "files": 1585,
+    "collections": 33,
+    "test_source_files": 24,
+    "python_test_definitions": 203,
+    "archives": 50,
+    "archive_member_files": 7194
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -33,7 +33,7 @@
     },
     {
       "path": ".github/workflows",
-      "files": 10,
+      "files": 11,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -143,6 +143,15 @@
       "files": 3,
       "entry_points": [
         "evaluation/human-export-1/summary.json"
+      ],
+      "records_with_case_or_status": 0
+    },
+    {
+      "path": "evaluation/mplpb-nabu-native-34",
+      "files": 5,
+      "entry_points": [
+        "evaluation/mplpb-nabu-native-34/RESULTS.md",
+        "evaluation/mplpb-nabu-native-34/results.json"
       ],
       "records_with_case_or_status": 0
     },
@@ -287,13 +296,13 @@
     },
     {
       "path": "research",
-      "files": 19,
+      "files": 23,
       "entry_points": [],
       "records_with_case_or_status": 3
     },
     {
       "path": "research_lab",
-      "files": 21,
+      "files": 23,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -307,7 +316,7 @@
     },
     {
       "path": "tests",
-      "files": 19,
+      "files": 21,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -933,6 +942,52 @@
       ]
     },
     {
+      "path": "tests/test_mplpb_native_34.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "NativeRunnerTests.test_rejects_existing_or_nested_output",
+          "line": 20
+        },
+        {
+          "name": "NativeRunnerTests.test_rejects_missing_duplicate_or_command_matrix",
+          "line": 25
+        },
+        {
+          "name": "NativeRunnerTests.test_zero_tests_and_skips_never_count_as_pass",
+          "line": 36
+        },
+        {
+          "name": "NativeRunnerTests.test_source_change_invalidates_an_otherwise_passing_run",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "path": "tests/test_mplpb_native_34_verify.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "NativeEvidenceVerificationTests.test_intact_packet_does_not_claim_behavior_or_research",
+          "line": 18
+        },
+        {
+          "name": "NativeEvidenceVerificationTests.test_wrong_outer_or_inner_pin_fails",
+          "line": 23
+        },
+        {
+          "name": "NativeEvidenceVerificationTests.test_missing_member_or_unsafe_path_fails",
+          "line": 29
+        },
+        {
+          "name": "NativeEvidenceVerificationTests.test_duplicate_names_fail",
+          "line": 35
+        }
+      ]
+    },
+    {
       "path": "tests/test_native_evidence.py",
       "collection": "tests",
       "role": "test_source",
@@ -1258,6 +1313,7 @@
     ".github/workflows/bounded-documentary-acceptance.yml",
     ".github/workflows/codex-handoff.yml",
     ".github/workflows/current-mplpb-acceptance.yml",
+    ".github/workflows/mplpb-nabu-native-34.yml",
     ".github/workflows/mplpb-native-comparison.yml",
     ".github/workflows/oocc-correction.yml",
     ".github/workflows/paired-cad-live.yml",
@@ -1311,6 +1367,8 @@
     "research_lab/freeze.py",
     "research_lab/human_export_bench.py",
     "research_lab/live.py",
+    "research_lab/mplpb_native_34.py",
+    "research_lab/mplpb_native_34_verify.py",
     "research_lab/mplpb_native_suite.py",
     "research_lab/mplpb_parts_suite.py",
     "research_lab/mplpb_seam_probe.py",
@@ -1329,5 +1387,15 @@
     "tools/revisability_probe.py",
     "tools/score_scaling.py",
     "tools/verify_oocc_claim_roadmap.py"
-  ]
+  ],
+  "standalone_native_acceptance": {
+    "kind": "Standalone native-code acceptance, separate from original research protocols",
+    "contract_count": 34,
+    "native_passed": 34,
+    "runtime_commit": "f39325c8d17b487c9648e9d82673cb8a938e315d",
+    "guide": "research/MPLPB_NABU_NATIVE_34.md",
+    "family_crosswalk": "research/mplpb_nabu_native_34_crosswalk.json",
+    "original_protocols_executed": 0,
+    "results": "evaluation/mplpb-nabu-native-34/results.json"
+  }
 }

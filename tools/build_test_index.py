@@ -182,7 +182,7 @@ def catalog(root):
             "path": group, "files": len(entries), "entry_points": links,
             "records_with_case_or_status": sum(bool(r.get("case_and_status_records")) for r in entries),
         })
-    return {
+    index = {
         "schema_version": 1,
         "comparison_scope": {"document": "docs/COMPARISON_SCOPE.md", "data": "research/comparison-scope.json"},
         "scope": {
@@ -203,6 +203,23 @@ def catalog(root):
         "runners_and_workflows": [r["path"] for r in files if r["role"] in {"runnable_script", "workflow"}],
         "files": files,
     }
+
+    native = root / 'evaluation/mplpb-nabu-native-34/results.json'
+    matrix = root / 'research/mplpb_nabu_tests_34_v1.json'
+    if native.is_file() and matrix.is_file():
+        result = json.loads(native.read_text())
+        contracts = json.loads(matrix.read_text())
+        index['standalone_native_acceptance'] = {
+            'kind': 'Standalone native-code acceptance, separate from original research protocols',
+            'contract_count': len(contracts['contracts']),
+            'native_passed': result['qualifying_passed'],
+            'runtime_commit': result['runtime_commit'],
+            'guide': 'research/MPLPB_NABU_NATIVE_34.md',
+            'family_crosswalk': 'research/mplpb_nabu_native_34_crosswalk.json',
+            'original_protocols_executed': result['original_protocols_executed'],
+            'results': 'evaluation/mplpb-nabu-native-34/results.json',
+        }
+    return index
 
 
 def link(path, name=None, line=None):
@@ -240,6 +257,14 @@ def markdown(index):
         "| Test source | Definitions |",
         "| --- | ---: |",
     ]
+    if 'standalone_native_acceptance' in index:
+        lines[6:6] = [
+            '**Standalone native set:** [Explore T01–T34 and open original requirements](../research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) · '
+            '[Run the pinned code](../research/MPLPB_NABU_NATIVE_34.md) · '
+            '[Inspect native receipts](../evaluation/mplpb-nabu-native-34/RESULTS.md).',
+            'Native contracts are independently runnable. Their passes do not close original human, judge or device studies.',
+            '',
+        ]
     for record in index["files"]:
         if "test_definitions" in record:
             lines.append(f"| {link(record['path'])} | {len(record['test_definitions'])} |")
