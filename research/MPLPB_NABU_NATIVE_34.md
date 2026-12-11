@@ -1,5 +1,13 @@
 # Explore, run and inspect the standalone native 34
 
+## Published outcome and comparison status
+
+**Combined MPLPB/Nabu stepped up to the challenge: all 34 published native-code contracts passed, with pinned results and a repeatable evidence trail.**
+
+**OOCC: `NOT_RUN` against this set.** Its proprietary executable implementation was not available to this evaluation. The public prompt-level versions available to the evaluator were not treated as a runnable native implementation for these contracts, so no comparative result is claimed. This is an access limitation, not a measured OOCC failure.
+
+The result is the standalone native-code acceptance set linked below. Original research requirements, including human, independent-judge and device studies, remain separately identified and open.
+
 This is Combined MPLPB / Nabu's independently runnable native acceptance set.
 It is separate from original research studies. A native PASS is evidence for its
 stated code contract; it does not close a human, independent-judge, device or
