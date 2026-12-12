@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+**[Continuity from an iPad](../../papers/continuity-from-ipad-2026-12-12/README.md):** author-approved mobile-only working account, model-agnostic continuity and QA examples. [PDF](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_v1.0.pdf) · [Editable text](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad.md) · [Evidence and rebuild ZIP](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_paper_and_sources.zip).
+
 **[Nabu Is a Map, Not a Courtroom — worked use case](../../papers/nabu-map-first-run-2026-12-09/README.md):** structured claim/proof/teaching paper; public introduction through reader diagnosis, frozen repair and protected merge. Includes original paper and operator ZIPs, raw results and offline replays, mirrored in Combined MPLPB.
 
 [Research arc, 2024–2026](../research/arc-2024-2026/README.md): connected chronology, 193-entry Scholar bibliography, public tests 001/002, pinned source archives, claim audit and offline verification. [Download the same file set](../research/mcphetridge-research-arc-2024-2026.zip).
