@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **203 Python test definitions** in **24 files**, **1594 repository files** and **52 archives** with **7479 listed member files**.
+Found **203 Python test definitions** in **24 files**, **1596 repository files** and **52 archives** with **7479 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -334,7 +334,7 @@ Read the linked evidence for results and limitations. For example, search only W
 
 | Collection | Files | Case or status files | Entry points |
 | --- | ---: | ---: | --- |
-| [.](../.) | 5 | 0 | [README.md](../README.md) |
+| [.](../.) | 7 | 0 | [README.md](../README.md) |
 | [.github/workflows](../.github/workflows) | 11 | 0 |  |
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
