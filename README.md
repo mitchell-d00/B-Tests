@@ -749,3 +749,7 @@ Updated MPLPB findings concern the pinned native suites and seven authored probe
 they do not establish a general accuracy or workflow advantage. Private correspondence, original supplied
 PDFs and unused private outcomes are excluded from publication. Exhaustive reading
 and claim extraction across every supplied book is not claimed.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
