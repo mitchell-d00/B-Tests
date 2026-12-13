@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1596,
+    "files": 1602,
     "collections": 33,
     "test_source_files": 24,
     "python_test_definitions": 203,
-    "archives": 52,
-    "archive_member_files": 7479
+    "archives": 54,
+    "archive_member_files": 7538
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -66,7 +66,7 @@
     },
     {
       "path": "docs",
-      "files": 23,
+      "files": 24,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -297,9 +297,11 @@
     },
     {
       "path": "research",
-      "files": 23,
-      "entry_points": [],
-      "records_with_case_or_status": 3
+      "files": 28,
+      "entry_points": [
+        "research/operational-cases/single-m-2026-12-03-13/README.md"
+      ],
+      "records_with_case_or_status": 4
     },
     {
       "path": "research_lab",
@@ -1359,6 +1361,7 @@
     "evaluation/witness-section19/research-archive/wie/__main__.py",
     "gate-js/check-parity.sh",
     "make_cases.py",
+    "research/operational-cases/single-m-2026-12-03-13/reproduce.py",
     "research_lab/agent_entry.py",
     "research_lab/agent_replay.py",
     "research_lab/archive_monitor.py",
