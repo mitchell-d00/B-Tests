@@ -1,0 +1,127 @@
+{
+  "frozen_bundle": {
+    "scope": "Frozen public-record reconstruction for one directing operator; no experiment, workload or human labor rerun",
+    "checks": [
+      {
+        "name": "zip_crc",
+        "passed": true
+      },
+      {
+        "name": "exact_member_inventory",
+        "passed": true
+      },
+      {
+        "name": "all_member_hashes",
+        "passed": true
+      },
+      {
+        "name": "complete_declared_pr_interval",
+        "passed": true
+      },
+      {
+        "name": "calendar_openings_and_dispositions",
+        "passed": true
+      },
+      {
+        "name": "all_merges_include_older_openings",
+        "passed": true
+      },
+      {
+        "name": "separate_checkpoint_counts",
+        "passed": true
+      },
+      {
+        "name": "scatter_named_commits_and_publication",
+        "passed": true
+      }
+    ],
+    "calendar": {
+      "opened": 85,
+      "merged_in_window": 42,
+      "opened_dispositions": {
+        "merged": 40,
+        "closed_unmerged": 6,
+        "open": 39
+      },
+      "merged_from_before_window": [
+        198,
+        199
+      ]
+    },
+    "public_readback": [],
+    "outcome": "PASS",
+    "public_availability": "not_requested"
+  },
+  "public_snapshot": {
+    "scope": "Frozen public-record reconstruction for one directing operator; no experiment, workload or human labor rerun",
+    "checks": [
+      {
+        "name": "complete_declared_pr_interval",
+        "passed": true
+      },
+      {
+        "name": "calendar_openings_and_dispositions",
+        "passed": true
+      },
+      {
+        "name": "all_merges_include_older_openings",
+        "passed": true
+      },
+      {
+        "name": "separate_checkpoint_counts",
+        "passed": true
+      },
+      {
+        "name": "scatter_named_commits_and_publication",
+        "passed": true
+      },
+      {
+        "name": "public_pinned_commit_comparison",
+        "passed": true
+      },
+      {
+        "name": "public_scatter_files",
+        "passed": true
+      }
+    ],
+    "calendar": {
+      "opened": 85,
+      "merged_in_window": 42,
+      "opened_dispositions": {
+        "merged": 40,
+        "closed_unmerged": 6,
+        "open": 39
+      },
+      "merged_from_before_window": [
+        198,
+        199
+      ]
+    },
+    "public_readback": [
+      {
+        "path": "index.html",
+        "matches_frozen_pin": true
+      },
+      {
+        "path": "site/scatter.mjs",
+        "matches_frozen_pin": true
+      },
+      {
+        "path": "site/app.mjs",
+        "matches_frozen_pin": true
+      },
+      {
+        "path": "site/styles.css",
+        "matches_frozen_pin": true
+      }
+    ],
+    "outcome": "PASS",
+    "public_availability": "checked"
+  },
+  "negative_controls": {
+    "corrupt_member": "FAIL / exit 1, hash mismatch retained",
+    "existing_output": "refused overwrite, bytes unchanged",
+    "unavailable_public_read": "INCOMPLETE / exit 1",
+    "scope": "Artifact/replay helper controls only; no held or human benchmark run"
+  }
+}
