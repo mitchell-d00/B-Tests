@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+**[Externalizing Critical Pressure](../../papers/externalizing-critical-pressure-2026-12-14/README.md):** human external critical testing and a separate Outside worked example; generic failure classes, bounded repair and retained evidence. [PDF](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_v0.2.pdf) · [Editable text](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure.md) · [Evidence and rebuild ZIP](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_paper_and_sources.zip).
+
 **[Continuity from an iPad](../../papers/continuity-from-ipad-2026-12-12/README.md):** author-approved mobile-only working account, model-agnostic continuity and QA examples. [PDF](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_v1.0.pdf) · [Editable text](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad.md) · [Evidence and rebuild ZIP](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_paper_and_sources.zip).
 
 **[Nabu Is a Map, Not a Courtroom — worked use case](../../papers/nabu-map-first-run-2026-12-09/README.md):** structured claim/proof/teaching paper; public introduction through reader diagnosis, frozen repair and protected merge. Includes original paper and operator ZIPs, raw results and offline replays, mirrored in Combined MPLPB.

@@ -1,6 +1,8 @@
 # Dated papers and runnable history
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-14.
+
+[Externalizing Critical Pressure](externalizing-critical-pressure-2026-12-14/README.md): human external critical testing and a separate Outside worked repair; PDF, editable text, fresh retained-fixture replay and reproducible evidence/build ZIP.
 
 [Continuity from an iPad](continuity-from-ipad-2026-12-12/README.md): PDF, editable text and reproducible evidence/build ZIP; mobile-only work, model-agnostic tools and a solo multi-department organization.
 
