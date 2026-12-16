@@ -1,0 +1,462 @@
+{
+  "schema": "nabu-name-forms-v1",
+  "reviewed_on": "2026-12-16",
+  "title": "One identity, three forms",
+  "introduction": "Use the name as a handle, the simple sentence to understand the purpose, and the technical sentence to inspect how it works.",
+  "forms": [
+    {
+      "id": "name",
+      "label": "Name / handle",
+      "purpose": "The short reference and search handle for the entry."
+    },
+    {
+      "id": "simple",
+      "label": "Simple description",
+      "purpose": "One plain-English sentence about what you can use it for."
+    },
+    {
+      "id": "technical",
+      "label": "Technical description",
+      "purpose": "One sentence summarizing the mechanism or specification, with the full source contract and evidence linked."
+    }
+  ],
+  "identity_rule": "Names identify entries within their documented context; the stable catalog slug and exact version pins disambiguate the source.",
+  "execution_rule": "Registered interfaces may resolve a handle to an operation; actual execution uses that interface and its prerequisites and permissions. Nabu resolves names to read-only records and guides.",
+  "evidence_rule": "The technical sentence summarizes a contract; source code, tests, retained outputs and receipts establish what was executed or demonstrated.",
+  "possibility_boundary": {
+    "title": "A seed is a seed",
+    "analogy": "A seed carries the possibility of a tree, apples and pie. Those remain possibilities until actual steps occur and have supporting evidence. The notebook keeps the seed labeled as a seed; it does not fill in the rest from imagination.",
+    "candidate_rule": "Expansion can be explored as a candidate. Writing down and linking a proposed route makes the proposal inspectable; it does not establish that its steps happened or succeeded.",
+    "transition_rule": "Each transition needs its own action and checkable supporting evidence before its status changes. A planting record can support planting; it does not establish fruit or pie. Missing evidence leaves the later step unestablished.",
+    "principle": "Possibility can guide the next action without becoming a claim about what already happened.",
+    "scope": "This explains the method's evidence boundary; it does not claim that the catalog observes every action or enforces every project's transitions automatically."
+  },
+  "rename_rule": "Changing a display name does not change the function, prerequisites, retained evidence or pins.",
+  "entries": {
+    "gremlin": {
+      "simple": "See what depends on what and what needs revisiting.",
+      "technical": "Builds a source-pinned map from declared component relationships, tests and revisit records, then checks that map for drift."
+    },
+    "chronos": {
+      "simple": "Find when work happened and which revision it used.",
+      "technical": "Indexes source-linked events and explicit date roles so event, publication and observation times retain their distinct meanings."
+    },
+    "tartarus": {
+      "simple": "Keep study stages and unreleased material separate.",
+      "technical": "Uses declared custody rules, pinned packets and retained first returns to gate stage transitions and score reveal under the authorized protocol."
+    },
+    "pantheon": {
+      "simple": "See how a fixed reading task behaves as its collection grows.",
+      "technical": "Replays a frozen FRUS question set against successive corpus tiers while retaining exact witnesses, read budgets and stopping results."
+    },
+    "mplpb": {
+      "simple": "Choose tools and methods for building and maintaining evidence-based projects.",
+      "technical": "Combines the native source ledger with separately scoped mapping, recovery, coordination and audit components whose interfaces and result pins remain explicit."
+    },
+    "charon": {
+      "simple": "Pick up work in a new session.",
+      "technical": "Routes a fresh session through permitted goals, role definitions, source pins, applied handoffs and open decisions without restoring hidden model context."
+    },
+    "janus": {
+      "simple": "Keep useful alternatives available for later reconsideration.",
+      "technical": "Records candidate paths with evidence, prerequisites, dispositions and revisit conditions so a rejected path can be examined under changed conditions."
+    },
+    "argus": {
+      "simple": "Inspect connections and the evidence behind them.",
+      "technical": "The PR watcher checks declared Gremlin relationships at a pinned PR head, while chunk-navigation and Eyes Open trials retain their separate protocols and results."
+    },
+    "concordance": {
+      "simple": "Find the exact passage behind a reference.",
+      "technical": "Offers reference hints across source chunks while preserving the shared read budget and the requirement to inspect an exact witness."
+    },
+    "continuous-empirical-development": {
+      "simple": "Check a claimed result against what was actually retained.",
+      "technical": "Preserves the first output and observation, records their mismatch, and evaluates a separate repair against frozen inputs and regression checks."
+    },
+    "mitchell-tech": {
+      "simple": "Calculate, graph and learn the steps in your browser.",
+      "technical": "Runs a scientific and graphing calculator with teaching controls inside a single HTML application."
+    },
+    "mitchell-chess": {
+      "simple": "Play chess with a computer or another person.",
+      "technical": "Applies chess rules in a single browser application with selectable computer difficulty, local two-player play and board settings."
+    },
+    "mitchell-shogi": {
+      "simple": "Play Japanese chess with readable piece names.",
+      "technical": "Runs browser-based Shogi turns with kanji and English piece labels under the game's documented rules."
+    },
+    "al-betty-outside": {
+      "simple": "Direct implementation, review and critical discussion across sessions.",
+      "technical": "M assigns scope, Betty retains implementation and check outputs, Al reviews the pinned evidence, and Outside supplies separately scoped scrutiny.",
+      "handle": "BOA"
+    },
+    "shamash": {
+      "simple": "Read your sources and inspect the citations behind an answer.",
+      "technical": "The native reader checks currently eligible sealed source bytes and citations before returning a bounded answer, ambiguity or refusal."
+    },
+    "enki": {
+      "simple": "Build changes and inspect experiments when you want the research route.",
+      "technical": "The documented development path links source revisions, frozen experiment inputs, original outputs and separate repair or retest records."
+    },
+    "nabu": {
+      "simple": "Find projects, tools and the evidence behind them.",
+      "technical": "Builds human pages and read-only JSON discovery from curated project records and public source snapshots while preserving each entry's identifiers and evidence links."
+    },
+    "eshu": {
+      "simple": "Inspect a missed passage and the separate tests of its repair.",
+      "technical": "Retains request-boundary results, a bounded literal-location candidate and a fresh-session recovery comparison at their own source and result pins."
+    },
+    "pruning": {
+      "simple": "Keep the reason a candidate was rejected so it can be reconsidered.",
+      "technical": "Records the tested conditions, failure, disposition and evidence links, then treats a later repair or changed condition as a separate evaluation."
+    },
+    "explore-the-method": {
+      "simple": "Understand the method and what its results establish.",
+      "technical": "Links the published protocols, source revisions, retained first failures and separate retests needed to assess a scoped research claim."
+    },
+    "meet-the-cast": {
+      "simple": "Use short names while keeping each tool's actual job clear.",
+      "technical": "Pairs names with plain and technical descriptions while preserving the underlying function, prerequisites, evidence and version pins across renaming."
+    },
+    "imp": {
+      "simple": "Check the latest published turn receipt.",
+      "technical": "Validates the public receipt feed's sequence and hash chain and refreshes its display while visible, with unreported activity left unknown."
+    },
+    "b-tests": {
+      "simple": "Test a system critically and retain the evidence for a repair.",
+      "technical": "Runs declared harness cases and adapters, scores retained outputs and checks actual effects while keeping unavailable comparison arms explicitly unrun."
+    },
+    "clio": {
+      "simple": "Follow the project's history and recover earlier decisions.",
+      "technical": "Projects dated PR, note and handoff records into a source-linked history without converting a reported result into a new execution."
+    },
+    "eleos": {
+      "simple": "Get an explanation or walkthrough at your own pace.",
+      "technical": "Publishes help topics and role starters for a separate assistant, with implementation and tool use governed by the actual session's permissions."
+    },
+    "book-club": {
+      "simple": "Explore books and the evidence from bounded reading studies.",
+      "technical": "Uses source quotations, provenance controls and retained reading or blind-relay records under each study's declared scope."
+    },
+    "mnemosyne": {
+      "simple": "Check whether a saved output is ready to use now.",
+      "technical": "The native current_output_report rereads bounded output bytes and trusted supporting records before reporting readiness, preserving historical execution separately."
+    },
+    "m-notes": {
+      "simple": "Find the record you need and understand what it establishes.",
+      "technical": "Documents the human user's direction and evidence-navigation practices, with work authority supplied by the actual assignment and permissions."
+    },
+    "arachne": {
+      "simple": "Find questions your sources may be able to answer.",
+      "technical": "Scans eligible source text in bounded overlapping spans to propose finite question families and pinned review notices, leaving answer support to native verification."
+    },
+    "switch-test-api": {
+      "simple": "Run a frozen diagnostic and compare its result with a separate retest.",
+      "technical": "The local diagnostic API retains corpus, queries, errors and raw outputs and checks a success claim against independent target-file readback."
+    },
+    "calendar-calculator": {
+      "simple": "Calculate dates from explicit cited date fields.",
+      "technical": "The strict verifier admits complete source Date fields before calendar arithmetic applies the user's selected roles and counting or overflow policy."
+    },
+    "themis": {
+      "simple": "Trace unfinished work, repairs and audit gaps back to evidence.",
+      "technical": "Compares complete declared PR-or-issue inventories and typed disposition records, returning unknown when coverage or currentness evidence is incomplete."
+    },
+    "the-local-mirror-mplpb-as-a-self-contained-offline-site": {
+      "simple": "Package a collection as an offline website.",
+      "technical": "Publishes a portable HTML collection with local reading, search and the linked Python crawl or validation utilities."
+    },
+    "smart-local-mplpb-a-retrieval-bounded-front-end-for-a-local-web": {
+      "simple": "Ask bounded questions about a local collection of pages.",
+      "technical": "Routes retrieval within declared scopes and returns citations to local pages under the implementation's documented support limits."
+    },
+    "mplpb-swarm-scale": {
+      "simple": "Coordinate writers and collections under explicit ownership rules.",
+      "technical": "The linked implementation uses leases, fencing, provenance depth and deployment profiles to bound multi-writer collection operations."
+    },
+    "networked-mplpb": {
+      "simple": "Discover separately maintained collections and their provenance.",
+      "technical": "Uses seed, node and hub discovery records with signed provenance under the linked network protocol."
+    },
+    "mplpb-image-a-signed-retrieval-bounded-wall-for-generated-and-captured-pictures": {
+      "simple": "Keep images with evidence about their origin.",
+      "technical": "Retains signed image pages, provenance records and human-attestation fields under the linked image admission and verification rules."
+    },
+    "advanced-mplpb-provenance-gated-refusal-ledger": {
+      "simple": "Try several project APIs in one browser workspace.",
+      "technical": "The separately deployed browser hub bundles a pinned Combined engine with calculator and pendulum APIs and an evidence console."
+    },
+    "oneowner-powered-by-mplpb": {
+      "simple": "Collect sources, organize notes and projects, and ask cited questions.",
+      "technical": "Its UI and page-local API delegate source queries, writes and collection transfer to the pinned native MPLPB engine, while external AI guidance uses user-selected context."
+    },
+    "mplpb-residual-experiment": {
+      "simple": "Inspect a reproducible recovery and revision comparison.",
+      "technical": "Runs the repository's declared comparison protocol against a pinned Combined revision while retaining recovery inputs, outputs and evaluation scope."
+    },
+    "the-instance-is-not-the-model-the-mayfly-process-and-why-a-single-conversation-is-its-own-object": {
+      "simple": "Examine why one conversation is a distinct object from its model.",
+      "technical": "The paper treats the conversation instance as the unit of analysis and distinguishes its local process from the reusable model.",
+      "handle": "Mayfly Process"
+    },
+    "a-modular-mode-switching-architecture-for-a-mythic-logic-gpt-ai-companion-system-formal-spec-v2": {
+      "simple": "Explore a proposed assistant that can teach, use tools and tell stories.",
+      "technical": "The specification separates tutor, tool and narrative modes with declared boundaries and source filtering; the paper alone does not establish a running deployment.",
+      "handle": "Mythic Logic Companion"
+    },
+    "adventure-seed": {
+      "simple": "Explore a seeded galaxy in a browser roguelike.",
+      "technical": "A single HTML game turns a seed and character choices into a galaxy adventure with persistent consequences and permanent death."
+    },
+    "ai-gogo": {
+      "simple": "Play Go with a computer or another person on one screen.",
+      "technical": "A single HTML game applies Go turns with computer or local two-player control, using AI names as piece tokens rather than remote model calls."
+    },
+    "ai-othello": {
+      "simple": "Play Othello in your browser.",
+      "technical": "The local browser game applies Othello board rules and uses selected AI names as side tokens rather than evidence of an external AI service."
+    },
+    "apple-onion-gate-and-everything": {
+      "simple": "Read the constraint-work ideas collected in this paper.",
+      "technical": "The linked publication is the technical source for its constraint-work concepts; this catalog metadata does not declare a runtime API."
+    },
+    "art-studio-shell": {
+      "simple": "Generate and save images through your configured image service.",
+      "technical": "A local shell application sends prompts to a compatible image-generation API and presents returned images in a grid and save-to-disk workflow."
+    },
+    "boundary-test-protocol": {
+      "simple": "Try a documented boundary experiment in a chatbot's normal window.",
+      "technical": "The protocol supplies copyable prompts and an observation procedure for retaining what the chosen chatbot actually returns."
+    },
+    "brute-flies": {
+      "simple": "Watch two unpredictable flies duel in a browser arena.",
+      "technical": "A single HTML simulation applies movement, collision and between-round upgrade behavior to two partially autonomous flies in a three-dimensional arena."
+    },
+    "channel-wars": {
+      "simple": "Build and manage a television network in a browser game.",
+      "technical": "A single offline HTML game combines programme scheduling, advertising, rival channels and editable station or show names."
+    },
+    "combat-cats": {
+      "simple": "Equip a cat and fight turn-based arena battles.",
+      "technical": "A single HTML game resolves armored-cat turns on a hex-mapped arena using its own documented combat rules."
+    },
+    "faserip-blackout": {
+      "simple": "Create a superhero and play a solo browser adventure.",
+      "technical": "The browser game applies the credited FASERIP rules to hero generation, power selection and the Harbor City adventure."
+    },
+    "ghidra-browser-lab": {
+      "simple": "Explore binary inspection through browser exercises.",
+      "technical": "The HTML and JavaScript workbench presents hex editing, disassembly and binary-analysis exercises; its catalog description identifies an inspired implementation rather than the original Ghidra application."
+    },
+    "give-it-back-an-infinite-idle-game": {
+      "simple": "Run an endless idle adventure about retrieving a stolen treasure.",
+      "technical": "A single HTML game maintains the party's idle progression and repeated attempts under its own game-state rules."
+    },
+    "give-it-back-dice-battles": {
+      "simple": "Build a dice army and play browser battles.",
+      "technical": "A single HTML game organizes collected dice by colour and formation and resolves battles through its documented dice rules."
+    },
+    "give-it-back-the-rpg": {
+      "simple": "Explore a galaxy through choices and consequences.",
+      "technical": "A single HTML role-playing game generates its galaxy from a seed and records player choices that affect the journey's outcome."
+    },
+    "hollow-king-a-roguelike-that-runs-right-in-your-browser": {
+      "simple": "Fight through generated dungeon floors in your browser.",
+      "technical": "A single HTML roguelike combines selectable classes, twenty generated floors and permanent death under its game rules.",
+      "handle": "Hollow King"
+    },
+    "lords-and-domains": {
+      "simple": "Find rival hidden Lords through strategy, alliances and bluffing.",
+      "technical": "The browser board game maintains hidden piece identities and resolves moves under its own rules, with a separately described world-conquest prequel."
+    },
+    "machine-consumption-governance-governing-admissibility-rather-than-capability": {
+      "simple": "Examine rules for admitting machine participation.",
+      "technical": "The paper frames governance around admissibility and participation rules rather than treating a published argument as an operating access-control service.",
+      "handle": "Machine Consumption Governance"
+    },
+    "multi-platform-linked-public-building-as-a-cognitive-strategy": {
+      "simple": "Explore linked public records as a way to develop and stabilize ideas.",
+      "technical": "The paper uses Mitchell's published and private corpus as its stated case material for a constraint-first account of linked public building.",
+      "handle": "Linked Public Building"
+    },
+    "ownergate": {
+      "simple": "Manage which machines may access particular web resources.",
+      "technical": "The documented gateway combines cryptographic machine identity, resource permissions and tamper-evident audit records, with browser demonstration and server enforcement kept distinct."
+    },
+    "pendulums": {
+      "simple": "Experiment with pendulum motion and see the paths it produces.",
+      "technical": "The browser simulation integrates configurable spherical-pendulum motion and draws the resulting trajectories on a virtual sand map."
+    },
+    "portable-evidence-runtime": {
+      "simple": "Carry evidence and verification rules in an offline package.",
+      "technical": "The repository packages executable browser verification, integrity checks and retained recovery experiments into a transferable archive."
+    },
+    "puzzle-parlour": {
+      "simple": "Play touch-friendly puzzles and learn a solving method.",
+      "technical": "A single HTML application implements several puzzle state machines with hints, teaching controls and local settings."
+    },
+    "python-animation": {
+      "simple": "Explore Python animation experiments.",
+      "technical": "The linked repository contains Python animation work; a stable input-output interface is not specified in this catalog record."
+    },
+    "rabbit-hole-internet-indexer-conceptual-blueprint-v2": {
+      "simple": "Read a conceptual design for a searchable file and content index.",
+      "technical": "The blueprint describes crawling path trees into a searchable catalog, with implementation and deployment claims scoped to the linked sources."
+    },
+    "rru-c-runtime-specification-recursion-of-representation-under-constraint-executable-form": {
+      "simple": "Read the specification for recursion under constraints.",
+      "technical": "The published RRU-C specification defines the proposed constrained-recursion model; its exact executable status must be checked in the linked source."
+    },
+    "scope-run-time": {
+      "simple": "Inspect the SCOPE runtime project.",
+      "technical": "The retained repository metadata identifies a SCOPE runtime but does not specify its inputs, gates or outputs, so the linked source is required for those details."
+    },
+    "scope-scan": {
+      "simple": "Measure telemetry and test competing candidate readings.",
+      "technical": "The linked Python tools apply documented operator patterns and executable candidate checks to telemetry, retaining ambiguity and JSON evidence reports."
+    },
+    "synthetic-users": {
+      "simple": "Prepare synthetic user journeys and blind test packets.",
+      "technical": "The guide supplies seeded trials, mixed-document workflows and native-effect checks with pinned commands and reported results."
+    },
+    "system-a-fractal-flux-drem-generation-for-dual-system-and-rem-evo": {
+      "simple": "Explore a proposed method for generating constrained candidate models.",
+      "technical": "The paper specifies seed structures, recursive continuation, scale transformation and admissibility conditions for candidate generation.",
+      "handle": "System A"
+    },
+    "the-operator-algebra-scanner-grounding-recursion-scale-flow-and-entropy-in-measured-telemetry": {
+      "simple": "Inspect named operators defined on measurable state variables.",
+      "technical": "The linked work defines twelve clamped-affine operators on a four-dimensional bounded state space and retains its mathematical claims and telemetry interpretation.",
+      "handle": "Operator Algebra"
+    },
+    "the-seat-is-not-a-costume-enforced-and-requested-contracts-in-multi-seat-language-model-play": {
+      "simple": "Compare role labels with enforced separation in multi-seat AI play.",
+      "technical": "The paper and harness distinguish requested roles from stronger enforcement levels through declared constraints and retained tests."
+    },
+    "the-watcher-is-not-a-thing": {
+      "simple": "Examine what it means for one process to observe another.",
+      "technical": "The paper defines observation through causal availability, effects on subsequent action, retained usability and the possibility of error."
+    },
+    "unknown-traffic-the-emergence-of-identity-incentives-in-machine-participation-governance": {
+      "simple": "Explore incentives and identity in machine participation.",
+      "technical": "The paper relates admissibility governance to verifiable machine identities and asks what would motivate participants to adopt them."
+    },
+    "vegas-baby": {
+      "simple": "Play casino games with play money and optional strategy guidance.",
+      "technical": "A single HTML application implements nine casino-game tables with displayed house-edge information and local strategy coaching."
+    },
+    "virtual-dmv-bot-traffic-research-rig": {
+      "simple": "Experiment with machine identity and traffic governance.",
+      "technical": "The research rig combines a Python engine, browser test bench and traffic simulation for checking identity, ownership and permission rules.",
+      "handle": "Virtual DMV"
+    },
+    "recursive-failure-and-resilience-a-proposed-diagnostic-framework-and-research-program": {
+      "simple": "Explore a proposed framework for diagnosing failure and repair.",
+      "technical": "The paper describes Onion, Apple, Gate and Stack as diagnostic architectures, with any extension and validation claims bounded by its own linked source.",
+      "handle": "Recursive Failure and Resilience"
+    },
+    "recursive-failure-and-resilience-a-proposed-diagnostic-framework-and-research-program-extending-the": {
+      "simple": "Explore a proposed framework for diagnosing failure and repair.",
+      "technical": "The linked extension is a proposed diagnostic research document whose exact claims and validation status remain bounded by that source.",
+      "handle": "Recursive Failure and Resilience — Extension"
+    }
+  },
+  "roles": {
+    "nabu": {
+      "handle": "Nabu",
+      "simple": "Find projects, tools and the evidence behind them.",
+      "technical": "Builds human pages and read-only JSON discovery from curated project records and public source snapshots while preserving each entry's identifiers and evidence links."
+    },
+    "shamash": {
+      "handle": "Shamash",
+      "simple": "Read your sources and inspect the citations behind an answer.",
+      "technical": "The native reader checks currently eligible sealed source bytes and citations before returning a bounded answer, ambiguity or refusal."
+    },
+    "enki": {
+      "handle": "Enki",
+      "simple": "Build changes and inspect experiments when you want the research route.",
+      "technical": "The documented development path links source revisions, frozen experiment inputs, original outputs and separate repair or retest records."
+    },
+    "nisaba": {
+      "handle": "Nisaba",
+      "simple": "Understand the method and what its results establish.",
+      "technical": "Links the published protocols, source revisions, retained first failures and separate retests needed to assess a scoped research claim."
+    },
+    "charon": {
+      "handle": "Charon",
+      "simple": "Pick up work in a new session.",
+      "technical": "Routes a fresh session through permitted goals, role definitions, source pins, applied handoffs and open decisions without restoring hidden model context."
+    },
+    "gremlin": {
+      "handle": "Gremlin",
+      "simple": "See what depends on what and what needs revisiting.",
+      "technical": "Builds a source-pinned map from declared component relationships, tests and revisit records, then checks that map for drift."
+    },
+    "chronos": {
+      "handle": "Chronos",
+      "simple": "Find when work happened and which revision it used.",
+      "technical": "Indexes source-linked events and explicit date roles so event, publication and observation times retain their distinct meanings."
+    },
+    "janus": {
+      "handle": "Janus",
+      "simple": "Keep useful alternatives available for later reconsideration.",
+      "technical": "Records candidate paths with evidence, prerequisites, dispositions and revisit conditions so a rejected path can be examined under changed conditions."
+    },
+    "argus": {
+      "handle": "Argus",
+      "simple": "Inspect connections and the evidence behind them.",
+      "technical": "The PR watcher checks declared Gremlin relationships at a pinned PR head, while chunk-navigation and Eyes Open trials retain their separate protocols and results."
+    },
+    "tartarus": {
+      "handle": "Tartarus",
+      "simple": "Keep study stages and unreleased material separate.",
+      "technical": "Uses declared custody rules, pinned packets and retained first returns to gate stage transitions and score reveal under the authorized protocol."
+    },
+    "imp": {
+      "handle": "Imp",
+      "simple": "Check the latest published turn receipt.",
+      "technical": "Validates the public receipt feed's sequence and hash chain and refreshes its display while visible, with unreported activity left unknown."
+    },
+    "clio": {
+      "handle": "Clio",
+      "simple": "Follow the project's history and recover earlier decisions.",
+      "technical": "Projects dated PR, note and handoff records into a source-linked history without converting a reported result into a new execution."
+    },
+    "themis": {
+      "handle": "Themis",
+      "simple": "Trace unfinished work, repairs and audit gaps back to evidence.",
+      "technical": "Compares complete declared PR-or-issue inventories and typed disposition records, returning unknown when coverage or currentness evidence is incomplete."
+    },
+    "mitchell": {
+      "handle": "M",
+      "simple": "Choose the goal, scope and next action as the human user.",
+      "technical": "The human user assigns scope, prerequisites and permissions and decides what proceeds after inspecting the returned evidence."
+    },
+    "al": {
+      "handle": "Al",
+      "simple": "Review evidence and propose the next bounded check.",
+      "technical": "Reviews the designated source revision and retained outputs against stated criteria, recording a judgment and next-step proposal within actual permissions."
+    },
+    "betty": {
+      "handle": "Betty",
+      "simple": "Implement authorized work and retain what its checks actually return.",
+      "technical": "Uses the assigned source, criteria and stopping rules to retain original outputs, a separate repair and its retest without rewriting the first result."
+    },
+    "outside": {
+      "handle": "Outside",
+      "simple": "Challenge an interpretation or decision from another perspective.",
+      "technical": "Examines the permitted evidence under a stated discussion or review scope, with proposals kept distinct from execution and authorization."
+    },
+    "eleos": {
+      "handle": "Eleos",
+      "simple": "Get an explanation or walkthrough at your own pace.",
+      "technical": "Publishes help topics and role starters for a separate assistant, with implementation and tool use governed by the actual session's permissions."
+    },
+    "book-club": {
+      "handle": "Book Club",
+      "simple": "Explore books and the evidence from bounded reading studies.",
+      "technical": "Uses source quotations, provenance controls and retained reading or blind-relay records under each study's declared scope."
+    }
+  },
+  "handle_rule": "Once you know the entry, use its name as a compact reference or registered command handle; the simple and technical descriptions stay attached for discovery and inspection."
+}

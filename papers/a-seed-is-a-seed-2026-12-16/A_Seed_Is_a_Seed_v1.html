@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Mitchell D. McPhetridge" />
+  <title>A Seed Is a Seed</title>
+  <style>
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+background-color: #1a1a1a;
+border: none;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">A Seed Is a Seed</h1>
+<p class="subtitle">Possibility, Evidence, and Continuity in Human–AI
+Work</p>
+<p class="author">Mitchell D. McPhetridge</p>
+<p class="date">16 December 2026 · Version 1.0</p>
+</header>
+<h2 id="abstract">Abstract</h2>
+<p>Human–AI collaboration makes it easy to describe a complete journey
+before any of its steps have occurred. A proposal can become a
+completion claim through fluent narration, and a successful local check
+can acquire the language of general reliability or public release. This
+paper states an evidence discipline for preventing those substitutions.
+A notebook may contain an entire proposed path while attaching each
+step’s status only to the evidence available for that step. The seed
+metaphor separates possibility from demonstrated transition: a planting
+note supports a report of planting; an observation of a shoot supports
+that observation; neither establishes a harvest or a pie. The same
+distinction applies to software proposals, source revisions, executions,
+validation, deployment, and current availability. The paper explains how
+names, retained failures, provenance, and handoffs can preserve these
+boundaries. It offers a practical record structure and an illustrative
+software sequence, while distinguishing the proposed discipline from
+automatic implementation or measured effectiveness. No new experiment or
+comparative performance result is reported.</p>
+<p><strong>Keywords:</strong> human–AI collaboration; evidence;
+provenance; software verification; continuity; uncertainty; research
+notebooks; reproducibility</p>
+<h2 id="the-notebook-can-contain-the-journey">1. The notebook can
+contain the journey</h2>
+<p>A seed can begin a story about a tree, an apple, or a pie. Those are
+possible developments. They are not achievements already established by
+possessing the seed. Conditions, interventions, time, and additional
+ingredients matter. Some seeds never germinate. A pie also requires work
+that growing a tree does not perform.</p>
+<p>This is a useful boundary for work conducted with AI assistants. An
+assistant can propose a system, describe its architecture, sketch its
+tests, and narrate its eventual release in a single response. The
+resulting account may be coherent and technically plausible. The system
+may nevertheless exist only as a proposal.</p>
+<p>Planning requires that freedom to imagine. A notebook should be able
+to hold an ambitious destination and several possible routes to it. The
+evidence discipline concerns the status of those routes. The notebook
+must keep a proposed transition distinguishable from an observed event
+and a supported result.</p>
+<p>The governing rule is:</p>
+<p><strong>The notebook can hold the whole journey while claiming only
+the steps supported by evidence.</strong></p>
+<p>This rule allows expansion without allowing imagined completion to
+substitute for an accomplished step. It applies equally to a human
+report, an AI response, a test harness, a research log, or a release
+note.</p>
+<h2 id="three-questions-before-changing-a-status">2. Three questions
+before changing a status</h2>
+<p>The central distinction can be made operational by asking three
+questions. What exactly is being claimed? What record supports it? What
+does that record leave unestablished?</p>
+<p>A planting note supports the claim that someone reported planting.
+Depending on its origin and corroboration, it may also contribute
+evidence that planting occurred. A later observation may support that a
+shoot appeared. Neither establishes a harvest. Recording an intention to
+bake does not establish that a pie exists.</p>
+<p>The same separation is needed in software. A source revision
+identifies retained code. An execution log may document a run of that
+code under specified conditions. A test result may support a stated
+acceptance judgment. A deployment receipt may establish a publication
+event. A later availability check may establish that a particular
+endpoint or artifact was accessible at the time of observation.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Claim</th>
+<th>Relevant supporting record</th>
+<th>What that record alone does not establish</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A change was proposed</td>
+<td>Dated proposal, issue, or design note</td>
+<td>Implementation or execution</td>
+</tr>
+<tr class="even">
+<td>Code was retained</td>
+<td>Identifiable source revision</td>
+<td>That the code ran successfully</td>
+</tr>
+<tr class="odd">
+<td>An execution occurred</td>
+<td>Run output bound to inputs, source, and environment</td>
+<td>Correctness beyond what was observed</td>
+</tr>
+<tr class="even">
+<td>Acceptance conditions passed</td>
+<td>Results assessed against stated criteria</td>
+<td>Coverage of untested cases</td>
+</tr>
+<tr class="odd">
+<td>A release or deployment occurred</td>
+<td>Release artifact or deployment receipt</td>
+<td>Current availability or every possible behavior</td>
+</tr>
+<tr class="even">
+<td>A public result was accessible</td>
+<td>Timestamped check of the relevant endpoint or download</td>
+<td>Continued availability after that observation</td>
+</tr>
+</tbody>
+</table>
+<p>The table identifies evidential relationships, not a demand that
+every project use the same tools. One record may support several claims
+when its capture scope warrants them. A project may also build, test,
+and publish through different paths. The requirement is that the
+relationship be explicit.</p>
+<h2 id="inspectable-proposals-remain-proposals">3. Inspectable proposals
+remain proposals</h2>
+<p>Writing an idea down is a real action. Linking it to sources and
+recording its assumptions can make it a better proposal. Neither act
+establishes that the proposed implementation exists.</p>
+<p>This distinction matters because documentation can otherwise become
+its own apparent confirmation. An assistant writes that a repair should
+work. A later summary treats the statement as a completed repair. A
+successor reads the summary as evidence that the repair passed. The
+assertion has traveled through several records without acquiring the
+missing execution evidence.</p>
+<p>A practical discipline keeps the proposal’s identity and its intended
+test together. The record can state what would count as success, which
+inputs are relevant, and which prerequisites remain absent. The
+candidate becomes easier to evaluate while retaining its status as a
+candidate.</p>
+<p>Labels should follow the claim being assessed. “Not run” concerns
+execution. “Unknown” concerns what can presently be established.
+“Failed” needs a criterion and an observed result. These labels should
+not be collapsed into one another. A missing test does not establish a
+failed implementation; an unavailable log does not establish a
+successful run.</p>
+<h2 id="names-help-people-move">4. Names help people move</h2>
+<p>Compact names can reduce the effort of coordinating complicated work.
+In the author’s public catalog, names such as Nabu and Gremlin serve as
+memorable handles. The catalog pairs a name with a plain-English purpose
+and a technical description, while retaining links to fuller contracts
+and evidence [1, 2].</p>
+<p>These are three descriptions of an entry. The handle helps someone
+find or refer to it. The simple description explains its use. The
+technical description summarizes its mechanism or specification. None,
+by itself, demonstrates that a requested operation occurred.</p>
+<p>A documented interface may resolve a handle to an operation.
+Execution still depends on that interface, its inputs, its
+prerequisites, and its permissions. A role label similarly identifies a
+responsibility. Calling a session a reviewer does not establish that it
+examined the intended revision or applied the required criteria. A
+retained review can make those facts inspectable.</p>
+<p>Changing or ignoring a mnemonic does not change the underlying
+function, prerequisites, retained evidence, or version pins. This
+permits familiar shorthand while leaving a literal route for readers who
+have never learned the names.</p>
+<h2 id="records-have-scope-and-provenance">5. Records have scope and
+provenance</h2>
+<p>A retained record is evidence to interpret. Its existence does not
+settle every question about its contents. A self-report, a
+runner-generated log, a human observation, and a separate replication
+have different origins and support different inferences.</p>
+<p>Hashes can help establish that bytes match an identified artifact.
+They do not establish that the artifact’s statements are true, that a
+test measures the intended property, or that an interpretation is
+correct. A receipt can document an event within its capture scope. It
+cannot establish unobserved activity outside that scope.</p>
+<p>The record should therefore preserve relevant provenance: who or what
+produced it, what was observed, which inputs and source revision were
+involved, and which criterion was applied. When independent assessment
+matters, its presence or absence should remain visible.</p>
+<p>Missing evidence also needs careful treatment. It may justify
+withholding a readiness judgment under a declared contract. It does not
+necessarily establish that the underlying event never occurred. The
+supported statement may be narrower: completion cannot be established
+from the available record.</p>
+<p>Historical evidence and current readiness also answer different
+questions. A retained passing result can establish what passed then.
+Changed dependencies, altered inputs, missing artifacts, or a different
+revision may require a fresh check before that result supports a present
+decision.</p>
+<h2 id="failure-stays-in-the-sequence">6. Failure stays in the
+sequence</h2>
+<p>A failed attempt can explain why a repair was needed. Replacing its
+record with a later successful outcome removes part of that
+explanation.</p>
+<p>The discipline retains the initial attempt and gives the correction
+its own identity. A later reader can inspect what was attempted, where
+it stopped, what changed, and what the subsequent check found. A
+same-input retest can show whether the observed failure was addressed
+under the repeated conditions. Regression checks can examine whether the
+repair disturbed other declared behavior.</p>
+<p>Those checks retain their own limits. A later pass does not erase the
+original failure. An original failure does not establish that the
+repaired version still fails. Neither result establishes every adjacent
+case.</p>
+<p>This approach lets the current description improve with the software.
+Historical failure remains available as history; a supported repair can
+be described as a repair. The record need not remain fixed on an
+obsolete defect to preserve it honestly.</p>
+<h2 id="a-small-record-that-can-survive-a-handoff">7. A small record
+that can survive a handoff</h2>
+<p>A successor should be able to recover what is supported without
+depending on the original operator’s memory. The following structure is
+a practical proposal for a claim record, rather than a claim that all
+existing components already implement one universal schema.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Claim</td>
+<td>State the specific event, property, or decision being assessed.</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Distinguish a candidate, reported event, observed execution,
+assessed result, or unresolved state.</td>
+</tr>
+<tr class="odd">
+<td>Identity and context</td>
+<td>Identify the artifact, source revision, inputs, environment, and
+relevant date roles.</td>
+</tr>
+<tr class="even">
+<td>Supporting records</td>
+<td>Link retained outputs, observations, receipts, or other
+evidence.</td>
+</tr>
+<tr class="odd">
+<td>Assessment</td>
+<td>State the criterion, judgment, assessor, and assessment scope.</td>
+</tr>
+<tr class="even">
+<td>Limits and prerequisites</td>
+<td>Preserve missing evidence, uncertainty, dependencies, and access
+constraints.</td>
+</tr>
+<tr class="odd">
+<td>Lineage and next action</td>
+<td>Link prior attempts and corrections; identify the next justified
+check.</td>
+</tr>
+</tbody>
+</table>
+<p>The fields can be maintained in plain text, structured data, or a
+small database. They do not require a particular model or device. Their
+value depends on whether a later reader can recover the distinctions
+they express.</p>
+<p>A notebook can record observed events out of chronological discovery
+order. It can also revise an assessment when new evidence arrives.
+Earlier entries should remain traceable, with the reason for the
+revision made visible. A newer interpretation should not silently
+overwrite the record on which an earlier decision depended.</p>
+<h2 id="worked-example-a-repair-is-not-yet-a-release">8. Worked example:
+a repair is not yet a release</h2>
+<p>Consider an illustrative software task. This sequence is a
+constructed example, not a newly executed experiment.</p>
+<p>A user reports that a reader misses an ordinary phrase. The report is
+retained with the supplied wording. A maintainer proposes a
+matching-rule change and identifies a small contrast set. At this stage,
+the repair is a candidate.</p>
+<p>The maintainer commits the change. The revision establishes retained
+implementation work. The contrast set has not yet been run, so the
+record cannot claim a passing result. A runner then executes the tests
+against the identified revision and preserves the output. An assessor
+checks the output against the stated acceptance conditions.</p>
+<p>Suppose the contrast set passes. The supported result is that the
+identified cases passed under the recorded conditions. The result does
+not establish unrestricted language coverage. Suppose additional
+regression checks also pass. Those checks add support within their
+declared scope.</p>
+<p>The change is then merged and deployed. A publication receipt records
+that event. A subsequent check retrieves the public artifact and
+compares it with the intended output. That check supports the delivery
+claim at its observation time.</p>
+<p>The original report, candidate repair, source revision, executions,
+assessment, and publication now form a recoverable sequence. If
+publication had failed after testing passed, the record could accurately
+retain both facts. The repaired source could have passed its checks
+while the public release remained incomplete.</p>
+<h2 id="what-would-establish-that-the-discipline-helps">9. What would
+establish that the discipline helps?</h2>
+<p>The discipline is usable as a rule before its effectiveness has been
+measured. Its usefulness across operators, tools, and workloads remains
+an empirical question.</p>
+<p>A prospective evaluation could compare handoffs with and without
+explicit claim-to-evidence records. Tasks could include a passing test
+on an obsolete revision, a successful build followed by failed
+deployment, a missing execution receipt, and a proposed repair that was
+never run. Assessors could then measure mistaken completion claims,
+correct recovery of the stopping point, time needed to find supporting
+records, and unnecessary refusal when adequate evidence is present.</p>
+<p>Such an evaluation should declare its criteria before scoring, retain
+the task inputs and first returns, and separate same-operator
+qualification from independent assessment. Shared sources should be
+identified when several reviewers consult the same underlying record;
+agreement among them is not automatically independent replication.</p>
+<p>This paper reports no such comparison. It introduces no reliability
+percentage, productivity multiplier, or claim of universal automatic
+enforcement. Particular implementations must be inspected and tested
+against their own contracts.</p>
+<h2 id="the-boundary">10. The boundary</h2>
+<p>The notebook can contain the seed, the orchard plan, the imagined
+harvest, and the recipe. It can preserve ambition without assigning
+those possibilities the status of completed events.</p>
+<p>Each transition needs evidence appropriate to the claim. A note may
+establish a report. A run may establish an execution. An assessment may
+establish that defined conditions passed. A publication record may
+establish a delivery event. Later observations determine what can be
+said about the present.</p>
+<p>The public method requires this boundary. Whether a particular
+implementation enforces it automatically remains a separate, testable
+claim.</p>
+<p><strong>Possibility can guide the next action without becoming a
+claim about what already happened.</strong></p>
+<p>A seed is a seed. The notebook can contain the journey; it keeps each
+step’s status attached to the evidence available for that step.</p>
+<h2 id="authors-note-and-scope">Author’s note and scope</h2>
+<p>This conceptual paper was developed through Mitchell D. McPhetridge’s
+author-directed dialogue with an AI assistant in December 2026. The seed
+metaphor and the rule developed here arose in that dialogue. AI
+assistance was used to structure and edit this manuscript. The software
+sequence in Section 8 is illustrative. No new experiment, external
+certification, or comparative system result is reported.</p>
+<p>The cited Nabu pages document the author’s public terminology and
+stated method. They are primary project sources, not independent
+validation of the paper’s effectiveness claims. Version 1.0 is a
+conceptual statement, not a systematic literature review or an assertion
+that evidence tracking originates with this paper.</p>
+<h2 id="public-source-notes">Public source notes</h2>
+<p>[1] McPhetridge, M. D. (2026). <em>One identity, three forms: A seed
+is a seed</em>. Nabu public guide.
+https://nabu-observation-index.games-inc-5395.chatgpt.site/names/#possibility-boundary</p>
+<p>[2] McPhetridge, M. D. (2026). <em>Nabu naming model</em>, schema
+nabu-name-forms-v1.
+https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/name-forms.json</p>
+<p>Source context for these notes: Nabu saved version 71, source
+revision fc95881f45e559967fd434fd95065cd082d4ff64, published 16 December
+2026. These are live URLs and may change. The accompanying paper package
+includes dated copies of the local publication source’s naming record
+and generated guide; those copies preserve the explanatory text, not
+evidence that every project implements it automatically.</p>
+</body>
+</html>
