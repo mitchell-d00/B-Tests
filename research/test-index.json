@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1602,
+    "files": 1616,
     "collections": 33,
     "test_source_files": 24,
     "python_test_definitions": 203,
-    "archives": 54,
-    "archive_member_files": 7538
+    "archives": 55,
+    "archive_member_files": 7549
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -286,9 +286,10 @@
     },
     {
       "path": "papers",
-      "files": 55,
+      "files": 69,
       "entry_points": [
         "papers/README.md",
+        "papers/a-seed-is-a-seed-2026-12-16/README.md",
         "papers/continuity-from-ipad-2026-12-12/README.md",
         "papers/nabu-map-first-run-2026-12-09/README.md",
         "papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json"
