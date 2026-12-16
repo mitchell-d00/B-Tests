@@ -8,4 +8,6 @@ Last reviewed: 2026-12-16.
 
 [Existing public paper catalog](../docs/papers/README.md).
 
-[A Seed Is a Seed — v1.0](a-seed-is-a-seed-2026-12-16/README.md): possibility, evidence, and continuity in human–AI work; PDF, editable files, source snapshots and build ZIP. Conceptual methods paper with an illustrative example; no new experiment is reported.
+[A Seed Is a Seed — v2.0](a-seed-is-a-seed-2026-12-16-v2/README.md): integrated five-page paper combining the seed explanation with an evidence-status rule, the real 13 December repair, I0–I5 separation, later verified CI and kill conditions. [PDF](a-seed-is-a-seed-2026-12-16-v2/A_Seed_Is_a_Seed_v2.pdf) · [Paper and sources ZIP](a-seed-is-a-seed-2026-12-16-v2/A_Seed_Is_a_Seed_v2_Paper_and_Sources.zip).
+
+[A Seed Is a Seed — preserved v1.0](a-seed-is-a-seed-2026-12-16/README.md): possibility, evidence, and continuity in human–AI work; PDF, editable files, source snapshots and build ZIP. Conceptual methods paper with an illustrative example; no new experiment is reported.
