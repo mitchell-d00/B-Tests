@@ -1,5 +1,7 @@
 # What B-Tests compared and who supplied each part
 
+**Read each status by system and test type.** Gelhaus’s public OOCC/CAD instruction treatment was executed in the recorded prompt trials. MPLPB’s separate native suite and effect probes were executed. The unavailable native Gelhaus OOCC/CAD arm is `NOT_RUN`; this does not label MPLPB’s executed suite as unrun. [Status guide and pinned 887-test record](COMPARISON_STATUS_GUIDE.md).
+
 **The 30 fresh AI sessions compared two governance prompt treatments.**
 One used Benjamin Gelhaus’s published OOCC/CAD instructions. The other
 used a strong conventional governance prompt prepared by B-Tests.

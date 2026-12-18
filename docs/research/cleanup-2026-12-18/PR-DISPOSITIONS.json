@@ -1,0 +1,48 @@
+{
+  "schema": "btests-pr-consolidation-v1",
+  "recorded_on": "2026-12-18",
+  "base_main": "8b76a76b487de98a5f8ada7866e7bd75b6add340",
+  "integration_branch": "cleanup/btests-consolidation-20261218",
+  "scope": "Documentation, publication delivery, generated discovery indices. No new experiment, grader change or historical regrade.",
+  "cast": {
+    "Al": "Final review, publication, merge and original-PR disposition",
+    "Betty": "Integrate retained sources, run existing offline checks and preserve first results",
+    "Clio": "Recover pinned native-run evidence and attribute the solo-run account"
+  },
+  "prs": [
+    {
+      "number": 14,
+      "url": "https://github.com/mitchell-d00/B-Tests/pull/14",
+      "head": "48097244ec221792e8c6e05241601b1e320ede61",
+      "original_base": "9c73444f1765f780c004563c3542f73ac7fc68c3",
+      "proposed_disposition": "Supersede only after this integration is reviewed and merged; retain original head and discussion.",
+      "integration": "Retain guide and original comparison-status packet; apply named-arm scope fields and prose; add current native34 navigation outside immutable packet.",
+      "generated_indices": "Replace stale branch index snapshots with one regeneration over all integrated tracked sources."
+    },
+    {
+      "number": 15,
+      "url": "https://github.com/mitchell-d00/B-Tests/pull/15",
+      "head": "50740436d861439cc6772e3c52eaf7ec4e4e8653",
+      "original_base": "9c73444f1765f780c004563c3542f73ac7fc68c3",
+      "proposed_disposition": "Supersede only after this integration is reviewed and merged; retain original head and discussion.",
+      "integration": "Retain public description, both original documentation packets and source/change/handoff records; combine research purpose and sixth-goal edits with comparison clarification.",
+      "generated_indices": "Replace stale branch index snapshots with one regeneration over all integrated tracked sources."
+    },
+    {
+      "number": 22,
+      "url": "https://github.com/mitchell-d00/B-Tests/pull/22",
+      "head": "cc4dc3f0baff23fc90261957c0ec016c3dc1935b",
+      "original_base": "4f0a9a04b621944a4ec6d4e6b52acff83277b6a2",
+      "proposed_disposition": "Supersede only after this integration is reviewed and merged; retain original head and discussion.",
+      "integration": "Retain six paper delivery blobs exactly; add both catalog links while preserving Dec16 date and both Seed editions.",
+      "generated_indices": "Included by final regeneration"
+    }
+  ],
+  "preservation": [
+    "Original immutable paper, PDF, ZIP and source snapshot bytes",
+    "Historical native failures, restricted-network failure, later pass and separate denominators",
+    "External native comparator and separate C5/C6/original study NOT_RUN statuses",
+    "Current main Dec16 Seed and standalone native34 source additions"
+  ],
+  "validation": "Local result log and artifact verification accompany the handoff. Existing original head CI does not qualify this integration head. Exact integration commit is supplied in the handoff."
+}
