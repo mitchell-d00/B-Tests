@@ -2,17 +2,23 @@
 
 Recorded: 2026-12-18. This note consolidates retained public evidence; it reports no new experiment.
 
-**Mitchell reports running this solo.** The retained B-Tests record separately establishes execution of MPLPB’s native software. The historical development suite passed **887 tests** at `cc21ce300b5ec228c07fc77a149804fba6c89792`, with seven additional commands recorded separately. A paired native before/after comparison met **5/7** criteria at `257e54a51edac272eb6b2441457f38a40485ee4d` and **7/7** at the newer pin. These were MPLPB-only development and version comparisons. The native runs made no model calls.
+**MPLPB passed all 34 published native-code contracts.** The [standalone native acceptance set](../research/MPLPB_NABU_NATIVE_34.md) records **34/34** on Python 3.8.20, 3.10.22 and 3.12.14 at `bae686de2ac66d22a119ea0837cb459b97f346c9`, with per-family B-Tests receipt `0017ef3b42d411574bb9073cc868fa013fdc3ec9`. **Mitchell reports running the MPLPB assessment solo.**
+
+**The unavailable external native comparator remains `NOT_RUN`.** No runnable external native controller and authorized execution/readback access were available to this evaluation. This is the status of that comparison arm; it does not describe MPLPB’s executed 34-contract set as unrun. These records do not establish whether an inaccessible implementation exists or what it would achieve.
+
+## Current native34 result and original research scope
+
+The 34/34 result is an executed MPLPB native-code acceptance set derived from the original 34 families. It does not mean that all original human, independent-judge, device or other research protocols were executed. Use the [per-family crosswalk](../research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) and [retained qualification chain](../evaluation/mplpb-nabu-native-34/RESULTS.md) to distinguish current native results, first failures, separate repairs and still-open original requirements. Controls overlap; passing contracts are not independent studies or a general accuracy estimate.
+
+The December 5 comparison-status packet describes the original roadmap at its historical date. The later standalone native acceptance result remains separately recorded; it does not rewrite that packet, historical papers or earlier grades.
+
+## Historical native suite and version comparison
+
+The retained B-Tests record also establishes earlier execution of MPLPB’s native software. The historical development suite passed **887 tests** at `cc21ce300b5ec228c07fc77a149804fba6c89792`, with seven additional commands recorded separately. A paired native before/after comparison met **5/7** criteria at `257e54a51edac272eb6b2441457f38a40485ee4d` and **7/7** at the newer pin. These were MPLPB-only development and version comparisons. The native runs made no model calls.
 
 B-Tests used authored scripts, observed local adapter effects and independent read-only ledger-event counts. The two older boundary failures remain failures: their adapter effects and increased event counts are retained beside the newer blocked effects and supported positive control. The initial restricted-network suite failure and later unchanged full-suite pass also remain distinct. The saved logs do not independently authenticate a sole operator or constitute independent certification.
 
-The matching **external native controller comparison remained `NOT_RUN`** because a runnable implementation and authorized execution/readback access were unavailable. That status belongs to the unavailable comparison arm; it does not apply to the executed MPLPB software. The historical 30 public-instruction sessions were a separate prompt-treatment comparison, while the proposed C5/C6 trials retain their own unexecuted scope. Historical papers, source names, scores and failure records remain unchanged.
-
-## Separate standalone native34 acceptance
-
-The later [standalone native acceptance set](../research/MPLPB_NABU_NATIVE_34.md) reports **34/34 native contracts** on Python 3.8.20, 3.10.22 and 3.12.14 at `bae686de2ac66d22a119ea0837cb459b97f346c9`, with per-family B-Tests receipt `0017ef3b42d411574bb9073cc868fa013fdc3ec9`. This is a separately executed native code set derived from the original 34 families. It does not mean that all original human, independent-judge, device or other research protocols were executed. The external native comparison remains unrun.
-
-Use the [per-family crosswalk](../research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) and [retained qualification chain](../evaluation/mplpb-nabu-native-34/RESULTS.md) to distinguish current native results, first failures, separate repairs and still-open original requirements. Controls overlap; passing contracts are not independent studies or a general accuracy estimate. The December 5 comparison-status packet describes the original roadmap at its historical date; this later acceptance result does not rewrite that packet.
+The historical 30 public-instruction sessions were a separate prompt-treatment comparison, while the proposed C5/C6 trials retain their own unexecuted scope. Historical papers, source names, scores and failure records remain unchanged.
 
 ## Pinned source records
 
