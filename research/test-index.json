@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1624,
+    "files": 1642,
     "collections": 33,
     "test_source_files": 24,
     "python_test_definitions": 203,
-    "archives": 56,
-    "archive_member_files": 7572
+    "archives": 60,
+    "archive_member_files": 7724
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -66,7 +66,7 @@
     },
     {
       "path": "docs",
-      "files": 24,
+      "files": 27,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -99,7 +99,7 @@
     },
     {
       "path": "docs/research",
-      "files": 60,
+      "files": 69,
       "entry_points": [
         "docs/research/arc-2024-2026/README.md",
         "docs/research/arc-2024-2026/validation/README.md"
@@ -286,12 +286,13 @@
     },
     {
       "path": "papers",
-      "files": 77,
+      "files": 83,
       "entry_points": [
         "papers/README.md",
         "papers/a-seed-is-a-seed-2026-12-16-v2/README.md",
         "papers/a-seed-is-a-seed-2026-12-16/README.md",
         "papers/continuity-from-ipad-2026-12-12/README.md",
+        "papers/externalizing-critical-pressure-2026-12-14/README.md",
         "papers/nabu-map-first-run-2026-12-09/README.md",
         "papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json"
       ],
