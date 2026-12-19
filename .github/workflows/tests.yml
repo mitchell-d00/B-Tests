@@ -53,3 +53,23 @@ jobs:
           assert len(forced) == 138 and all(row['status'] == 'MATCH' for row in forced)
           print('180 behavioral and 138 forced retained outcomes match; original grades unchanged; zero new inference.')
           PY
+
+      - name: Replay closed v3 records and regrade recorded Argus timing without new inference
+        run: |
+          python -I -B comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_export.py replay --bundle evaluation/portable-workflows-v3-2026-12-19/factorial-evidence --out "$RUNNER_TEMP/v3-controlled" --mechanical > "$RUNNER_TEMP/v3-controlled.stdout.json"
+          python -I -B research_lab/method_distinct_export.py replay --bundle evaluation/portable-workflows-v3-2026-12-19/worked-evidence --out "$RUNNER_TEMP/v3-worked" > "$RUNNER_TEMP/v3-worked.stdout.json"
+          python -B comparative-tests/argus-v3-extension/study/compare.py evaluation/portable-workflows-v3-2026-12-19/argus/public-rerun comparative-tests/argus-v3-extension/study/FREEZE.json "$RUNNER_TEMP/v3-argus-regraded.json"
+          python - <<'PYCODE'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ['RUNNER_TEMP'])
+          controlled = json.loads((root/'v3-controlled/replay.json').read_text())
+          assert controlled['grades_unchanged'] and controlled['model_calls'] == 0
+          assert len(controlled['rows']) == 168 and all(r['status'] == 'MATCH' for r in controlled['rows'])
+          assert len(controlled['mechanical']['rows']) == 92 and all(r['status'] == 'MATCH' for r in controlled['mechanical']['rows'])
+          worked = json.loads((root/'v3-worked/replay.json').read_text())
+          assert len(worked['rows']) == 9 and all(r['status'] == 'MATCH' for r in worked['rows']) and worked['model_calls'] == 0
+          argus = json.loads((root/'v3-argus-regraded.json').read_text())
+          assert argus['functional_pass'] is True and argus['efficiency_pass'] is False
+          print('Retained v3 outcomes match; original grades and Argus timing failure unchanged; no new inference.')
+          PYCODE

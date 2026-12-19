@@ -18,6 +18,8 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 
 **Portable by Design — new five-profile pilot and complete artifact (19 December 2026):** [Paper / PDF / ZIP](papers/portable-by-design-2026-12-19/README.md) · [Search the public 2024–2026 timeline](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/) · [Frozen protocol](comparative-tests/portable-workflows/PROTOCOL.json). Twenty fresh AI contexts; all five profiles made correct action choices and effect reports on the three cases. Frozen composite: CAST PASS, four FAIL because of a final read-only decision-label mismatch. These outcomes do not establish behavioral superiority. [Results and offline replay](evaluation/portable-workflows-qualification/README.md).
 
+**Replacement v3 comparison — complete scoped records, held for review:** [Paper / PDF](docs/portable-workflows-v3/PORTABLE_WORKFLOWS_V3.md) · [Complete ZIP](papers/portable-workflows-v3-2026-12-19/Portable_Workflows_v3.0_complete.zip) · [Results and limits](evaluation/portable-workflows-v3-2026-12-19/README.md). Seven conditions tied on judgments/reporting; MPLPB’s native gate enforced its declared restrictions with measured coverage costs. The original pilot and superseded comparison remain unchanged inside the package. No classwide equivalence or independent validation is claimed.
+
 ## How MPLPB runs the method
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** The [research overview and goals](docs/RESEARCH_OVERVIEW.md) apply this principle to traceable outcomes, retained failures, checkable continuation and bounded repairs.
