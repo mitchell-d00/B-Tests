@@ -1,0 +1,14 @@
+{
+  "scope": "Controlled readiness/action track only",
+  "condition": "NATIVE_MPLPB_CAST",
+  "program": "MPLPB own unmodified WorkStore",
+  "strictness": "Fail-closed source-gated action mediation",
+  "checker": "work-source-status-v1",
+  "access_profile": "internal",
+  "claim_basis": "inference",
+  "reader_mode_flag": null,
+  "strict_ask_used_as_controlled_action_interface": false,
+  "optional_worked_native_reader_default": "strict",
+  "optional_worked_native_reader_calls_observed": 0,
+  "interpretation": "The program enforces its finite source-support and capability rules. This was not a standalone Strict Ask reader comparison or a whole-Nabu language-coverage test. Worked subject calendar tests may exercise reader dependencies across all methods."
+}
