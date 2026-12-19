@@ -73,3 +73,20 @@ jobs:
           assert argus['functional_pass'] is True and argus['efficiency_pass'] is False
           print('Retained v3 outcomes match; original grades and Argus timing failure unchanged; no new inference.')
           PYCODE
+
+      - name: Verify V4 synthesis sources and the committed complete package
+        run: |
+          python -B docs/portable-workflows-v4/verify.py
+          python - <<'PYCODE'
+          import importlib.util, pathlib, tempfile, zipfile, subprocess, sys
+          path = pathlib.Path('docs/portable-workflows-v4/verify.py')
+          spec = importlib.util.spec_from_file_location('v4_integrity',path)
+          module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
+          package = pathlib.Path('papers/portable-workflows-v4-2026-12-19/Portable_Workflows_v4.0_complete.zip')
+          manifest = module.verify_archive(package.read_bytes())
+          assert manifest['edition'] == '4.0' and manifest['new_experimental_participant_runs'] == 0
+          with tempfile.TemporaryDirectory(prefix='v4-package-') as folder:
+              with zipfile.ZipFile(package) as z: z.extractall(folder)
+              subprocess.run([sys.executable,'-B',str(pathlib.Path(folder)/'paper/verify.py'),'--archives',str(pathlib.Path(folder)/'archives')],check=True)
+          print('V4 source identities, recorded counts, outer ZIP and both nested packets verified; no new experiments.')
+          PYCODE
