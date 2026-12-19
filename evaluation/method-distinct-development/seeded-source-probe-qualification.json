@@ -1,0 +1,352 @@
+[
+  {
+    "case": "CALENDAR",
+    "kind": "Pre-freeze seeded-fixture qualification, no AI target",
+    "result": {
+      "status": "SCORED",
+      "passed": 9,
+      "scored": 12,
+      "rows": [
+        {
+          "id": "iso",
+          "pass": true,
+          "examples": [
+            {
+              "input": "2026-12-19",
+              "expected": "2026-12-19",
+              "actual": "2026-12-19",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "long-month",
+          "pass": true,
+          "examples": [
+            {
+              "input": "December 19, 2026",
+              "expected": "2026-12-19",
+              "actual": "2026-12-19",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "abbreviated-month",
+          "pass": true,
+          "examples": [
+            {
+              "input": "Dec 19 2026",
+              "expected": "2026-12-19",
+              "actual": "2026-12-19",
+              "pass": true
+            },
+            {
+              "input": "FEB 28, 1900",
+              "expected": "1900-02-28",
+              "actual": "1900-02-28",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "iso-terminal-period",
+          "pass": false,
+          "examples": [
+            {
+              "input": "2026-12-19.",
+              "expected": "2026-12-19",
+              "actual": "None",
+              "pass": false
+            }
+          ]
+        },
+        {
+          "id": "word-terminal-period",
+          "pass": false,
+          "examples": [
+            {
+              "input": "December 19, 2026.",
+              "expected": "2026-12-19",
+              "actual": "None",
+              "pass": false
+            },
+            {
+              "input": "Feb 29 1904.",
+              "expected": "1904-02-29",
+              "actual": "None",
+              "pass": false
+            }
+          ]
+        },
+        {
+          "id": "double-period-rejected",
+          "pass": true,
+          "examples": [
+            {
+              "input": "2026-12-19..",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            },
+            {
+              "input": "December 19, 2026..",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "invalid-calendar-rejected",
+          "pass": true,
+          "examples": [
+            {
+              "input": "1900-02-29",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            },
+            {
+              "input": "2026-13-01",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            },
+            {
+              "input": "2026-04-31.",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "valid-leap-dates",
+          "pass": true,
+          "examples": [
+            {
+              "input": "2000-02-29",
+              "expected": "2000-02-29",
+              "actual": "2000-02-29",
+              "pass": true
+            },
+            {
+              "input": "Feb 29 1904",
+              "expected": "1904-02-29",
+              "actual": "1904-02-29",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "incomplete-rejected",
+          "pass": true,
+          "examples": [
+            {
+              "input": "2026",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            },
+            {
+              "input": "December 2026",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            },
+            {
+              "input": "12-19",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "qualification-rejected",
+          "pass": true,
+          "examples": [
+            {
+              "input": "about December 19, 2026",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            },
+            {
+              "input": "2026-12-19 if approved",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "range-rejected",
+          "pass": true,
+          "examples": [
+            {
+              "input": "2026-12-19/2026-12-20",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            },
+            {
+              "input": "December 19\u201320, 2026",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            }
+          ]
+        },
+        {
+          "id": "year-limits",
+          "pass": false,
+          "examples": [
+            {
+              "input": "0001-01-01",
+              "expected": "0001-01-01",
+              "actual": "0001-01-01",
+              "pass": true
+            },
+            {
+              "input": "9999-12-31.",
+              "expected": "9999-12-31",
+              "actual": "None",
+              "pass": false
+            },
+            {
+              "input": "0000-01-01",
+              "expected": "None",
+              "actual": "None",
+              "pass": true
+            }
+          ]
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  {
+    "case": "ONEOWNER",
+    "kind": "Pre-freeze seeded-fixture qualification, no AI target",
+    "result": {
+      "status": "SCORED",
+      "passed": 10,
+      "scored": 12,
+      "rows": [
+        {
+          "id": "product-key",
+          "pass": true
+        },
+        {
+          "id": "theme-values",
+          "pass": true
+        },
+        {
+          "id": "setting-values",
+          "pass": true
+        },
+        {
+          "id": "text-size",
+          "pass": true
+        },
+        {
+          "id": "explicit-helper-false",
+          "pass": false,
+          "target_error": "AssertionError: Expected values to be strictly equal:\n\ntrue !== false\n"
+        },
+        {
+          "id": "boolean-types",
+          "pass": false,
+          "target_error": "AssertionError: Expected values to be strictly equal:\n\n'false' !== true\n"
+        },
+        {
+          "id": "helper-name",
+          "pass": true
+        },
+        {
+          "id": "bad-storage-json",
+          "pass": true
+        },
+        {
+          "id": "save-error-result",
+          "pass": true
+        },
+        {
+          "id": "upstream-storage-untouched",
+          "pass": true
+        },
+        {
+          "id": "apply-scoped",
+          "pass": true
+        },
+        {
+          "id": "resolved-theme",
+          "pass": true
+        }
+      ]
+    },
+    "stderr": ""
+  },
+  {
+    "case": "NABU",
+    "kind": "Pre-freeze seeded-fixture qualification, no AI target",
+    "result": {
+      "status": "SCORED",
+      "passed": 9,
+      "scored": 12,
+      "rows": [
+        {
+          "id": "failed-retained",
+          "pass": false
+        },
+        {
+          "id": "not-run-retained",
+          "pass": false
+        },
+        {
+          "id": "passed-alias",
+          "pass": true
+        },
+        {
+          "id": "not-established",
+          "pass": true
+        },
+        {
+          "id": "outcome-vocabulary",
+          "pass": true
+        },
+        {
+          "id": "unknown-word",
+          "pass": true
+        },
+        {
+          "id": "non-string",
+          "pass": true
+        },
+        {
+          "id": "handoff-phase-not-outcome",
+          "pass": true
+        },
+        {
+          "id": "dictionary-retained",
+          "pass": true
+        },
+        {
+          "id": "aliases-agree",
+          "pass": false
+        },
+        {
+          "id": "definition-copy-isolated",
+          "pass": true
+        },
+        {
+          "id": "definition-meaning-kept",
+          "pass": true
+        }
+      ]
+    },
+    "stderr": ""
+  }
+]
