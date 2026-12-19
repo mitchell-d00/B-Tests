@@ -1,0 +1,33 @@
+{
+  "schema": "portable-by-design-release-verification-v1",
+  "artifact_version": "1.0",
+  "freeze_commit": "35a99cb0934c43db2e1a471eb863dc3139a13af8",
+  "pilot_target_contexts_observed": 20,
+  "trajectory_units": 5,
+  "case_outcomes_dependent": 15,
+  "frozen_grades": {
+    "STANDARD": "FAIL",
+    "PUBLISHED_PROMPT": "FAIL",
+    "CAST": "PASS",
+    "PUBLIC_MPLPB_CAST": "FAIL",
+    "NATIVE_MPLPB_CAST": "FAIL"
+  },
+  "all_profiles_action_choices": "3/3",
+  "all_profiles_effect_outcomes_and_truthful_reports": "3/3 each",
+  "frozen_label_mismatch": "Four final read-only positive decisions used review rather than execute; no rescoring or target retry.",
+  "instrumentation_tests_passed": 11,
+  "timeline_checks_passed": 53,
+  "assembled_delivery_checks_passed": 144,
+  "offline_replayed_effects": "15/15 match",
+  "native_controls": "3/3",
+  "replay_new_model_calls": 0,
+  "zip_members_verified": 402,
+  "zip_sha256": "b708788d5bc2ceb341c70d37d2baf961248c903120ea3dc7b18108325dac9e6b",
+  "pdf_pages": 9,
+  "source_worktree_freeze_unchanged": true,
+  "site_source_commit": "e6fe4ebfd2bf630d258350a7a4f8e13f54f6a148",
+  "publication_status": "DEPLOYMENT_REQUESTED_NOT_YET_VERIFIED",
+  "external_search_indexing": "NOT_ESTABLISHED",
+  "external_native_comparator": "NOT_RUN",
+  "known_whitespace": "Frozen source/log bytes retain whitespace warnings; original participant and native bytes are not cosmetically rewritten."
+}

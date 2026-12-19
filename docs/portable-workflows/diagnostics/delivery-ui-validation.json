@@ -1,0 +1,583 @@
+{
+  "scope": "Static internal navigation and Chromium responsive/touch emulation; not physical iPad/Safari or external search indexing.",
+  "checks": [
+    {
+      "name": "index.html link #main",
+      "passed": true
+    },
+    {
+      "name": "index.html fragment #main",
+      "passed": true
+    },
+    {
+      "name": "index.html link paper/",
+      "passed": true
+    },
+    {
+      "name": "index.html link paper/Portable_by_Design_v1.0.pdf",
+      "passed": true
+    },
+    {
+      "name": "index.html link timeline/",
+      "passed": true
+    },
+    {
+      "name": "index.html link paper/#results",
+      "passed": true
+    },
+    {
+      "name": "index.html fragment paper/#results",
+      "passed": true
+    },
+    {
+      "name": "index.html link paper/",
+      "passed": true
+    },
+    {
+      "name": "index.html link timeline/",
+      "passed": true
+    },
+    {
+      "name": "index.html link Portable_by_Design_v1.0_complete.zip.sha256",
+      "passed": true
+    },
+    {
+      "name": "index.html link site-manifest.json",
+      "passed": true
+    },
+    {
+      "name": "paper/index.html link #paper",
+      "passed": true
+    },
+    {
+      "name": "paper/index.html fragment #paper",
+      "passed": true
+    },
+    {
+      "name": "paper/index.html link ../",
+      "passed": true
+    },
+    {
+      "name": "paper/index.html link ../timeline/",
+      "passed": true
+    },
+    {
+      "name": "paper/index.html link Portable_by_Design_v1.0.pdf",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #records",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #records",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link timeline.json",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link README.md",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T01",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T01",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T02",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T02",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T03",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T03",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T04",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T04",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T06",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T06",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T07",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T07",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T08",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T08",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T09",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T09",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T10",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T10",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T11",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T11",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T12",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T12",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T13",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T13",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T14",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T14",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T17",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T17",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T16",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T16",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T15",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T15",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T18",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T18",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T19",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T19",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T20",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T20",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T21",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T21",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T22",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T22",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T23",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T23",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T24",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T24",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T25",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T25",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T26",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T26",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T27",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T27",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T28",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T28",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T29",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T29",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T30",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T30",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T31",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T31",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T32",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T32",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #arc-T34",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #arc-T34",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #recent-native34",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #recent-native34",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #recent-mit",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #recent-mit",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #recent-oneowner",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #recent-oneowner",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #recent-emergence",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #recent-emergence",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link source-manifest.json",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html link #search-title",
+      "passed": true
+    },
+    {
+      "name": "timeline/index.html fragment #search-title",
+      "passed": true
+    },
+    {
+      "name": "Crawler metadata exists",
+      "passed": true
+    },
+    {
+      "name": "desktop/ response",
+      "passed": true
+    },
+    {
+      "name": "desktop/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "desktop/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "desktop/paper/ response",
+      "passed": true
+    },
+    {
+      "name": "desktop/paper/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "desktop/paper/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "desktop/timeline/ response",
+      "passed": true
+    },
+    {
+      "name": "desktop/timeline/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "desktop/timeline/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "desktop 2024 search results",
+      "passed": true
+    },
+    {
+      "name": "desktop failure remains findable",
+      "passed": true
+    },
+    {
+      "name": "desktop shareable query",
+      "passed": true
+    },
+    {
+      "name": "desktop reset restores all records",
+      "passed": true
+    },
+    {
+      "name": "desktop home to paper",
+      "passed": true
+    },
+    {
+      "name": "desktop paper to timeline",
+      "passed": true
+    },
+    {
+      "name": "desktop no browser exceptions",
+      "passed": true
+    },
+    {
+      "name": "tablet/ response",
+      "passed": true
+    },
+    {
+      "name": "tablet/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "tablet/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "tablet/paper/ response",
+      "passed": true
+    },
+    {
+      "name": "tablet/paper/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "tablet/paper/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "tablet/timeline/ response",
+      "passed": true
+    },
+    {
+      "name": "tablet/timeline/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "tablet/timeline/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "tablet 2024 search results",
+      "passed": true
+    },
+    {
+      "name": "tablet failure remains findable",
+      "passed": true
+    },
+    {
+      "name": "tablet shareable query",
+      "passed": true
+    },
+    {
+      "name": "tablet reset restores all records",
+      "passed": true
+    },
+    {
+      "name": "tablet home to paper",
+      "passed": true
+    },
+    {
+      "name": "tablet paper to timeline",
+      "passed": true
+    },
+    {
+      "name": "tablet no browser exceptions",
+      "passed": true
+    },
+    {
+      "name": "phone/ response",
+      "passed": true
+    },
+    {
+      "name": "phone/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "phone/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "phone/paper/ response",
+      "passed": true
+    },
+    {
+      "name": "phone/paper/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "phone/paper/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "phone/timeline/ response",
+      "passed": true
+    },
+    {
+      "name": "phone/timeline/ fits viewport",
+      "passed": true
+    },
+    {
+      "name": "phone/timeline/ main landmark",
+      "passed": true
+    },
+    {
+      "name": "phone 2024 search results",
+      "passed": true
+    },
+    {
+      "name": "phone failure remains findable",
+      "passed": true
+    },
+    {
+      "name": "phone shareable query",
+      "passed": true
+    },
+    {
+      "name": "phone reset restores all records",
+      "passed": true
+    },
+    {
+      "name": "phone home to paper",
+      "passed": true
+    },
+    {
+      "name": "phone paper to timeline",
+      "passed": true
+    },
+    {
+      "name": "phone no browser exceptions",
+      "passed": true
+    }
+  ],
+  "passed": 144,
+  "failed": 0
+}

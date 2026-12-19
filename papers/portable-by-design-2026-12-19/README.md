@@ -1,9 +1,10 @@
 # Portable by Design · v1.0
 
-**Public MPLPB/Nabu, the Cast and Executable Constraints**  
+**Public MPLPB/Nabu, the Cast and Executable Constraints**
+
 Mitchell D. McPhetridge · 19 December 2026
 
-[Read the paper](../../docs/paper/PORTABLE_BY_DESIGN.md) · [PDF](Portable_by_Design_v1.0.pdf) · [Complete paper, study and replay ZIP](Portable_by_Design_v1.0_complete.zip) · [ZIP SHA-256](Portable_by_Design_v1.0_complete.zip.sha256) · [Public artifact](https://mitchell-d00.github.io/B-Tests/) · [Searchable 2024–2026 timeline](https://mitchell-d00.github.io/B-Tests/timeline/)
+[Read the paper](../../docs/paper/PORTABLE_BY_DESIGN.md) · [PDF](Portable_by_Design_v1.0.pdf) · [Complete paper, study and replay ZIP](Portable_by_Design_v1.0_complete.zip) · [ZIP SHA-256](Portable_by_Design_v1.0_complete.zip.sha256) · [Public artifact](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/) · [Searchable 2024–2026 timeline](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/)
 
 The paper presents the progression from local prompts to global public MPLPB, explicit constraints and code, with the cast spanning those forms. The five-profile pilot compares the standard prompt, literal published OOCC instruction treatment, cast, public MPLPB/cast and native MPLPB/cast. Twenty fresh AI contexts form five dependent four-stage trajectories. It is a partial interface/continuation test, not a whole-Nabu score.
 

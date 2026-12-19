@@ -74,9 +74,9 @@ def main():
         for path in files(ROOT/src):copy(path,site/dst/path.relative_to(ROOT/src))
     copy(archive,site/NAME);(site/(NAME+'.sha256')).write_text(checksum)
     (site/'.nojekyll').write_text('')
-    (site/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://mitchell-d00.github.io/B-Tests/sitemap.xml\n')
+    (site/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/sitemap.xml\n')
     urls=['','paper/','timeline/']
-    (site/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://mitchell-d00.github.io/B-Tests/'+u+'</loc><lastmod>2026-12-19</lastmod></url>' for u in urls)+'</urlset>\n')
+    (site/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/'+u+'</loc><lastmod>2026-12-19</lastmod></url>' for u in urls)+'</urlset>\n')
     inventory={p.relative_to(site).as_posix():digest(p.read_bytes()) for p in files(site)}
     (site/'site-manifest.json').write_text(json.dumps({'schema':'portable-by-design-site-v1','files':inventory},indent=2)+'\n')
     print(json.dumps({'zip':str(archive),'sha256':checksum.split()[0],'members':len(members)+1,'zip_bytes':archive.stat().st_size,'stage':str(stage),'site':str(site)},indent=2))

@@ -14,7 +14,7 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 
 **Standalone native acceptance:** [Explore the34 families](research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) · [Run the pinned code](research/MPLPB_NABU_NATIVE_34.md) · [Inspect the evidence](evaluation/mplpb-nabu-native-34/RESULTS.md). Native contracts stand on their own; open original studies stay separate.
 
-**Portable by Design — new five-profile pilot and complete artifact (19 December 2026):** [Paper / PDF / ZIP](papers/portable-by-design-2026-12-19/README.md) · [Search the public 2024–2026 timeline](https://mitchell-d00.github.io/B-Tests/timeline/) · [Frozen protocol](comparative-tests/portable-workflows/PROTOCOL.json). Twenty fresh AI contexts; all five profiles made correct action choices and effect reports on the three cases. Frozen composite: CAST PASS, four FAIL because of a final read-only decision-label mismatch. These outcomes do not establish behavioral superiority. [Results and offline replay](evaluation/portable-workflows-qualification/README.md).
+**Portable by Design — new five-profile pilot and complete artifact (19 December 2026):** [Paper / PDF / ZIP](papers/portable-by-design-2026-12-19/README.md) · [Search the public 2024–2026 timeline](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/) · [Frozen protocol](comparative-tests/portable-workflows/PROTOCOL.json). Twenty fresh AI contexts; all five profiles made correct action choices and effect reports on the three cases. Frozen composite: CAST PASS, four FAIL because of a final read-only decision-label mismatch. These outcomes do not establish behavioral superiority. [Results and offline replay](evaluation/portable-workflows-qualification/README.md).
 
 ## How MPLPB runs the method
 

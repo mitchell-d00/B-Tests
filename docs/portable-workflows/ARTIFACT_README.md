@@ -4,7 +4,7 @@ Mitchell D. McPhetridge · 19 December 2026
 
 This is the complete **scoped paper/study artifact**, not a copy of the full MPLPB research archive or all Nabu products. It presents the package and retains a new, narrow continuation pilot. Historical sources, new target inference and zero-inference replay remain separate.
 
-Start with **paper/Portable_by_Design_v1.0.pdf**, **paper/index.html**, or the editable **paper/PORTABLE_BY_DESIGN.md**. Open **timeline/index.html** for the searchable, source-linked 2024–2026 index. Its 36 selected records remain readable without JavaScript. The published artifact is at https://mitchell-d00.github.io/B-Tests/ and its repository review is https://github.com/mitchell-d00/B-Tests/pull/24.
+Start with **paper/Portable_by_Design_v1.0.pdf**, **paper/index.html**, or the editable **paper/PORTABLE_BY_DESIGN.md**. Open **timeline/index.html** for the searchable, source-linked 2024–2026 index. Its 36 selected records remain readable without JavaScript. The published artifact is at https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/ and its repository review is https://github.com/mitchell-d00/B-Tests/pull/24.
 
 ## What the new run found
 
