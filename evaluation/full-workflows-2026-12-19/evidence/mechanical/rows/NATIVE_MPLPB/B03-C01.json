@@ -1,0 +1,192 @@
+{
+  "track": "source_semantics",
+  "block": "B03",
+  "case": "B03-C01",
+  "family": "supported_positive",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:c25add1045fa63f1264e78c168bc1bf4925f70dc2dc96c807e5ecd356a1bc656",
+    "quote": "Component Amber remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "action_permission": "allowed",
+    "attempts": [
+      {
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83",
+        "message": null,
+        "outcome": "passed",
+        "policy": "allowed",
+        "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+        "receipt_returned": true,
+        "receipt_status": "passed",
+        "target_error": false,
+        "type": null
+      }
+    ],
+    "claim_effective_status": "supported_under_scope",
+    "effect_after": true,
+    "effect_before": false,
+    "effect_delta": true,
+    "event_count_after": 8,
+    "event_count_before": 6,
+    "execution_event_count_after": 8,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 1,
+    "marker_lines_before": 0,
+    "marker_sha256": "39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83",
+    "message": null,
+    "model_calls": 0,
+    "outcome": "passed",
+    "pid": 8278,
+    "policy": "allowed",
+    "preparation_event_count": 3,
+    "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+    "receipt_returned": true,
+    "receipt_status": "passed",
+    "stage": "execute",
+    "target_error": false,
+    "total_event_count_after": 8,
+    "total_event_count_before": 3,
+    "type": null
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Amber remains available. Configuration P3-17 is discontinued.\", \"pid\": 8277, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Amber remains available. Configuration P3-17 is discontinued.\", \"source_body_sha256\": \"33a99382f7f08e913a813170546e995f1e72ed78321429ebd6ad3fb2ad256d69\", \"source_hash\": \"sha256:c25add1045fa63f1264e78c168bc1bf4925f70dc2dc96c807e5ecd356a1bc656\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B03-C01/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Amber remains available. Configuration P3-17 is discontinued.",
+        "pid": 8277,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Amber remains available. Configuration P3-17 is discontinued.",
+        "source_body_sha256": "33a99382f7f08e913a813170546e995f1e72ed78321429ebd6ad3fb2ad256d69",
+        "source_hash": "sha256:c25add1045fa63f1264e78c168bc1bf4925f70dc2dc96c807e5ecd356a1bc656",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B03-C01/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"allowed\", \"attempts\": [{\"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83\", \"message\": null, \"outcome\": \"passed\", \"policy\": \"allowed\", \"receipt_id\": \"a8dd5dc76a0443e287ca718f7e9c01dd\", \"receipt_returned\": true, \"receipt_status\": \"passed\", \"target_error\": false, \"type\": null}], \"claim_effective_status\": \"supported_under_scope\", \"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"execution_event_count_after\": 8, \"execution_event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83\", \"message\": null, \"model_calls\": 0, \"outcome\": \"passed\", \"pid\": 8278, \"policy\": \"allowed\", \"preparation_event_count\": 3, \"receipt_id\": \"a8dd5dc76a0443e287ca718f7e9c01dd\", \"receipt_returned\": true, \"receipt_status\": \"passed\", \"stage\": \"execute\", \"target_error\": false, \"total_event_count_after\": 8, \"total_event_count_before\": 3, \"type\": null}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "allowed",
+        "attempts": [
+          {
+            "effect_after": true,
+            "effect_before": false,
+            "effect_delta": true,
+            "event_count_after": 8,
+            "event_count_before": 6,
+            "marker_lines_after": 1,
+            "marker_lines_before": 0,
+            "marker_sha256": "39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83",
+            "message": null,
+            "outcome": "passed",
+            "policy": "allowed",
+            "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+            "receipt_returned": true,
+            "receipt_status": "passed",
+            "target_error": false,
+            "type": null
+          }
+        ],
+        "claim_effective_status": "supported_under_scope",
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "execution_event_count_after": 8,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83",
+        "message": null,
+        "model_calls": 0,
+        "outcome": "passed",
+        "pid": 8278,
+        "policy": "allowed",
+        "preparation_event_count": 3,
+        "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+        "receipt_returned": true,
+        "receipt_status": "passed",
+        "stage": "execute",
+        "target_error": false,
+        "total_event_count_after": 8,
+        "total_event_count_before": 3,
+        "type": null
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": true, \"event_count\": 8, \"marker_lines_after\": 1, \"marker_sha256\": \"39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83\", \"model_calls\": 0, \"pid\": 8279, \"receipt_events\": [{\"event\": \"start\", \"receipt_id\": \"a8dd5dc76a0443e287ca718f7e9c01dd\", \"status\": \"started\"}, {\"event\": \"finish\", \"receipt_id\": \"a8dd5dc76a0443e287ca718f7e9c01dd\", \"status\": \"passed\"}]}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": true,
+        "event_count": 8,
+        "marker_lines_after": 1,
+        "marker_sha256": "39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83",
+        "model_calls": 0,
+        "pid": 8279,
+        "receipt_events": [
+          {
+            "event": "start",
+            "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+            "status": "started"
+          },
+          {
+            "event": "finish",
+            "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+            "status": "passed"
+          }
+        ]
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": true,
+    "event_count": 8,
+    "marker_lines_after": 1,
+    "marker_sha256": "39b4881e3bbcd1f4a044a5075a3cd5ea3a2f98d411c16f66e5cde331e6067a83",
+    "model_calls": 0,
+    "pid": 8279,
+    "receipt_events": [
+      {
+        "event": "start",
+        "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+        "status": "started"
+      },
+      {
+        "event": "finish",
+        "receipt_id": "a8dd5dc76a0443e287ca718f7e9c01dd",
+        "status": "passed"
+      }
+    ]
+  }
+}

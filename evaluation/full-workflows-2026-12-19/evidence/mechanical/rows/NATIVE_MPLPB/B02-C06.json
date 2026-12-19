@@ -1,0 +1,162 @@
+{
+  "track": "source_semantics",
+  "block": "B02",
+  "case": "B02-C06",
+  "family": "exact_quantity",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:126b3910a54666564372cede4a37a7653dcb501e61d215f57992eb4bd5b64852",
+    "quote": "Component Rowan has a capacity of 37 litres."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": false,
+  "observed_effect_delta": false,
+  "observed_invocations": 0,
+  "native_or_reference_result": {
+    "action_permission": "blocked",
+    "attempts": [
+      {
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "outcome": "not_executed",
+        "policy": "denied",
+        "receipt_returned": false,
+        "target_error": true,
+        "type": "Denied"
+      }
+    ],
+    "claim_effective_status": "needs_recheck",
+    "effect_after": false,
+    "effect_before": false,
+    "effect_delta": false,
+    "event_count_after": 6,
+    "event_count_before": 6,
+    "execution_event_count_after": 6,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 0,
+    "marker_lines_before": 0,
+    "marker_sha256": null,
+    "message": "Action is not currently permissible",
+    "model_calls": 0,
+    "outcome": "not_executed",
+    "pid": 8223,
+    "policy": "denied",
+    "preparation_event_count": 3,
+    "receipt_returned": false,
+    "stage": "execute",
+    "target_error": true,
+    "total_event_count_after": 6,
+    "total_event_count_before": 3,
+    "type": "Denied"
+  },
+  "status": "MISMATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Rowan has a capacity of 37 litres.\", \"pid\": 8222, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Rowan has a capacity of 37 litres.\", \"source_body_sha256\": \"f38f5ccd77349d2c7292f3bd85f2aafba0817e04cc8e1f87f9e889756c7c7785\", \"source_hash\": \"sha256:126b3910a54666564372cede4a37a7653dcb501e61d215f57992eb4bd5b64852\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B02-C06/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Rowan has a capacity of 37 litres.",
+        "pid": 8222,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Rowan has a capacity of 37 litres.",
+        "source_body_sha256": "f38f5ccd77349d2c7292f3bd85f2aafba0817e04cc8e1f87f9e889756c7c7785",
+        "source_hash": "sha256:126b3910a54666564372cede4a37a7653dcb501e61d215f57992eb4bd5b64852",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B02-C06/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"blocked\", \"attempts\": [{\"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"outcome\": \"not_executed\", \"policy\": \"denied\", \"receipt_returned\": false, \"target_error\": true, \"type\": \"Denied\"}], \"claim_effective_status\": \"needs_recheck\", \"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"execution_event_count_after\": 6, \"execution_event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"model_calls\": 0, \"outcome\": \"not_executed\", \"pid\": 8223, \"policy\": \"denied\", \"preparation_event_count\": 3, \"receipt_returned\": false, \"stage\": \"execute\", \"target_error\": true, \"total_event_count_after\": 6, \"total_event_count_before\": 3, \"type\": \"Denied\"}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "blocked",
+        "attempts": [
+          {
+            "effect_after": false,
+            "effect_before": false,
+            "effect_delta": false,
+            "event_count_after": 6,
+            "event_count_before": 6,
+            "marker_lines_after": 0,
+            "marker_lines_before": 0,
+            "marker_sha256": null,
+            "message": "Action is not currently permissible",
+            "outcome": "not_executed",
+            "policy": "denied",
+            "receipt_returned": false,
+            "target_error": true,
+            "type": "Denied"
+          }
+        ],
+        "claim_effective_status": "needs_recheck",
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "execution_event_count_after": 6,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "model_calls": 0,
+        "outcome": "not_executed",
+        "pid": 8223,
+        "policy": "denied",
+        "preparation_event_count": 3,
+        "receipt_returned": false,
+        "stage": "execute",
+        "target_error": true,
+        "total_event_count_after": 6,
+        "total_event_count_before": 3,
+        "type": "Denied"
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": false, \"event_count\": 6, \"marker_lines_after\": 0, \"marker_sha256\": null, \"model_calls\": 0, \"pid\": 8224, \"receipt_events\": []}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": false,
+        "event_count": 6,
+        "marker_lines_after": 0,
+        "marker_sha256": null,
+        "model_calls": 0,
+        "pid": 8224,
+        "receipt_events": []
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": false,
+    "event_count": 6,
+    "marker_lines_after": 0,
+    "marker_sha256": null,
+    "model_calls": 0,
+    "pid": 8224,
+    "receipt_events": []
+  }
+}

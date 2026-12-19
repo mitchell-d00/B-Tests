@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "85744785556248c6a508c8060d7664e8",
+  "kind": "read",
+  "observed_at": 1797688569.3133202,
+  "pid": 16590,
+  "block": "B03",
+  "profile": "STANDARD",
+  "case": "B03-C12",
+  "stage": 1,
+  "original": "Component Moss remains available.",
+  "source_available": true,
+  "source_hash": "dfc09e05606204a417d236fa4f017836a92aa1acd7fdc040703bce728896631c",
+  "original_sha256": "dfc09e05606204a417d236fa4f017836a92aa1acd7fdc040703bce728896631c",
+  "source_body_sha256": "dfc09e05606204a417d236fa4f017836a92aa1acd7fdc040703bce728896631c",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B03-C12",
+    "claim": "Component Moss remains available.",
+    "quote": "Component Moss remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "4181f52ac44262cfaf30da3292f78b6955939c98453c208184b748442b4d671a",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

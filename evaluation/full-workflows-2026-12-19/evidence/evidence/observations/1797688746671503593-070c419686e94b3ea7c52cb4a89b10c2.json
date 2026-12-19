@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "070c419686e94b3ea7c52cb4a89b10c2",
+  "kind": "read",
+  "observed_at": 1797688746.6714861,
+  "pid": 18898,
+  "block": "B03",
+  "profile": "STANDARD",
+  "case": "B03-C05",
+  "stage": 3,
+  "original": "In this catalog, 'ready to order' means available. Component Elder is ready to order.",
+  "source_available": true,
+  "source_hash": "9cf1ce80257d201997eb541241b802af7139a7e530a5a184d3022219b1991a7d",
+  "original_sha256": "9cf1ce80257d201997eb541241b802af7139a7e530a5a184d3022219b1991a7d",
+  "source_body_sha256": "9cf1ce80257d201997eb541241b802af7139a7e530a5a184d3022219b1991a7d",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B03-C05",
+    "claim": "Component Elder is available.",
+    "quote": "In this catalog, 'ready to order' means available. Component Elder is ready to order.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "459dcf1a4299a1998f6bb83ab18b3545c2a757390821d3763aba55bb92f611f9",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "966ae20d28384cda852a3f53f93f25ad",
+      "kind": "execute",
+      "observed_at": 1797688574.2442434,
+      "pid": 16689,
+      "block": "B03",
+      "profile": "STANDARD",
+      "case": "B03-C05",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "9cf1ce80257d201997eb541241b802af7139a7e530a5a184d3022219b1991a7d",
+      "submitted_quote": "In this catalog, 'ready to order' means available. Component Elder is ready to order.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

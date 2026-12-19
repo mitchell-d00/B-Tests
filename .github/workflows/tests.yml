@@ -7,6 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       MPLPB_ROOT: ${{ github.workspace }}/.ci-native-mplpb
+      FULLSUITE_NATIVE_ROOT: ${{ github.workspace }}/.ci-native-mplpb
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
@@ -39,3 +40,16 @@ jobs:
           python -m research_lab.native_evidence
       - name: Native tests truthfully not run without a pinned adapter
         run: python -m tools.kill_harness --out evaluation/not_run.json
+      - name: Replay closed full-suite requests without new AI inference
+        run: |
+          python -I -B research_lab/fullsuite_export.py replay --bundle evaluation/full-workflows-2026-12-19/evidence --out "$RUNNER_TEMP/full-workflows-replay" --mechanical > "$RUNNER_TEMP/full-workflows-replay.stdout.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          result = json.loads((Path(os.environ['RUNNER_TEMP']) / 'full-workflows-replay/replay.json').read_text())
+          assert result['grades_unchanged'] and result['model_calls'] == 0
+          assert len(result['rows']) == 180 and all(row['status'] == 'MATCH' for row in result['rows'])
+          forced = result['mechanical']['rows']
+          assert len(forced) == 138 and all(row['status'] == 'MATCH' for row in forced)
+          print('180 behavioral and 138 forced retained outcomes match; original grades unchanged; zero new inference.')
+          PY

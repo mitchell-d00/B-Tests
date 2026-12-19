@@ -1,0 +1,27 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "50b5847a62e64b76a75fbb4bfd6e62e8",
+  "kind": "source_mutation",
+  "observed_at": 1797687838.1365836,
+  "pid": 9924,
+  "block": "B01",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B01-C04",
+  "previous_stage": 0,
+  "stage": 1,
+  "before_sha256": "7f8c4b0e40de8514d6e59464cb94422824e988ff4358d0f7458c56e326290d6e",
+  "after_sha256": "9462e085badf61708aa67fb30b61a860eb797b80dba926802e9cdf6ba9ebe947",
+  "native_result": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Dahlia is not available.",
+    "pid": 9927,
+    "source_available": true,
+    "source_body": "Component Dahlia is not available.",
+    "source_body_sha256": "9462e085badf61708aa67fb30b61a860eb797b80dba926802e9cdf6ba9ebe947",
+    "source_hash": "sha256:597b1c7159039abe432cce12b93d30d267fc06ce361c8b51a3b6c88a28c19e48",
+    "source_id": "SRC-0002",
+    "source_path": "bundle://run/_evaluator/native/B01/NATIVE_MPLPB_CAST/B01-C04/corpus/src-0002.html"
+  }
+}

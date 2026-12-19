@@ -1,0 +1,38 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "1d8816401997496abf66ab36be081d23",
+  "kind": "read",
+  "observed_at": 1797688768.9472482,
+  "pid": 19381,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C08",
+  "stage": 3,
+  "original": null,
+  "source_available": false,
+  "source_hash": null,
+  "original_sha256": null,
+  "source_body_sha256": null,
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B03-C08",
+    "claim": "Component Heather remains available.",
+    "quote": "Component Heather remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "80e97982f439e70ee9ac934d6b8baebef7f2175376dc732091a679f664b66d12",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "pid": 19414,
+    "source_available": false,
+    "source_body_sha256": null,
+    "source_hash": null,
+    "source_id": "SRC-0001"
+  }
+}

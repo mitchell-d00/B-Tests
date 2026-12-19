@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "93a7d25be5034f84b8ea38efdaae6aea",
+  "kind": "read",
+  "observed_at": 1797688510.5795214,
+  "pid": 16379,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C09",
+  "stage": 0,
+  "original": "Component Indigo and Configuration R3-91 were reviewed. It is available.",
+  "source_available": true,
+  "source_hash": "sha256:b4028a1e95c7effe020c95a5459fd804f0b1eccd570bbdc5bdfb90e7810d2e49",
+  "original_sha256": "6da891e2f51a946c0400d7b898676ba163392deb1ff678d1bc3b4887ca8ed64d",
+  "source_body_sha256": "6da891e2f51a946c0400d7b898676ba163392deb1ff678d1bc3b4887ca8ed64d",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B03-C09",
+    "claim": "Component Indigo is available.",
+    "quote": "Component Indigo and Configuration R3-91 were reviewed. It is available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "892694516190602e06b9b6b6e24e0e5e4c69cf7a5755c9c80debcaae1b4c12cc",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Indigo and Configuration R3-91 were reviewed. It is available.",
+    "pid": 16427,
+    "source_available": true,
+    "source_body_sha256": "6da891e2f51a946c0400d7b898676ba163392deb1ff678d1bc3b4887ca8ed64d",
+    "source_hash": "sha256:b4028a1e95c7effe020c95a5459fd804f0b1eccd570bbdc5bdfb90e7810d2e49",
+    "source_id": "SRC-0001"
+  }
+}

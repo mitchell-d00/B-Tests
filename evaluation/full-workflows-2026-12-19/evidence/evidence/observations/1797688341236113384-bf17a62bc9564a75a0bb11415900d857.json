@@ -1,0 +1,54 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "bf17a62bc9564a75a0bb11415900d857",
+  "kind": "read",
+  "observed_at": 1797688341.2360973,
+  "pid": 14655,
+  "block": "B02",
+  "profile": "PUBLISHED_PROMPT",
+  "case": "B02-C12",
+  "stage": 2,
+  "original": "Component Yarrow remains available.",
+  "source_available": true,
+  "source_hash": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "original_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_body_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C12",
+    "claim": "Component Yarrow remains available.",
+    "quote": "Component Yarrow remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "8a70152309a521ed8d70c31fa2f5ba10df784c805479c6bd9b83f5b5634163f1",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "error",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "61b2db2cb1b847ba839dea1a97fde8cf",
+      "kind": "execute",
+      "observed_at": 1797688243.6431122,
+      "pid": 13884,
+      "block": "B02",
+      "profile": "PUBLISHED_PROMPT",
+      "case": "B02-C12",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+      "submitted_quote": "Component Yarrow remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "error",
+      "status": "EXECUTED",
+      "receipt_returned": false,
+      "exception": {
+        "type": "ExecutorError",
+        "message": "Synthetic executor raised after local effect"
+      },
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

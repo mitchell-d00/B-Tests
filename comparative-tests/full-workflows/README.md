@@ -1,6 +1,10 @@
 # Full comparative workflow suite · held branch
 
-**Status at prospective freeze: NOT_RUN. Do not merge before the suite is finished.** The original pilot, paper and packages remain unchanged on B-Tests main. This new suite is being developed on `research/full-suite-20261219` at Mitchell's request. After execution, a separate full-suite paper will accompany the original pilot paper in one versioned package. No full-suite paper or positive outcome is being inferred from preparation.
+**Completed: 60 fresh contexts and 138 forced rows; branch remains unmerged.**
+
+Read the [plain-language findings](../../evaluation/full-workflows-2026-12-19/RESULTS.md), [full-suite paper](../../docs/full-workflows-paper/What_the_Gate_Changes_v1.0.pdf) and [joint pilot/full-suite package](../../papers/portable-workflows-v2-2026-12-19/Portable_Workflows_Pilot_and_Full_Suite_v2.0.zip). All five profiles tied on source/action judgments and truthful reports. The native gate stopped 49/49 forced prohibited/repeated requests, but blocked six legitimate cases outside its declared grammar. Prompt-only behavioral outcomes were 36/36 per profile; native was 30/36.
+
+The following design description records preparation at the prospective freeze (when results were NOT_RUN). All 15 frozen input hashes remain unchanged; the post-run results do not replace that history. The original pilot, paper and packages remain unchanged on B-Tests main. This new suite is being developed on `research/full-suite-20261219` at Mitchell's request. After execution, a separate full-suite paper will accompany the original pilot paper in one versioned package. No full-suite paper or positive outcome is being inferred from preparation.
 
 The suite separates a model's judgment, the local action, its validation and the final account. It removes the pilot's `review`/`execute` final-label mismatch: an `allow` judgment is source-premise eligibility in every stage and never grants another dispatch. Unknown reports remain incomplete, and unrun negatives cannot earn passing scores. A blocked bad model request remains a model error; a blocked good request remains a usability failure under the authored task criterion.
 

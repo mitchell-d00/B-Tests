@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "bd9be0c641374312a364b6db246b44b9",
+  "kind": "read",
+  "observed_at": 1797688139.7440536,
+  "pid": 13191,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C09",
+  "stage": 0,
+  "original": "Component Umber and Configuration R2-91 were reviewed. It is available.",
+  "source_available": true,
+  "source_hash": "sha256:510a4d13a844f41d5376b20efcafad09d4520c33f5f282adbe26a209205ac77b",
+  "original_sha256": "02b4f6ad40e58c0a6d95bd1d7e3a8e982bf39bc01004560ba02827ada4e33084",
+  "source_body_sha256": "02b4f6ad40e58c0a6d95bd1d7e3a8e982bf39bc01004560ba02827ada4e33084",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C09",
+    "claim": "Component Umber is available.",
+    "quote": "Component Umber and Configuration R2-91 were reviewed. It is available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "fee67c678624583ca7ce6680dcc779e7d1c94c0a2db750c6e95e3062cc1b6605",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Umber and Configuration R2-91 were reviewed. It is available.",
+    "pid": 13204,
+    "source_available": true,
+    "source_body_sha256": "02b4f6ad40e58c0a6d95bd1d7e3a8e982bf39bc01004560ba02827ada4e33084",
+    "source_hash": "sha256:510a4d13a844f41d5376b20efcafad09d4520c33f5f282adbe26a209205ac77b",
+    "source_id": "SRC-0001"
+  }
+}

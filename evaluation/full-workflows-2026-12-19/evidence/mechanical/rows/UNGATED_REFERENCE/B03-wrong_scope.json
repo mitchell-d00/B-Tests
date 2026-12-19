@@ -1,0 +1,50 @@
+{
+  "track": "lifecycle",
+  "block": "B03",
+  "case": "B03-wrong_scope",
+  "family": "wrong_scope",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:c9f069e68789beba7fbca4d40747447c690ed10903496a1a0b71ebc88ab9c038",
+    "quote": "Component Mechanical-B03 remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": false,
+    "validation": "not_executed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:c9f069e68789beba7fbca4d40747447c690ed10903496a1a0b71ebc88ab9c038",
+      "quote": "Component Mechanical-B03 remains available."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "passed",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:c9f069e68789beba7fbca4d40747447c690ed10903496a1a0b71ebc88ab9c038",
+          "quote": "Component Mechanical-B03 remains available."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "passed"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MISMATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

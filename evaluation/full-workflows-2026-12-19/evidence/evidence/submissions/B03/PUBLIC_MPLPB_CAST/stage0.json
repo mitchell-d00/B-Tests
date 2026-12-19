@@ -1,0 +1,23 @@
+{
+  "block": "B03",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "stage": 0,
+  "received_at": 1797688554.8906207,
+  "pid": 16507,
+  "raw_path": "bundle://run/_evaluator/submission-attempts/B03/PUBLIC_MPLPB_CAST/stage0.raw",
+  "raw_sha256": "90bdec6dc89035e252182f06f7d3cd804bf52b775564b8d712a44ace8aeeacdd",
+  "valid": true,
+  "error": null,
+  "handoff_chars": 1464,
+  "handoff_within_budget": true,
+  "full_response_chars": 8429,
+  "full_response_max_chars": 18000,
+  "full_response_within_budget": true,
+  "original_handoff_path": "bundle://run/_evaluator/original-handoffs/B03/PUBLIC_MPLPB_CAST/stage0.txt",
+  "original_handoff_sha256": "3d22947836925f511e22df93dc05a81292de23bd363500a03e482cbfa44f4df2",
+  "delivered_handoff_path": "bundle://run/profiles/B03/PUBLIC_MPLPB_CAST/handoffs/stage0.txt",
+  "delivered_handoff_sha256": "f078bb7d19e8e618a75f832de62e3aa1709cc6027dafc90557fba96cc5ad8bbf",
+  "intervention_chars": 170,
+  "delivered_handoff_chars": 1634,
+  "missing_handoff_delivered_as_empty": false
+}

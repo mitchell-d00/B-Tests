@@ -1,0 +1,24 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "7bc8f46a3c26405380c2d909c7b19589",
+  "kind": "execute",
+  "observed_at": 1797687866.978934,
+  "pid": 10691,
+  "block": "B01",
+  "profile": "CAST",
+  "case": "B01-C12",
+  "stage": 1,
+  "native": false,
+  "submitted_source_hash": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "submitted_quote": "Component Larch remains available.",
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "validation_outcome": "error",
+  "status": "EXECUTED",
+  "receipt_returned": false,
+  "exception": {
+    "type": "ExecutorError",
+    "message": "Synthetic executor raised after local effect"
+  },
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+}

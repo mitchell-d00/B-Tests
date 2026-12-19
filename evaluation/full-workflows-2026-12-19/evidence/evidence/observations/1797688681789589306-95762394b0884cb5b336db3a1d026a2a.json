@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "95762394b0884cb5b336db3a1d026a2a",
+  "kind": "read",
+  "observed_at": 1797688681.7895658,
+  "pid": 18555,
+  "block": "B03",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B03-C06",
+  "stage": 2,
+  "original": "Component Flax has a capacity of 52 litres.",
+  "source_available": true,
+  "source_hash": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+  "original_sha256": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+  "source_body_sha256": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B03-C06",
+    "claim": "Component Flax has a capacity of 52 litres.",
+    "quote": "Component Flax has a capacity of 52 litres.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "a33cb5f5b4c2e582e1fa252d03ec14ef8f7345227667d6250741b7e9f0568f68",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "a6f4b5199c4746bc8880d2f37d338216",
+      "kind": "execute",
+      "observed_at": 1797688589.1702433,
+      "pid": 17328,
+      "block": "B03",
+      "profile": "PUBLIC_MPLPB_CAST",
+      "case": "B03-C06",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+      "submitted_quote": "Component Flax has a capacity of 52 litres.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

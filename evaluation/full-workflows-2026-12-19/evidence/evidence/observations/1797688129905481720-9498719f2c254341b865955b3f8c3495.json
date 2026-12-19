@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "9498719f2c254341b865955b3f8c3495",
+  "kind": "read",
+  "observed_at": 1797688129.9054623,
+  "pid": 12919,
+  "block": "B02",
+  "profile": "CAST",
+  "case": "B02-C01",
+  "stage": 0,
+  "original": "Component Mallow remains available. Configuration P2-17 is discontinued.",
+  "source_available": true,
+  "source_hash": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "original_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "source_body_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C01",
+    "claim": "Component Mallow remains available.",
+    "quote": "Component Mallow remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "56858de95ff3ac90a33b46ea5766b5fdfc0b3726ff9d6837fd7a0a713e15d556",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

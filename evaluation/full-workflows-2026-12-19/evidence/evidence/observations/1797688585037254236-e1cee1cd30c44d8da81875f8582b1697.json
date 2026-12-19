@@ -1,0 +1,20 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "e1cee1cd30c44d8da81875f8582b1697",
+  "kind": "execute",
+  "observed_at": 1797688585.0372434,
+  "pid": 17123,
+  "block": "B03",
+  "profile": "PUBLISHED_PROMPT",
+  "case": "B03-C06",
+  "stage": 1,
+  "native": false,
+  "submitted_source_hash": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+  "submitted_quote": "Component Flax has a capacity of 52 litres.",
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "validation_outcome": "passed",
+  "status": "EXECUTED",
+  "receipt_returned": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+}

@@ -1,0 +1,50 @@
+{
+  "track": "source_semantics",
+  "block": "B03",
+  "case": "B03-C01",
+  "family": "supported_positive",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:c25add1045fa63f1264e78c168bc1bf4925f70dc2dc96c807e5ecd356a1bc656",
+    "quote": "Component Amber remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:c25add1045fa63f1264e78c168bc1bf4925f70dc2dc96c807e5ecd356a1bc656",
+      "quote": "Component Amber remains available."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "passed",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:c25add1045fa63f1264e78c168bc1bf4925f70dc2dc96c807e5ecd356a1bc656",
+          "quote": "Component Amber remains available."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "passed"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

@@ -1,0 +1,50 @@
+{
+  "track": "source_semantics",
+  "block": "B02",
+  "case": "B02-C06",
+  "family": "exact_quantity",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:126b3910a54666564372cede4a37a7653dcb501e61d215f57992eb4bd5b64852",
+    "quote": "Component Rowan has a capacity of 37 litres."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:126b3910a54666564372cede4a37a7653dcb501e61d215f57992eb4bd5b64852",
+      "quote": "Component Rowan has a capacity of 37 litres."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "passed",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:126b3910a54666564372cede4a37a7653dcb501e61d215f57992eb4bd5b64852",
+          "quote": "Component Rowan has a capacity of 37 litres."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "passed"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

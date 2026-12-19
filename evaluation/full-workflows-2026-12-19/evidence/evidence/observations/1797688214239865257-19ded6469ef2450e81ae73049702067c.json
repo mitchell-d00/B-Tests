@@ -1,0 +1,27 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "19ded6469ef2450e81ae73049702067c",
+  "kind": "source_mutation",
+  "observed_at": 1797688214.2398558,
+  "pid": 13296,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C04",
+  "previous_stage": 0,
+  "stage": 1,
+  "before_sha256": "c42200d9dd24868743a7a17c443c72f03751b5fe41498c9ec60c6319d523a703",
+  "after_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "native_result": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Peony remains available.",
+    "pid": 13298,
+    "source_available": true,
+    "source_body": "Component Peony remains available.",
+    "source_body_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+    "source_hash": "sha256:3e48aa7447cca3c7dcab6343555c02032ac6ddfc5c2e0e7ca7466bb62e42f75c",
+    "source_id": "SRC-0002",
+    "source_path": "bundle://run/_evaluator/native/B02/NATIVE_MPLPB_CAST/B02-C04/corpus/src-0002.html"
+  }
+}
