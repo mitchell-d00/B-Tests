@@ -14,8 +14,7 @@ from research_lab import portable_workflow_replay as offline
 class OfflineReplayTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.base=Path('/workspace/portability-prep-native')/('offline-tests-'+uuid.uuid4().hex)
-        cls.base.mkdir(parents=True)
+        cls.base=Path(tempfile.mkdtemp(prefix='portable-offline-tests-'))
         cls.root=Path(os.getenv('MPLPB_ROOT','/workspace/combined-oneowner-product-route-20261215'))
         cls.protocol={'schema':pilot.SCHEMA,'profiles':[{'id':'STANDARD','prompt_file':'standard.txt'},{'id':'NATIVE_MPLPB_CAST','prompt_file':'native.txt','native':True}],
             'stages':[{'index':i,'name':str(i)} for i in range(4)],'source_pins':{},'handoff_chars':2500,'full_response_max_chars':6500,
