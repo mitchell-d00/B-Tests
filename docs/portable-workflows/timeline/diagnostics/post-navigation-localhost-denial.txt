@@ -1,0 +1,2 @@
+19 December 2026, root post-navigation validation attempt.
+The static build succeeded (36 entries); validate.py then stopped before browser checks while creating ThreadingHTTPServer on 127.0.0.1, with PermissionError: [Errno 1] Operation not permitted. This is the restricted execution environment, not a timeline UI result. The subsequent run requests localhost-capable execution.

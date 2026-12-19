@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/btests-portability-pilot/docs/portable-workflows/timeline/validate.py", line 63, in <module>
+    check('without JavaScript inactive filter controls are disabled and explained',page.locator('#filters').is_disabled() and 'Interactive filters need JavaScript' in page.locator('body').inner_text())
+  File "/workspace/btests-portability-pilot/docs/portable-workflows/timeline/validate.py", line 16, in check
+    if not condition:raise AssertionError(name)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: without JavaScript inactive filter controls are disabled and explained

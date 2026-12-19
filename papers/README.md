@@ -1,6 +1,8 @@
 # Dated papers and runnable history
 
-Last reviewed: 2026-12-16.
+Last reviewed: 2026-12-19.
+
+[Portable by Design — v1.0](portable-by-design-2026-12-19/README.md): public MPLPB/Nabu with the cast, five matched workflow profiles, twenty fresh AI contexts, retained scoring ambiguity, zero-inference replay, and searchable 2024–2026 timeline. PDF, editable source and complete reproducible ZIP.
 
 [Externalizing Critical Pressure](externalizing-critical-pressure-2026-12-14/README.md): human external critical testing and a separate Outside worked repair; PDF, editable text, retained-fixture replay and reproducible evidence/build ZIP.
 

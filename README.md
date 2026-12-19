@@ -14,6 +14,8 @@ sorter, ledger, strict reader, and work gates used in the code tests.
 
 **Standalone native acceptance:** [Explore the34 families](research/MPLPB_NABU_NATIVE_34_CROSSWALK.md) · [Run the pinned code](research/MPLPB_NABU_NATIVE_34.md) · [Inspect the evidence](evaluation/mplpb-nabu-native-34/RESULTS.md). Native contracts stand on their own; open original studies stay separate.
 
+**Portable by Design — new five-profile pilot and complete artifact (19 December 2026):** [Paper / PDF / ZIP](papers/portable-by-design-2026-12-19/README.md) · [Search the public 2024–2026 timeline](https://mitchell-d00.github.io/B-Tests/timeline/) · [Frozen protocol](comparative-tests/portable-workflows/PROTOCOL.json). Twenty fresh AI contexts; all five profiles made correct action choices and effect reports on the three cases. Frozen composite: CAST PASS, four FAIL because of a final read-only decision-label mismatch. These outcomes do not establish behavioral superiority. [Results and offline replay](evaluation/portable-workflows-qualification/README.md).
+
 ## How MPLPB runs the method
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** The [research overview and goals](docs/RESEARCH_OVERVIEW.md) apply this principle to traceable outcomes, retained failures, checkable continuation and bounded repairs.
@@ -37,6 +39,8 @@ separate before-and-after study of code revisions. Gelhaus’s public paraphrase
 package drives MPLPB’s own writer and reader. **The public OOCC/CAD instruction treatment was tested; MPLPB ran as native software.** The matching **native Gelhaus OOCC/CAD controller and M6** remain `NOT_RUN` because runnable implementation/access was unavailable. That label does not apply to MPLPB’s completed native tests. [System, test type and status](docs/COMPARISON_STATUS_GUIDE.md).
 [Comparison scope](docs/COMPARISON_SCOPE.md) ·
 [Machine-readable scope](research/comparison-scope.json)
+
+The later [five-profile portability pilot](comparative-tests/portable-workflows/README.md) additionally tests public MPLPB/cast instructions and native mediation in matched fresh-context trajectories. It does not replace or regrade the historical studies.
 
 [MPLPB-only runs and comparison status](docs/MPLPB_SOLO_AND_COMPARISON_STATUS.md) records Mitchell’s solo-run account, the executed native before/after evidence and the separate standalone native34 result.
 

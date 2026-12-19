@@ -1,0 +1,46 @@
+{
+  "schema": "timeline-source-manifest-v1",
+  "built_on": "2026-12-19",
+  "generator": "build.py",
+  "source_snapshot": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+  "inputs": [
+    {
+      "path": "docs/research/arc-2024-2026/timeline.json",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/timeline.json",
+      "sha256": "5784bc168222d7c7a4f4badd400a8d3405e9652355643fe5bd71d0c7d6932433",
+      "bytes": 11458
+    },
+    {
+      "path": "docs/research/arc-2024-2026/sources.json",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/sources.json",
+      "sha256": "601bac2c599ef8ced4d72419e1ba414c5c3e18da44bd7019378ed59d4bdf7665",
+      "bytes": 27559
+    },
+    {
+      "path": "docs/research/arc-2024-2026/DATES_AND_LIMITS.md",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/DATES_AND_LIMITS.md",
+      "sha256": "595aa4c6c0f52e1c69a3a8bfe353561183cbdf5de2774da0a664f24001e41aee",
+      "bytes": 3417
+    },
+    {
+      "path": "docs/ONEOWNER.md",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/ONEOWNER.md",
+      "sha256": "1eef7ac3fc17d7aa282e573a0cc83e785b465f0103cdb9dce82510e24cf3a79a",
+      "bytes": 3582
+    }
+  ],
+  "remote_metadata_file": {
+    "path": "remote-records.json",
+    "sha256": "0334203f4224cd2d4b13f82f314e9e3c212eaa353a506aff8d48ecf985c4245c"
+  },
+  "outputs": {
+    "index.html": "e7ce53c0a4ffb45eef45947102184712dd93624195496888ba41f3355334c2f5",
+    "timeline.json": "510534ddc334b1f3530edcb8ac9de1664ea4582fecd083623f624bf9a1115a25",
+    "timeline.js": "10e3f59804e1a6b23433b99e204e9952882cfefe7f45f72d2d6f83613d967533",
+    "style.css": "902cfa4305ebaa36ef67a212ba37282f557fe314c2668335dc77a706968232ae"
+  }
+}

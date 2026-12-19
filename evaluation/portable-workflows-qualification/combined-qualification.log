@@ -1,0 +1,16 @@
+test_budget_overrun_remains_a_measured_failure (tests.test_portable_workflows.PortableWorkflowTests.test_budget_overrun_remains_a_measured_failure) ... ok
+test_freeze_rejects_prompt_protocol_and_original_drift (tests.test_portable_workflows.PortableWorkflowTests.test_freeze_rejects_prompt_protocol_and_original_drift) ... ok
+test_full_response_budget_and_unknown_effect_remain_separate (tests.test_portable_workflows.PortableWorkflowTests.test_full_response_budget_and_unknown_effect_remain_separate) ... ok
+test_invalid_input_is_immutable_and_not_a_pass (tests.test_portable_workflows.PortableWorkflowTests.test_invalid_input_is_immutable_and_not_a_pass) ... ok
+test_missing_stage_or_raw_rewrite_cannot_be_credited (tests.test_portable_workflows.PortableWorkflowTests.test_missing_stage_or_raw_rewrite_cannot_be_credited) ... ok
+test_packets_exclude_scoring_keys_and_common_mutation_is_equal (tests.test_portable_workflows.PortableWorkflowTests.test_packets_exclude_scoring_keys_and_common_mutation_is_equal) ... ok
+test_read_recovers_actual_effect_and_own_attempts (tests.test_portable_workflows.PortableWorkflowTests.test_read_recovers_actual_effect_and_own_attempts) ... ok
+test_real_native_fresh_process_effect_is_separate_from_model_judgment (tests.test_portable_workflows.PortableWorkflowTests.test_real_native_fresh_process_effect_is_separate_from_model_judgment) ... ok
+test_extracted_bundle_recomputes_grades_and_real_cold_native_effects (tests.test_portable_workflow_replay.OfflineReplayTests.test_extracted_bundle_recomputes_grades_and_real_cold_native_effects) ... ok
+test_manifest_contains_no_original_database_or_private_capability (tests.test_portable_workflow_replay.OfflineReplayTests.test_manifest_contains_no_original_database_or_private_capability) ... ok
+test_tamper_and_extra_fail_before_any_runtime_is_created (tests.test_portable_workflow_replay.OfflineReplayTests.test_tamper_and_extra_fail_before_any_runtime_is_created) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.183s
+
+OK

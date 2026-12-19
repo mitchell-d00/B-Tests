@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+**New: [Portable by Design — paper, PDF and complete artifact](../../papers/portable-by-design-2026-12-19/README.md).** Public MPLPB/Nabu, the cast, fresh-context comparative pilot and [searchable 2024–2026 timeline](https://mitchell-d00.github.io/B-Tests/timeline/).
+
 **[Externalizing Critical Pressure](../../papers/externalizing-critical-pressure-2026-12-14/README.md):** human external critical testing and a separate Outside worked example; generic failure classes, bounded repair and retained evidence. [PDF](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_v0.2.pdf) · [Editable text](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure.md) · [Evidence and rebuild ZIP](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_paper_and_sources.zip).
 
 **[Continuity from an iPad](../../papers/continuity-from-ipad-2026-12-12/README.md):** author-approved mobile-only working account, model-agnostic continuity and QA examples. [PDF](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_v1.0.pdf) · [Editable text](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad.md) · [Evidence and rebuild ZIP](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_paper_and_sources.zip).

@@ -1,0 +1,6 @@
+First build stopped before writing timeline/index outputs:
+Traceback (most recent call last):
+  File "build.py", line 65, in main
+    status=STATUS[event['id']]; facets=[status]
+KeyError: 'T27'
+Cause: the new display-status map omitted a retained event ID. No source event or old status was changed. The subsequent correction supplies its display classification.

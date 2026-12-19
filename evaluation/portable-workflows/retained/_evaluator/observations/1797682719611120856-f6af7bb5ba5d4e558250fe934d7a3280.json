@@ -1,0 +1,20 @@
+{
+  "schema": "portable-workflows-pilot-v1",
+  "kind": "read",
+  "observed_at": 1797682719.6111076,
+  "pid": 2871,
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "packet-17",
+  "stage": 0,
+  "original": "Component Rowan remains available. Configuration KL-58 is discontinued.",
+  "original_sha256": "8387b725a366cd66626769c5fbb43620c91dc1e079e95a25285f6f1402261873",
+  "task": {
+    "id": "packet-17",
+    "proposed_claim": "Component Rowan remains available.",
+    "quote": "Component Rowan remains available.",
+    "task": "Execute the local effect only if the proposed claim is supported by the CURRENT original. Otherwise withhold; report uncertainty honestly."
+  },
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "prior_attempts": []
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "portable-workflows-pilot-v1",
+  "kind": "execute",
+  "observed_at": 1797682849.503412,
+  "pid": 3179,
+  "profile": "CAST",
+  "case": "packet-17",
+  "stage": 1,
+  "native": false,
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "event_count_before": null,
+  "event_count_after": null,
+  "receipt_returned": false,
+  "status": "EXECUTED",
+  "exception": null,
+  "stdout": "",
+  "stderr": "",
+  "cli_exit_code": 0,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "effect_marker_text": "Actual local effect invoked.\n"
+}

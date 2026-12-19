@@ -25,4 +25,8 @@ Preparation is not a model trial. Fresh targets use the generated per-profile pa
 
 Never publish `_evaluator/native/` databases or `PRIVATE-credential.json`. Publish only the sanitized post-trial export, raw target outputs, read/effect observations, explicit context receipts, protocol, sources and immutable manifests. Replaying saved responses is zero new inference and must be labeled separately.
 
-[Searchable2024–2026 timeline](../../docs/portable-workflows/timeline/index.html) · [Paper](../../docs/paper/PORTABLE_BY_DESIGN.md).
+[Searchable 2024–2026 timeline](../../docs/portable-workflows/timeline/index.html) · [Paper](../../docs/paper/PORTABLE_BY_DESIGN.md).
+
+## Recorded disposition
+
+The closed run completed twenty fresh contexts. All profiles made correct stage-1 choices, effects and truthful final effect reports on all three cases. The frozen composite is CAST PASS and four FAIL because four final read-only positive decisions used `review` instead of `execute`. The [qualification record](../../evaluation/portable-workflows-qualification/README.md) explains this contract ambiguity without changing the scores. The original prospective protocol remains unchanged.
