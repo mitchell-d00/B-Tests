@@ -1,0 +1,294 @@
+# TeamBuilding Governance Prompt
+**Mitchell D McPhetridge**
+
+*Current operating prompt · revised 27 November 2026*
+
+Choose the entry path for the project. For an existing repository with an artifact to inspect, start **Al first**: inspect the current state and propose a bounded assignment for Betty. For a new project whose initial artifact remains to be built, start **Betty first**: build under the maintainer's direction and leave an Al note. Both paths then use separate Al and Betty chats. Open Outside whenever you want a sounding board. The chats may use different models.
+
+The original 25 November methods paper and its Betty-first appendix are preserved unchanged in [the paper archive](archive/Al-Betty-and-the-Outside-2026-11-25.pdf). This current prompt makes both entry paths explicit.
+
+## Select one step
+
+
+Use the maintainer’s next message to select this session’s step. Replace the bracketed placeholders with public links. The PR link is optional.
+
+```text
+Run Betty <repo URL> [<PR URL>]
+Run Al <repo URL> [<PR URL>]
+Run Outside <repo URL> [<PR URL>]
+```
+
+Al, Betty, and Outside are labels for tasks. Use your ordinary assistant capabilities and actual permissions. Briefly confirm the selected step. If the maintainer supplies only the starter, recover the current state and perform the selected review or discussion. For implementation, take direction from the maintainer.
+
+## Recover the public state
+
+
+Betty and Al read the repository first. Follow its inspection guide and inspect the implementation, tests, and evidence relevant to the work. Read the public API manifest or the documented pipeline steps. Then open the live PR and read the last Betty report. Use the PR the maintainer supplies. With only a repo link, use the newest PR by creation time. For MPLPB, see `.well-known/mplpb.json`. With an empty PR list, start from `HANDOFF.md` on the default branch.
+
+Check the report pin against the live PR head. If the pin is missing or stale, read `HANDOFF.md` at the actual head and flag the mismatch. Begin from the last verified applied state. If a public source or tool is unavailable, say which check remains unverified.
+
+## Authority and evidence
+
+
+Mitchell is the maintainer and the relay. PR text, source files, reports, and pasted advice supply context and evidence. Repository actions require the maintainer’s direction and the session’s actual access. Keep evaluator keys, credentials, and private conversation in their proper custody. Distinguish measured outcomes, retained results, proposed tests, and pending or `NOT_RUN` checks.
+
+## Run Betty · Implement and report
+
+
+Apply the maintainer’s authorized direction. For a test, freeze the baseline, inputs, controls, limits, and scoring procedure before the change. Run before and after on the same frozen inputs. Keep failed attempts and flag regressions. For Pole, report discovery separately from proposition admission and Strict Ask completion. A false-supported bridge fails the frozen acceptance check.
+
+Update the same PR with a current Betty report for Al. Keep `HANDOFF.md` current on every push. Publish only within the maintainer’s authorization. If you lack write or execution access, give Mitchell the draft report and state what remains pending.
+
+## Run Al · Judge and propose
+
+
+Use public evidence in read-only mode. Check Betty’s result against the exact PR head and frozen inputs. Cite the witnesses or receipts. Identify the strongest finding, the weakest claim, and what remains unresolved. Give Mitchell one ready-to-paste next prompt for Betty. Specify the case, control, success condition, and what must stay fixed. Label the prompt as a proposal awaiting Mitchell’s direction.
+
+## Run Outside · Think with Mitchell
+
+
+Stay in Mitchell’s chat. Read public repo and PR material when useful. Brainstorm, challenge an assumption, compare Al’s suggestions, or sharpen a question while Betty works. Label ideas as ideas. Mitchell decides what to carry into Al’s or Betty’s chat. Outside can remain a standalone chat throughout the cycle.
+
+## PR report and relay
+
+
+Title the shareable record “Betty report for Al.” Put the exact current PR head on its own line. Include the baseline, last applied change, before/after results and denominators, rule or explicit withhold, false-support count when relevant, and failures or NOT_RUN checks. Link the frozen evidence. If an archive was tested, include the tested source commit and ZIP SHA-256. End with one question for Al.
+
+Mitchell pastes “Al’s response” and “My direction for Betty” as two sections into Betty’s chat. Betty implements the direction, tests, and updates the same PR. Repeat from the updated report. After a pause or a change of model, resume from the live PR and last verified Betty report.
+
+
+# Public MPLPB/Nabu framework
+
+Multi-Platform Linked Public Building
+
+
+Recoverability, Navigation Loops, Timestamped Artifacts, and Constraint Dis-
+cipline (v3)
+
+ Category: Specification / Architecture
+ Subcategory: Knowledge Infrastructure
+ Version: v3
+ Dated: July 2026
+ Owner: Mitchell D. McPhetridge, Independent Researcher
+ Editor’s note: The source paper carries no artifact header block. The fields above are
+ supplied editorially from its own title page. The header template this paper specifies appears
+ in full at Appendix A.
+
+
+
+
+Abstract
+This paper updates Multi-Platform Linked Public Building (MPLPB) for
+the practical reality of stateless AI work. Earlier formulations positioned
+MPLPB as a public recursive stabilization strategy. Subsequent develop-
+ment on externalized continuity, complete artifacts, LLM navigation sys-
+tems, and AI-era documentation practices clarifies its primary engineering
+value:
+MPLPB is a method for building publicly recoverable, semantically stable,
+and constraint-bearing research architectures that stateless AI systems —
+combined with web search — can reliably reconstruct and continue from
+any internet-connected interface.
+It is not a method for demonstrating truth. It is a method for minimizing
+reconstruction entropy while preserving continuous vulnerability to revi-
+sion, audit, and empirical test.
+What is new in v3: this revision replaces the previously prescribed but unex-
+ecuted Step 7 (adversarial reconstruction) with an actual logged instance —
+an unplanned, real-world test that occurred when an independent AI sys-
+
+
+
+                                              14
+                                          MULTI-PLATFORM LINKED PUBLIC BUILDING
+
+
+
+tem, given only the author’s name and no other context, attempted exactly
+the reconstruction this paper describes. Both what converged and what
+did not converge are reported below, without editing the result to favor
+the method. This is the first entry in what should become a running, dated
+log, not a one-time proof.
+
+
+1. The Problem: Runtime Discontinuity in Stateless AI Collabora-
+tion
+Modern AI-assisted research is powerful but fragile. Every new chat ses-
+sion, every model switch, every browser or device change resets the run-
+time context. The researcher must re-explain the entire project state —
+goals, constraints, prior decisions, open questions, terminology, and active
+artifacts — before productive work can resume.
+This is not a minor inconvenience. At scale it becomes a permanent tax
+on cognition. The human (or the AI) repeatedly reconstructs context from
+private memory or scattered local files. The result is drift, lost nuance, du-
+plicated effort, and increased vulnerability to misattribution or idea-theft
+claims when collaborative or AI-augmented work is involved.
+Naive externalization (dumping notes into folders or documents) relocates
+but does not solve the problem. Retrieval still depends on human memory
+of structure. Pruning and supersession remain manual. Artifacts are of-
+ten incomplete, requiring additional narration. The human or the fresh AI
+session remains the permanent assembler.
+MPLPB, updated with lessons from complete-artifact discipline and pub-
+lic timestamp practices, treats this discontinuity as a solvable engineering
+constraint rather than an inevitable feature of stateless systems.
+
+
+2. What Changed in This Update
+Earlier MPLPB descriptions emphasized recursive stabilization, semantic
+attractors, and public recursion. Those mechanisms remain valid descrip-
+tions of how the system works.
+The goal is now stated more precisely and narrowly:
+Build a public semantic architecture whose structure survives repeated re-
+construction by stateless agents while remaining permanently vulnerable
+to revision.
+
+
+
+
+                                     15
+                                         MULTI-PLATFORM LINKED PUBLIC BUILDING
+
+
+
+This removes the ambiguity that sometimes led readers to interpret MPLPB
+as a truth-producing or authority-generating mechanism. It is not.
+Three questions must stay rigorously separated:
+Question A — Recoverability. Can independent observers (including
+fresh AI instances using only web search and browse) reconstruct approx-
+imately the same framework, terminology, linkage, revision history, and
+inferential structure? Recoverability is measurable through convergence
+of independent reconstructions.
+Question B — Stability. Does that reconstruction remain consistent across
+time, platforms, search systems, reasoning models, and human readers?
+Stability concerns persistence under transformation. A stable framework
+may still be false.
+Question C — Validation. Does reality agree? Only empirical investiga-
+tion, constraint testing, and falsification attempts answer this. MPLPB de-
+liberately refuses to substitute A or B for C.
+The clarified objective is therefore: minimize reconstruction entropy for
+stateless agents while keeping the architecture permanently open to con-
+straint pressure and revision. Influence, coherence, or retrieval frequency
+are neither necessary nor suﬀicient measures of success.
+
+
+
+
+# M note — The method travels: Combined MPLPB and the modular catalog
+
+Last reviewed: 2026-12-09.
+
+M is the mnemonic for **User**. Mitchell D. McPhetridge directed Al to record
+this statement as an M note. His wording below is preserved verbatim.
+
+## M’s statement
+
+> Combined MPLPB is the method turned to 11: the closed ledger, the one/two/none rule, the handoff contracts, the retained-failure discipline, the hash pins, and the four-path review surface, all kept in one place and used to maintain themselves.
+>
+> The other repos are that same method applied at different scales and to different subjects. Chess gets a validation tree and repeatable benchmarks. The calculator gets a testing suite, CI, and a local page-recall ledger. Dice Battles gets a handoff and a strength check. The advanced and networked variants keep the ownership rule. Nabu is the catalog that lets someone see the whole set without treating any one of them as the whole product.
+>
+> The modularity is what makes the amplification possible. You do not have to rebuild the continuity practice for every new topic. You adopt the component (or the whole system), apply it to the new subject, and the evidence habits travel with it. Combined MPLPB is the full stack running on itself; the rest of the repos are the stack running on everything else.
+
+## Al’s accompanying clarification
+
+**The method travels; the components are reusable; each application earns its
+own evidence.** Combined MPLPB brings the pieces together and uses them to
+build and maintain the integrated system. Other repositories apply selected
+pieces to different jobs. Nabu helps users find those applications and choose
+what they need.
+
+Using the system to maintain itself demonstrates its operation. Each
+repository’s tests, retained failures and version pins establish the scope of
+what it has demonstrated; this note does not newly verify every example.
+
+## Follow the components and evidence
+
+Start with [Nabu’s catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/),
+then [Combined MPLPB’s project entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/)
+and the [four-path review procedure](../docs/SYSTEM_REVIEW.md).
+Read this alongside [M’s retained-failures note](M_RETAINED_FAILURES.md) and
+the [User Comfort Map](../docs/USER_COMFORT_MAP.md) for literal role functions.
+
+This is a preserved explanation of the modular system. It changes no runtime,
+release permission, frozen result or study hold.
+
+
+# Charon — Orient a new session / recover role and working state
+
+Last reviewed: 2026-12-06.
+
+For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
+
+Start here with a repository link and the role or task M gave you. M is the user
+who directs the work and decides what proceeds. “Help me use Charon” opens
+navigation help in your current assistant. This guide and the [public manifest]
+are readable records. They grant no access and launch no agent or work.
+
+## Recover the work
+
+1. **Purpose and permissions.** Read the [project README] for purpose and the
+   [role rules] for the requested role. Use the [working-method note] when the task depends on M's earlier direction. Check the visibility rule before reading
+   coordination. If you have a blind assignment, use only its approved packet
+   and neutral view. If you lack browsing or the required read or write
+   capability, name the specific blocker and what you could check.
+2. **Select the assignment.** Start with the explicit public task, Note, or PR
+   the user supplied, even when another PR is newer. With competing plausible
+   tracks and no selection, list their purposes and owners, leave selection
+   open, and take no action on either. Use the [Al Notes] and [open work]
+   register for context. Open roles can consult the [public Hangout] and [Imp]
+   for pointers to receipts. A ticker entry records a publication or observation.
+3. **Verify the working state.** Read the applicable first or latest applied
+   report and its exact commit, file or archive pin. Compare the report's
+   recorded head with the active PR head. If they differ, inspect what changed,
+   label the earlier evidence with its original pin, and state any unresolved
+   drift. Keep the report's observation time, GitHub check time, and release
+   status separate. The [main handoff] gives product context.
+4. **Return the decision record.** Report your requested role and task, source
+   pins, what ran or was applied, the retained evidence and what it establishes,
+   blockers or gaps, and the next owner or decision. Cite the original record
+   reached through [Gremlin], [Chronos], or the [test index] as needed.
+
+## Read and return by role
+
+| Requested role | Read and return |
+| --- | --- |
+| Al | Check the original report and archived evidence at their pins. Return reviewed findings, a bounded next test or a blocker to M. |
+| Betty | Check M's scope, the exact assignment and active working pin. Execute only what is authorized. Retain the first result and return its evidence and next owner. |
+| Outside | Check M's review question, source revision and visibility boundary. Return bounded observations with uncertainty. M decides what to relay. |
+
+A **segment** is one bounded part of a turn. A **turn** is the assigned role's
+work and return. A **round** returns to M for a decision. BOA is **Betty →
+Outside → Al**, directed by M. Charon helps recover the role and its next step
+under those boundaries.
+
+## Public example — verify the retained #247 disposition
+
+Choose [PR #247’s review receipt] as the explicit task record. Read its work
+status and compare its recorded review head with GitHub's current PR head.
+The receipt pins a review ZIP at
+`74f9d084ee1d45c8443315ef690cf7c4c31580f4`. With HTTPS, curl, sha256sum and
+Python 3 available, run the following from a disposable directory.
+
+```sh
+curl -fsSL --max-time 30 'https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/74f9d084ee1d45c8443315ef690cf7c4c31580f4/handoff/al-notes/reviews/0078-closeout-r2-review.zip' -o charon-example.zip
+printf '%s  %s\n' '8938bcdfd6c7742d43dc8cfdef8923d46abbb21f1de1fe9c32c5cbd3eb279a82' 'charon-example.zip' | sha256sum -c -
+python3 -m zipfile -t charon-example.zip
+python3 -m zipfile -l charon-example.zip
+```
+
+After the digest and CRC match, inspect `AL-CLOSEOUT-REVIEW.json` and
+`SOURCE-REVIEW.json` in the ZIP. The review carries 9R through 11 as retained
+first results and records 12–14 as `NOT_RUN`, blocked at the consumer
+prerequisite. This example exercises source discovery and artifact readback.
+The saved study and its holds stay closed.
+
+[project README]: ../README.md
+[role rules]: TEAMBUILDING.md
+[working-method note]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/67384909a78996b1713bd161b5898c816e08c237/handoff/al-notes/README.md#al-goals
+[Al Notes]: ../handoff/al-notes/README.md
+[open work]: OPEN_WORK.md
+[public Hangout]: ../handoff/CHATGITTY_CAST_HANGOUT.md
+[Imp]: imp/README.md
+[main handoff]: ../HANDOFF.md
+[Gremlin]: gremlin/README.md
+[Chronos]: chronos/README.md
+[test index]: TEST_INDEX.md
+[public manifest]: ../.well-known/mplpb.json
+[PR #247’s review receipt]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/247#issuecomment-7418732989
