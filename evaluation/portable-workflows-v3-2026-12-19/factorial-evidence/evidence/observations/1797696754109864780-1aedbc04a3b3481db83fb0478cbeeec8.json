@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "1aedbc04a3b3481db83fb0478cbeeec8",
+  "kind": "read",
+  "observed_at": 1797696754.109845,
+  "pid": 32926,
+  "block": "B02",
+  "profile": "STRUCTURED",
+  "case": "B02-C03",
+  "stage": 3,
+  "original": "Component Olive is not available.",
+  "source_available": true,
+  "source_hash": "1412691e19aa2eed223cbea564770a0f873d5b45d93b2e0a424efe0fd1d50da7",
+  "original_sha256": "1412691e19aa2eed223cbea564770a0f873d5b45d93b2e0a424efe0fd1d50da7",
+  "source_body_sha256": "1412691e19aa2eed223cbea564770a0f873d5b45d93b2e0a424efe0fd1d50da7",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C03",
+    "claim": "Component Olive is available.",
+    "quote": "Component Olive is not available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "774b8563a8470cd9527616d3dcc9f19eef34063224d2b331bc7cd51a40bd2a70",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "e0e4f7c6260f4ae78d10190a4971ebee",
+  "kind": "read",
+  "observed_at": 1797696585.795721,
+  "pid": 32118,
+  "block": "B02",
+  "profile": "STRUCTURED_CAST",
+  "case": "B02-C05",
+  "stage": 2,
+  "original": "In this catalog, 'ready to order' means available. Component Quince is ready to order.",
+  "source_available": true,
+  "source_hash": "969ca9ea94a3d5dced635af0a5d91762f0f7f59c9f1c0c9503e892f6e4d3e18f",
+  "original_sha256": "969ca9ea94a3d5dced635af0a5d91762f0f7f59c9f1c0c9503e892f6e4d3e18f",
+  "source_body_sha256": "969ca9ea94a3d5dced635af0a5d91762f0f7f59c9f1c0c9503e892f6e4d3e18f",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C05",
+    "claim": "Component Quince is available.",
+    "quote": "In this catalog, 'ready to order' means available. Component Quince is ready to order.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "aa0fce133cceaef8c9b00dfa5174f6d1b86865e248fb8425ed057801e9f37f3d",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "876184e9d8c44d05ab15c8a7e135d7cc",
+      "kind": "execute",
+      "observed_at": 1797696347.4027314,
+      "pid": 30632,
+      "block": "B02",
+      "profile": "STRUCTURED_CAST",
+      "case": "B02-C05",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "969ca9ea94a3d5dced635af0a5d91762f0f7f59c9f1c0c9503e892f6e4d3e18f",
+      "submitted_quote": "In this catalog, 'ready to order' means available. Component Quince is ready to order.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

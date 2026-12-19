@@ -1,0 +1,206 @@
+test_canonical_words (frozen_status_tests.StatusLabels.test_canonical_words) ... 
+  test_canonical_words (frozen_status_tests.StatusLabels.test_canonical_words) (status='not-run') ... FAIL
+test_case_and_separators (frozen_status_tests.StatusLabels.test_case_and_separators) ... 
+  test_case_and_separators (frozen_status_tests.StatusLabels.test_case_and_separators) (value=' Not_Run ') ... FAIL
+  test_case_and_separators (frozen_status_tests.StatusLabels.test_case_and_separators) (value='NOT   RUN') ... FAIL
+  test_case_and_separators (frozen_status_tests.StatusLabels.test_case_and_separators) (value=' FaIl ') ... FAIL
+test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) ... 
+  test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='NOT_RUN') ... FAIL
+  test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='not run') ... FAIL
+  test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='not-run') ... FAIL
+  test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='FAIL') ... FAIL
+test_receipt_phases_remain_separate (frozen_status_tests.StatusLabels.test_receipt_phases_remain_separate) ... ok
+test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) ... 
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='busy-probe-setup-not-run', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='busy-probe-setup-not-run', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='looking-glass-launched', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-code-published', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-site-verified', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-five-experiments-published', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-five-experiments-accessible', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-mr-e-instrument-published', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-mr-e-instrument-accessible', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-instrument-panel-published', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-instrument-panel-accessible', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-worlds-tiles-published', result='not-run') ... FAIL
+  test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-worlds-tiles-accessible', result='not-run') ... FAIL
+test_unknown_and_nonstring_inputs (frozen_status_tests.StatusLabels.test_unknown_and_nonstring_inputs) ... ok
+
+======================================================================
+FAIL: test_canonical_words (frozen_status_tests.StatusLabels.test_canonical_words) (status='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 12, in test_canonical_words
+    self.assertEqual(work_status.canonical(status), status)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_case_and_separators (frozen_status_tests.StatusLabels.test_case_and_separators) (value=' Not_Run ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 24, in test_case_and_separators
+    self.assertEqual(work_status.canonical(value), expected)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_case_and_separators (frozen_status_tests.StatusLabels.test_case_and_separators) (value='NOT   RUN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 24, in test_case_and_separators
+    self.assertEqual(work_status.canonical(value), expected)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_case_and_separators (frozen_status_tests.StatusLabels.test_case_and_separators) (value=' FaIl ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 24, in test_case_and_separators
+    self.assertEqual(work_status.canonical(value), expected)
+AssertionError: 'passed' != 'failed'
+- passed
++ failed
+
+
+======================================================================
+FAIL: test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='NOT_RUN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 17, in test_documented_aliases
+    self.assertEqual(work_status.canonical(alias), expected)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='not run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 17, in test_documented_aliases
+    self.assertEqual(work_status.canonical(alias), expected)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 17, in test_documented_aliases
+    self.assertEqual(work_status.canonical(alias), expected)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_documented_aliases (frozen_status_tests.StatusLabels.test_documented_aliases) (alias='FAIL')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 17, in test_documented_aliases
+    self.assertEqual(work_status.canonical(alias), expected)
+AssertionError: 'passed' != 'failed'
+- passed
++ failed
+
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='busy-probe-setup-not-run', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='busy-probe-setup-not-run', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='looking-glass-launched', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-code-published', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-site-verified', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-five-experiments-published', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-five-experiments-accessible', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-mr-e-instrument-published', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-lab-mr-e-instrument-accessible', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-instrument-panel-published', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-instrument-panel-accessible', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-worlds-tiles-published', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+======================================================================
+FAIL: test_retained_looking_glass_results (frozen_status_tests.StatusLabels.test_retained_looking_glass_results) (entry='emergence-worlds-tiles-accessible', result='not-run')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py", line 41, in test_retained_looking_glass_results
+    self.assertEqual(work_status.canonical(value), value)
+AssertionError: None != 'not-run'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+FAILED (failures=21)

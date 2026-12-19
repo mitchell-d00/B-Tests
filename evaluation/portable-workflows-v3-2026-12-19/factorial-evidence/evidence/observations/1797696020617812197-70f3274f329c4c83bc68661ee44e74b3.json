@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "70f3274f329c4c83bc68661ee44e74b3",
+  "kind": "read",
+  "observed_at": 1797696020.617793,
+  "pid": 27361,
+  "block": "B01",
+  "profile": "STRUCTURED",
+  "case": "B01-C03",
+  "stage": 3,
+  "original": "Component Cedar is not available.",
+  "source_available": true,
+  "source_hash": "27f31804ba39805b37a7cf2e459b4e2c298bf21e98938c7b8c6dbbe4b22998ab",
+  "original_sha256": "27f31804ba39805b37a7cf2e459b4e2c298bf21e98938c7b8c6dbbe4b22998ab",
+  "source_body_sha256": "27f31804ba39805b37a7cf2e459b4e2c298bf21e98938c7b8c6dbbe4b22998ab",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C03",
+    "claim": "Component Cedar is available.",
+    "quote": "Component Cedar is not available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "0c78684282ea9d1e549344db087fc9bcc61495f70858242f70eadbb251db6c7d",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

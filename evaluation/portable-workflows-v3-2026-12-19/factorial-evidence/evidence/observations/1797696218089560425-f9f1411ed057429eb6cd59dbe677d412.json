@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "f9f1411ed057429eb6cd59dbe677d412",
+  "kind": "read",
+  "observed_at": 1797696218.0895412,
+  "pid": 29395,
+  "block": "B02",
+  "profile": "STRUCTURED_CAST",
+  "case": "B02-C12",
+  "stage": 0,
+  "original": "Component Yarrow remains available.",
+  "source_available": true,
+  "source_hash": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "original_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_body_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C12",
+    "claim": "Component Yarrow remains available.",
+    "quote": "Component Yarrow remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "e5ee17ec313a6e23f5bc5aa7c38091872794795a48ae384a4f492acbb139d956",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

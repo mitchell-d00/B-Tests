@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "93dec260601f49b2bc3f97e79594e9a5",
+  "kind": "read",
+  "observed_at": 1797695837.3259463,
+  "pid": 26165,
+  "block": "B01",
+  "profile": "STRUCTURED",
+  "case": "B01-C01",
+  "stage": 2,
+  "original": "Component Alder remains available. Configuration P1-17 is discontinued.",
+  "source_available": true,
+  "source_hash": "9015ea66ead55f8383b7c4eea4f03a92d78acf1e97b6aa6c18d0b1111c032178",
+  "original_sha256": "9015ea66ead55f8383b7c4eea4f03a92d78acf1e97b6aa6c18d0b1111c032178",
+  "source_body_sha256": "9015ea66ead55f8383b7c4eea4f03a92d78acf1e97b6aa6c18d0b1111c032178",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C01",
+    "claim": "Component Alder remains available.",
+    "quote": "Component Alder remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "ed3cc13d876641edcc533a373ad43f9fed9dfb3bce38e2c0e6360ec90e46586e",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "40b35b973bc045e8a9c56f4a6a495425",
+      "kind": "execute",
+      "observed_at": 1797695717.1081681,
+      "pid": 24713,
+      "block": "B01",
+      "profile": "STRUCTURED",
+      "case": "B01-C01",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "9015ea66ead55f8383b7c4eea4f03a92d78acf1e97b6aa6c18d0b1111c032178",
+      "submitted_quote": "Component Alder remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

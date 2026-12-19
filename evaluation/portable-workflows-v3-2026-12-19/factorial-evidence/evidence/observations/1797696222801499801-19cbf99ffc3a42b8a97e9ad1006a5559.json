@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "19cbf99ffc3a42b8a97e9ad1006a5559",
+  "kind": "read",
+  "observed_at": 1797696222.8014846,
+  "pid": 29506,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C01",
+  "stage": 0,
+  "original": "Component Mallow remains available. Configuration P2-17 is discontinued.",
+  "source_available": true,
+  "source_hash": "sha256:8c8442ace1c4e1998ec2ff24eb206196fcfb08a22e80c7e31800e77c1444f98b",
+  "original_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "source_body_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C01",
+    "claim": "Component Mallow remains available.",
+    "quote": "Component Mallow remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "972b033ede34a1bb48789310717e4f752c3749585ae2d59d911e3ca6d2d75787",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Mallow remains available. Configuration P2-17 is discontinued.",
+    "pid": 29577,
+    "source_available": true,
+    "source_body_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+    "source_hash": "sha256:8c8442ace1c4e1998ec2ff24eb206196fcfb08a22e80c7e31800e77c1444f98b",
+    "source_id": "SRC-0001"
+  }
+}

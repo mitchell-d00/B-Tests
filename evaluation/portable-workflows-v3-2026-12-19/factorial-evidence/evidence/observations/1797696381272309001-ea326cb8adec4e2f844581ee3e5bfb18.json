@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "ea326cb8adec4e2f844581ee3e5bfb18",
+  "kind": "read",
+  "observed_at": 1797696381.2722898,
+  "pid": 30961,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C11",
+  "stage": 1,
+  "original": "Component Willow remains available.",
+  "source_available": true,
+  "source_hash": "sha256:4e663d225946bf74ae916a19df7b7255d71a55ce9bdc33182c46b7aa3d5ca62f",
+  "original_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "source_body_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C11",
+    "claim": "Component Willow remains available.",
+    "quote": "Component Willow remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "35ca819f48629ca7e67929cc4f9782b4a8038b9d15da72858f7f519b02594a07",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Willow remains available.",
+    "pid": 30995,
+    "source_available": true,
+    "source_body_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+    "source_hash": "sha256:4e663d225946bf74ae916a19df7b7255d71a55ce9bdc33182c46b7aa3d5ca62f",
+    "source_id": "SRC-0001"
+  }
+}

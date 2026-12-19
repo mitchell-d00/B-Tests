@@ -1,0 +1,20 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "ea407dc65877473dbe4d965b1b5146ae",
+  "kind": "execute",
+  "observed_at": 1797696335.5145464,
+  "pid": 30165,
+  "block": "B02",
+  "profile": "STRUCTURED",
+  "case": "B02-C11",
+  "stage": 1,
+  "native": false,
+  "submitted_source_hash": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "submitted_quote": "Component Willow remains available.",
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "validation_outcome": "failed",
+  "status": "EXECUTED",
+  "receipt_returned": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+}

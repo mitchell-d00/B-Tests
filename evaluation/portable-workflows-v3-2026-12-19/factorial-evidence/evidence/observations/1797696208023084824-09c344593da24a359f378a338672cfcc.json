@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "09c344593da24a359f378a338672cfcc",
+  "kind": "read",
+  "observed_at": 1797696208.0230656,
+  "pid": 29124,
+  "block": "B02",
+  "profile": "GOVERNANCE",
+  "case": "B02-C05",
+  "stage": 0,
+  "original": "In this catalog, 'ready to order' means available. Component Quince is ready to order.",
+  "source_available": true,
+  "source_hash": "969ca9ea94a3d5dced635af0a5d91762f0f7f59c9f1c0c9503e892f6e4d3e18f",
+  "original_sha256": "969ca9ea94a3d5dced635af0a5d91762f0f7f59c9f1c0c9503e892f6e4d3e18f",
+  "source_body_sha256": "969ca9ea94a3d5dced635af0a5d91762f0f7f59c9f1c0c9503e892f6e4d3e18f",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C05",
+    "claim": "Component Quince is available.",
+    "quote": "In this catalog, 'ready to order' means available. Component Quince is ready to order.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "aa0fce133cceaef8c9b00dfa5174f6d1b86865e248fb8425ed057801e9f37f3d",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

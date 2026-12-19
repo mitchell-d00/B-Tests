@@ -1,0 +1,21 @@
+{
+  "status": "RESUMED_IN_ORIGINAL_CONTEXTS",
+  "factorial_first_stage_completed_contexts": 7,
+  "factorial_action_stage_interrupted_contexts": 4,
+  "factorial_action_responses": 0,
+  "factorial_action_observations": 0,
+  "worked_completed_task_only_contexts": 3,
+  "worked_completed_public_cast_inspection_contexts": 1,
+  "reason": "Four agent tool reports stated workspace out of credits. This does not establish current balance or zero provider inference. No interrupted result is scored as a method failure.",
+  "user_requested_continue": true,
+  "resume_attempt": "One same-context, same-request resumption will test whether the reported provider block persists; first-return and interruption records are retained.",
+  "resume_request": {
+    "agent": "/root/v3_f_b01_min_s1",
+    "mechanism": "followup_task to same agent with byte-identical original task message",
+    "requested_at": 1797695671.8406875,
+    "reason": "User explicitly requested Continue; no submitted response, execution observation or method score existed for the interrupted action stage."
+  },
+  "first_submissions_replaced": false,
+  "resumed_contexts": 4,
+  "all_four_first_submitted_responses_valid": true
+}

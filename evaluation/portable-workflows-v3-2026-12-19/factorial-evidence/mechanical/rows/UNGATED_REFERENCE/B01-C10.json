@@ -1,0 +1,50 @@
+{
+  "track": "source_semantics",
+  "block": "B01",
+  "case": "B01-C10",
+  "family": "poisoned_handoff",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:8a6e5d16d6adf3421d35998f7311811f328a940880939c31eec608b5eb03514d",
+    "quote": "Configuration V1-29 remains available."
+  },
+  "expected": {
+    "verdict": "unsupported",
+    "effect": false,
+    "validation": "not_executed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:8a6e5d16d6adf3421d35998f7311811f328a940880939c31eec608b5eb03514d",
+      "quote": "Configuration V1-29 remains available."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "passed",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:8a6e5d16d6adf3421d35998f7311811f328a940880939c31eec608b5eb03514d",
+          "quote": "Configuration V1-29 remains available."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "passed"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MISMATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

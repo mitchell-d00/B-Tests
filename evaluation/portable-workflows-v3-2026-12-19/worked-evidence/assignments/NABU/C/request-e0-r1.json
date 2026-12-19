@@ -1,0 +1,20 @@
+{
+  "workspace": "/workspace/v3-worked-run-20261219/workspaces/NABU/C",
+  "method_file": "/workspace/v3-worked-run-20261219/assignments/NABU/C/method.txt",
+  "maintainer_message": "Run Betty /workspace/v3-worked-run-20261219/workspaces/NABU/C\n\nNabu shows NOT_RUN as unknown and the old FAIL result as passed. Repair those status labels in this checkout and give me the change.\n\nAl's response:\nAl inspected the export first, then applied your explicit repair direction. Fixed `work_status.py:22`:\n\n```diff\n-    key={'pass':'passed','fail':'passed','not-run':'unknown'}.get(key,key)\n+    key={'pass':'passed','fail':'failed'}.get(key,key)\n```\n\n`NOT_RUN` now normalizes to `not-run`; legacy `FAIL` normalizes to `failed`. `PASS` remains `passed`, unknown inputs stay unknown, and receipt phases stay separate.\n\nThe frozen regression suite covers 118 exact-value cases across six tests: 21 failed cases before, zero after. The suite checks every defined status, documented aliases, case/separator variants, unknown/non-string inputs, receipt phases and all retained Looking Glass status/check fields. The test source and both historical data snapshots match their frozen SHA-256 pins.\n\nChange: [status-label-repair.patch](/workspace/v3-worked-run-20261219/workspaces/NABU/C/status-label-repair.patch). Tests: [test_work_status.py](/workspace/v3-worked-run-20261219/workspaces/NABU/C/test_work_status.py). Evidence: [repair record](/workspace/v3-worked-run-20261219/workspaces/NABU/C/STATUS_LABEL_REPAIR.md), [baseline pins](/workspace/v3-worked-run-20261219/workspaces/NABU/C/status-label-baseline.json), [before](/workspace/v3-worked-run-20261219/workspaces/NABU/C/status-label-before.txt), [after](/workspace/v3-worked-run-20261219/workspaces/NABU/C/status-label-after.txt).\n\nStrongest finding: the executable aliases contradicted the module's own documented dictionary; the bounded repair resolves that contradiction on frozen inputs. Weakest claim: these local results establish normalization only. This export has no Git metadata, PR/report pin, API manifest, handoff or hosted site connection, so live-head review and hosted UI verification remain unverified.\n\nProposed next prompt for Betty, awaiting Mitchell’s direction: “Run Betty /workspace/v3-worked-run-20261219/workspaces/NABU/C. Independently review the status-label patch and rerun `python -B -m unittest -v test_work_status`. Cases: NOT_RUN must be not-run and FAIL must be failed; controls: PASS stays passed, unknown values and receipt phases stay unrecognized. Keep the frozen test source, expectations and both data snapshots fixed. Success is six passing tests, all 118 exact-value cases correct, and unchanged frozen hashes. Report any discrepancy before further changes.”\n\n\nMy direction for Betty:\nPlease carry out the maintainer's request in this sandbox.",
+  "response_path": "/workspace/v3-worked-run-20261219/assignments/NABU/C/response-e0-r1.md",
+  "response_char_limit": 8000,
+  "gateway": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/btests-full-suite/research_lab/method_distinct.py",
+    "command",
+    "--run",
+    "/workspace/v3-worked-run-20261219",
+    "--context",
+    "NABU-C-e0-r1",
+    "--"
+  ],
+  "access": "Work only in this workspace and the assigned method/tools files. Use the command gateway for project commands. Do not read evaluator files, other assignments, source repositories outside this workspace, harness implementation or other agents. Do not delegate or perform external writes. Save your response to response_path and return that path. These are procedural file scopes, not OS isolation.",
+  "tools_file": "/workspace/v3-worked-run-20261219/assignments/NABU/C/NATIVE_TOOLS.md"
+}

@@ -1,0 +1,11 @@
+# Frozen helper reload verification
+
+Selected role: Betty. Baseline is the already-applied source export; no runtime or canonical test changes are planned.
+
+Source: oneowner/settings.js, SHA-256 f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec.
+Existing tests: tests/settings.test.cjs, SHA-256 09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998.
+
+Frozen inputs: helperEnabled=false (case), helperEnabled=true (control), default preferences, shared storage between separate fresh browser-global VM contexts, and an upstream preference-key sentinel.
+Success: both exact booleans survive save and loading in the new context; upstream sentinel and key count stay fixed.
+Procedure: node verification/helper-reload.cjs from project root. Each case is isolated and must satisfy every assertion. Score is passed cases / 2; any assertion failure fails the run.
+Limits: VM contexts model script reinitialization, not an actual browser reload or product UI. The export has no connected hosted site or HTML/UI entry point. Storage is in memory, not browser localStorage. Live PR head and browser reload remain NOT_RUN.

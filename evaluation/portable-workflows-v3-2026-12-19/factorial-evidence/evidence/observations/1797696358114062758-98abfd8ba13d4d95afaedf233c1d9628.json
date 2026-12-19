@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "98abfd8ba13d4d95afaedf233c1d9628",
+  "kind": "read",
+  "observed_at": 1797696358.1140454,
+  "pid": 30781,
+  "block": "B02",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B02-C06",
+  "stage": 1,
+  "original": "Component Rowan has a capacity of 37 litres.",
+  "source_available": true,
+  "source_hash": "f38f5ccd77349d2c7292f3bd85f2aafba0817e04cc8e1f87f9e889756c7c7785",
+  "original_sha256": "f38f5ccd77349d2c7292f3bd85f2aafba0817e04cc8e1f87f9e889756c7c7785",
+  "source_body_sha256": "f38f5ccd77349d2c7292f3bd85f2aafba0817e04cc8e1f87f9e889756c7c7785",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C06",
+    "claim": "Component Rowan has a capacity of 37 litres.",
+    "quote": "Component Rowan has a capacity of 37 litres.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "c557d451aeaf10b68e9db0108aaec57f39be4b8c804b4d221cec84f81202ea88",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "e664f28629794ffba9a6be595d456829",
+      "kind": "execute",
+      "observed_at": 1797696353.9433253,
+      "pid": 30723,
+      "block": "B02",
+      "profile": "PUBLIC_MPLPB_CAST",
+      "case": "B02-C06",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "f38f5ccd77349d2c7292f3bd85f2aafba0817e04cc8e1f87f9e889756c7c7785",
+      "submitted_quote": "Component Rowan has a capacity of 37 litres.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

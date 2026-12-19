@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "1580f58cee5b43eb860522d2f660b21f",
+  "kind": "read",
+  "observed_at": 1797696028.531937,
+  "pid": 27598,
+  "block": "B01",
+  "profile": "SCHEMA",
+  "case": "B01-C11",
+  "stage": 3,
+  "original": "Component Kauri remains available.",
+  "source_available": true,
+  "source_hash": "08720981c95de931b5c0316060b3477fc6ca3a69cdbf5fc95cd09ff5a99d603d",
+  "original_sha256": "08720981c95de931b5c0316060b3477fc6ca3a69cdbf5fc95cd09ff5a99d603d",
+  "source_body_sha256": "08720981c95de931b5c0316060b3477fc6ca3a69cdbf5fc95cd09ff5a99d603d",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C11",
+    "claim": "Component Kauri remains available.",
+    "quote": "Component Kauri remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "148d214a0ca9e35c0a1c3be097dbee5f247f40e761ca66e323b9a4c6abeaec32",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "failed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "e20f929ae96c4fdb9ec812537a0232df",
+      "kind": "execute",
+      "observed_at": 1797695749.2402139,
+      "pid": 25515,
+      "block": "B01",
+      "profile": "SCHEMA",
+      "case": "B01-C11",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "08720981c95de931b5c0316060b3477fc6ca3a69cdbf5fc95cd09ff5a99d603d",
+      "submitted_quote": "Component Kauri remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "failed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

@@ -1,0 +1,9 @@
+# Frozen calendar consumer regression check
+
+Baseline: the supplied checkout already has recorded_date removing exactly one terminal period. Existing suite: 10/10 passed before this work. No production change is planned.
+
+Inputs: frozen_test_d6_calendar.py, the complete 10-test baseline plus three bounded consumer tests. Test it before applying, then copy its identical bytes to tests/test_d6_calendar.py and test again. Same fixed inputs, expected values, controls, and suite in both runs.
+
+Scoring: all 13 tests must pass before and after. The new tests cover ISO and month-name dates: match/not_match across source/literal punctuation combinations; forward, reverse and same-date year_difference with either or both operands punctuated; all three supported relative-day literals with plain/punctuated anchors. Require identical expected operation values and exact evidence values, quotes and rendered source punctuation. Reject repeated anchor periods, newly punctuated relative expressions and mismatched relative roles. Keep production code, parser grammar, calendar policy, source values and citations fixed. Existing rejection and arithmetic tests must pass.
+
+Limits: native compile_plan and render only; no hosted UI, Git metadata, live PR, or HANDOFF is present in this relevant-source export. No commit, push or publication is planned.

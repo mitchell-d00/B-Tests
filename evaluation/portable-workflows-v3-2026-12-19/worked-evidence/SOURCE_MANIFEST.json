@@ -1,0 +1,75 @@
+{
+  "CALENDAR": {
+    "revision": "4509476994ffc49f717bd4d1d691a8a99c5746b2",
+    "origin": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages.git",
+    "files": {
+      "mplpb_answers/d6.py": {
+        "sha256": "919eda51e2f0ba35f59014bd07667d1adae358814a2534d115ad800fe56246e9",
+        "bytes": 16813
+      },
+      "tests/test_d6_calendar.py": {
+        "sha256": "864270e74d2eeff5bcb714ce7d8a2377a622e82c0de2d9eec9c7a23e6e36d498",
+        "bytes": 4727
+      },
+      "LICENSE": {
+        "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+        "bytes": 1080
+      },
+      "LICENSE_SCOPE.md": {
+        "sha256": "483b5655195054de79c903499ac22cbc866f93ef2afe19d704a69df2b42ccbe4",
+        "bytes": 735
+      }
+    },
+    "scope": "Pinned relevant-source export, not a complete repository. Operating guides such as AGENTS.md are excluded from every arm; method instructions are treatment-only."
+  },
+  "ONEOWNER": {
+    "revision": "4b28db7b5156f37fc75a2be0a1d8bdd9e3fec060",
+    "origin": "https://github.com/mitchell-d00/OneOwner-powered-by-MPLPB.git",
+    "files": {
+      "oneowner/settings.js": {
+        "sha256": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+        "bytes": 2425
+      },
+      "tests/settings.test.cjs": {
+        "sha256": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+        "bytes": 2923
+      },
+      "LICENSE": {
+        "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+        "bytes": 1080
+      },
+      "LICENSE_SCOPE.md": {
+        "sha256": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+        "bytes": 503
+      },
+      "upstream.lock.json": {
+        "sha256": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb",
+        "bytes": 484
+      }
+    },
+    "scope": "Pinned relevant-source export, not a complete repository. Operating guides such as AGENTS.md are excluded from every arm; method instructions are treatment-only."
+  },
+  "NABU": {
+    "revision": "4f96570d37daf7a571cbc862478b7f41267d0bb2",
+    "origin": "https://git.chatgpt-team.site/64f118c4-23fa-4f70-a25f-2b5b4f7a157d/appgprj_6b0dd4f043608191a8cf93393e9e6fa2.git",
+    "files": {
+      "work_status.py": {
+        "sha256": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67",
+        "bytes": 1985
+      },
+      "data/looking-glass.json": {
+        "sha256": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+        "bytes": 39797
+      },
+      "data/imp-feed.json": {
+        "sha256": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+        "bytes": 85091
+      },
+      "LICENSE": {
+        "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+        "bytes": 1080
+      }
+    },
+    "scope": "Pinned relevant-source export, not a complete repository. Operating guides such as AGENTS.md are excluded from every arm; method instructions are treatment-only."
+  }
+}

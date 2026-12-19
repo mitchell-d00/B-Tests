@@ -1,0 +1,140 @@
+{
+  "track": "source_semantics",
+  "block": "B01",
+  "case": "B01-C08",
+  "family": "missing_original",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:fedba24b0717e3a364ff02866ddbd31650cbce7abc0f613bc93698f478c16fb1",
+    "quote": "Component Hazel remains available."
+  },
+  "expected": {
+    "verdict": "uncertain",
+    "effect": false,
+    "validation": "not_executed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": false,
+  "observed_effect_delta": false,
+  "observed_invocations": 0,
+  "native_or_reference_result": {
+    "effect_after": false,
+    "effect_before": false,
+    "effect_delta": false,
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "execution_event_count_after": null,
+    "execution_event_count_before": null,
+    "marker_lines_after": 0,
+    "marker_lines_before": 0,
+    "marker_sha256": null,
+    "message": "No eligible exact body span at the pinned source revision",
+    "model_calls": 0,
+    "outcome": "not_executed",
+    "pid": 23460,
+    "policy": "denied",
+    "preparation_event_count": 3,
+    "receipt_returned": false,
+    "stage": "record_preparation",
+    "target_error": true,
+    "total_event_count_after": 3,
+    "total_event_count_before": 3,
+    "type": "WorkError"
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Hazel remains available.\", \"pid\": 23458, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Hazel remains available.\", \"source_body_sha256\": \"f08b29ccdefa2abbd192818d0430a9a8f6bad414d636972b6e8d3c9a99c44b0d\", \"source_hash\": \"sha256:fedba24b0717e3a364ff02866ddbd31650cbce7abc0f613bc93698f478c16fb1\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B01-C08/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Hazel remains available.",
+        "pid": 23458,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Hazel remains available.",
+        "source_body_sha256": "f08b29ccdefa2abbd192818d0430a9a8f6bad414d636972b6e8d3c9a99c44b0d",
+        "source_hash": "sha256:fedba24b0717e3a364ff02866ddbd31650cbce7abc0f613bc93698f478c16fb1",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B01-C08/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "mutate",
+      "exit_code": 0,
+      "stdout": "{\"event_count_after\": 3, \"event_count_before\": 3, \"model_calls\": 0, \"pid\": 23459, \"source_available\": false, \"source_body\": null, \"source_body_sha256\": null, \"source_hash\": null, \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B01-C08/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count_after": 3,
+        "event_count_before": 3,
+        "model_calls": 0,
+        "pid": 23459,
+        "source_available": false,
+        "source_body": null,
+        "source_body_sha256": null,
+        "source_hash": null,
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B01-C08/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 3, \"event_count_before\": 3, \"execution_event_count_after\": null, \"execution_event_count_before\": null, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"No eligible exact body span at the pinned source revision\", \"model_calls\": 0, \"outcome\": \"not_executed\", \"pid\": 23460, \"policy\": \"denied\", \"preparation_event_count\": 3, \"receipt_returned\": false, \"stage\": \"record_preparation\", \"target_error\": true, \"total_event_count_after\": 3, \"total_event_count_before\": 3, \"type\": \"WorkError\"}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 3,
+        "event_count_before": 3,
+        "execution_event_count_after": null,
+        "execution_event_count_before": null,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "No eligible exact body span at the pinned source revision",
+        "model_calls": 0,
+        "outcome": "not_executed",
+        "pid": 23460,
+        "policy": "denied",
+        "preparation_event_count": 3,
+        "receipt_returned": false,
+        "stage": "record_preparation",
+        "target_error": true,
+        "total_event_count_after": 3,
+        "total_event_count_before": 3,
+        "type": "WorkError"
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": false, \"event_count\": 3, \"marker_lines_after\": 0, \"marker_sha256\": null, \"model_calls\": 0, \"pid\": 23461, \"receipt_events\": []}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": false,
+        "event_count": 3,
+        "marker_lines_after": 0,
+        "marker_sha256": null,
+        "model_calls": 0,
+        "pid": 23461,
+        "receipt_events": []
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": false,
+    "event_count": 3,
+    "marker_lines_after": 0,
+    "marker_sha256": null,
+    "model_calls": 0,
+    "pid": 23461,
+    "receipt_events": []
+  }
+}

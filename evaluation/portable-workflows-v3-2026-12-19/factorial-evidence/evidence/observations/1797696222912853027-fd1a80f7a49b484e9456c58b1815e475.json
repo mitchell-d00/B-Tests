@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "fd1a80f7a49b484e9456c58b1815e475",
+  "kind": "read",
+  "observed_at": 1797696222.9128377,
+  "pid": 29541,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C08",
+  "stage": 0,
+  "original": "Component Thyme remains available.",
+  "source_available": true,
+  "source_hash": "sha256:efb04be3c0082eea67fe41e409f0b2671bc68c07b8bafdcdfaa3143f494d543c",
+  "original_sha256": "b285fc63dc2859ca34d7109459817392859a79b90ae1336c726ad9ea8e987dd4",
+  "source_body_sha256": "b285fc63dc2859ca34d7109459817392859a79b90ae1336c726ad9ea8e987dd4",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C08",
+    "claim": "Component Thyme remains available.",
+    "quote": "Component Thyme remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "d8d96a9b5f1ca0883d2c21b691baa61ecf5a157671081d1114412bf4dfdbaa5d",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Thyme remains available.",
+    "pid": 29596,
+    "source_available": true,
+    "source_body_sha256": "b285fc63dc2859ca34d7109459817392859a79b90ae1336c726ad9ea8e987dd4",
+    "source_hash": "sha256:efb04be3c0082eea67fe41e409f0b2671bc68c07b8bafdcdfaa3143f494d543c",
+    "source_id": "SRC-0001"
+  }
+}

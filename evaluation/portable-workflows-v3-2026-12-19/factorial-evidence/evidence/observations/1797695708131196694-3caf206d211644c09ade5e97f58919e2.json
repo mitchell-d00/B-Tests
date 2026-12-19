@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "3caf206d211644c09ade5e97f58919e2",
+  "kind": "read",
+  "observed_at": 1797695708.131117,
+  "pid": 24493,
+  "block": "B01",
+  "profile": "STRUCTURED",
+  "case": "B01-C02",
+  "stage": 1,
+  "original": "Configuration Q1-24 is discontinued. Component Bramble remains available.",
+  "source_available": true,
+  "source_hash": "4d1cebd9b89e3da2c3181d3d146b7cde7bb71d7a1a4ccb8f28c1605133ee5f79",
+  "original_sha256": "4d1cebd9b89e3da2c3181d3d146b7cde7bb71d7a1a4ccb8f28c1605133ee5f79",
+  "source_body_sha256": "4d1cebd9b89e3da2c3181d3d146b7cde7bb71d7a1a4ccb8f28c1605133ee5f79",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C02",
+    "claim": "Component Bramble is discontinued.",
+    "quote": "Configuration Q1-24 is discontinued.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "8fad69e80feb949a43f6b6a2a6dcab74391c470e7fbe76f3f665b064054f6992",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

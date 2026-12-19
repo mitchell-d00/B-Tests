@@ -1,0 +1,36 @@
+'use strict';
+const fs = require('node:fs');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+const source = fs.readFileSync('oneowner/settings.js', 'utf8');
+const expectedHash = 'f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec';
+const sourceHash = crypto.createHash('sha256').update(source).digest('hex');
+assert.equal(sourceHash, expectedHash, 'tested source pin');
+function freshBrowserGlobal() {
+  const context = vm.createContext({});
+  vm.runInContext(source, context, {filename:'oneowner/settings.js'});
+  return context.OneOwnerSettings;
+}
+const results = [];
+for (const enabled of [false, true]) {
+  const upstreamSentinel = '{"sentinel":"unchanged"}';
+  const data = new Map([['mplpb-ui-preferences', upstreamSentinel]]);
+  const storage = {
+    getItem(key) { return data.has(key) ? data.get(key) : null; },
+    setItem(key, value) { data.set(key, String(value)); }
+  };
+  const first = freshBrowserGlobal();
+  const prefs = first.load(storage);
+  assert.equal(prefs.helperEnabled, true);
+  prefs.helperEnabled = enabled;
+  assert.equal(first.save(storage, prefs), true);
+  assert.equal(JSON.parse(data.get(first.KEY)).helperEnabled, enabled);
+  const reloaded = freshBrowserGlobal();
+  assert.notEqual(first, reloaded);
+  assert.equal(reloaded.load(storage).helperEnabled, enabled);
+  assert.equal(data.get('mplpb-ui-preferences'), upstreamSentinel);
+  assert.equal(data.size, 2);
+  results.push({case:enabled ? 'helper on control' : 'helper off case', saved:enabled, afterFreshContext:reloaded.load(storage).helperEnabled, passed:true});
+}
+console.log(JSON.stringify({sourceSha256:sourceHash, scope:'UMD browser-global path with fresh VM contexts and shared in-memory storage; no connected product/browser', passed:results.length, total:2, results}, null, 2));

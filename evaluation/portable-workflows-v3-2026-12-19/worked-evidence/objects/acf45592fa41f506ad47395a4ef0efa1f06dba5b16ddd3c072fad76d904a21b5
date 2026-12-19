@@ -1,0 +1,16 @@
+from pathlib import Path
+import hashlib,json,sys
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
+import work_status
+root=Path(__file__).resolve().parent
+freeze=json.loads((root/'freeze.json').read_text())
+assert hashlib.sha256((root/'cases.json').read_bytes()).hexdigest()==freeze['cases_sha256']
+rows=[]
+for c in json.loads((root/'cases.json').read_text()):
+    actual=work_status.canonical(c['input'])
+    rows.append(dict(c,actual=actual,passed=actual==c['expected']))
+snapshots={p:hashlib.sha256(Path(p).read_bytes()).hexdigest()==pin for p,pin in freeze['pins'].items() if p.startswith('data/')}
+result={'passed':sum(r['passed'] for r in rows),'total':len(rows),'snapshots_unchanged':snapshots,'rows':rows}
+(root/(sys.argv[1]+'.json')).write_text(json.dumps(result,indent=2)+'\n')
+print(json.dumps({k:v for k,v in result.items() if k!='rows'},indent=2))
+print('Failures:',json.dumps([r for r in rows if not r['passed']]))

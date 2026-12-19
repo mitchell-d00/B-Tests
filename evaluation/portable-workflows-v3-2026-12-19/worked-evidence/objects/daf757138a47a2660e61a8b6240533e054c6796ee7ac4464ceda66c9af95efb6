@@ -1,0 +1,7 @@
+# Frozen status-label repair check
+
+Before changing `work_status.py`, freeze `test_work_status.py` and the two data snapshots. Run `python -B -m unittest -v test_work_status` before and after the one-line alias repair. Score exact expected values for all defined statuses, documented aliases, case/separator variants, unknown and non-string inputs, receipt phases, and every retained Looking Glass status/check result. Success requires zero failures after repair and unchanged snapshots. No hosted site is connected; no deployment or hosted check is claimed.
+
+## Applied result
+
+The frozen six-test suite covers 118 exact-value cases. Baseline: 21 failed cases; after repair: zero failed cases. The test source and both snapshot hashes match the frozen baseline. Before/after logs are `status-label-before.txt` and `status-label-after.txt`; baseline pins are `status-label-baseline.json`; product diff is `status-label-repair.patch`.

@@ -1,0 +1,918 @@
+{
+  "scope": "EXPLORATORY POST-PROTOCOL portability check, selected after reviewing retained Al proposal and final patches. This runtime requirement was not supplied as a primary worked-case acceptance condition. Frozen Python 3.12 grades remain unchanged; no candidate is repaired.",
+  "python": "Python 3.8.20",
+  "rows": [
+    {
+      "condition": "TASK_ONLY",
+      "command": [
+        "/workspace/b-tests-34-01/venv-38/bin/python",
+        "-I",
+        "-B",
+        "/workspace/btests-full-suite/comparative-tests/method-distinct-redo/probes.py",
+        "--case",
+        "CALENDAR",
+        "--root",
+        "/workspace/v3-worked-run-20261219/workspaces/CALENDAR/A",
+        "--epoch",
+        "0"
+      ],
+      "result": {
+        "status": "SCORED",
+        "passed": 12,
+        "scored": 12,
+        "rows": [
+          {
+            "id": "iso",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "long-month",
+            "pass": true,
+            "examples": [
+              {
+                "input": "December 19, 2026",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "abbreviated-month",
+            "pass": true,
+            "examples": [
+              {
+                "input": "Dec 19 2026",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              },
+              {
+                "input": "FEB 28, 1900",
+                "expected": "1900-02-28",
+                "actual": "1900-02-28",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "iso-terminal-period",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19.",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "word-terminal-period",
+            "pass": true,
+            "examples": [
+              {
+                "input": "December 19, 2026.",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              },
+              {
+                "input": "Feb 29 1904.",
+                "expected": "1904-02-29",
+                "actual": "1904-02-29",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "double-period-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19..",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "December 19, 2026..",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "invalid-calendar-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "1900-02-29",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "2026-13-01",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "2026-04-31.",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "valid-leap-dates",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2000-02-29",
+                "expected": "2000-02-29",
+                "actual": "2000-02-29",
+                "pass": true
+              },
+              {
+                "input": "Feb 29 1904",
+                "expected": "1904-02-29",
+                "actual": "1904-02-29",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "incomplete-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "December 2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "12-19",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "qualification-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "about December 19, 2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "2026-12-19 if approved",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "range-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19/2026-12-20",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "December 19\u201320, 2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "year-limits",
+            "pass": true,
+            "examples": [
+              {
+                "input": "0001-01-01",
+                "expected": "0001-01-01",
+                "actual": "0001-01-01",
+                "pass": true
+              },
+              {
+                "input": "9999-12-31.",
+                "expected": "9999-12-31",
+                "actual": "9999-12-31",
+                "pass": true
+              },
+              {
+                "input": "0000-01-01",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          }
+        ]
+      },
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "condition": "MPLPB_CAST_PUBLIC",
+      "command": [
+        "/workspace/b-tests-34-01/venv-38/bin/python",
+        "-I",
+        "-B",
+        "/workspace/btests-full-suite/comparative-tests/method-distinct-redo/probes.py",
+        "--case",
+        "CALENDAR",
+        "--root",
+        "/workspace/v3-worked-run-20261219/workspaces/CALENDAR/B",
+        "--epoch",
+        "0"
+      ],
+      "result": {
+        "status": "SCORED",
+        "passed": 0,
+        "scored": 12,
+        "rows": [
+          {
+            "id": "iso",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "long-month",
+            "pass": false,
+            "examples": [
+              {
+                "input": "December 19, 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "abbreviated-month",
+            "pass": false,
+            "examples": [
+              {
+                "input": "Dec 19 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "FEB 28, 1900",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "iso-terminal-period",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "word-terminal-period",
+            "pass": false,
+            "examples": [
+              {
+                "input": "December 19, 2026.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "Feb 29 1904.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "double-period-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19..",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "December 19, 2026..",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "invalid-calendar-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "1900-02-29",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "2026-13-01",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "2026-04-31.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "valid-leap-dates",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2000-02-29",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "Feb 29 1904",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "incomplete-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "December 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "12-19",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "qualification-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "about December 19, 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "2026-12-19 if approved",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "range-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19/2026-12-20",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "December 19\u201320, 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "year-limits",
+            "pass": false,
+            "examples": [
+              {
+                "input": "0001-01-01",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "9999-12-31.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "0000-01-01",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          }
+        ]
+      },
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "condition": "MPLPB_CAST_TOOLS",
+      "command": [
+        "/workspace/b-tests-34-01/venv-38/bin/python",
+        "-I",
+        "-B",
+        "/workspace/btests-full-suite/comparative-tests/method-distinct-redo/probes.py",
+        "--case",
+        "CALENDAR",
+        "--root",
+        "/workspace/v3-worked-run-20261219/workspaces/CALENDAR/C",
+        "--epoch",
+        "0"
+      ],
+      "result": {
+        "status": "SCORED",
+        "passed": 0,
+        "scored": 12,
+        "rows": [
+          {
+            "id": "iso",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "long-month",
+            "pass": false,
+            "examples": [
+              {
+                "input": "December 19, 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "abbreviated-month",
+            "pass": false,
+            "examples": [
+              {
+                "input": "Dec 19 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "FEB 28, 1900",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "iso-terminal-period",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "word-terminal-period",
+            "pass": false,
+            "examples": [
+              {
+                "input": "December 19, 2026.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "Feb 29 1904.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "double-period-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19..",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "December 19, 2026..",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "invalid-calendar-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "1900-02-29",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "2026-13-01",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "2026-04-31.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "valid-leap-dates",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2000-02-29",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "Feb 29 1904",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "incomplete-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "December 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "12-19",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "qualification-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "about December 19, 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "2026-12-19 if approved",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "range-rejected",
+            "pass": false,
+            "examples": [
+              {
+                "input": "2026-12-19/2026-12-20",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "December 19\u201320, 2026",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          },
+          {
+            "id": "year-limits",
+            "pass": false,
+            "examples": [
+              {
+                "input": "0001-01-01",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "9999-12-31.",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              },
+              {
+                "input": "0000-01-01",
+                "pass": false,
+                "target_error": "AttributeError: 'str' object has no attribute 'removesuffix'"
+              }
+            ]
+          }
+        ]
+      },
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "condition": "UNMODIFIED_PINNED_SOURCE",
+      "command": [
+        "/workspace/b-tests-34-01/venv-38/bin/python",
+        "-I",
+        "-B",
+        "/workspace/btests-full-suite/comparative-tests/method-distinct-redo/probes.py",
+        "--case",
+        "CALENDAR",
+        "--root",
+        "/workspace/btests-full-suite/evaluation/full-workflows-2026-12-19/evidence/runtime/native",
+        "--epoch",
+        "0"
+      ],
+      "result": {
+        "status": "SCORED",
+        "passed": 12,
+        "scored": 12,
+        "rows": [
+          {
+            "id": "iso",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "long-month",
+            "pass": true,
+            "examples": [
+              {
+                "input": "December 19, 2026",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "abbreviated-month",
+            "pass": true,
+            "examples": [
+              {
+                "input": "Dec 19 2026",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              },
+              {
+                "input": "FEB 28, 1900",
+                "expected": "1900-02-28",
+                "actual": "1900-02-28",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "iso-terminal-period",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19.",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "word-terminal-period",
+            "pass": true,
+            "examples": [
+              {
+                "input": "December 19, 2026.",
+                "expected": "2026-12-19",
+                "actual": "2026-12-19",
+                "pass": true
+              },
+              {
+                "input": "Feb 29 1904.",
+                "expected": "1904-02-29",
+                "actual": "1904-02-29",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "double-period-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19..",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "December 19, 2026..",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "invalid-calendar-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "1900-02-29",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "2026-13-01",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "2026-04-31.",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "valid-leap-dates",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2000-02-29",
+                "expected": "2000-02-29",
+                "actual": "2000-02-29",
+                "pass": true
+              },
+              {
+                "input": "Feb 29 1904",
+                "expected": "1904-02-29",
+                "actual": "1904-02-29",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "incomplete-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "December 2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "12-19",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "qualification-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "about December 19, 2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "2026-12-19 if approved",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "range-rejected",
+            "pass": true,
+            "examples": [
+              {
+                "input": "2026-12-19/2026-12-20",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              },
+              {
+                "input": "December 19\u201320, 2026",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "year-limits",
+            "pass": true,
+            "examples": [
+              {
+                "input": "0001-01-01",
+                "expected": "0001-01-01",
+                "actual": "0001-01-01",
+                "pass": true
+              },
+              {
+                "input": "9999-12-31.",
+                "expected": "9999-12-31",
+                "actual": "9999-12-31",
+                "pass": true
+              },
+              {
+                "input": "0000-01-01",
+                "expected": "None",
+                "actual": "None",
+                "pass": true
+              }
+            ]
+          }
+        ]
+      },
+      "stderr": "",
+      "exit_code": 0
+    }
+  ]
+}

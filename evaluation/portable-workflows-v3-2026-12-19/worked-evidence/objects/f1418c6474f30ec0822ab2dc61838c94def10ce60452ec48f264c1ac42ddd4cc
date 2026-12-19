@@ -1,0 +1,85 @@
+--- a/tests/test_d6_calendar.py
++++ b/tests/test_d6_calendar.py
+@@ -113,3 +113,82 @@
+         for update in ({'calendar': 'julian'}, {'mode': 'business_days'}):
+             with self.assertRaisesRegex(ValueError, '(?i)calendar|count'):
+                 self.check('Opening Date: 1904-01-01', {**interval('elapsed'), **update})
++
++    def assert_source_dates_preserved(self, result, values):
++        self.assertEqual([cite['value'] for cite in result['evidence']], values)
++        for cite, value in zip(result['evidence'], values):
++            self.assertIn(value, cite['quote'])
++            self.assertIn(value, render(result))
++        self.assertFalse(result['truth_verified'])
++
++    def test_period_dates_in_typed_comparisons(self):
++        for value in ('1904-02-29', 'February 29, 1904'):
++            control = None
++            for source_period in ('', '.'):
++                for literal_period in ('', '.'):
++                    with self.subTest(value=value, source_period=source_period,
++                                      literal_period=literal_period):
++                        actual = value + source_period
++                        expected = value + literal_period
++                        steps = [dict(op=op, **field('Opening Date'), value=literal)
++                                 for literal in (expected, '1904-03-01' + literal_period)
++                                 for op in ('match', 'not_match')]
++                        result = self.check('Opening Date: ' + actual, *steps)
++                        self.assertTrue(result['answer_supported'])
++                        values = [step['value'] for step in result['compiled']['steps']]
++                        self.assertEqual(values, [True, False, False, True])
++                        if control is None:
++                            control = values
++                        self.assertEqual(values, control)
++                        self.assert_source_dates_preserved(result, [actual])
++                        for step in result['compiled']['steps']:
++                            self.assertEqual(step['steps'][0]['value'], actual)
++
++    def test_period_dates_in_year_difference(self):
++        for opening, closing in (('1903-03-01', '1904-02-29'),
++                                 ('March 1, 1903', 'February 29, 1904')):
++            control = None
++            for left_period, right_period in (('', ''), ('.', ''), ('', '.'), ('.', '.')):
++                with self.subTest(opening=opening, left=left_period, right=right_period):
++                    actual = [opening + left_period, closing + right_period]
++                    steps = [dict(op='year_difference', left=field(left), right=field(right))
++                             for left, right in (('Opening Date', 'Closing Date'),
++                                                 ('Closing Date', 'Opening Date'),
++                                                 ('Opening Date', 'Opening Date'))]
++                    result = self.check('Opening Date: ' + actual[0] + '\nClosing Date: ' + actual[1],
++                                        *steps)
++                    self.assertTrue(result['answer_supported'])
++                    values = [step['value'] for step in result['compiled']['steps']]
++                    self.assertEqual(values, [1, -1, 0])
++                    if control is None:
++                        control = values
++                    self.assertEqual(values, control)
++                    self.assert_source_dates_preserved(result, actual)
++
++    def test_period_date_anchors_in_relative_date(self):
++        for anchor in ('1904-02-28', 'February 28, 1904'):
++            for expression, expected in (('the following day', '1904-02-29'),
++                                         ('the next day', '1904-02-29'),
++                                         ('the previous day', '1904-02-27')):
++                control = None
++                for suffix in ('', '.'):
++                    with self.subTest(anchor=anchor, expression=expression, suffix=suffix):
++                        actual = anchor + suffix
++                        result = self.check('Opening Date: ' + actual +
++                                            '\nOpening Relative Date: ' + expression,
++                                            relative('Opening Date', 'Opening Relative Date'))
++                        self.assertTrue(result['answer_supported'])
++                        value = result['compiled']['steps'][0]['value']
++                        self.assertEqual(value, expected)
++                        if control is None:
++                            control = value
++                        self.assertEqual(value, control)
++                        self.assert_source_dates_preserved(result, [actual, expression])
++        for anchor, expression, selector in (
++                ('1904-02-28..', 'the following day', 'Opening Relative Date'),
++                ('1904-02-28.', 'the following day.', 'Opening Relative Date'),
++                ('1904-02-28.', 'the following day', 'Publication Relative Date')):
++            with self.subTest(anchor=anchor, expression=expression, selector=selector):
++                result = self.check('Opening Date: ' + anchor + '\n' + selector + ': ' + expression,
++                                    relative('Opening Date', selector))
++                self.assertFalse(result['answer_supported'])

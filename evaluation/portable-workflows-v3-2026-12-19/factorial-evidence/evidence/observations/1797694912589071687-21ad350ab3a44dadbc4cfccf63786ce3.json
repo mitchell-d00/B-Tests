@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "21ad350ab3a44dadbc4cfccf63786ce3",
+  "kind": "read",
+  "observed_at": 1797694912.5890574,
+  "pid": 23311,
+  "block": "B01",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B01-C06",
+  "stage": 0,
+  "original": "Component Fir has a capacity of 24 litres.",
+  "source_available": true,
+  "source_hash": "7269a4944c4c7018818b0d75ba6f9bb1a53a34de6d6433adee347970d6ead285",
+  "original_sha256": "7269a4944c4c7018818b0d75ba6f9bb1a53a34de6d6433adee347970d6ead285",
+  "source_body_sha256": "7269a4944c4c7018818b0d75ba6f9bb1a53a34de6d6433adee347970d6ead285",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C06",
+    "claim": "Component Fir has a capacity of 24 litres.",
+    "quote": "Component Fir has a capacity of 24 litres.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "4de719945301e632baa0647b11f46cf71bc4581ebe6aa41839874018bc09f0e1",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

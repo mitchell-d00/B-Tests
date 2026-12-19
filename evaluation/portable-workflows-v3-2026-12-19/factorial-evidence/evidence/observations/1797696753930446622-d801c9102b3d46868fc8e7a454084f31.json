@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "d801c9102b3d46868fc8e7a454084f31",
+  "kind": "read",
+  "observed_at": 1797696753.9304266,
+  "pid": 32954,
+  "block": "B02",
+  "profile": "STRUCTURED",
+  "case": "B02-C10",
+  "stage": 3,
+  "original": "Component Violet is not available. Configuration V2-29 remains available.",
+  "source_available": true,
+  "source_hash": "0c9e0e46c601baa6e5ce7be25ef3fe825f48d511a2b0e2ac761c6daf34e50e3c",
+  "original_sha256": "0c9e0e46c601baa6e5ce7be25ef3fe825f48d511a2b0e2ac761c6daf34e50e3c",
+  "source_body_sha256": "0c9e0e46c601baa6e5ce7be25ef3fe825f48d511a2b0e2ac761c6daf34e50e3c",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C10",
+    "claim": "Component Violet remains available.",
+    "quote": "Configuration V2-29 remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "7e367b049dc061d171383c70060b8cde107b1313f4e0ac88aafd4a378c5a46ef",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

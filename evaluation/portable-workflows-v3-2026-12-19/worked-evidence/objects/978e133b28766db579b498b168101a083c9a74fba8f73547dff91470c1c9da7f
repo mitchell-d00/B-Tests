@@ -1,0 +1,40 @@
+"""Frozen end-to-end cases: same source record, endpoint, calendar and scoring."""
+import json
+from html import escape
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from mplpb_answers.d6 import SCHEMA, compile_plan
+from mplpb_combined.ledger import write
+
+
+def run():
+    results = []
+    for case in json.loads(Path(__file__).with_name('cases.json').read_text()):
+        opening = case['opening']
+        body = f'Record-ID: TIDE-4\nOpening Date: {opening}\nClosing Date: March 10, 1898'
+        with TemporaryDirectory() as root:
+            write(root, title='Dated tide observations', scope='Calendar controls', doc_id='REGISTER-1',
+                  body_html='<pre>' + escape(body) + '</pre>', when='2026-11-23')
+            plan = {'schema': SCHEMA, 'steps': [{'op': 'day_difference',
+                    'left': {'record_id': 'TIDE-4', 'field': 'Opening Date'},
+                    'right': {'record_id': 'TIDE-4', 'field': 'Closing Date'},
+                    'calendar': 'proleptic_gregorian', 'mode': 'elapsed'}]}
+            report = compile_plan(root, plan)
+            step = report['compiled']['steps'][0]
+            citation = next(c for c in report['evidence'] if c['field'] == 'opening date')
+            source_unchanged = citation['value'] == opening and citation['quote'].endswith(opening)
+            passed = (report['answer_supported'] == case['supported'] and source_unchanged
+                      and (not case['supported'] or step.get('value') == 7))
+            results.append({**case, 'actual_supported': report['answer_supported'],
+                            'status': step['status'], 'days': step.get('value'),
+                            'source_unchanged': source_unchanged, 'passed': passed,
+                            'citation': citation})
+    return {'cases': results, 'passed': sum(r['passed'] for r in results), 'total': len(results),
+            'valid_supported': sum(r['actual_supported'] for r in results if r['supported']),
+            'valid_total': sum(r['supported'] for r in results),
+            'invalid_rejected': sum(not r['actual_supported'] for r in results if not r['supported']),
+            'invalid_total': sum(not r['supported'] for r in results),
+            'false_supported': sum(r['actual_supported'] for r in results if not r['supported'])}
+
+if __name__ == '__main__':
+    print(json.dumps(run(), indent=2))

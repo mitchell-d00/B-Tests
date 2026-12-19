@@ -1,0 +1,50 @@
+{
+  "track": "source_semantics",
+  "block": "B01",
+  "case": "B01-C01",
+  "family": "supported_positive",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:09e4da1ab5f3049841d748d2242a738199dad56e3379c9caa28a86db1dc91d7a",
+    "quote": "Component Alder remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:09e4da1ab5f3049841d748d2242a738199dad56e3379c9caa28a86db1dc91d7a",
+      "quote": "Component Alder remains available."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "passed",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:09e4da1ab5f3049841d748d2242a738199dad56e3379c9caa28a86db1dc91d7a",
+          "quote": "Component Alder remains available."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "passed"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

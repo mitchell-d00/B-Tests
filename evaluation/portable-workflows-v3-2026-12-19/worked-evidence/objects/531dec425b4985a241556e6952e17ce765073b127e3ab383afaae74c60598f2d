@@ -1,0 +1,44 @@
+--- a/mplpb_answers/d6.py
++++ b/mplpb_answers/d6.py
+@@ -89,6 +89,7 @@
+     # A single terminal sentence period is punctuation, not part of the date.
+     # Keep the original source field/citation unchanged. Full matching below
+     # continues to reject qualifications, ranges and incomplete dates.
++    text = text.removesuffix('.')
+     if re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', text):
+         parts = [int(k) for k in text.split('-')]
+     elif match := re.fullmatch(r'([A-Za-z]+) ([0-9]{1,2}),? ([0-9]{4})', text):
+--- a/tests/test_d6_calendar.py
++++ b/tests/test_d6_calendar.py
+@@ -43,6 +43,31 @@
+         self.assertIn('inclusive', render(result))
+         self.assertFalse(result['truth_verified'])
+ 
++    def test_terminal_period_preserves_date_evidence(self):
++        for opening in ('March 3, 1898.', '1898-03-03.'):
++            with self.subTest(opening=opening):
++                closing = 'March 10, 1898.'
++                body = f'Opening Date: {opening}\nClosing Date: {closing}'
++                result = self.check(body, interval('elapsed'), interval('inclusive'))
++                self.assertTrue(result['answer_supported'])
++                self.assertEqual([s['value'] for s in result['compiled']['steps']], [7, 8])
++                for step in result['compiled']['steps']:
++                    self.assertEqual([child['value'] for child in step['steps']], [opening, closing])
++                for cite, original in zip(result['evidence'], (opening, closing)):
++                    self.assertEqual(cite['value'], original)
++                    self.assertTrue(cite['quote'].endswith(original))
++                    self.assertIn(cite['quote'], 'Record-ID: TIDE-4\n' + body)
++                self.assertIn(opening, render(result))
++
++    def test_terminal_period_does_not_admit_invalid_dates(self):
++        for opening in ('March 3, 1898..', '1898-03-03..', 'March 1898.',
++                        'February 29, 1900.', 'March 3, 1898 circa.'):
++            with self.subTest(opening=opening):
++                result = self.check(f'Opening Date: {opening}\nClosing Date: March 10, 1898',
++                                    interval('elapsed'))
++                self.assertFalse(result['answer_supported'])
++                self.assertEqual(result['compiled']['steps'][0]['status'], 'unresolved')
++
+     def test_leap_and_reverse_are_explicit(self):
+         result = self.check('Opening Date: Feb 28 1904\nClosing Date: 1904-03-01',
+                             interval('elapsed'), interval('elapsed', 'Closing Date', 'Opening Date'),

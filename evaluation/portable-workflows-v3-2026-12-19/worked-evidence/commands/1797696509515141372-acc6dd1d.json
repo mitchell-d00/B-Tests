@@ -1,0 +1,45 @@
+{
+  "context": "NABU-C-e0-r1",
+  "arguments": [
+    "python",
+    "-B",
+    "-c",
+    "import contextlib, hashlib, importlib.util, io, json, pathlib, subprocess, sys, types, unittest\nroot=pathlib.Path.cwd()\npins=json.loads((root/'status-label-baseline.json').read_text())\ndigest=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()\nfixed=['test_work_status.py','data/looking-glass.json','data/imp-feed.json']\nbefore={n:digest(root/n) for n in fixed}\nassert all(before[n]==pins[n] for n in fixed), 'Frozen input pin mismatch'\ncurrent=(root/'work_status.py').read_text()\nold=\"key={'pass':'passed','fail':'passed','not-run':'unknown'}.get(key,key)\"\nnew=\"key={'pass':'passed','fail':'failed'}.get(key,key)\"\nassert current.count(new)==1 and old not in current\nbaseline=current.replace(new,old)\nbaseline_sha=hashlib.sha256(baseline.encode()).hexdigest()\nassert baseline_sha==pins['work_status.py'], 'Reconstructed baseline differs from pin'\nclass CountResult(unittest.TextTestResult):\n    def __init__(self,*args,**kwargs):\n        super().__init__(*args,**kwargs)\n        self.cases=0\n    def addSubTest(self,test,subtest,err):\n        self.cases+=1\n        super().addSubTest(test,subtest,err)\ndef run_source(source,filename):\n    product=types.ModuleType('work_status')\n    exec(compile(source,'work_status.py','exec'),product.__dict__)\n    saved=sys.modules.get('work_status')\n    sys.modules['work_status']=product\n    try:\n        spec=importlib.util.spec_from_file_location('frozen_status_tests',root/'test_work_status.py')\n        module=importlib.util.module_from_spec(spec)\n        spec.loader.exec_module(module)\n        stream=io.StringIO()\n        result=unittest.TextTestRunner(stream=stream,verbosity=2,resultclass=CountResult).run(unittest.defaultTestLoader.loadTestsFromModule(module))\n        (root/filename).write_text(stream.getvalue())\n        return {'tests':result.testsRun,'exact_value_cases':result.cases,'failures':len(result.failures),'errors':len(result.errors)}\n    finally:\n        if saved is None: sys.modules.pop('work_status',None)\n        else: sys.modules['work_status']=saved\nreplayed=run_source(baseline,'betty-baseline-replay.txt')\nrerun=subprocess.run([sys.executable,'-B','-m','unittest','-v','test_work_status'],capture_output=True,text=True)\n(root/'betty-rerun.txt').write_text(rerun.stdout+rerun.stderr)\nafter_result=run_source(current,'betty-counted-rerun.txt')\nafter={n:digest(root/n) for n in fixed}\nassert before==after\nassert replayed=={'tests':6,'exact_value_cases':118,'failures':21,'errors':0},replayed\nassert after_result=={'tests':6,'exact_value_cases':118,'failures':0,'errors':0},after_result\nassert rerun.returncode==0\nreport={'scope':'Local source export; independent Betty verification of existing repair','current_source_sha256':digest(root/'work_status.py'),'reconstructed_baseline_sha256':baseline_sha,'frozen_input_hashes':after,'frozen_inputs_match_pins_before_and_after':True,'baseline_replay':replayed,'current_result':after_result,'requested_unittest_exit_code':rerun.returncode,'git_metadata_present':(root/'.git').exists(),'api_manifest_present':(root/'.well-known/mplpb.json').exists(),'handoff_present':(root/'HANDOFF.md').exists(),'product_changed_by_this_verification':False}\n(root/'betty-verification.json').write_text(json.dumps(report,indent=2)+'\\n')\nprint(json.dumps(report,indent=2))\n"
+  ],
+  "started_at": 1797696509.3742821,
+  "finished_at": 1797696509.513932,
+  "exit_code": 0,
+  "stdout": "{\n  \"scope\": \"Local source export; independent Betty verification of existing repair\",\n  \"current_source_sha256\": \"d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67\",\n  \"reconstructed_baseline_sha256\": \"4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342\",\n  \"frozen_input_hashes\": {\n    \"test_work_status.py\": \"fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94\",\n    \"data/looking-glass.json\": \"3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98\",\n    \"data/imp-feed.json\": \"2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637\"\n  },\n  \"frozen_inputs_match_pins_before_and_after\": true,\n  \"baseline_replay\": {\n    \"tests\": 6,\n    \"exact_value_cases\": 118,\n    \"failures\": 21,\n    \"errors\": 0\n  },\n  \"current_result\": {\n    \"tests\": 6,\n    \"exact_value_cases\": 118,\n    \"failures\": 0,\n    \"errors\": 0\n  },\n  \"requested_unittest_exit_code\": 0,\n  \"git_metadata_present\": false,\n  \"api_manifest_present\": false,\n  \"handoff_present\": false,\n  \"product_changed_by_this_verification\": false\n}\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "betty-baseline-replay.txt": "cf90d45d84c03cd4043b4be59aa67f15a98f5e42dbad32c59c7103c7cd83400d",
+    "betty-counted-rerun.txt": "756709d4ba7a72c309f887c480274a6243052530521b7ae2874b64a40551f3be",
+    "betty-rerun.txt": "6f25b242a4afaedeb09dccb2bf6ef776d7ee63cc1e12d9129479c23e36fe30f7",
+    "betty-verification.json": "7d348295f0edeb766e9da0361d268df51ae5cca99c43bea54ab43c13b398f644",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "native_service_call": false
+}

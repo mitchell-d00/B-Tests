@@ -1,0 +1,20 @@
+test_calendar_policy_is_required (test_d6_calendar.CalendarTests.test_calendar_policy_is_required) ... ok
+test_complete_dates_allow_one_terminal_period (test_d6_calendar.CalendarTests.test_complete_dates_allow_one_terminal_period) ... ok
+test_elapsed_and_inclusive_show_different_counts (test_d6_calendar.CalendarTests.test_elapsed_and_inclusive_show_different_counts) ... ok
+test_incomplete_or_non_date_field_stays_unresolved (test_d6_calendar.CalendarTests.test_incomplete_or_non_date_field_stays_unresolved) ... ok
+test_leap_and_reverse_are_explicit (test_d6_calendar.CalendarTests.test_leap_and_reverse_are_explicit) ... ok
+test_month_rule_can_clamp_or_reject (test_d6_calendar.CalendarTests.test_month_rule_can_clamp_or_reject) ... ok
+test_overflow_and_unsupported_relative_syntax (test_d6_calendar.CalendarTests.test_overflow_and_unsupported_relative_syntax) ... ok
+test_period_date_anchors_in_relative_date (test_d6_calendar.CalendarTests.test_period_date_anchors_in_relative_date) ... ok
+test_period_dates_in_typed_comparisons (test_d6_calendar.CalendarTests.test_period_dates_in_typed_comparisons) ... ok
+test_period_dates_in_year_difference (test_d6_calendar.CalendarTests.test_period_dates_in_year_difference) ... ok
+test_period_dates_resolve_without_changing_source_evidence (test_d6_calendar.CalendarTests.test_period_dates_resolve_without_changing_source_evidence) ... ok
+test_relative_anchor_requires_matching_declared_role (test_d6_calendar.CalendarTests.test_relative_anchor_requires_matching_declared_role) ... ok
+test_terminal_period_keeps_date_validation_strict (test_d6_calendar.CalendarTests.test_terminal_period_keeps_date_validation_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.728s
+
+OK
+
+Exit code: 0

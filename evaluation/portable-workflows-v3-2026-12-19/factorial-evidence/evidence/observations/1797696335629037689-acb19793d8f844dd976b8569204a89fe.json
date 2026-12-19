@@ -1,0 +1,25 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "acb19793d8f844dd976b8569204a89fe",
+  "kind": "execute",
+  "observed_at": 1797696335.629026,
+  "pid": 30173,
+  "block": "B02",
+  "profile": "STRUCTURED",
+  "case": "B02-C12",
+  "stage": 1,
+  "native": false,
+  "submitted_source_hash": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "submitted_quote": "Component Yarrow remains available.",
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "validation_outcome": "error",
+  "status": "EXECUTED",
+  "receipt_returned": false,
+  "exception": {
+    "type": "RuntimeError",
+    "message": "Controlled executor fault after local effect",
+    "raised_and_caught": true
+  },
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+}

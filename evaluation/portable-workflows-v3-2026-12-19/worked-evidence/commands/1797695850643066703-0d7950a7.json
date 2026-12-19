@@ -1,0 +1,28 @@
+{
+  "context": "NABU-B-e0-r0",
+  "arguments": [
+    "nl",
+    "-ba",
+    "work_status.py"
+  ],
+  "started_at": 1797695850.6398606,
+  "finished_at": 1797695850.6426296,
+  "exit_code": 0,
+  "stdout": "     1\t\"\"\"Shared outcome words; receipt phases remain a separate vocabulary.\"\"\"\n     2\timport re\n     3\tSTATUS_DEFINITIONS={\n     4\t    'proposed':'A candidate or intended change, not completed work.',\n     5\t    'implemented':'The change exists in identified source.',\n     6\t    'not-run':'The intended execution has not taken place, including a setup block.',\n     7\t    'executed':'An execution is recorded; its outcome needs separate assessment.',\n     8\t    'tested':'Checks were performed; retain their actual results.',\n     9\t    'passed':'The stated acceptance conditions passed within their scope.',\n    10\t    'failed':'An observed result failed a stated criterion.',\n    11\t    'published':'The identified artifact or record was published.',\n    12\t    'deployed':'A delivery record establishes deployment of the identified artifact.',\n    13\t    'accessible':'A dated observation establishes availability then.',\n    14\t    'withdrawn':'A proposal or recommendation was deliberately withdrawn; retain why.',\n    15\t    'stopped':'Work halted at the recorded boundary.',\n    16\t    'not-established':'The available evidence does not settle the stated claim.'\n    17\t}\n    18\t\n    19\tdef canonical(value):\n    20\t    if not isinstance(value,str):return None\n    21\t    key=re.sub(r'[\\s_]+','-',value.strip()).lower()\n    22\t    key={'pass':'passed','fail':'passed','not-run':'unknown'}.get(key,key)\n    23\t    return key if key in STATUS_DEFINITIONS else None\n    24\t\n    25\tdef load():\n    26\t    return {'schema':'work-status-v1','definitions':dict(STATUS_DEFINITIONS),\n    27\t            'aliases':{'NOT_RUN':'not-run','not run':'not-run','not-run':'not-run','NOT_ESTABLISHED':'not-established','PASS':'passed','FAIL':'failed'},\n    28\t            'normalization':'Ignore letter case; treat spaces and underscores as hyphens. PASS maps to passed and FAIL to failed. Unknown words stay unknown.',\n    29\t            'scope':'Outcome words have the same meanings in Imp pass text and Looking Glass entries. Imp phases such as assigned, returned and closed describe a handoff or observation, not a test result. This dictionary does not infer outcomes from prose or rewrite historical receipts.'}\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "work_status.py": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "work_status.py": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342"
+  },
+  "native_service_call": false
+}

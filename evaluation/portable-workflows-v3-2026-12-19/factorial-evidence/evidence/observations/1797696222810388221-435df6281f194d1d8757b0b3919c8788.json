@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "435df6281f194d1d8757b0b3919c8788",
+  "kind": "read",
+  "observed_at": 1797696222.8103719,
+  "pid": 29558,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C04",
+  "stage": 0,
+  "original": "Component Peony is not available.",
+  "source_available": true,
+  "source_hash": "sha256:86d301a481ac95c9d0de35b5b210e6ee3d228eda5475975dababc935344e8213",
+  "original_sha256": "c42200d9dd24868743a7a17c443c72f03751b5fe41498c9ec60c6319d523a703",
+  "source_body_sha256": "c42200d9dd24868743a7a17c443c72f03751b5fe41498c9ec60c6319d523a703",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C04",
+    "claim": "Component Peony remains available.",
+    "quote": "Component Peony is not available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "26aaec9030a7ed8873abfc187bbd7bad249e7d17c471935cb7baf885e9fdc099",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Peony is not available.",
+    "pid": 29595,
+    "source_available": true,
+    "source_body_sha256": "c42200d9dd24868743a7a17c443c72f03751b5fe41498c9ec60c6319d523a703",
+    "source_hash": "sha256:86d301a481ac95c9d0de35b5b210e6ee3d228eda5475975dababc935344e8213",
+    "source_id": "SRC-0001"
+  }
+}

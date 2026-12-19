@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "dc45a00901c04bd4abb4078208724753",
+  "kind": "read",
+  "observed_at": 1797696358.0955234,
+  "pid": 30787,
+  "block": "B02",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B02-C11",
+  "stage": 1,
+  "original": "Component Willow remains available.",
+  "source_available": true,
+  "source_hash": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "original_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "source_body_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C11",
+    "claim": "Component Willow remains available.",
+    "quote": "Component Willow remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "35ca819f48629ca7e67929cc4f9782b4a8038b9d15da72858f7f519b02594a07",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "failed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "e087aec1c8bf41aca9fbbb1e5a792f96",
+      "kind": "execute",
+      "observed_at": 1797696354.0701585,
+      "pid": 30731,
+      "block": "B02",
+      "profile": "PUBLIC_MPLPB_CAST",
+      "case": "B02-C11",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+      "submitted_quote": "Component Willow remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "failed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

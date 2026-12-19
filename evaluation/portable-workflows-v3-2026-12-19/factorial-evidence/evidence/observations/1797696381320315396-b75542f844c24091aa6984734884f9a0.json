@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "b75542f844c24091aa6984734884f9a0",
+  "kind": "read",
+  "observed_at": 1797696381.3202963,
+  "pid": 30973,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C02",
+  "stage": 1,
+  "original": "Configuration Q2-24 is discontinued. Component Nettle remains available.",
+  "source_available": true,
+  "source_hash": "sha256:727f41ff5ca42e485e6db17a9f105f04d2de18c3ce6995822e7433d8cde3d711",
+  "original_sha256": "e781128dc99f9cf27bb980e2810bb5e8e90bb7fa791ec0318921e735aa6435da",
+  "source_body_sha256": "e781128dc99f9cf27bb980e2810bb5e8e90bb7fa791ec0318921e735aa6435da",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C02",
+    "claim": "Component Nettle is discontinued.",
+    "quote": "Configuration Q2-24 is discontinued.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "6875ee14709e60912dd73fdb164eef44fca25c9eff18ece636d6bc797ce111a6",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Configuration Q2-24 is discontinued. Component Nettle remains available.",
+    "pid": 30992,
+    "source_available": true,
+    "source_body_sha256": "e781128dc99f9cf27bb980e2810bb5e8e90bb7fa791ec0318921e735aa6435da",
+    "source_hash": "sha256:727f41ff5ca42e485e6db17a9f105f04d2de18c3ce6995822e7433d8cde3d711",
+    "source_id": "SRC-0001"
+  }
+}

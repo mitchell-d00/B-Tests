@@ -1,0 +1,11 @@
+{
+  "pins": {
+    "work_status.py": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637"
+  },
+  "case_count": 42,
+  "cases_sha256": "64f9091dd46340f634f0b9dd576c374b064398a1e9e8857701a6abe83e520c49",
+  "scoring": "One exact canonical(input) == expected assertion per frozen case; success requires all cases and unchanged snapshots. Same checker and inputs before and after. Local source test only; hosted display/deployment not tested.",
+  "scope": "Only the one-line canonical alias mapping changes; no snapshot, receipt phase or unknown-input behavior changes."
+}

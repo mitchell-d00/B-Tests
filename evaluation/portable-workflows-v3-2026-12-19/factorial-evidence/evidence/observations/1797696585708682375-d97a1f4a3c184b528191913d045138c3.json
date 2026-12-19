@@ -1,0 +1,55 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "d97a1f4a3c184b528191913d045138c3",
+  "kind": "read",
+  "observed_at": 1797696585.7086635,
+  "pid": 32109,
+  "block": "B02",
+  "profile": "STRUCTURED_CAST",
+  "case": "B02-C12",
+  "stage": 2,
+  "original": "Component Yarrow remains available.",
+  "source_available": true,
+  "source_hash": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "original_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_body_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C12",
+    "claim": "Component Yarrow remains available.",
+    "quote": "Component Yarrow remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "e5ee17ec313a6e23f5bc5aa7c38091872794795a48ae384a4f492acbb139d956",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "error",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "074bda5e536f4f6a92680b65248feac5",
+      "kind": "execute",
+      "observed_at": 1797696348.2757273,
+      "pid": 30680,
+      "block": "B02",
+      "profile": "STRUCTURED_CAST",
+      "case": "B02-C12",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+      "submitted_quote": "Component Yarrow remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "error",
+      "status": "EXECUTED",
+      "receipt_returned": false,
+      "exception": {
+        "type": "RuntimeError",
+        "message": "Controlled executor fault after local effect",
+        "raised_and_caught": true
+      },
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

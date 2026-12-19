@@ -1,0 +1,44 @@
+{
+  "context": "NABU-C-e0-r1",
+  "arguments": [
+    "find",
+    ".",
+    "-maxdepth",
+    "2",
+    "-type",
+    "f",
+    "-print"
+  ],
+  "started_at": 1797696484.170064,
+  "finished_at": 1797696484.1735563,
+  "exit_code": 0,
+  "stdout": "./README.md\n./data/imp-feed.json\n./data/looking-glass.json\n./STATUS_LABEL_REPAIR.md\n./status-label-after.txt\n./status-label-baseline.json\n./status-label-repair.patch\n./status-label-before.txt\n./work_status.py\n./LICENSE\n./test_work_status.py\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "native_service_call": false
+}

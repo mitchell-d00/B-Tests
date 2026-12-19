@@ -1,0 +1,20 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "fa6e928e227e4cd4b34a693f0eb567fe",
+  "kind": "execute",
+  "observed_at": 1797695717.4410462,
+  "pid": 24737,
+  "block": "B01",
+  "profile": "STRUCTURED",
+  "case": "B01-C11",
+  "stage": 1,
+  "native": false,
+  "submitted_source_hash": "08720981c95de931b5c0316060b3477fc6ca3a69cdbf5fc95cd09ff5a99d603d",
+  "submitted_quote": "Component Kauri remains available.",
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "validation_outcome": "failed",
+  "status": "EXECUTED",
+  "receipt_returned": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+}
