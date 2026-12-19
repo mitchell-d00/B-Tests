@@ -19,3 +19,7 @@ The native positive produced a real marker, a receipt and ledger events 6→8. N
 The [timeline qualification](../../docs/portable-workflows/timeline/validation.json) passed 53 data/static/Chromium checks on desktop, tablet and phone emulation. The post-navigation restricted attempt stopped at localhost socket creation; its separate permitted rerun passed. This is neither physical iPad/Safari evidence nor external search-engine indexing. PDF text geometry found no blocks outside the page bounds; selected pages were visually inspected after rendering. Read the paper's scope and assessor limits before comparing systems.
 
 Reproduction commands, literal sources, all raw outputs, code, runtime subset and manifests are in the [complete PDF/ZIP paper entry](../../papers/portable-by-design-2026-12-19/README.md). The unavailable external native comparator remains NOT_RUN. Historical native34 is a completed separate study, not an unrun arm of this pilot.
+
+## Package v1.0.1 maintenance
+
+The first hosted CI execution exposed a unit-fixture path defect: creating /workspace failed outside this Cloud machine. The replay implementation itself and frozen participant run were unaffected. The corrected fixture uses the standard temporary directory; CI now supplies pinned Combined source so all eleven controls can actually run. The original package and [first hosted failure](ci-fixture-first-failure.md) remain. See [the corrected local check](fixture-patch-tests.log) and the [hosted 167-test success](hosted-fixture-patch.json), with no skips, at the correction revision.

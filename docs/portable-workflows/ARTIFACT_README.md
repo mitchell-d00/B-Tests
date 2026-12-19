@@ -1,10 +1,14 @@
-# Portable by Design · complete artifact v1.0
+# Portable by Design · complete artifact v1.0.1
 
 Mitchell D. McPhetridge · 19 December 2026
 
 This is the complete **scoped paper/study artifact**, not a copy of the full MPLPB research archive or all Nabu products. It presents the package and retains a new, narrow continuation pilot. Historical sources, new target inference and zero-inference replay remain separate.
 
 Start with **paper/Portable_by_Design_v1.0.pdf**, **paper/index.html**, or the editable **paper/PORTABLE_BY_DESIGN.md**. Open **timeline/index.html** for the searchable, source-linked 2024–2026 index. Its 36 selected records remain readable without JavaScript. The published artifact is at https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/ and its repository review is https://github.com/mitchell-d00/B-Tests/pull/24.
+
+## Package maintenance
+
+Package v1.0.1 corrects the replay unit fixture to use a standard temporary directory instead of this machine's /workspace path, and retains the first hosted CI failure plus the pinned-runtime CI configuration and separate 167-test hosted pass. The manuscript remains v1.0. Frozen protocol, targets, grades, runtime and replay behavior are unchanged. The original v1.0 ZIP is preserved beside this patch; its SHA-256 is b708788d5bc2ceb341c70d37d2baf961248c903120ea3dc7b18108325dac9e6b.
 
 ## What the new run found
 

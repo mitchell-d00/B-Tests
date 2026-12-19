@@ -11,7 +11,7 @@ import shutil
 import zipfile
 
 ROOT=Path(__file__).resolve().parents[2]
-NAME='Portable_by_Design_v1.0_complete.zip'
+NAME='Portable_by_Design_v1.0.1_complete.zip'
 
 
 def digest(raw):return hashlib.sha256(raw).hexdigest()
@@ -57,7 +57,7 @@ def main():
     q=stage/'qualification/README.md';q.write_text(q.read_text().replace('../portable-workflows/README.md','../evidence/README.md').replace('../../docs/portable-workflows/timeline/','../timeline/').replace('../../papers/portable-by-design-2026-12-19/README.md','../README.md'))
     q=stage/'comparative-tests/portable-workflows/README.md';q.write_text(q.read_text().replace('../../docs/portable-workflows/timeline/','../../timeline/').replace('../../docs/paper/','../../paper/').replace('../../evaluation/portable-workflows-qualification/','../../qualification/'))
     members={p.relative_to(stage).as_posix():{'bytes':p.stat().st_size,'sha256':digest(p.read_bytes())} for p in files(stage)}
-    (stage/'PACKAGE_MANIFEST.json').write_text(json.dumps({'schema':'portable-by-design-complete-v1','version':'1.0','freeze_revision':'35a99cb0934c43db2e1a471eb863dc3139a13af8','members':members},indent=2)+'\n')
+    (stage/'PACKAGE_MANIFEST.json').write_text(json.dumps({'schema':'portable-by-design-complete-v1','version':'1.0.1','freeze_revision':'35a99cb0934c43db2e1a471eb863dc3139a13af8','members':members},indent=2)+'\n')
     destination=ROOT/'papers/portable-by-design-2026-12-19';destination.mkdir(parents=True,exist_ok=True)
     archive=destination/NAME
     with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
@@ -73,6 +73,8 @@ def main():
     for src,dst in [('docs/paper','paper'),('docs/portable-workflows/timeline','timeline')]:
         for path in files(ROOT/src):copy(path,site/dst/path.relative_to(ROOT/src))
     copy(archive,site/NAME);(site/(NAME+'.sha256')).write_text(checksum)
+    for old in ['Portable_by_Design_v1.0_complete.zip','Portable_by_Design_v1.0_complete.zip.sha256']:
+        copy(destination/old,site/old)
     (site/'.nojekyll').write_text('')
     (site/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/sitemap.xml\n')
     urls=['','paper/','timeline/']
