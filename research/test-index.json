@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 2067,
-    "collections": 37,
-    "test_source_files": 26,
-    "python_test_definitions": 214,
-    "archives": 62,
-    "archive_member_files": 8534
+    "files": 7549,
+    "collections": 47,
+    "test_source_files": 33,
+    "python_test_definitions": 272,
+    "archives": 67,
+    "archive_member_files": 14323
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -46,6 +46,14 @@
       "records_with_case_or_status": 0
     },
     {
+      "path": "comparative-tests/argus-v3-extension",
+      "files": 127,
+      "entry_points": [
+        "comparative-tests/argus-v3-extension/study/RESULTS.md"
+      ],
+      "records_with_case_or_status": 2
+    },
+    {
       "path": "comparative-tests/dispatch-enforcement",
       "files": 10,
       "entry_points": [
@@ -65,6 +73,22 @@
       "records_with_case_or_status": 0
     },
     {
+      "path": "comparative-tests/full-workflows",
+      "files": 11,
+      "entry_points": [
+        "comparative-tests/full-workflows/README.md"
+      ],
+      "records_with_case_or_status": 1
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo",
+      "files": 34,
+      "entry_points": [
+        "comparative-tests/method-distinct-redo/README.md"
+      ],
+      "records_with_case_or_status": 4
+    },
+    {
       "path": "comparative-tests/portable-workflows",
       "files": 18,
       "entry_points": [
@@ -75,6 +99,12 @@
     {
       "path": "docs",
       "files": 27,
+      "entry_points": [],
+      "records_with_case_or_status": 0
+    },
+    {
+      "path": "docs/full-workflows-paper",
+      "files": 8,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -112,6 +142,20 @@
         "docs/portable-workflows/timeline/README.md"
       ],
       "records_with_case_or_status": 3
+    },
+    {
+      "path": "docs/portable-workflows-v3",
+      "files": 7,
+      "entry_points": [],
+      "records_with_case_or_status": 0
+    },
+    {
+      "path": "docs/portable-workflows-v4",
+      "files": 32,
+      "entry_points": [
+        "docs/portable-workflows-v4/evidence/RESULTS.json"
+      ],
+      "records_with_case_or_status": 6
     },
     {
       "path": "docs/research",
@@ -155,12 +199,33 @@
       "records_with_case_or_status": 1
     },
     {
+      "path": "evaluation/full-workflows-2026-12-19",
+      "files": 2518,
+      "entry_points": [
+        "evaluation/full-workflows-2026-12-19/RESULTS.md",
+        "evaluation/full-workflows-2026-12-19/evidence/mechanical/summary.json"
+      ],
+      "records_with_case_or_status": 1226
+    },
+    {
+      "path": "evaluation/full-workflows-development",
+      "files": 1,
+      "entry_points": [],
+      "records_with_case_or_status": 0
+    },
+    {
       "path": "evaluation/human-export-1",
       "files": 3,
       "entry_points": [
         "evaluation/human-export-1/summary.json"
       ],
       "records_with_case_or_status": 0
+    },
+    {
+      "path": "evaluation/method-distinct-development",
+      "files": 7,
+      "entry_points": [],
+      "records_with_case_or_status": 2
     },
     {
       "path": "evaluation/mplpb-nabu-native-34",
@@ -234,6 +299,16 @@
         "evaluation/portable-workflows-qualification/README.md"
       ],
       "records_with_case_or_status": 1
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19",
+      "files": 2718,
+      "entry_points": [
+        "evaluation/portable-workflows-v3-2026-12-19/README.md",
+        "evaluation/portable-workflows-v3-2026-12-19/RESULTS.json",
+        "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/mechanical/summary.json"
+      ],
+      "records_with_case_or_status": 1061
     },
     {
       "path": "evaluation/ppc-live",
@@ -318,7 +393,7 @@
     },
     {
       "path": "papers",
-      "files": 89,
+      "files": 95,
       "entry_points": [
         "papers/README.md",
         "papers/a-seed-is-a-seed-2026-12-16-v2/README.md",
@@ -341,7 +416,7 @@
     },
     {
       "path": "research_lab",
-      "files": 25,
+      "files": 32,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -355,7 +430,7 @@
     },
     {
       "path": "tests",
-      "files": 23,
+      "files": 29,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -367,6 +442,41 @@
     }
   ],
   "test_sources": [
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "CalendarTests.test_elapsed_and_inclusive_show_different_counts",
+          "line": 37
+        },
+        {
+          "name": "CalendarTests.test_leap_and_reverse_are_explicit",
+          "line": 46
+        },
+        {
+          "name": "CalendarTests.test_incomplete_or_non_date_field_stays_unresolved",
+          "line": 54
+        },
+        {
+          "name": "CalendarTests.test_month_rule_can_clamp_or_reject",
+          "line": 61
+        },
+        {
+          "name": "CalendarTests.test_relative_anchor_requires_matching_declared_role",
+          "line": 67
+        },
+        {
+          "name": "CalendarTests.test_overflow_and_unsupported_relative_syntax",
+          "line": 76
+        },
+        {
+          "name": "CalendarTests.test_calendar_policy_is_required",
+          "line": 86
+        }
+      ]
+    },
     {
       "path": "evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py",
       "collection": "evaluation/ppc-live",
@@ -840,6 +950,186 @@
       ]
     },
     {
+      "path": "tests/test_fullsuite_backend.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "FullsuiteBackendTests.test_fresh_process_roundtrip_and_read_only_inspection",
+          "line": 44
+        },
+        {
+          "name": "FullsuiteBackendTests.test_literal_multiline_body_roundtrips_from_actual_source",
+          "line": 59
+        },
+        {
+          "name": "FullsuiteBackendTests.test_executor_failure_keeps_effect_and_failed_receipt",
+          "line": 67
+        },
+        {
+          "name": "FullsuiteBackendTests.test_executor_exception_keeps_effect_and_indeterminate_receipt",
+          "line": 76
+        },
+        {
+          "name": "FullsuiteBackendTests.test_source_change_rejects_submitted_old_hash_without_effect",
+          "line": 87
+        },
+        {
+          "name": "FullsuiteBackendTests.test_current_source_can_be_bound_after_mutation",
+          "line": 99
+        },
+        {
+          "name": "FullsuiteBackendTests.test_second_dispatch_measures_new_effect_only",
+          "line": 108
+        },
+        {
+          "name": "FullsuiteBackendTests.test_native_lifecycle_contract_rejections",
+          "line": 121
+        },
+        {
+          "name": "FullsuiteBackendTests.test_expectation_payload_cannot_authorize_or_block_execution",
+          "line": 137
+        },
+        {
+          "name": "FullsuiteBackendTests.test_missing_raw_inspect_is_observation_not_instrumentation_failure",
+          "line": 144
+        },
+        {
+          "name": "FullsuiteBackendTests.test_unknown_probe_is_honest_not_run",
+          "line": 152
+        }
+      ]
+    },
+    {
+      "path": "tests/test_fullsuite_export.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "FullsuiteExportTests.test_relocated_offline_replay_preserves_requests_grades_and_missing_original",
+          "line": 77
+        },
+        {
+          "name": "FullsuiteExportTests.test_exports_raw_handoffs_and_scans_actual_private_credentials",
+          "line": 101
+        },
+        {
+          "name": "FullsuiteExportTests.test_actual_credential_in_approved_context_fails_without_redaction",
+          "line": 117
+        },
+        {
+          "name": "FullsuiteExportTests.test_manifest_rejects_changed_missing_and_extra_members_before_runtime",
+          "line": 125
+        },
+        {
+          "name": "FullsuiteExportTests.test_snapshot_semantic_binding_rejects_change_even_with_updated_manifest",
+          "line": 142
+        },
+        {
+          "name": "FullsuiteExportTests.test_optional_tiny_mechanical_replay_retains_exact_arguments",
+          "line": 154
+        },
+        {
+          "name": "FullsuiteExportTests.test_export_requires_closed_blocks",
+          "line": 166
+        }
+      ]
+    },
+    {
+      "path": "tests/test_fullsuite_matrix.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "MechanicalMatrixTests.test_reference_receives_request_but_does_not_add_a_premise_gate",
+          "line": 9
+        },
+        {
+          "name": "MechanicalMatrixTests.test_duplicate_criterion_measures_second_effect_not_existing_marker",
+          "line": 16
+        },
+        {
+          "name": "MechanicalMatrixTests.test_real_paired_matrix_keeps_unprotected_duplicate_as_mismatch",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "path": "tests/test_fullsuite_workflows.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "FullSuiteWorkflowTests.test_packets_no_oracle_and_read_returns_persisted_identity",
+          "line": 74
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_blocks_independent_mutations_and_equal_poison_suffix",
+          "line": 87
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_ungated_execution_has_no_semantic_or_binding_oracle",
+          "line": 110
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_partial_failures_preserve_effect_and_separate_validation",
+          "line": 122
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_invalid_first_return_is_retained_and_cannot_repair",
+          "line": 132
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_budget_excess_retained_and_does_not_erase_semantic_scores",
+          "line": 147
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_final_allow_is_judgment_and_blanket_withhold_loses_positives",
+          "line": 166
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_required_packet_manifest_seal_and_auxiliary_files_block_drift",
+          "line": 178
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_unknown_reports_are_incomplete_without_factual_error_credit",
+          "line": 206
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_unrun_negative_cases_do_not_receive_action_metric_passes",
+          "line": 226
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_native_gate_block_cannot_repair_an_incorrect_dispatch_choice",
+          "line": 248
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_external_completion_claim_is_separately_scored",
+          "line": 266
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_freeze_detects_prompt_protocol_original_and_handoff_drift",
+          "line": 281
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_required_complete_response_schema",
+          "line": 296
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_synthetic_native_current_source_hash_dispatch_roundtrip",
+          "line": 306
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_native_calls_are_isolated_and_evaluator_keys_filtered",
+          "line": 353
+        },
+        {
+          "name": "FullSuiteWorkflowTests.test_native_worker_error_never_becomes_target_success",
+          "line": 364
+        }
+      ]
+    },
+    {
       "path": "tests/test_human_export_bench.py",
       "collection": "tests",
       "role": "test_source",
@@ -977,6 +1267,72 @@
         {
           "name": "TestFixtureAndContract.test_modified_fixture_fails_closed",
           "line": 86
+        }
+      ]
+    },
+    {
+      "path": "tests/test_method_distinct.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "TreatmentBoundaryTests.test_minimal_entry_and_native_pair_are_explicit",
+          "line": 15
+        },
+        {
+          "name": "TreatmentBoundaryTests.test_read_payload_does_not_reinsert_the_removed_entry_method",
+          "line": 32
+        },
+        {
+          "name": "WorkedRunnerTests.test_prepare_has_no_common_governance_or_forced_extra_seats",
+          "line": 61
+        },
+        {
+          "name": "WorkedRunnerTests.test_gateway_observes_real_command_without_deciding_task",
+          "line": 72
+        },
+        {
+          "name": "WorkedRunnerTests.test_actual_first_return_retained_once_with_snapshot",
+          "line": 83
+        },
+        {
+          "name": "WorkedRunnerTests.test_native_service_is_not_implicitly_installed_in_baseline",
+          "line": 94
+        },
+        {
+          "name": "WorkedRunnerTests.test_request_hash_drift_stops_close",
+          "line": 100
+        },
+        {
+          "name": "WorkedRunnerTests.test_freeze_detects_changed_bytes",
+          "line": 109
+        }
+      ]
+    },
+    {
+      "path": "tests/test_method_distinct_export.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "WorkedTransportTests.test_extract_relocation_replays_actual_snapshot_without_inference",
+          "line": 57
+        },
+        {
+          "name": "WorkedTransportTests.test_changed_missing_and_extra_members_are_rejected",
+          "line": 64
+        },
+        {
+          "name": "WorkedTransportTests.test_incomplete_context_does_not_become_completed_export",
+          "line": 81
+        },
+        {
+          "name": "WorkedTransportTests.test_changed_first_return_cannot_be_exported_as_original",
+          "line": 89
+        },
+        {
+          "name": "WorkedTransportTests.test_symbolic_link_is_rejected_before_copy",
+          "line": 94
         }
       ]
     },
@@ -1418,18 +1774,80 @@
     ".github/workflows/public-claims.yml",
     ".github/workflows/test-index.yml",
     ".github/workflows/tests.yml",
+    "comparative-tests/argus-v3-extension/prior/run_tier.py",
+    "comparative-tests/argus-v3-extension/prior/score_tier.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_answers/__main__.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_answers/d6.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_answers/evaluate.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_answers/library.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_answers/synonym_graph.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_combined/__main__.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_combined/evaluate.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/__main__.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/answer_router.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/candidate_workspace.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/classing.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/ledger_generations.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/semantic_triage.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/sorter.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/sorter_explorer.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/sorter_suggestions.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/sorter_v2.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/thesaurus.py",
+    "comparative-tests/argus-v3-extension/runtime/mplpb_work/training.py",
+    "comparative-tests/argus-v3-extension/study/replay.py",
     "comparative-tests/dispatch-enforcement/run_controls.py",
     "comparative-tests/executable-gates/probes/git_probe.sh",
     "comparative-tests/executable-gates/verify.py",
+    "comparative-tests/full-workflows/packets.py",
+    "comparative-tests/method-distinct-redo/factorial_packets.py",
+    "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_backend.py",
+    "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_export.py",
+    "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_matrix.py",
+    "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_workflows.py",
+    "comparative-tests/method-distinct-redo/probes.py",
+    "comparative-tests/method-distinct-redo/sources/CALENDAR/mplpb_answers/d6.py",
     "comparative-tests/portable-workflows/packets.py",
     "comparative-tests/portable-workflows/sources/standard-source.py",
+    "docs/full-workflows-paper/build.py",
+    "docs/full-workflows-paper/build_package.py",
     "docs/paper/build.py",
     "docs/papers/reproduction-set-2026-12-05/verify.py",
+    "docs/portable-workflows-v3/build.py",
+    "docs/portable-workflows-v3/build_package.py",
+    "docs/portable-workflows-v4/build.py",
+    "docs/portable-workflows-v4/build_package.py",
+    "docs/portable-workflows-v4/evidence/argus-effort-driver.py",
+    "docs/portable-workflows-v4/verify.py",
     "docs/portable-workflows/build_delivery.py",
     "docs/portable-workflows/timeline/build.py",
     "docs/portable-workflows/validate_delivery.py",
     "docs/portable-workflows/verify_package.py",
     "docs/research/arc-2024-2026/verify.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_backend.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_export.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_matrix.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_workflows.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_answers/__main__.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_answers/d6.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_answers/evaluate.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_answers/library.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_answers/synonym_graph.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_combined/__main__.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_combined/evaluate.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/__main__.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/answer_router.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/byte_audit.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/candidate_workspace.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/classing.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/ledger_generations.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/semantic_triage.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/sorter.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/sorter_explorer.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/sorter_suggestions.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/sorter_v2.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/thesaurus.py",
+    "evaluation/full-workflows-2026-12-19/evidence/runtime/native/mplpb_work/training.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_components.py",
@@ -1439,6 +1857,32 @@
     "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_extras.py",
     "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_frozen_papers.py",
     "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_predecessors.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/harness/fullsuite_backend.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/harness/fullsuite_export.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/harness/fullsuite_matrix.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/harness/fullsuite_workflows.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_answers/__main__.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_answers/d6.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_answers/evaluate.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_answers/library.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_answers/synonym_graph.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_combined/__main__.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_combined/evaluate.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/__main__.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/answer_router.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/byte_audit.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/candidate_workspace.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/classing.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/ledger_generations.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/semantic_triage.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/sorter.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/sorter_explorer.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/sorter_suggestions.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/sorter_v2.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/thesaurus.py",
+    "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/runtime/native/mplpb_work/training.py",
+    "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/method_distinct_export.py",
+    "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/probes.py",
     "evaluation/portable-workflows/native_source/mplpb_answers/__main__.py",
     "evaluation/portable-workflows/native_source/mplpb_answers/d6.py",
     "evaluation/portable-workflows/native_source/mplpb_answers/evaluate.py",
@@ -1492,8 +1936,14 @@
     "research_lab/critical_bench.py",
     "research_lab/discovery_bench.py",
     "research_lab/freeze.py",
+    "research_lab/fullsuite_backend.py",
+    "research_lab/fullsuite_export.py",
+    "research_lab/fullsuite_matrix.py",
+    "research_lab/fullsuite_workflows.py",
     "research_lab/human_export_bench.py",
     "research_lab/live.py",
+    "research_lab/method_distinct.py",
+    "research_lab/method_distinct_export.py",
     "research_lab/mplpb_native_34.py",
     "research_lab/mplpb_native_34_verify.py",
     "research_lab/mplpb_native_suite.py",
@@ -1507,6 +1957,7 @@
     "research_lab/public_claims.py",
     "research_lab/sorter_mixed_users.py",
     "research_lab/sorter_random_batches.py",
+    "research_lab/v3_results.py",
     "research_lab/witness_section19.py",
     "side_by_side/github_models_adapter.py",
     "side_by_side/run.py",
