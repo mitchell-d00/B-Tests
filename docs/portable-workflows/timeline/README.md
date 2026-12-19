@@ -1,6 +1,8 @@
 # Public MPLPB timeline · 2024–2026
 
-Open **[the searchable timeline](index.html)**. The page contains all 36 records in static HTML; its filters run locally. The same records are available in [timeline.json](timeline.json). Use the year, topic, date-kind and status filters together, or share the resulting query string. The page includes ordinary source links, descriptive metadata and structured collection data for crawlers. External search-engine inclusion and ranking remain outside this index's control.
+**[Explore this timeline directly in B-Tests](EXPLORE.md)** · **[Open the interactive timeline](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/)** · [HTML source](index.html).
+
+ The page contains all 36 records in static HTML; its filters run locally. The same records are available in [timeline.json](timeline.json). Use the year, topic, date-kind and status filters together, or share the resulting query string. The page includes ordinary source links, descriptive metadata and structured collection data for crawlers. External search-engine inclusion and ranking remain outside this index's control.
 
 This is a selected, retrospective source index, prepared on **19 December 2026**. It follows the progression from local named-file/prompt practice to globally accessible public MPLPB, explicit constraints and executable implementations. Public MPLPB remains a prompt-level framework alongside its coded forms. The cast supports work across those forms. Neither the catalog nor a role name implies that a process is running or an operation occurred.
 

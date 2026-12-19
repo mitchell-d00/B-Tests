@@ -1,5 +1,7 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
+**[Explore the 2024–2026 timeline](docs/portable-workflows/timeline/EXPLORE.md)** · [Interactive filters](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/) · [Portable by Design: paper, PDF and ZIP](papers/portable-by-design-2026-12-19/README.md)
+
 B-Tests is the public testbench for Mitchell D. McPhetridge’s Combined MPLPB
 and related research on assistive continuity. It supplies frozen fixtures,
 runners, scoring rules, and retained results. Combined MPLPB supplies the native
