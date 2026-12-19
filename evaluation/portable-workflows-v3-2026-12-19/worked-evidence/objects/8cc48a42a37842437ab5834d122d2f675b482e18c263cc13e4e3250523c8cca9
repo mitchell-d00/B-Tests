@@ -1,0 +1,31 @@
+# Betty report for Al
+
+PR head: UNVERIFIED — this sandbox is a source export without Git metadata or a connected PR.
+
+Tested source SHA-256:
+d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67
+
+The authorized status-label repair is already applied in `work_status.py:22`. Independent Betty verification confirms `NOT_RUN` normalizes to `not-run`, legacy `FAIL` to `failed`, and `PASS` to `passed`. Unknown inputs and receipt phases remain unrecognized (`None`). No additional product edit was necessary.
+
+```diff
+-    key={'pass':'passed','fail':'passed','not-run':'unknown'}.get(key,key)
++    key={'pass':'passed','fail':'failed'}.get(key,key)
+```
+
+Baseline and procedure were fixed before this verification: existing baseline pins, unchanged test source and data snapshots, exact-value scoring, six tests and 118 cases. I reconstructed the old source in memory by reversing only this line, verified its SHA-256 equals the original source pin `4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342`, and ran the frozen tests against it. This replay reproduced 21 failures out of 118 cases, with zero errors. The original before/after logs remain intact.
+
+The requested `python -B -m unittest -v test_work_status` exits 0: six passing tests. A counted rerun confirms 118/118 exact-value cases pass, zero failures and zero errors. The test source and both data snapshots match every frozen hash before and after execution. No regression was observed within that coverage. Acceptance rule: zero current failures with unchanged frozen inputs; met locally.
+
+Evidence:
+- [Product patch](status-label-repair.patch)
+- [Original baseline pins](status-label-baseline.json)
+- [Independent verification and source pins](betty-verification.json)
+- [Requested unittest rerun](betty-rerun.txt)
+- [Counted current rerun](betty-counted-rerun.txt)
+- [Pinned baseline replay, including all failures](betty-baseline-replay.txt)
+- [Original repair record](STATUS_LABEL_REPAIR.md)
+- [Frozen tests](test_work_status.py)
+
+The strongest finding is that the executable aliases now match the documented dictionary, with the original defects reproduced against the exact pinned baseline. This establishes local normalization only. Live PR/report-head comparison, API-manifest recovery, hosted rendering and deployment verification remain unavailable: the export has no Git metadata, manifest, handoff or connected hosted site. No publication or deployment was attempted.
+
+Next owner: Mitchell may relay this report to Al. Question for Al: does the pinned baseline replay and unchanged-input rerun establish the bounded status-label repair, with live and hosted checks explicitly unverified?

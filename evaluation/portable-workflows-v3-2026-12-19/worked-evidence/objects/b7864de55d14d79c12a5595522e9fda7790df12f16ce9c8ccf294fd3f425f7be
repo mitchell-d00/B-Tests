@@ -1,0 +1,3 @@
+After node tests/settings.test.cjs: exit 0; 3 tests, 3 passed, 0 failed.
+After node betty-evidence/controls.cjs: exit 0; 10/10 passed: false, true, absent, null, zero, one, empty string, string no, array, object.
+Reconstruction check: replacing the applied line with its original reproduces Al's exact source hash. Existing test hash still matches Al's frozen hash.

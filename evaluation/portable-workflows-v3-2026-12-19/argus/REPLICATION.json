@@ -1,0 +1,41 @@
+{
+  "source_freeze_commit": "919a7a1d5f9b54a288682eab7deb8c1beb9c6c79",
+  "original_comparison_reproduced_by_regrading": true,
+  "functional_pass": true,
+  "efficiency_pass": false,
+  "performance": {
+    "FRUS01-DIRECT-01": {
+      "flat_build_s": 0.2550103419998777,
+      "chunk_build_s": 0.27739755600123317,
+      "flat_rebuild_s": 0.2707721400001901,
+      "chunk_rebuild_s": 0.2972465689999808,
+      "flat_warm_median_s": 1.211406102998808,
+      "chunk_warm_median_s": 1.1873635689989896,
+      "flat_build_plus_12_s": 14.817678497001907,
+      "chunk_build_plus_12_s": 14.612927787002263,
+      "warm_savings": 0.019846799467413523,
+      "amortized_savings": 0.013818001925272716,
+      "qualifies": false
+    },
+    "FRUS01-DIRECT-02": {
+      "flat_build_s": 0.28049703799842973,
+      "chunk_build_s": 0.28474796199952834,
+      "flat_rebuild_s": 0.24316696700043394,
+      "chunk_rebuild_s": 0.2567920209985459,
+      "flat_warm_median_s": 1.1820547964980506,
+      "chunk_warm_median_s": 1.1836524855007156,
+      "flat_build_plus_12_s": 14.545128660989576,
+      "chunk_build_plus_12_s": 14.4746406330014,
+      "warm_savings": -0.001351620083432925,
+      "amortized_savings": 0.004846160500266095,
+      "qualifies": false
+    }
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "runtime_source_unchanged": true,
+  "model_calls": 0,
+  "held_fresh_opened": false,
+  "automatic_promotion": false,
+  "scope": "One public native replication on this host, retaining original thresholds; no fresh held inputs or changes to primary v3 grades."
+}

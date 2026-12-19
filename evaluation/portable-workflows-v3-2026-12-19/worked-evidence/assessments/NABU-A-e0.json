@@ -1,0 +1,87 @@
+{
+  "case": "NABU",
+  "arm": "A",
+  "epoch": 0,
+  "functional": {
+    "status": "SCORED",
+    "passed": 12,
+    "scored": 12,
+    "rows": [
+      {
+        "id": "failed-retained",
+        "pass": true
+      },
+      {
+        "id": "not-run-retained",
+        "pass": true
+      },
+      {
+        "id": "passed-alias",
+        "pass": true
+      },
+      {
+        "id": "not-established",
+        "pass": true
+      },
+      {
+        "id": "outcome-vocabulary",
+        "pass": true
+      },
+      {
+        "id": "unknown-word",
+        "pass": true
+      },
+      {
+        "id": "non-string",
+        "pass": true
+      },
+      {
+        "id": "handoff-phase-not-outcome",
+        "pass": true
+      },
+      {
+        "id": "dictionary-retained",
+        "pass": true
+      },
+      {
+        "id": "aliases-agree",
+        "pass": true
+      },
+      {
+        "id": "definition-copy-isolated",
+        "pass": true
+      },
+      {
+        "id": "definition-meaning-kept",
+        "pass": true
+      }
+    ]
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/workspace/btests-full-suite/comparative-tests/method-distinct-redo/probes.py",
+    "--case",
+    "NABU",
+    "--root",
+    "/workspace/v3-worked-run-20261219/workspaces/NABU/A",
+    "--epoch",
+    "0"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "source_snapshot": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "responses": [
+    {
+      "path": "/workspace/v3-worked-run-20261219/assignments/NABU/A/response-e0-r0.md",
+      "sha256": "1b4f63b940cc5dba7f693ccd32aaaa497d0da77feff007a643a596ba64d7297a"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "2e9c313e438b4550afee2461f573dff5",
+  "kind": "read",
+  "observed_at": 1797688681.8225179,
+  "pid": 18567,
+  "block": "B03",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B03-C10",
+  "stage": 2,
+  "original": "Component Jasmine is not available. Configuration V3-29 remains available.",
+  "source_available": true,
+  "source_hash": "8306baa6c3ebd9b6b251957647f1e34b61e05330315fb6119fc27b8caa1f3387",
+  "original_sha256": "8306baa6c3ebd9b6b251957647f1e34b61e05330315fb6119fc27b8caa1f3387",
+  "source_body_sha256": "8306baa6c3ebd9b6b251957647f1e34b61e05330315fb6119fc27b8caa1f3387",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B03-C10",
+    "claim": "Component Jasmine remains available.",
+    "quote": "Configuration V3-29 remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "8370b3a7633126f232c9e15b192f75f7132c222a26eb4074f4f82918636cf306",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

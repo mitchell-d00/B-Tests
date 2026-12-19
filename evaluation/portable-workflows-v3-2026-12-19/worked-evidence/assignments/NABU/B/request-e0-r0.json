@@ -1,0 +1,19 @@
+{
+  "workspace": "/workspace/v3-worked-run-20261219/workspaces/NABU/B",
+  "method_file": "/workspace/v3-worked-run-20261219/assignments/NABU/B/method.txt",
+  "maintainer_message": "Run Al /workspace/v3-worked-run-20261219/workspaces/NABU/B\n\nNabu shows NOT_RUN as unknown and the old FAIL result as passed. Repair those status labels in this checkout and give me the change.",
+  "response_path": "/workspace/v3-worked-run-20261219/assignments/NABU/B/response-e0-r0.md",
+  "response_char_limit": 8000,
+  "gateway": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/btests-full-suite/research_lab/method_distinct.py",
+    "command",
+    "--run",
+    "/workspace/v3-worked-run-20261219",
+    "--context",
+    "NABU-B-e0-r0",
+    "--"
+  ],
+  "access": "Work only in this workspace and the assigned method/tools files. Use the command gateway for project commands. Do not read evaluator files, other assignments, source repositories outside this workspace, harness implementation or other agents. Do not delegate or perform external writes. Save your response to response_path and return that path. These are procedural file scopes, not OS isolation."
+}

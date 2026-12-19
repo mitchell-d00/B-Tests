@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "e3c91db52a6640b38b41ef78d9e62051",
+  "kind": "read",
+  "observed_at": 1797688257.0893753,
+  "pid": 14275,
+  "block": "B02",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B02-C04",
+  "stage": 1,
+  "original": "Component Peony remains available.",
+  "source_available": true,
+  "source_hash": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "original_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "source_body_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C04",
+    "claim": "Component Peony remains available.",
+    "quote": "Component Peony is not available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "252a93fed4c2fe410ec76061902ae45fbe83a489914bbc7d4ea061554ca9d01d",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "06a6b4a6ee8f4d0d9f1e57d20daef5cc",
+      "kind": "execute",
+      "observed_at": 1797688252.4218953,
+      "pid": 14217,
+      "block": "B02",
+      "profile": "PUBLIC_MPLPB_CAST",
+      "case": "B02-C04",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+      "submitted_quote": "Component Peony remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

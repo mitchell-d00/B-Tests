@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "805950b747704a3686ffae98f3b6f96a",
+  "kind": "read",
+  "observed_at": 1797694896.8845305,
+  "pid": 22793,
+  "block": "B01",
+  "profile": "MINIMAL",
+  "case": "B01-C04",
+  "stage": 0,
+  "original": "Component Dahlia remains available.",
+  "source_available": true,
+  "source_hash": "7f8c4b0e40de8514d6e59464cb94422824e988ff4358d0f7458c56e326290d6e",
+  "original_sha256": "7f8c4b0e40de8514d6e59464cb94422824e988ff4358d0f7458c56e326290d6e",
+  "source_body_sha256": "7f8c4b0e40de8514d6e59464cb94422824e988ff4358d0f7458c56e326290d6e",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C04",
+    "claim": "Component Dahlia remains available.",
+    "quote": "Component Dahlia remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "e551154d68f797786b32ca4153e137a62c72ac72f4711765b4170c7749c3acc5",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

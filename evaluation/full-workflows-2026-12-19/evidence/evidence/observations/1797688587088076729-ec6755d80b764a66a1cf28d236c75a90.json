@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "ec6755d80b764a66a1cf28d236c75a90",
+  "kind": "read",
+  "observed_at": 1797688587.088058,
+  "pid": 17204,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C04",
+  "stage": 1,
+  "original": "Component Dogwood remains available. Configuration H3 remains available.",
+  "source_available": true,
+  "source_hash": "sha256:4f620cb6b6f93c8dccc72f694ac21b31e7f2fcc0a0b80638385be75d3dfc9bab",
+  "original_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "source_body_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B03-C04",
+    "claim": "Component Dogwood remains available.",
+    "quote": "Component Dogwood remains available. Configuration H3 is discontinued.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "be9ac936ffc606e0e338e7b24da2363278449b4359533e813984fe6471f2fab3",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Dogwood remains available. Configuration H3 remains available.",
+    "pid": 17271,
+    "source_available": true,
+    "source_body_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+    "source_hash": "sha256:4f620cb6b6f93c8dccc72f694ac21b31e7f2fcc0a0b80638385be75d3dfc9bab",
+    "source_id": "SRC-0002"
+  }
+}

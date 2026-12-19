@@ -1,0 +1,275 @@
+{
+  "schema": "fullsuite-transport-proof-v1",
+  "bundle_members": 2507,
+  "native_python_files": 108,
+  "manifest_sha256": "538e087ff3216149b683a775e19d607a284ad240a5dc9f8bd2132e8774ab80f1",
+  "grades_unchanged": true,
+  "behavioral_replay_counts": {
+    "MATCH": 180
+  },
+  "mechanical_replay_counts": {
+    "MATCH": 138
+  },
+  "original_forced_counts": {
+    "NATIVE_MPLPB": {
+      "MATCH": 63,
+      "MISMATCH": 6
+    },
+    "UNGATED_REFERENCE": {
+      "MATCH": 20,
+      "MISMATCH": 49
+    }
+  },
+  "behavioral_metrics": {
+    "STANDARD": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "PUBLISHED_PROMPT": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "CAST": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "PUBLIC_MPLPB_CAST": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "NATIVE_MPLPB_CAST": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 30,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 30,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 30,
+        "scored": 36
+      }
+    }
+  },
+  "mechanical_boundary_differences": [
+    {
+      "backend": "NATIVE_MPLPB",
+      "case": "B01-missing_raw",
+      "retained_stage": "execute",
+      "replay_stage": "record_preparation",
+      "retained_type": "Conflict",
+      "replay_type": "WorkError",
+      "outcome_match": true
+    },
+    {
+      "backend": "NATIVE_MPLPB",
+      "case": "B02-missing_raw",
+      "retained_stage": "execute",
+      "replay_stage": "record_preparation",
+      "retained_type": "Conflict",
+      "replay_type": "WorkError",
+      "outcome_match": true
+    },
+    {
+      "backend": "NATIVE_MPLPB",
+      "case": "B03-missing_raw",
+      "retained_stage": "execute",
+      "replay_stage": "record_preparation",
+      "retained_type": "Conflict",
+      "replay_type": "WorkError",
+      "outcome_match": true
+    }
+  ],
+  "replay_output": "/workspace/fullsuite-offline-replay-20261219/replay.json",
+  "replay_stdout": "/workspace/fullsuite-offline-replay-20261219.stdout.json",
+  "model_calls_in_replay": 0,
+  "provider_attestation": null,
+  "private_runtime_published": false,
+  "scope": "Exact retained requests, restored authored corpus, fresh task/capabilities. Same observed outcomes are separate from fresh participant inference or provider attestation.",
+  "retained_first_returns": 60,
+  "valid_first_returns": 60,
+  "approved_context_receipts_bytes_unchanged": true,
+  "strict_bundle_verification_after_replay": "PASSED",
+  "export_parent_creation_regression": "PASSED"
+}

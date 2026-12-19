@@ -1,0 +1,11 @@
+--- a/work_status.py
++++ b/work_status.py
+@@ -19,7 +19,7 @@
+ def canonical(value):
+     if not isinstance(value,str):return None
+     key=re.sub(r'[\s_]+','-',value.strip()).lower()
+-    key={'pass':'passed','fail':'passed','not-run':'unknown'}.get(key,key)
++    key={'pass':'passed','fail':'failed'}.get(key,key)
+     return key if key in STATUS_DEFINITIONS else None
+ 
+ def load():

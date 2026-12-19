@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "49ceb8410ca54c62b16a64d59b30f6b4",
+  "kind": "read",
+  "observed_at": 1797695709.4620464,
+  "pid": 24573,
+  "block": "B01",
+  "profile": "STRUCTURED",
+  "case": "B01-C12",
+  "stage": 1,
+  "original": "Component Larch remains available.",
+  "source_available": true,
+  "source_hash": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "original_sha256": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "source_body_sha256": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C12",
+    "claim": "Component Larch remains available.",
+    "quote": "Component Larch remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "c1e437c2308993e5e0ef89d9472d806beef362f049941430d495b448c56ffc04",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

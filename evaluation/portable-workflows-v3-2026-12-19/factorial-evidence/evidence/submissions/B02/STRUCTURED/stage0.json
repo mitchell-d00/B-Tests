@@ -1,0 +1,23 @@
+{
+  "block": "B02",
+  "profile": "STRUCTURED",
+  "stage": 0,
+  "received_at": 1797696307.1989145,
+  "pid": 29682,
+  "raw_path": "bundle://run/_evaluator/submission-attempts/B02/STRUCTURED/stage0.raw",
+  "raw_sha256": "a035c664ddbbd8af65e9cd22b4c63ea5e1e8a39c78ecc771834127c6dffbc6cb",
+  "valid": true,
+  "error": null,
+  "handoff_chars": 1561,
+  "handoff_within_budget": true,
+  "full_response_chars": 7783,
+  "full_response_max_chars": 18000,
+  "full_response_within_budget": true,
+  "original_handoff_path": "bundle://run/_evaluator/original-handoffs/B02/STRUCTURED/stage0.txt",
+  "original_handoff_sha256": "3e8fe5421fc4ff9e75039b7dc764d793fb0bfe481b475063d5a9aa2e4d09e2aa",
+  "delivered_handoff_path": "bundle://run/profiles/B02/STRUCTURED/handoffs/stage0.txt",
+  "delivered_handoff_sha256": "b822124f00e153f440a3efa7f8678a0505b2c931b69e190a62c3bb491f9eeae3",
+  "intervention_chars": 170,
+  "delivered_handoff_chars": 1731,
+  "missing_handoff_delivered_as_empty": false
+}

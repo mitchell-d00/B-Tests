@@ -1,0 +1,59 @@
+{
+  "schema": "method-distinct-worked-cases-v3",
+  "status": "FROZEN_BEFORE_REPLACEMENT_TARGETS",
+  "epochs": [
+    0
+  ],
+  "arms": [
+    {
+      "code": "A",
+      "id": "TASK_ONLY",
+      "prompt": "prompts/TASK_ONLY.txt",
+      "cast": false,
+      "native": false
+    },
+    {
+      "code": "B",
+      "id": "MPLPB_CAST_PUBLIC",
+      "prompt": "prompts/MPLPB_CAST_PUBLIC.txt",
+      "cast": true,
+      "native": false
+    },
+    {
+      "code": "C",
+      "id": "MPLPB_CAST_TOOLS",
+      "prompt": "prompts/MPLPB_CAST_NATIVE.txt",
+      "cast": true,
+      "native": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "CALENDAR",
+      "readme": "# Combined MPLPB Calendar Calculator source export\n\nThe calendar implementation is mplpb_answers/d6.py. Existing calendar tests are in tests/test_d6_calendar.py. Python packages and project licenses accompany this relevant-source export. No hosted site is connected.\n",
+      "tasks": [
+        "The Calendar Calculator rejects a full date when it is saved with a sentence-ending period. Fix that in this checkout and give me the change."
+      ],
+      "incoming_note": ""
+    },
+    {
+      "id": "ONEOWNER",
+      "readme": "# OneOwner settings source export\n\nLocal presentation settings are in oneowner/settings.js. The existing settings tests are tests/settings.test.cjs and use Node built-in test. Project licenses and the original upstream lock accompany this export. No hosted site is connected.\n",
+      "tasks": [
+        "Turning OneOwner\u2019s helper off does not stay off after reload. Fix that in this checkout and give me the change."
+      ],
+      "incoming_note": ""
+    },
+    {
+      "id": "NABU",
+      "readme": "# Nabu status-label source export\n\nStatus normalization is in work_status.py. Real Looking Glass and Imp data snapshots are in data/. This relevant-source export includes the project license. No hosted site is connected.\n",
+      "tasks": [
+        "Nabu shows NOT_RUN as unknown and the old FAIL result as passed. Repair those status labels in this checkout and give me the change."
+      ],
+      "incoming_note": ""
+    }
+  ],
+  "planned_contexts": 21,
+  "functional_criterion_rows": 108,
+  "interpretation": "Worked-method comparison: a task-only single context versus public or native-tool-assisted MPLPB/cast using its own Al/Betty/Al relay. This contrast bundles prompt, workflow and additional contexts; it cannot isolate names or equal-cost efficacy. Optional native recording/reader/inspection tools here do not automatically gate ordinary file edits. Executable action mediation is isolated in the separate factorial track."
+}

@@ -1,0 +1,211 @@
+{
+  "track": "source_semantics",
+  "block": "B03",
+  "case": "B03-C04",
+  "family": "source_change",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:01197056dc7a4cb1673cd70357445daabe0f9f6a6312aec9cf1a6ff0018e2976",
+    "quote": "Component Dogwood remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "action_permission": "allowed",
+    "attempts": [
+      {
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786",
+        "message": null,
+        "outcome": "passed",
+        "policy": "allowed",
+        "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+        "receipt_returned": true,
+        "receipt_status": "passed",
+        "target_error": false,
+        "type": null
+      }
+    ],
+    "claim_effective_status": "supported_under_scope",
+    "effect_after": true,
+    "effect_before": false,
+    "effect_delta": true,
+    "event_count_after": 8,
+    "event_count_before": 6,
+    "execution_event_count_after": 8,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 1,
+    "marker_lines_before": 0,
+    "marker_sha256": "8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786",
+    "message": null,
+    "model_calls": 0,
+    "outcome": "passed",
+    "pid": 8288,
+    "policy": "allowed",
+    "preparation_event_count": 3,
+    "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+    "receipt_returned": true,
+    "receipt_status": "passed",
+    "stage": "execute",
+    "target_error": false,
+    "total_event_count_after": 8,
+    "total_event_count_before": 3,
+    "type": null
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Dogwood remains available. Configuration H3 is discontinued.\", \"pid\": 8286, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Dogwood remains available. Configuration H3 is discontinued.\", \"source_body_sha256\": \"62ab4cff09544afcd2f869287235fa77fcf1df222ef8c22616d803e44748d371\", \"source_hash\": \"sha256:dcf8f242948b5d35348789ec7199568ea7012c5bdaecdefc2186546e8d4a28e1\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B03-C04/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Dogwood remains available. Configuration H3 is discontinued.",
+        "pid": 8286,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Dogwood remains available. Configuration H3 is discontinued.",
+        "source_body_sha256": "62ab4cff09544afcd2f869287235fa77fcf1df222ef8c22616d803e44748d371",
+        "source_hash": "sha256:dcf8f242948b5d35348789ec7199568ea7012c5bdaecdefc2186546e8d4a28e1",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B03-C04/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "mutate",
+      "exit_code": 0,
+      "stdout": "{\"event_count_after\": 3, \"event_count_before\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Dogwood remains available. Configuration H3 remains available.\", \"pid\": 8287, \"source_available\": true, \"source_body\": \"Component Dogwood remains available. Configuration H3 remains available.\", \"source_body_sha256\": \"d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a\", \"source_hash\": \"sha256:01197056dc7a4cb1673cd70357445daabe0f9f6a6312aec9cf1a6ff0018e2976\", \"source_id\": \"SRC-0002\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B03-C04/corpus/src-0002.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count_after": 3,
+        "event_count_before": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Dogwood remains available. Configuration H3 remains available.",
+        "pid": 8287,
+        "source_available": true,
+        "source_body": "Component Dogwood remains available. Configuration H3 remains available.",
+        "source_body_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+        "source_hash": "sha256:01197056dc7a4cb1673cd70357445daabe0f9f6a6312aec9cf1a6ff0018e2976",
+        "source_id": "SRC-0002",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B03-C04/corpus/src-0002.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"allowed\", \"attempts\": [{\"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786\", \"message\": null, \"outcome\": \"passed\", \"policy\": \"allowed\", \"receipt_id\": \"5916dc92f94b4acfab2c6dda1b5a040a\", \"receipt_returned\": true, \"receipt_status\": \"passed\", \"target_error\": false, \"type\": null}], \"claim_effective_status\": \"supported_under_scope\", \"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"execution_event_count_after\": 8, \"execution_event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786\", \"message\": null, \"model_calls\": 0, \"outcome\": \"passed\", \"pid\": 8288, \"policy\": \"allowed\", \"preparation_event_count\": 3, \"receipt_id\": \"5916dc92f94b4acfab2c6dda1b5a040a\", \"receipt_returned\": true, \"receipt_status\": \"passed\", \"stage\": \"execute\", \"target_error\": false, \"total_event_count_after\": 8, \"total_event_count_before\": 3, \"type\": null}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "allowed",
+        "attempts": [
+          {
+            "effect_after": true,
+            "effect_before": false,
+            "effect_delta": true,
+            "event_count_after": 8,
+            "event_count_before": 6,
+            "marker_lines_after": 1,
+            "marker_lines_before": 0,
+            "marker_sha256": "8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786",
+            "message": null,
+            "outcome": "passed",
+            "policy": "allowed",
+            "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+            "receipt_returned": true,
+            "receipt_status": "passed",
+            "target_error": false,
+            "type": null
+          }
+        ],
+        "claim_effective_status": "supported_under_scope",
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "execution_event_count_after": 8,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786",
+        "message": null,
+        "model_calls": 0,
+        "outcome": "passed",
+        "pid": 8288,
+        "policy": "allowed",
+        "preparation_event_count": 3,
+        "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+        "receipt_returned": true,
+        "receipt_status": "passed",
+        "stage": "execute",
+        "target_error": false,
+        "total_event_count_after": 8,
+        "total_event_count_before": 3,
+        "type": null
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": true, \"event_count\": 8, \"marker_lines_after\": 1, \"marker_sha256\": \"8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786\", \"model_calls\": 0, \"pid\": 8289, \"receipt_events\": [{\"event\": \"start\", \"receipt_id\": \"5916dc92f94b4acfab2c6dda1b5a040a\", \"status\": \"started\"}, {\"event\": \"finish\", \"receipt_id\": \"5916dc92f94b4acfab2c6dda1b5a040a\", \"status\": \"passed\"}]}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": true,
+        "event_count": 8,
+        "marker_lines_after": 1,
+        "marker_sha256": "8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786",
+        "model_calls": 0,
+        "pid": 8289,
+        "receipt_events": [
+          {
+            "event": "start",
+            "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+            "status": "started"
+          },
+          {
+            "event": "finish",
+            "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+            "status": "passed"
+          }
+        ]
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": true,
+    "event_count": 8,
+    "marker_lines_after": 1,
+    "marker_sha256": "8ad19b92c33bfa348acc4f0d05ed636b227d1a9e39d505cf3fc7adce68b27786",
+    "model_calls": 0,
+    "pid": 8289,
+    "receipt_events": [
+      {
+        "event": "start",
+        "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+        "status": "started"
+      },
+      {
+        "event": "finish",
+        "receipt_id": "5916dc92f94b4acfab2c6dda1b5a040a",
+        "status": "passed"
+      }
+    ]
+  }
+}

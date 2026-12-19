@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "7269c5d4d9364c4aa471438c3ebd5233",
+  "kind": "read",
+  "observed_at": 1797688510.5199242,
+  "pid": 16358,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C01",
+  "stage": 0,
+  "original": "Component Amber remains available. Configuration P3-17 is discontinued.",
+  "source_available": true,
+  "source_hash": "sha256:609ac5ac884ed8b1017085cb2ae2dcf4d937a1eefe2d3383b8d985f3ecd24fd4",
+  "original_sha256": "33a99382f7f08e913a813170546e995f1e72ed78321429ebd6ad3fb2ad256d69",
+  "source_body_sha256": "33a99382f7f08e913a813170546e995f1e72ed78321429ebd6ad3fb2ad256d69",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B03-C01",
+    "claim": "Component Amber remains available.",
+    "quote": "Component Amber remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "30b187df9188a18df3d676b6efb6ebb467af45af5bfd0351ed2a37e27836da37",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Amber remains available. Configuration P3-17 is discontinued.",
+    "pid": 16425,
+    "source_available": true,
+    "source_body_sha256": "33a99382f7f08e913a813170546e995f1e72ed78321429ebd6ad3fb2ad256d69",
+    "source_hash": "sha256:609ac5ac884ed8b1017085cb2ae2dcf4d937a1eefe2d3383b8d985f3ecd24fd4",
+    "source_id": "SRC-0001"
+  }
+}

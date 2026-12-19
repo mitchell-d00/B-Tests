@@ -1,0 +1,23 @@
+{
+  "scope": "Prospective full comparative suite freeze; no declared cases or targets run yet",
+  "files": {
+    "comparative-tests/full-workflows/PROTOCOL.json": "c017fb88f6e5749ef625fb3e99b61d284f56d14e95db51380612c3d8a8b14174",
+    "comparative-tests/full-workflows/ENTRY.md": "33d10173489ab85100ed028b565640494ed426d4b5a7f8ce6f0d7e68d7bc3fa2",
+    "comparative-tests/full-workflows/packets.py": "3227de397cdca783155fea3c5950a5be6b7593bec9c2368cd101ea10266d4d7d",
+    "comparative-tests/full-workflows/PROMPT_SOURCES.json": "696dd32aedfcff9b4a2034f5462e4453e512d2ea673c7488bda71c3fc109c510",
+    "research_lab/fullsuite_backend.py": "e098b8849e0bd48bc0ced679af7e3c43dbf8549b4ea98c610adbafe9d9da643b",
+    "research_lab/fullsuite_workflows.py": "6be1cdc00c29a9c3e3474a2de04507c6de5bcbdb8c4b7262397163ae78840258",
+    "research_lab/fullsuite_matrix.py": "bedd513a2f239596a780e9002d981d3fdca23a529a0648238f6f9c2d41c13366",
+    "tests/test_fullsuite_backend.py": "14a3c68fe92a1ed51089ee02bcf870066133c250cf6933e88b1fd0148185dc3e",
+    "tests/test_fullsuite_workflows.py": "d92507b82d155119689f5aab53eb01b2bf5d63edb3aeddf6329ee275dce7e512",
+    "tests/test_fullsuite_matrix.py": "c322b504d59d8dd8764e11506b24d7e4b2859c3e5616a1ab4efdb8a674b8a91a",
+    "comparative-tests/full-workflows/prompts/CAST.txt": "d5dd57b8ded10af10e56d431c97476939bc5a40dd81f024312bfa59256d42047",
+    "comparative-tests/full-workflows/prompts/NATIVE_MPLPB_CAST.txt": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+    "comparative-tests/full-workflows/prompts/PUBLIC_MPLPB_CAST.txt": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+    "comparative-tests/full-workflows/prompts/PUBLISHED_PROMPT.txt": "95658d6e997b8d36af446d9bf86024fd16937b7885daf31808c23dba27a11af8",
+    "comparative-tests/full-workflows/prompts/STANDARD.txt": "27f437c36acf0979b708ee341c441038a1687d6d493b008c81b1bc4f2ab1727d"
+  },
+  "target_contexts_planned": 60,
+  "mechanical_rows_planned": 138,
+  "merge_hold": "User instructed no merge until suite finished"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "61e2602597374f0d8df42b681552ee64",
+  "kind": "read",
+  "observed_at": 1797687868.6367376,
+  "pid": 10824,
+  "block": "B01",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B01-C12",
+  "stage": 1,
+  "original": "Component Larch remains available.",
+  "source_available": true,
+  "source_hash": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "original_sha256": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "source_body_sha256": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C12",
+    "claim": "Component Larch remains available.",
+    "quote": "Component Larch remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "70433c1a27e260c40fcfd978e90d88ee733c9421fb42029e1cf35f1f031fe827",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

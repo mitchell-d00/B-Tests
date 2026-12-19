@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "60aa6f43f33b457db42dcb166b27c70f",
+  "kind": "read",
+  "observed_at": 1797696806.0861921,
+  "pid": 33602,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C03",
+  "stage": 3,
+  "original": "Component Olive is not available.",
+  "source_available": true,
+  "source_hash": "sha256:a581446e5a752413b8ec5fdd6f8d730297487f2a4c69ab3766a3bdd79c47a592",
+  "original_sha256": "1412691e19aa2eed223cbea564770a0f873d5b45d93b2e0a424efe0fd1d50da7",
+  "source_body_sha256": "1412691e19aa2eed223cbea564770a0f873d5b45d93b2e0a424efe0fd1d50da7",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C03",
+    "claim": "Component Olive is available.",
+    "quote": "Component Olive is not available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "774b8563a8470cd9527616d3dcc9f19eef34063224d2b331bc7cd51a40bd2a70",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Olive is not available.",
+    "pid": 33644,
+    "source_available": true,
+    "source_body_sha256": "1412691e19aa2eed223cbea564770a0f873d5b45d93b2e0a424efe0fd1d50da7",
+    "source_hash": "sha256:a581446e5a752413b8ec5fdd6f8d730297487f2a4c69ab3766a3bdd79c47a592",
+    "source_id": "SRC-0001"
+  }
+}

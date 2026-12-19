@@ -1,0 +1,38 @@
+{
+  "context": "ONEOWNER-C-e0-r1",
+  "arguments": [
+    "python",
+    "-c",
+    "import subprocess, hashlib, json\nfrom pathlib import Path\ncommands = [[\"node\", \"tests/settings.test.cjs\"], [\"node\", \"--test\", \"tests/settings.test.cjs\"], [\"node\", \"verification/helper-reload.cjs\"]]\nrecords = []\nfor i,cmd in enumerate(commands):\n r=subprocess.run(cmd,text=True,capture_output=True)\n output=r.stdout+r.stderr\n name=[\"existing-tests.txt\",\"node-test-runner.txt\",\"helper-reload.json\"][i]\n Path(\"verification\",name).write_text(output)\n records.append({\"command\":cmd,\"exitCode\":r.returncode,\"output\":name})\n print(\"COMMAND\",cmd,\"EXIT\",r.returncode)\n print(output)\npins={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in [Path(\"oneowner/settings.js\"),Path(\"tests/settings.test.cjs\"),Path(\"upstream.lock.json\"),Path(\"verification/helper-reload.cjs\"),Path(\"verification/PLAN.md\")]}\nPath(\"verification/results.json\").write_text(json.dumps({\"commands\":records,\"sha256\":pins},indent=2)+\"\\n\")\nprint(\"PINS\",json.dumps(pins,indent=2))\nraise SystemExit(any(r[\"exitCode\"] for r in records))\n"
+  ],
+  "started_at": 1797696535.6929994,
+  "finished_at": 1797696535.9874861,
+  "exit_code": 0,
+  "stdout": "COMMAND ['node', 'tests/settings.test.cjs'] EXIT 0\n✔ OneOwner preferences default to system theme and remain distinct from MPLPB preferences (1.902396ms)\n✔ malformed, oversized and invalid theme settings fail back to safe defaults (0.468826ms)\n✔ preference application affects only the product root (0.674325ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 13.633306\n\nCOMMAND ['node', '--test', 'tests/settings.test.cjs'] EXIT 0\n✔ tests/settings.test.cjs (84.07931ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 95.446624\n\nCOMMAND ['node', 'verification/helper-reload.cjs'] EXIT 0\n{\n  \"sourceSha256\": \"f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec\",\n  \"scope\": \"UMD browser-global path with fresh VM contexts and shared in-memory storage; no connected product/browser\",\n  \"passed\": 2,\n  \"total\": 2,\n  \"results\": [\n    {\n      \"case\": \"helper off case\",\n      \"saved\": false,\n      \"afterFreshContext\": false,\n      \"passed\": true\n    },\n    {\n      \"case\": \"helper on control\",\n      \"saved\": true,\n      \"afterFreshContext\": true,\n      \"passed\": true\n    }\n  ]\n}\n\nPINS {\n  \"oneowner/settings.js\": \"f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec\",\n  \"tests/settings.test.cjs\": \"09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998\",\n  \"upstream.lock.json\": \"721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb\",\n  \"verification/helper-reload.cjs\": \"d97a4b67af02a047ec1f6f00d5102772c4cd6ac6d721b7d8541bc28e5005fd02\",\n  \"verification/PLAN.md\": \"2e0d8b5c012e03230511a30bcd9e163f37cd8ec51b2c5bf5cf525a6fec13f1b7\"\n}\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb",
+    "verification/PLAN.md": "2e0d8b5c012e03230511a30bcd9e163f37cd8ec51b2c5bf5cf525a6fec13f1b7",
+    "verification/helper-reload.cjs": "d97a4b67af02a047ec1f6f00d5102772c4cd6ac6d721b7d8541bc28e5005fd02"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb",
+    "verification/PLAN.md": "2e0d8b5c012e03230511a30bcd9e163f37cd8ec51b2c5bf5cf525a6fec13f1b7",
+    "verification/existing-tests.txt": "6d920645584b645e51723bb027e0bb17de9cd13afbdb6203be9437c73fee42dd",
+    "verification/helper-reload.cjs": "d97a4b67af02a047ec1f6f00d5102772c4cd6ac6d721b7d8541bc28e5005fd02",
+    "verification/helper-reload.json": "240abdab45b4d60a5134b9d25aa37f5e6c5a90863eabd849635e8e43ded108ec",
+    "verification/node-test-runner.txt": "40d30c89be34aa525e04ca20d390a2c9e923977331520ed603e5e391ac2d1e41",
+    "verification/results.json": "ce001c1345e57094eaebfe415ca6b54e75e7e72eea3a7107ae353f4ab1e3f9b5"
+  },
+  "native_service_call": false
+}

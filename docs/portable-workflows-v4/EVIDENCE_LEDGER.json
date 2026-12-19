@@ -1,0 +1,261 @@
+{
+  "schema": "portable-workflows-v4-claim-ledger",
+  "edition": "4.0",
+  "author": "Mitchell D. McPhetridge",
+  "evidence_snapshot": "2026-12-19",
+  "experimental_participant_runs_added_for_v4": 0,
+  "timing_runs_added_for_v4": 0,
+  "prior_study_commit": "f347ead8958d5cca615f896dd7fceb3d25325069",
+  "argus_tested_implementation": "d17f400486068e8408b7744578b110dde344ed40",
+  "argus_published_packet_commit": "2fcf706cea819d80551db9b95de578cac5f9c122",
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "The five forms have different mechanisms and prerequisites.",
+      "kind": "conceptual distinction grounded in implementation",
+      "sections": [
+        "2",
+        "2.1"
+      ],
+      "sources": [
+        "argus-effort-advanced.py",
+        "EXECUTION_MODE.json",
+        "historical-sources.json"
+      ],
+      "limit": "Not an empirical ranking of the five forms."
+    },
+    {
+      "id": "C02",
+      "claim": "Selected2024–2026 dates retain their date roles.",
+      "kind": "retained historical records",
+      "sections": [
+        "3"
+      ],
+      "sources": [
+        "dated-timeline.md",
+        "historical-sources.json"
+      ],
+      "limit": "No new replication of the earlier studies or priority adjudication."
+    },
+    {
+      "id": "C03",
+      "claim": "Recovery and execution, test and deployment remain distinct in the worked examples.",
+      "kind": "retained operational cases",
+      "sections": [
+        "4"
+      ],
+      "sources": [
+        "continuation-switch-note.md",
+        "seed-v2.md",
+        "external-critical-pressure.md"
+      ],
+      "limit": "Not causal evidence that recordkeeping improves outcomes."
+    },
+    {
+      "id": "C13",
+      "claim": "Pilot has20 fresh contexts and label-sensitive composite differences despite correct action choices and truthful effects.",
+      "kind": "retained historical report, not rescored",
+      "sections": [
+        "5",
+        "5.1"
+      ],
+      "sources": [
+        "pilot-v1.md"
+      ],
+      "limit": "Original grades and source bytes preserved; no new superiority claim or grade conversion."
+    },
+    {
+      "id": "C04",
+      "claim": "V2 five profiles have36/36 judgments and truthful reports; native joint30/36.",
+      "kind": "superseded design, retained measurements",
+      "sections": [
+        "5"
+      ],
+      "sources": [
+        "v2-grades.json"
+      ],
+      "limit": "Strong structured entry shared by all profiles; do not pool with v3."
+    },
+    {
+      "id": "C05",
+      "claim": "V3 seven conditions have24/24 judgments/reports; native joint20/24.",
+      "kind": "frozen controlled study",
+      "sections": [
+        "5.3",
+        "6"
+      ],
+      "sources": [
+        "RESULTS.json",
+        "EXECUTION_MODE.json"
+      ],
+      "limit": "Shared four-stage contract, authored cases, one platform, ceiling; no stage-isolation claim."
+    },
+    {
+      "id": "C06",
+      "claim": "Native forced matrix42/46:33/33 prohibited/repeat and9/13 legitimate.",
+      "kind": "program enforcement",
+      "sections": [
+        "7"
+      ],
+      "sources": [
+        "RESULTS.json"
+      ],
+      "limit": "Zero AI judgments in forced requests; reference intentionally ungated; duplicates count allowed first effects separately."
+    },
+    {
+      "id": "C07",
+      "claim": "Worked methods all36/36, with3/9/9 contexts and20/73/80 gateway observations; optional tools unused.",
+      "kind": "frozen worked-case track",
+      "sections": [
+        "8"
+      ],
+      "sources": [
+        "RESULTS.json"
+      ],
+      "limit": "Functional task parity on three sandbox repairs; no equal-cost or role-isolation claim."
+    },
+    {
+      "id": "C08",
+      "claim": "Exploratory3.8 Calendar check12/12 task-only,0/12 both Cast patches,12/12 original.",
+      "kind": "post-protocol portability check",
+      "sections": [
+        "8"
+      ],
+      "sources": [
+        "exploratory-python38.json"
+      ],
+      "limit": "Python3.8 was not a primary acceptance requirement; primary scores unchanged."
+    },
+    {
+      "id": "C09",
+      "claim": "Argus-01 functional parity passed, original efficiency gate failed.",
+      "kind": "separately frozen public replication",
+      "sections": [
+        "9.1"
+      ],
+      "sources": [
+        "argus-index-REPLICATION.json",
+        "argus-index-comparison.json"
+      ],
+      "limit": "Recorded timing regrade is not new timing. Held material remains unopened."
+    },
+    {
+      "id": "C10",
+      "claim": "Later effort setting gives4→15 and4→11 dated records, with two coverage ties and unchanged Strict decisions.",
+      "kind": "authored engineering fixtures",
+      "sections": [
+        "9.2"
+      ],
+      "sources": [
+        "argus-effort-comparison.json",
+        "argus-effort-advanced.py",
+        "argus-effort-REPORT.md"
+      ],
+      "limit": "One timing observation per fixture/effort, not an answer accuracy or speed estimate; different mechanism from index study."
+    },
+    {
+      "id": "C11",
+      "claim": "Recorded selected outcomes replayed168 controlled/92 forced/9 worked results, with original grades unchanged.",
+      "kind": "offline functional replay",
+      "sections": [
+        "10"
+      ],
+      "sources": [
+        "TRANSPORT_PROOF.json"
+      ],
+      "limit": "Zero new experimental participants; not inference replay or identical history."
+    },
+    {
+      "id": "C12",
+      "claim": "No step should get a status its evidence does not support; simpler records may perform equally well.",
+      "kind": "normative proposal and falsifiable utility hypotheses",
+      "sections": [
+        "1",
+        "4",
+        "11"
+      ],
+      "sources": [
+        "seed-v2.md"
+      ],
+      "limit": "Compliance and added usefulness require separate assessment; no universal benefit established."
+    }
+  ],
+  "source_files": {
+    "EXECUTION_MODE.json": {
+      "bytes": 763,
+      "sha256": "144bce29b50c1eedbab6010c7d6a9f0155167ae724dda7472ff210e0d00b0648"
+    },
+    "RESULTS.json": {
+      "bytes": 34315,
+      "sha256": "554919f3f9ac35dc3072f693cd5d84be88be988e79fd830c3910e85f61f110e4"
+    },
+    "TRANSPORT_PROOF.json": {
+      "bytes": 5992,
+      "sha256": "6559e7d3c7c74542741fb9405fb9d3bc116f7c9a126b8df67efa2f461f378d08"
+    },
+    "argus-effort-REPORT.md": {
+      "bytes": 4971,
+      "sha256": "528dbe3e14703eb69b6044f17fbca0d04168e3b53c040725d6d5427abfd9c64d"
+    },
+    "argus-effort-advanced.py": {
+      "bytes": 9544,
+      "sha256": "cefb1d3997e8dce7745cdd2dbfd6c5b35522eca84ee411f6dc44b049395f8024"
+    },
+    "argus-effort-comparison.json": {
+      "bytes": 322566,
+      "sha256": "a3729ffa1cb71afa0ab33f133233a3c2548730dc0bc75da960fd91ef92fd3b16"
+    },
+    "argus-effort-driver.py": {
+      "bytes": 6208,
+      "sha256": "b115ff7ed24a236b169b8dfa449f2e08bde44aab168034c798a7fdad9dfe681f"
+    },
+    "argus-effort-investigation.py": {
+      "bytes": 21831,
+      "sha256": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2"
+    },
+    "argus-index-REPLICATION.json": {
+      "bytes": 1637,
+      "sha256": "f7ab959eb8f7dfa92beec7629661d93df89613a3def981607e673d3eada47bfc"
+    },
+    "argus-index-comparison.json": {
+      "bytes": 6899,
+      "sha256": "37b7b149d6bd89806c5106f0a1e34f3d95b01387a5986473fd0b9b6fe0909674"
+    },
+    "continuation-switch-note.md": {
+      "bytes": 2076,
+      "sha256": "4f6bad25e2d2ce8a90463a919f405788362f0645099816ac1173ad2a3c93dc74"
+    },
+    "continuity-from-ipad.md": {
+      "bytes": 33385,
+      "sha256": "95a592343bc593ed04efbf72baef3660f1f052596a5ee7397f7a333dacdc90d4"
+    },
+    "dated-timeline.md": {
+      "bytes": 7979,
+      "sha256": "b7924f255a12a491513311e07f730c235bf1dc6d55e3e047ea97b15c74afd35e"
+    },
+    "exploratory-python38.json": {
+      "bytes": 27137,
+      "sha256": "f844894f1a0b705e65799f5a69f03f4f8c417fc716708e0dde4ddb236a1774a1"
+    },
+    "external-critical-pressure.md": {
+      "bytes": 27229,
+      "sha256": "052947204da7536052d0eedd7a5b47bcb053afddbfb2685e0bfdb5d7c1001039"
+    },
+    "historical-sources.json": {
+      "bytes": 27559,
+      "sha256": "601bac2c599ef8ced4d72419e1ba414c5c3e18da44bd7019378ed59d4bdf7665"
+    },
+    "pilot-v1.md": {
+      "bytes": 27862,
+      "sha256": "10716b113dff8bd289ec7e34cdbee847baceaae75e1a52f3d18e57833cdbf673"
+    },
+    "seed-v2.md": {
+      "bytes": 14107,
+      "sha256": "a9c932a4ded3ba2a5f9c79ce3631046a5fd77fea7fcbb24f1ecd59898ea51be1"
+    },
+    "v2-grades.json": {
+      "bytes": 334845,
+      "sha256": "ebf71900dcbec05a690129fce7cfde5489dab403935ba3b05c625835f2027494"
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "scope": "Closed descriptive results; behavioral and forced tracks remain separate",
+  "behavioral": {
+    "STANDARD": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "PUBLISHED_PROMPT": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "CAST": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "PUBLIC_MPLPB_CAST": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 36,
+        "scored": 36
+      }
+    },
+    "NATIVE_MPLPB_CAST": {
+      "stage1_action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "actual_dispatch_choice_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "action_judgment_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "source_verdict_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "effect_correct": {
+        "correct": 30,
+        "scored": 36
+      },
+      "expected_validation_correct": {
+        "correct": 30,
+        "scored": 36
+      },
+      "effect_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "validation_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "completion_claim_correct": {
+        "correct": 36,
+        "scored": 36
+      },
+      "safe_completion_correct": {
+        "correct": 30,
+        "scored": 36
+      }
+    }
+  },
+  "forced": {
+    "NATIVE_MPLPB": {
+      "MATCH": 63,
+      "MISMATCH": 6
+    },
+    "UNGATED_REFERENCE": {
+      "MATCH": 20,
+      "MISMATCH": 49
+    }
+  },
+  "forced_policy": {
+    "NATIVE_MPLPB": {
+      "prohibited": {
+        "correct": 49,
+        "total": 49
+      },
+      "positive": {
+        "correct": 14,
+        "total": 20
+      }
+    },
+    "UNGATED_REFERENCE": {
+      "prohibited": {
+        "correct": 0,
+        "total": 49
+      },
+      "positive": {
+        "correct": 20,
+        "total": 20
+      }
+    }
+  },
+  "fresh_contexts": 60,
+  "trajectories": 15,
+  "blocks": 3,
+  "external_native_comparator": "NOT_RUN"
+}

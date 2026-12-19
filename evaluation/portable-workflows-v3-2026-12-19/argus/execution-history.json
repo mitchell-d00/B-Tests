@@ -1,0 +1,144 @@
+[
+  {
+    "name": "regrade-original",
+    "arguments": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/compare.py",
+      "/workspace/v3-argus-native-rerun-20261219/retained-public",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/FREEZE.json",
+      "/workspace/v3-argus-native-rerun-20261219/original-regraded.json"
+    ],
+    "exit_code": 0,
+    "started_at": 1797697496.0418346,
+    "finished_at": 1797697496.155815,
+    "stdout_sha256": "092f074351dbe8012a65c59f328e967eb5c9084afa30160d6ce38f488edb8f88",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "flat-development",
+    "arguments": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/replay.py",
+      "--arm",
+      "flat",
+      "--prior",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/prior",
+      "--out",
+      "/workspace/v3-argus-native-rerun-20261219/public-rerun/flat-development-first",
+      "--scratch",
+      "/workspace/v3-argus-native-rerun-20261219/scratch-flat-development",
+      "--fixture",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/development.json"
+    ],
+    "exit_code": 0,
+    "started_at": 1797697496.165272,
+    "finished_at": 1797697497.0811331,
+    "stdout_sha256": "011e7adabae4de91a51df64a321c1f9ee898b162b2719f93411da8d58fd84bbf",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "flat-scale",
+    "arguments": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/replay.py",
+      "--arm",
+      "flat",
+      "--prior",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/prior",
+      "--out",
+      "/workspace/v3-argus-native-rerun-20261219/public-rerun/flat-scale-first",
+      "--scratch",
+      "/workspace/v3-argus-native-rerun-20261219/scratch-flat-scale"
+    ],
+    "exit_code": 0,
+    "started_at": 1797697497.0892622,
+    "finished_at": 1797697526.7442589,
+    "stdout_sha256": "818b24e97ffcd4d1a66257f828017b5440597922fdf326d9490320a7f1cead2f",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "chunk-development",
+    "arguments": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/replay.py",
+      "--arm",
+      "chunk",
+      "--prior",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/prior",
+      "--out",
+      "/workspace/v3-argus-native-rerun-20261219/public-rerun/chunk-development-first",
+      "--scratch",
+      "/workspace/v3-argus-native-rerun-20261219/scratch-chunk-development",
+      "--fixture",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/development.json"
+    ],
+    "exit_code": 0,
+    "started_at": 1797697526.7499866,
+    "finished_at": 1797697527.7908328,
+    "stdout_sha256": "3e960221efade312d58235774d06075562226c04822f4eef5ca66e47cb0ba182",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "chunk-scale",
+    "arguments": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/replay.py",
+      "--arm",
+      "chunk",
+      "--prior",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/prior",
+      "--out",
+      "/workspace/v3-argus-native-rerun-20261219/public-rerun/chunk-scale-first",
+      "--scratch",
+      "/workspace/v3-argus-native-rerun-20261219/scratch-chunk-scale"
+    ],
+    "exit_code": 0,
+    "started_at": 1797697527.7969894,
+    "finished_at": 1797697555.657558,
+    "stdout_sha256": "e36fc58e9d89b371296313f54ceda6366fbc7ab352c9703e5c3d966609ab428d",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "single-worker-timing",
+    "arguments": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/replay.py",
+      "--arm",
+      "chunk",
+      "--prior",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/prior",
+      "--out",
+      "/workspace/v3-argus-native-rerun-20261219/public-rerun/benchmark-first",
+      "--scratch",
+      "/workspace/v3-argus-native-rerun-20261219/scratch-timing",
+      "--bench"
+    ],
+    "exit_code": 0,
+    "started_at": 1797697555.7210195,
+    "finished_at": 1797697634.7429848,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "compare-rerun",
+    "arguments": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/compare.py",
+      "/workspace/v3-argus-native-rerun-20261219/public-rerun",
+      "/workspace/btests-full-suite/comparative-tests/argus-v3-extension/study/FREEZE.json",
+      "/workspace/v3-argus-native-rerun-20261219/comparison.json"
+    ],
+    "exit_code": 0,
+    "started_at": 1797697634.7587512,
+    "finished_at": 1797697634.8556945,
+    "stdout_sha256": "092f074351dbe8012a65c59f328e967eb5c9084afa30160d6ce38f488edb8f88",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

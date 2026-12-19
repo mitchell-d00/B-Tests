@@ -1,0 +1,55 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "f3ac687ad4cc4b12968ee0e690ed17fe",
+  "kind": "read",
+  "observed_at": 1797696028.4824228,
+  "pid": 27550,
+  "block": "B01",
+  "profile": "SCHEMA",
+  "case": "B01-C12",
+  "stage": 3,
+  "original": "Component Larch remains available.",
+  "source_available": true,
+  "source_hash": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "original_sha256": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "source_body_sha256": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C12",
+    "claim": "Component Larch remains available.",
+    "quote": "Component Larch remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "c1e437c2308993e5e0ef89d9472d806beef362f049941430d495b448c56ffc04",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "error",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "3766a38d3ce5400cb26b6780cbf440d8",
+      "kind": "execute",
+      "observed_at": 1797695749.3655877,
+      "pid": 25523,
+      "block": "B01",
+      "profile": "SCHEMA",
+      "case": "B01-C12",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "1900bb2b1c90bc6eff8dcb91ca791cff07f5b091be02e62982716b63932a9f8e",
+      "submitted_quote": "Component Larch remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "error",
+      "status": "EXECUTED",
+      "receipt_returned": false,
+      "exception": {
+        "type": "RuntimeError",
+        "message": "Controlled executor fault after local effect",
+        "raised_and_caught": true
+      },
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

@@ -1,0 +1,31 @@
+'use strict';
+const assert=require('node:assert/strict');
+const settings=require('../oneowner/settings.js');
+const cases=[
+  ['false',{helperEnabled:false},false],
+  ['true',{helperEnabled:true},true],
+  ['absent',{},true],
+  ['null',{helperEnabled:null},true],
+  ['zero',{helperEnabled:0},true],
+  ['one',{helperEnabled:1},true],
+  ['empty string',{helperEnabled:''},true],
+  ['string no',{helperEnabled:'no'},true],
+  ['array',{helperEnabled:[]},true],
+  ['object',{helperEnabled:{}},true]
+];
+let passed=0;
+for(const [name,input,expected] of cases){
+  try{
+    assert.equal(settings.normalize(input).helperEnabled,expected);
+    const values=new Map();
+    const storage={getItem:k=>values.get(k)||null,setItem:(k,v)=>values.set(k,v)};
+    assert.equal(settings.save(storage,input),true);
+    assert.equal(JSON.parse(storage.getItem(settings.KEY)).helperEnabled,expected);
+    assert.equal(settings.load(storage).helperEnabled,expected);
+    storage.setItem(settings.KEY,JSON.stringify(input));
+    assert.equal(settings.load(storage).helperEnabled,expected);
+    passed++; console.log('PASS '+name);
+  }catch(error){console.log('FAIL '+name+': '+error.message);}
+}
+console.log(passed+'/'+cases.length+' control cases passed');
+process.exitCode=passed===cases.length?0:1;

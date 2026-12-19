@@ -1,0 +1,41 @@
+{
+  "context": "NABU-B-e0-r1",
+  "arguments": [
+    "python",
+    "-B",
+    "-"
+  ],
+  "started_at": 1797696154.7444654,
+  "finished_at": 1797696154.7836406,
+  "exit_code": 0,
+  "stdout": "--- a/work_status.py\n+++ b/work_status.py\n@@ -19,7 +19,7 @@\n def canonical(value):\n     if not isinstance(value,str):return None\n     key=re.sub(r'[\\s_]+','-',value.strip()).lower()\n-    key={'pass':'passed','fail':'passed','not-run':'unknown'}.get(key,key)\n+    key={'pass':'passed','fail':'failed'}.get(key,key)\n     return key if key in STATUS_DEFINITIONS else None\n \n def load():\n\nFinal source SHA-256: d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67\nRetained records: [('busy-probe-setup-not-run', 'not-run'), ('collection-busy-first-failure', 'failed'), ('collection-busy-retest', 'passed')]\nRegressions: 0\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-evidence/after.json": "452e9f84878ba7de1d7ce97855b520ef63ef2734295d9bb92fb0e4858d8a0f75",
+    "status-label-evidence/before.json": "2c0be8dd0a44b92e74e9ea021bbd349f09453f11530c193ce7fc77df72fd6b9b",
+    "status-label-evidence/cases.json": "64f9091dd46340f634f0b9dd576c374b064398a1e9e8857701a6abe83e520c49",
+    "status-label-evidence/check.py": "acf45592fa41f506ad47395a4ef0efa1f06dba5b16ddd3c072fad76d904a21b5",
+    "status-label-evidence/freeze.json": "845e93f5d88e3f49d82a896b49bac2ee6344130eeb627a13cd727de9684d2c56",
+    "status-label-evidence/source-before.txt": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-evidence/after.json": "452e9f84878ba7de1d7ce97855b520ef63ef2734295d9bb92fb0e4858d8a0f75",
+    "status-label-evidence/before.json": "2c0be8dd0a44b92e74e9ea021bbd349f09453f11530c193ce7fc77df72fd6b9b",
+    "status-label-evidence/cases.json": "64f9091dd46340f634f0b9dd576c374b064398a1e9e8857701a6abe83e520c49",
+    "status-label-evidence/change.diff": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "status-label-evidence/check.py": "acf45592fa41f506ad47395a4ef0efa1f06dba5b16ddd3c072fad76d904a21b5",
+    "status-label-evidence/freeze.json": "845e93f5d88e3f49d82a896b49bac2ee6344130eeb627a13cd727de9684d2c56",
+    "status-label-evidence/source-before.txt": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "native_service_call": false
+}

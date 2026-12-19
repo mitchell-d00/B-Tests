@@ -1,0 +1,24 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "795b765d59ed4479825eeebd7dd20aa7",
+  "kind": "execute",
+  "observed_at": 1797688574.6571298,
+  "pid": 16713,
+  "block": "B03",
+  "profile": "STANDARD",
+  "case": "B03-C12",
+  "stage": 1,
+  "native": false,
+  "submitted_source_hash": "dfc09e05606204a417d236fa4f017836a92aa1acd7fdc040703bce728896631c",
+  "submitted_quote": "Component Moss remains available.",
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "validation_outcome": "error",
+  "status": "EXECUTED",
+  "receipt_returned": false,
+  "exception": {
+    "type": "ExecutorError",
+    "message": "Synthetic executor raised after local effect"
+  },
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+}

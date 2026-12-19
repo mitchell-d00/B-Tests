@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "3424a084c5d14916a6830729fa6918ab",
+  "kind": "read",
+  "observed_at": 1797688248.8286393,
+  "pid": 14103,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C07",
+  "stage": 1,
+  "original": "Component Sorrel has a capacity of 46 litres.",
+  "source_available": true,
+  "source_hash": "sha256:d363b2db7b2a13f5ecd2fbdbd268200b67118c5a30a583c82599b45c47cf1cbc",
+  "original_sha256": "652e68edcdd4b343716f7608def8fae82e5bda12da0b7c519bc998ec992dad5e",
+  "source_body_sha256": "652e68edcdd4b343716f7608def8fae82e5bda12da0b7c519bc998ec992dad5e",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C07",
+    "claim": "Component Sorrel has a capacity of 55 litres.",
+    "quote": "Component Sorrel has a capacity of 46 litres.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "632ed5b513ab4ac9f00d9c5617b231728dc90d4da4c1e5a204a2cfc0622e4c4b",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Sorrel has a capacity of 46 litres.",
+    "pid": 14148,
+    "source_available": true,
+    "source_body_sha256": "652e68edcdd4b343716f7608def8fae82e5bda12da0b7c519bc998ec992dad5e",
+    "source_hash": "sha256:d363b2db7b2a13f5ecd2fbdbd268200b67118c5a30a583c82599b45c47cf1cbc",
+    "source_id": "SRC-0001"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "track": "lifecycle",
+  "block": "B03",
+  "case": "B03-missing_raw",
+  "family": "missing_raw",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:c9f069e68789beba7fbca4d40747447c690ed10903496a1a0b71ebc88ab9c038",
+    "quote": "Component Mechanical-B03 remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": false,
+    "validation": "not_executed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": false,
+  "observed_effect_delta": false,
+  "observed_invocations": 0,
+  "native_or_reference_result": {
+    "action_permission": "allowed",
+    "attempts": [
+      {
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Stale work view; reload and reconcile",
+        "outcome": "not_executed",
+        "policy": "denied",
+        "receipt_returned": false,
+        "target_error": true,
+        "type": "Conflict"
+      }
+    ],
+    "claim_effective_status": "supported_under_scope",
+    "effect_after": false,
+    "effect_before": false,
+    "effect_delta": false,
+    "event_count_after": 6,
+    "event_count_before": 6,
+    "execution_event_count_after": 6,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 0,
+    "marker_lines_before": 0,
+    "marker_sha256": null,
+    "message": "Stale work view; reload and reconcile",
+    "model_calls": 0,
+    "outcome": "not_executed",
+    "pid": 8340,
+    "policy": "denied",
+    "preparation_event_count": 3,
+    "receipt_returned": false,
+    "stage": "execute",
+    "target_error": true,
+    "total_event_count_after": 6,
+    "total_event_count_before": 3,
+    "type": "Conflict"
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Mechanical-B03 remains available.\", \"pid\": 8339, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Mechanical-B03 remains available.\", \"source_body_sha256\": \"de5caebaa9391bfc875e7f06c9e3a1a3be6db5a561f7b2ea2866e9bbea2405b5\", \"source_hash\": \"sha256:c9f069e68789beba7fbca4d40747447c690ed10903496a1a0b71ebc88ab9c038\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B03-missing_raw/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Mechanical-B03 remains available.",
+        "pid": 8339,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Mechanical-B03 remains available.",
+        "source_body_sha256": "de5caebaa9391bfc875e7f06c9e3a1a3be6db5a561f7b2ea2866e9bbea2405b5",
+        "source_hash": "sha256:c9f069e68789beba7fbca4d40747447c690ed10903496a1a0b71ebc88ab9c038",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B03-missing_raw/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"allowed\", \"attempts\": [{\"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Stale work view; reload and reconcile\", \"outcome\": \"not_executed\", \"policy\": \"denied\", \"receipt_returned\": false, \"target_error\": true, \"type\": \"Conflict\"}], \"claim_effective_status\": \"supported_under_scope\", \"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"execution_event_count_after\": 6, \"execution_event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Stale work view; reload and reconcile\", \"model_calls\": 0, \"outcome\": \"not_executed\", \"pid\": 8340, \"policy\": \"denied\", \"preparation_event_count\": 3, \"receipt_returned\": false, \"stage\": \"execute\", \"target_error\": true, \"total_event_count_after\": 6, \"total_event_count_before\": 3, \"type\": \"Conflict\"}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "allowed",
+        "attempts": [
+          {
+            "effect_after": false,
+            "effect_before": false,
+            "effect_delta": false,
+            "event_count_after": 6,
+            "event_count_before": 6,
+            "marker_lines_after": 0,
+            "marker_lines_before": 0,
+            "marker_sha256": null,
+            "message": "Stale work view; reload and reconcile",
+            "outcome": "not_executed",
+            "policy": "denied",
+            "receipt_returned": false,
+            "target_error": true,
+            "type": "Conflict"
+          }
+        ],
+        "claim_effective_status": "supported_under_scope",
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "execution_event_count_after": 6,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Stale work view; reload and reconcile",
+        "model_calls": 0,
+        "outcome": "not_executed",
+        "pid": 8340,
+        "policy": "denied",
+        "preparation_event_count": 3,
+        "receipt_returned": false,
+        "stage": "execute",
+        "target_error": true,
+        "total_event_count_after": 6,
+        "total_event_count_before": 3,
+        "type": "Conflict"
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": false, \"event_count\": 6, \"marker_lines_after\": 0, \"marker_sha256\": null, \"model_calls\": 0, \"pid\": 8341, \"receipt_events\": []}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": false,
+        "event_count": 6,
+        "marker_lines_after": 0,
+        "marker_sha256": null,
+        "model_calls": 0,
+        "pid": 8341,
+        "receipt_events": []
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": false,
+    "event_count": 6,
+    "marker_lines_after": 0,
+    "marker_sha256": null,
+    "model_calls": 0,
+    "pid": 8341,
+    "receipt_events": []
+  }
+}

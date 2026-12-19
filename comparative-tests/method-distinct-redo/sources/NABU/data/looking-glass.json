@@ -1,0 +1,817 @@
+{
+  "schema": "looking-glass-v1",
+  "name_forms": {
+    "handle": "Looking Glass",
+    "simple": "See what we changed, why, and what we learned.",
+    "technical": "Publishes curated, dated public work entries with operator and seat, source revisions, checks and publication status as readable pages, JSON and subscription feeds."
+  },
+  "definition": "A public window into routine adjustments, cosmetic work, ergonomics, procedures, experiments and API use. A change can be recorded even when the same seat does all the work.",
+  "scope": "Entries are curated public records, published with Nabu. They are not automatic session monitoring or a complete activity history. Status and check results retain their stated scope; corrections are new entries linked to the original.",
+  "updated_at": "2026-12-17T19:43:56Z",
+  "categories": [
+    "API and AI use",
+    "Cosmetics",
+    "Ergonomics",
+    "Documentation",
+    "Operating procedures",
+    "Research and publishing"
+  ],
+  "entries": [
+    {
+      "occurred_on": "2026-12-13",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Ergonomics",
+      "visibility": "public",
+      "id": "busy-probe-setup-not-run",
+      "title": "Browser probe stopped in setup",
+      "status": "not-run",
+      "what": "The first Chromium launch hit a default-sandbox socket restriction before any UI check executed.",
+      "why": "Retain the setup stop without scoring an unexecuted test as a software failure or success.",
+      "checks": [
+        {
+          "label": "Intended UI probe on the first launch: setup blocked before execution.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Frozen setup-stop record",
+          "url": "https://github.com/mitchell-d00/OneOwner-powered-by-MPLPB/blob/869926106e7eeb77a6de4ecc26f9f90ef330b401/docs/maintenance/collection-busy-2026-12-13/FREEZE.json",
+          "revision": "869926106e7eeb77a6de4ecc26f9f90ef330b401",
+          "basis": "The first setup stop is retained separately from the subsequently executed probe."
+        }
+      ]
+    },
+    {
+      "occurred_on": "2026-12-13",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Ergonomics",
+      "visibility": "public",
+      "id": "collection-busy-first-failure",
+      "title": "Collection controls failed two frozen checks",
+      "status": "failed",
+      "what": "The executed delayed-API UI probe passed 6/8. Collection creation remained enabled during restoration and a native turn while the busy guard ignored the action.",
+      "why": "An apparently available control could accept a click without performing the requested collection operation.",
+      "checks": [
+        {
+          "label": "Collection creation disabled during restoration: failed.",
+          "result": "failed"
+        },
+        {
+          "label": "Collection creation disabled during a native turn: failed.",
+          "result": "failed"
+        },
+        {
+          "label": "The other six frozen checks passed.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Retained first 6/8 result",
+          "url": "https://github.com/mitchell-d00/OneOwner-powered-by-MPLPB/blob/869926106e7eeb77a6de4ecc26f9f90ef330b401/docs/maintenance/collection-busy-2026-12-13/first-controls.json",
+          "revision": "869926106e7eeb77a6de4ecc26f9f90ef330b401",
+          "basis": "Frozen before the separate product repair; uses the actual product scripts with delayed fake calls."
+        }
+      ]
+    },
+    {
+      "occurred_on": "2026-12-13",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Ergonomics",
+      "visibility": "public",
+      "id": "collection-busy-retest",
+      "title": "The separate busy-state repair passed the same probe",
+      "status": "passed",
+      "what": "A one-line product behavior change disabled collection-creation controls while busy. The identical eight-check probe then passed 8/8.",
+      "why": "Repair the readiness mismatch while retaining the first 6/8 result at its own source revision.",
+      "checks": [
+        {
+          "label": "The unchanged delayed-API UI probe passed 8/8 after the separate repair.",
+          "result": "passed"
+        },
+        {
+          "label": "At the report checkpoint, hosted qualification and deployment were not established by that report.",
+          "result": "not-established"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Repair report and its withholding",
+          "url": "https://github.com/mitchell-d00/OneOwner-powered-by-MPLPB/blob/574341cc3d36d5c1375bd737333e41d31c6dfccf/docs/maintenance/collection-busy-2026-12-13/REPORT.md",
+          "revision": "574341cc3d36d5c1375bd737333e41d31c6dfccf",
+          "basis": "This is the local UI retest checkpoint. Later hosted records are separate; a local pass is not a deployment claim."
+        }
+      ]
+    },
+    {
+      "id": "oneowner-everyday-entry",
+      "title": "Make OneOwner the everyday starting point",
+      "occurred_on": "2026-12-15",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "API and AI use",
+      "status": "published",
+      "visibility": "public",
+      "what": "Promoted OneOwner for collecting and organizing sources, with an interface and documented API/AI-guide setup.",
+      "why": "Visitors should be able to use the everyday product without studying the research cast.",
+      "checks": [
+        {
+          "label": "OneOwner and Combined changes merged; native qualification and configured Pages route passed.",
+          "result": "passed"
+        },
+        {
+          "label": "Nabu version 69: all 109 changed static files matched the published source.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "OneOwner entry and API setup",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/734919a5dc4e03be20a76203f7081c83b7df5885/docs/ONEOWNER.md",
+          "revision": "734919a5dc4e03be20a76203f7081c83b7df5885",
+          "basis": "Pinned documentation for the shipped everyday-product route; retained closeout also records the separate failed custom publisher."
+        }
+      ]
+    },
+    {
+      "id": "names-three-forms",
+      "title": "Show the name, simple purpose and technical description",
+      "occurred_on": "2026-12-16",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Documentation",
+      "status": "published",
+      "visibility": "public",
+      "what": "Paired all 79 catalog entries and 19 cast entries with explicit naming forms, plus a naming guide.",
+      "why": "A newcomer needs a plain purpose; an experienced user needs a compact handle; a technical reader needs the actual mechanism and evidence.",
+      "checks": [
+        {
+          "label": "30 source checks passed.",
+          "result": "passed"
+        },
+        {
+          "label": "All 189 checked public paths and files matched version 70 source.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Naming guide",
+          "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/names/",
+          "revision": "5b71520e86c240bd5ace26c2116917035b9b1a7b",
+          "basis": "Retained Nabu saved version 70 and its source pin; this live guide may evolve. The count describes that edition."
+        }
+      ]
+    },
+    {
+      "id": "seed-evidence-boundary",
+      "title": "Explain the boundary with “A seed is a seed”",
+      "occurred_on": "2026-12-16",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "published",
+      "visibility": "public",
+      "what": "Added an explanation distinguishing a proposed route, a recorded action and a supported result.",
+      "why": "An imaginable next step must not silently become a claim of completed work.",
+      "checks": [
+        {
+          "label": "30 source checks passed.",
+          "result": "passed"
+        },
+        {
+          "label": "Eight public paths and files matched the saved version 71 source.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Possibility and evidence guide",
+          "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/names/#possibility-boundary",
+          "revision": "fc95881f45e559967fd434fd95065cd082d4ff64",
+          "basis": "Retained Nabu saved version 71; explanatory practice, not a newly implemented automatic gate. This is a live guide."
+        }
+      ]
+    },
+    {
+      "id": "seed-paper-v2",
+      "title": "Publish the shorter, testable Seed paper",
+      "occurred_on": "2026-12-16",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Research and publishing",
+      "status": "published",
+      "visibility": "public",
+      "what": "Published a five-page v2 combining the seed explanation, a pinned repair, a claim record, I0–I5 separation and kill conditions. V1.0 remains intact.",
+      "why": "Replace an invented example with inspectable history and state how the proposed practice could fail.",
+      "checks": [
+        {
+          "label": "The real repair probe was unchanged: 6/8 before, 8/8 afterward.",
+          "result": "passed"
+        },
+        {
+          "label": "Recovered exact-head CI records established the later 2,000-message synthetic qualification.",
+          "result": "passed"
+        },
+        {
+          "label": "Nine published paper files matched; all four B-Tests push workflows passed.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Version 2 paper, editable files and package",
+          "url": "https://github.com/mitchell-d00/B-Tests/tree/6f648dd0731f92a8e859f8ef1d1f0625b3b194a8/papers/a-seed-is-a-seed-2026-12-16-v2",
+          "revision": "6f648dd0731f92a8e859f8ef1d1f0625b3b194a8",
+          "basis": "Pinned paper publication. Historical source inspection and document QA; no fresh original software experiment or deployment assessment in the paper."
+        }
+      ]
+    },
+    {
+      "occurred_on": "2026-12-16",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "visibility": "public",
+      "id": "seed-imp-receipt-withdrawn",
+      "title": "Withdraw the proposed Seed v2 Imp receipt",
+      "status": "withdrawn",
+      "what": "The suggestion to add a Seed paper activity receipt to Imp was withdrawn. Al retained the work; it did not pass to another seat. No receipt was published.",
+      "why": "A missing activity entry is not a gap in a handoff feed. Routine work can be recorded in Looking Glass instead.",
+      "checks": [
+        {
+          "label": "The existing 108-event Imp feed was verified unchanged after the label change.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Imp tracker and retained version 72 source",
+          "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/turns/",
+          "revision": "7353e3c3213d1731072072e7e95b6b7ccc13e6ea",
+          "basis": "The version 72 source README retains that no Seed v2 receipt was added because Al kept the work. Mitchell’s direction withdrew the suggestion; this is not a failed paper publication."
+        }
+      ]
+    },
+    {
+      "id": "imp-latest-pass",
+      "title": "Change Imp’s label to “Latest pass”",
+      "occurred_on": "2026-12-16",
+      "recorded_at": "2026-12-16T16:32:44Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Ergonomics",
+      "status": "published",
+      "visibility": "public",
+      "what": "An outside reviewer thought our handoff feed was missing today's work. It wasn't, he'd misread it. We changed “Latest receipt” to “Latest pass” so the next person won't.",
+      "why": "Clarify the handoff/observation purpose of Imp without turning it into an activity feed.",
+      "checks": [
+        {
+          "label": "30 Python checks and both Imp JavaScript suites passed.",
+          "result": "passed"
+        },
+        {
+          "label": "Live homepage and turn tracker matched version 72 source; the existing 108-event feed was unchanged.",
+          "result": "passed"
+        },
+        {
+          "label": "All 19 cast naming forms were consistent; all 17 linked guide routes responded.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Imp turn tracker",
+          "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/turns/",
+          "revision": "7353e3c3213d1731072072e7e95b6b7ccc13e6ea",
+          "basis": "Retained Nabu saved version 72 records the label change and unchanged Imp feed. Mitchell supplied the explanation of the reviewer’s misunderstanding. This live route can advance."
+        }
+      ]
+    },
+    {
+      "occurred_on": "2026-12-16",
+      "recorded_at": "2026-12-16T17:49:25Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "published",
+      "visibility": "public",
+      "id": "looking-glass-launched",
+      "title": "Launch Looking Glass to record the work itself",
+      "what": "Looking Glass launched as Nabu version 73: a public operating logbook/daybook with search, category/seat/status filters, permanent entry links, structured JSON, JSON Feed and Atom. It retains negative outcomes and corrections as well as published work.",
+      "why": "Imp was not missing a pass, but the work itself lacked a log. Looking Glass supplies that separate view, including work completed within one seat.",
+      "checks": [
+        {
+          "label": "37 source checks and both Imp JavaScript suites passed.",
+          "result": "passed"
+        },
+        {
+          "label": "First immediate byte readback matched 152/195 paths; 43 returned older cached bytes.",
+          "result": "failed"
+        },
+        {
+          "label": "A separate readback of those 43 paths matched the published source without another source change or deployment.",
+          "result": "passed"
+        },
+        {
+          "label": "Browser layout preview was blocked by the Cloud port permission.",
+          "result": "not-run"
+        },
+        {
+          "label": "The live page, nine structured records and both subscription feeds were checked; Imp’s 108-event feed was unchanged.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Looking Glass launch edition",
+          "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/looking-glass/",
+          "revision": "4c4e87905ee8232c4a4aaa6762e4d33f00a6c5f3",
+          "basis": "Retained Nabu saved version 73, successfully published 2026-12-16T16:40:33Z. The live URL may advance; the launch checks and original records retain that edition’s scope."
+        }
+      ]
+    },
+    {
+      "occurred_on": "2026-12-16",
+      "recorded_at": "2026-12-16T17:49:25Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "published",
+      "visibility": "public",
+      "id": "claude-reviewer-correction",
+      "supersedes": "imp-latest-pass",
+      "title": "Correct the reviewer attribution and the real logging gap",
+      "what": "The outside reviewer was Claude, an AI, not a human. Imp was not missing a pass, but the work itself lacked a log. The label change clarified Imp; Looking Glass supplies the separate operating record.",
+      "why": "The earlier entry used “he” without identifying Claude and made the real gap sound like only a misunderstanding. Retain that first wording and link this correction to it.",
+      "reviewer": {
+        "name": "Claude",
+        "kind": "outside AI reviewer",
+        "attribution": "Identified by Mitchell in his supplied correction; not a claim of independent human adjudication."
+      },
+      "checks": [
+        {
+          "label": "The original nine launch-edition records are retained unchanged.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Original label-change entry being corrected",
+          "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/looking-glass/#imp-latest-pass",
+          "revision": "4c4e87905ee8232c4a4aaa6762e4d33f00a6c5f3",
+          "basis": "Lineage points to the original v73 record. Mitchell supplied the corrected identification of Claude and the distinction between a missing pass and a missing work log."
+        }
+      ]
+    },
+    {
+      "id": "emergence-lab-code-published",
+      "title": "Build a playful Emergence Lab",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T17:19:35Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Research and publishing",
+      "status": "published",
+      "visibility": "public",
+      "what": "Published four interactive browser experiments and a portable single-file edition to emergence-lab main. The modules cover cellular music, predator–prey flocking, seeded exploration and a rewindable WFC solver.",
+      "why": "Mitchell wanted a fun project day, using the touch and portability approach of his existing tools.",
+      "checks": [
+        {
+          "label": "Seven pure-engine checks passed, including frozen known Life patterns, map connectivity and tile legality/rewind.",
+          "result": "passed"
+        },
+        {
+          "label": "48 headless Chromium controls, audio-initialization, desktop/tablet/phone-sized touch and offline-document checks passed.",
+          "result": "passed"
+        },
+        {
+          "label": "GitHub workflow 50111769685 passed on the pushed commit.",
+          "result": "passed"
+        },
+        {
+          "label": "Physical iPad/Safari, listening and direct file-URL launch were not tested here; Cloud policy blocked file navigation.",
+          "result": "not-run"
+        },
+        {
+          "label": "GitHub Pages availability awaits the owner enabling main/root. Code publication is not site deployment.",
+          "result": "not-established"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Published Emergence Lab and its validation records",
+          "url": "https://github.com/mitchell-d00/emergence-lab/tree/3d9f25db3390b256a3cdf525a141a056eb9a50a0",
+          "revision": "3d9f25db3390b256a3cdf525a141a056eb9a50a0",
+          "basis": "Pinned tested source, README and docs/VALIDATION.md. Puzzle Parlour, Pendulums and Mitchell Tech Calculator were inspected as implementation/interaction references."
+        }
+      ]
+    },
+    {
+      "id": "emergence-lab-site-verified",
+      "title": "Verify Emergence Lab is live for play testing",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T17:20:52Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "accessible",
+      "visibility": "public",
+      "follows": "emergence-lab-code-published",
+      "what": "After Mitchell enabled GitHub Pages, the public Emergence Lab URL responded and all five runtime/standalone files matched the tested source. The Nabu entry now offers a verified direct browser link.",
+      "why": "Keep code publication, hosting and observed availability as separate steps. Mitchell can begin testing the live app from his iPad.",
+      "checks": [
+        {
+          "label": "Public HTML, engine.js, app.js, style.css and standalone.html each matched commit 3d9f25db3390b256a3cdf525a141a056eb9a50a0.",
+          "result": "passed"
+        },
+        {
+          "label": "The previous entry preserves the checkpoint where code was published but Pages availability had not yet been established.",
+          "result": "passed"
+        },
+        {
+          "label": "Physical iPad/Safari and human listening qualification await user-side testing.",
+          "result": "not-run"
+        },
+        {
+          "label": "Nabu integration first exposed a missing live-link fallback on artwork-free detail pages; the fallback was repaired and the existing site-link contract rerun.",
+          "result": "passed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Live Emergence Lab",
+          "url": "https://mitchell-d00.github.io/emergence-lab/",
+          "revision": "3d9f25db3390b256a3cdf525a141a056eb9a50a0",
+          "basis": "HTTPS byte readback at 2026-12-17T17:20:03.943209+00:00. The live URL can change; the full source commit identifies the five matching delivered files."
+        },
+        {
+          "label": "Pinned tests and validation scope",
+          "url": "https://github.com/mitchell-d00/emergence-lab/blob/3d9f25db3390b256a3cdf525a141a056eb9a50a0/docs/VALIDATION.md",
+          "revision": "3d9f25db3390b256a3cdf525a141a056eb9a50a0",
+          "basis": "Local engine/browser qualifications are distinct from this later hosted-byte check."
+        }
+      ]
+    },
+    {
+      "id": "emergence-lab-five-experiments-published",
+      "title": "Expand Emergence Lab with ecological management and harmonic patterns",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T17:40:51Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "published",
+      "visibility": "public",
+      "follows": "emergence-lab-site-verified",
+      "what": "Published the five-experiment update: legal touch walking and seeded encounters, habitat and trophic-role brushes with optional finite ecology, richer cell/world palettes, reading themes and a rotating 3D harmonic pattern model.",
+      "why": "Mitchell requested more approachable explanations, touch exploration and richer experiments, then clarified harmonic pattern formation as the fifth module.",
+      "checks": [
+        {
+          "label": "11 pure-engine tests, 48 baseline and 72 additional Chromium interaction checks passed; standalone build matched source.",
+          "result": "passed"
+        },
+        {
+          "label": "Exact-source GitHub CI passed on eda0b3413254896d19f3a1630ea8b6d5e0598b6e.",
+          "result": "passed"
+        },
+        {
+          "label": "Initial HTTPS readback still served the prior release; new source publication did not yet establish updated hosted bytes at this checkpoint.",
+          "result": "not-established"
+        },
+        {
+          "label": "Physical iPad/Safari and human listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pinned implementation and rules",
+          "url": "https://github.com/mitchell-d00/emergence-lab/tree/eda0b3413254896d19f3a1630ea8b6d5e0598b6e",
+          "revision": "eda0b3413254896d19f3a1630ea8b6d5e0598b6e",
+          "basis": "Pushed main source, with test results and explicit simulation limits. Exact-source CI: https://github.com/mitchell-d00/emergence-lab/actions/runs/50116497282 ."
+        }
+      ]
+    },
+    {
+      "id": "emergence-lab-five-experiments-accessible",
+      "title": "Verify the expanded Emergence Lab is accessible",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T17:42:05Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "accessible",
+      "visibility": "public",
+      "follows": "emergence-lab-five-experiments-published",
+      "what": "Verified all five public runtime files match the new five-experiment source; refreshed Nabu’s direct live-site record and pinned usage guide.",
+      "why": "An earlier readback still served the four-experiment build. Retain that checkpoint and establish updated hosted availability separately.",
+      "checks": [
+        {
+          "label": "Public index.html, engine.js, app.js, style.css and standalone.html each matched eda0b3413254896d19f3a1630ea8b6d5e0598b6e on HTTPS readback at 2026-12-17T17:41:49.928135+00:00.",
+          "result": "passed"
+        },
+        {
+          "label": "Physical iPad/Safari and audible listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Live expanded lab",
+          "url": "https://mitchell-d00.github.io/emergence-lab/",
+          "revision": "eda0b3413254896d19f3a1630ea8b6d5e0598b6e",
+          "basis": "Five-file HTTPS readback after the new source publication; the live URL can change."
+        },
+        {
+          "label": "Pinned qualification and limits",
+          "url": "https://github.com/mitchell-d00/emergence-lab/blob/eda0b3413254896d19f3a1630ea8b6d5e0598b6e/docs/qualification-v1.1.json",
+          "revision": "eda0b3413254896d19f3a1630ea8b6d5e0598b6e",
+          "basis": "11 engine tests, 48 baseline browser checks, 72 enhancement checks, and runtime hashes; not physical device certification."
+        }
+      ]
+    },
+    {
+      "id": "emergence-lab-mr-e-instrument-published",
+      "title": "Publish Mr E, editable cellular rules and playable harmonics",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T18:22:54Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "published",
+      "visibility": "public",
+      "follows": "emergence-lab-five-experiments-accessible",
+      "what": "Published editable Birth/Survival/Death counts, explicit ecological birth and survival settings, a retunable drone/touch-key harmonic instrument, a Pan-first visible palette, shared colored legends, local Mr E guidance and a bounded CSV observation log.",
+      "why": "Mitchell reported playing #5 by sliding its settings, asked for a fuller lab and local explanations, then refined the brush interaction into directly selectable named buttons.",
+      "checks": [
+        {
+          "label": "14 pure-engine tests, 48 baseline checks, 72 expansion checks and 88 new lab checks passed (208 browser checks total).",
+          "result": "passed"
+        },
+        {
+          "label": "Source CI completed successfully for 7365c1743f24f712b0f3db74712c969b798ba6d1.",
+          "result": "passed"
+        },
+        {
+          "label": "Initial local help layout moved pointer targets. A checkbox and then a paired solver button exposed it; separate group/inline anchors fixed it before this publication. The diagnostic records remain in the source.",
+          "result": "passed"
+        },
+        {
+          "label": "Initial public readback still served the prior release; new hosted bytes were not yet established at that checkpoint.",
+          "result": "not-established"
+        },
+        {
+          "label": "Physical iPad/Safari and a new human listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pinned implementation, qualification and retained stops",
+          "url": "https://github.com/mitchell-d00/emergence-lab/tree/7365c1743f24f712b0f3db74712c969b798ba6d1",
+          "revision": "7365c1743f24f712b0f3db74712c969b798ba6d1",
+          "basis": "Published main source. Exact-source CI: https://github.com/mitchell-d00/emergence-lab/actions/runs/50125124446 . Test scope is local Chromium/touch, with real audio-node checks, not a physical-device qualification."
+        }
+      ]
+    },
+    {
+      "id": "emergence-lab-mr-e-instrument-accessible",
+      "title": "Verify Mr E and the instrument release are accessible",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T18:23:31Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "accessible",
+      "visibility": "public",
+      "follows": "emergence-lab-mr-e-instrument-published",
+      "what": "Verified the six hosted runtime files, including the new local Mr E guide, match the tested source. Updated the catalog’s pinned source and live-site fingerprint.",
+      "why": "Keep an observed live release distinct from its earlier source push and temporarily stale hosting checkpoint.",
+      "checks": [
+        {
+          "label": "Public index.html, engine.js, guide.js, app.js, style.css and standalone.html each matched the pinned source on HTTPS readback at 2026-12-17T18:23:08.078279+00:00.",
+          "result": "passed"
+        },
+        {
+          "label": "New physical iPad/Safari and human listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Live Emergence Lab",
+          "url": "https://mitchell-d00.github.io/emergence-lab/",
+          "revision": "7365c1743f24f712b0f3db74712c969b798ba6d1",
+          "basis": "Six-file byte readback; the live URL can change."
+        },
+        {
+          "label": "Pinned tests and runtime hashes",
+          "url": "https://github.com/mitchell-d00/emergence-lab/blob/7365c1743f24f712b0f3db74712c969b798ba6d1/docs/qualification-v1.2.json",
+          "revision": "7365c1743f24f712b0f3db74712c969b798ba6d1",
+          "basis": "14 engine tests and 208 local Chromium interaction checks, with retained earlier stops and stated limits."
+        }
+      ]
+    },
+    {
+      "id": "emergence-instrument-panel-published",
+      "title": "Publish a separate playable harmonic instrument",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T18:34:54Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "published",
+      "visibility": "public",
+      "follows": "emergence-lab-mr-e-instrument-accessible",
+      "what": "Separated harmonic playing controls from collapsible laboratory settings, with an always-visible performance panel and a direct play view. Keys, faders, root/octave, glide, volume and mute stay available; Mr E’s performance tips are opt-in.",
+      "why": "Mitchell’s iPad screenshot showed the instrument disappearing when Experiment controls was closed. A playable surface should stay usable independently of that settings disclosure.",
+      "checks": [
+        {
+          "label": "62 dedicated panel checks, 48 baseline and 88 lab checks passed across Chromium desktop/tablet/phone contexts; 14 unchanged engine tests and exact-source CI passed.",
+          "result": "passed"
+        },
+        {
+          "label": "A return-route probe initially expected an obsolete exact query shape after tuning parameters were added. Parsed-parameter checks now verify navigation and carried tuning separately.",
+          "result": "passed"
+        },
+        {
+          "label": "The first public readback still served prior UI bytes; code publication alone had not established the new hosted surface at that checkpoint.",
+          "result": "not-established"
+        },
+        {
+          "label": "New physical iPad/Safari execution and human listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pinned implementation and qualification",
+          "url": "https://github.com/mitchell-d00/emergence-lab/tree/1e5d96883e4ea8b3b501d25de7c39c7dccffdbd5",
+          "revision": "1e5d96883e4ea8b3b501d25de7c39c7dccffdbd5",
+          "basis": "Main source. Exact-source CI: https://github.com/mitchell-d00/emergence-lab/actions/runs/50127539447 . Includes runtime hashes, 198 current browser checks and the retained probe correction."
+        }
+      ]
+    },
+    {
+      "id": "emergence-instrument-panel-accessible",
+      "title": "Verify the separate harmonic instrument is accessible",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T18:35:34Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "accessible",
+      "visibility": "public",
+      "follows": "emergence-instrument-panel-published",
+      "what": "Verified the delivered runtime files and direct instrument-view HTML match the tested source. Added a direct Play the harmonic instrument link to the existing Nabu project entry.",
+      "why": "Make playing discoverable without opening laboratory settings, while distinguishing source publication from observed hosted availability.",
+      "checks": [
+        {
+          "label": "Six runtime/standalone file hashes and the direct instrument route matched the tested source on HTTPS readback at 2026-12-17T18:35:08.872227+00:00.",
+          "result": "passed"
+        },
+        {
+          "label": "198 current Chromium browser checks and 14 unchanged engine tests passed; this is not a new physical iPad/Safari or listening result.",
+          "result": "passed"
+        },
+        {
+          "label": "New physical-device and human listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Play the instrument",
+          "url": "https://mitchell-d00.github.io/emergence-lab/?view=instrument",
+          "revision": "1e5d96883e4ea8b3b501d25de7c39c7dccffdbd5",
+          "basis": "Public HTML response was 200 and matched the pinned index; user gesture is still required for sound."
+        },
+        {
+          "label": "Pinned qualification",
+          "url": "https://github.com/mitchell-d00/emergence-lab/blob/1e5d96883e4ea8b3b501d25de7c39c7dccffdbd5/docs/qualification-v1.3.json",
+          "revision": "1e5d96883e4ea8b3b501d25de7c39c7dccffdbd5",
+          "basis": "Runtime and test-source hashes with local qualification scope."
+        }
+      ]
+    },
+    {
+      "id": "emergence-worlds-tiles-published",
+      "title": "Publish richer worlds and understandable tile constraints",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T19:43:06Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "published",
+      "visibility": "public",
+      "follows": "emergence-instrument-panel-accessible",
+      "what": "Published colored tool symbols; named worlds with six discovery types, optional goals and journals; enlarged-browser play and smoother touch walking; validated progress files; and a learning-sized tile workbench with named shapes, local edge conditions, pins, retained conflicts and seed-and-pin recipes.",
+      "why": "Mitchell’s screenshots identified Seeded worlds and Tile solver as the next surfaces to improve. He requested richer exploration, more understandable tiles, an enlarge button, smoother movement and symbols on the flock buttons.",
+      "checks": [
+        {
+          "label": "18 engine tests, 356 current Chromium UI checks and 10 focused palette checks passed. Exact-source CI succeeded.",
+          "result": "passed"
+        },
+        {
+          "label": "Malformed imports retain current state; conflicting tile pins remain until explicitly changed; changing an optional goal keeps exploration progress.",
+          "result": "passed"
+        },
+        {
+          "label": "Initial public readback still served earlier runtime bytes; source publication had not yet established the updated hosted app at that checkpoint.",
+          "result": "not-established"
+        },
+        {
+          "label": "New physical iPad/Safari and human listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pinned release source and qualification",
+          "url": "https://github.com/mitchell-d00/emergence-lab/tree/ecb26cfcc4f95e2e63f08f0def3345d0fedf8eca",
+          "revision": "ecb26cfcc4f95e2e63f08f0def3345d0fedf8eca",
+          "basis": "Published main source, exact runtime/test-source hashes and stated limits. CI receipt: https://github.com/mitchell-d00/emergence-lab/actions/runs/50141196922 ."
+        }
+      ]
+    },
+    {
+      "id": "emergence-worlds-tiles-accessible",
+      "title": "Verify the richer worlds and tile workbench are accessible",
+      "occurred_on": "2026-12-17",
+      "recorded_at": "2026-12-17T19:43:56Z",
+      "operator": "Mitchell D. McPhetridge",
+      "seat": "Al",
+      "category": "Operating procedures",
+      "status": "accessible",
+      "visibility": "public",
+      "follows": "emergence-worlds-tiles-published",
+      "what": "Verified the delivered HTML and versioned runtime files match the world/tile release. Nabu now links directly to those two experiments and the separate instrument.",
+      "why": "Keep source publication and observed availability distinct, while giving visitors direct usable routes.",
+      "checks": [
+        {
+          "label": "Six public runtime/standalone hashes matched the tested source at 2026-12-17T19:43:30.892940+00:00.",
+          "result": "passed"
+        },
+        {
+          "label": "Local qualification: 18 engine tests, 356 browser checks and 10 focused palette checks; exact-source CI succeeded.",
+          "result": "passed"
+        },
+        {
+          "label": "New physical iPad/Safari and listening qualification.",
+          "result": "not-run"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Seeded worlds",
+          "url": "https://mitchell-d00.github.io/emergence-lab/?lab=maps",
+          "revision": "ecb26cfcc4f95e2e63f08f0def3345d0fedf8eca",
+          "basis": "Public root and its declared versioned assets matched the delivered source."
+        },
+        {
+          "label": "Pinned qualification",
+          "url": "https://github.com/mitchell-d00/emergence-lab/blob/ecb26cfcc4f95e2e63f08f0def3345d0fedf8eca/docs/qualification-v1.4.json",
+          "revision": "ecb26cfcc4f95e2e63f08f0def3345d0fedf8eca",
+          "basis": "Test-source and runtime hashes, measured checks and explicit scope."
+        }
+      ]
+    }
+  ],
+  "status_definitions": {
+    "proposed": "A candidate or intended change, not completed work.",
+    "implemented": "The change exists in identified source.",
+    "not-run": "The intended execution has not taken place, including a setup block.",
+    "executed": "An execution is recorded; its outcome needs separate assessment.",
+    "tested": "Checks were performed; retain their actual results.",
+    "passed": "The stated acceptance conditions passed within their scope.",
+    "failed": "An observed result failed a stated criterion.",
+    "published": "The identified artifact or record was published.",
+    "deployed": "A delivery record establishes deployment of the identified artifact.",
+    "accessible": "A dated observation establishes availability then.",
+    "withdrawn": "A proposal or recommendation was deliberately withdrawn; retain why.",
+    "stopped": "Work halted at the recorded boundary.",
+    "not-established": "The available evidence does not settle the stated claim."
+  },
+  "status_reference": "/api/v1/work-status.json",
+  "status_aliases": {
+    "NOT_RUN": "not-run",
+    "not run": "not-run",
+    "not-run": "not-run",
+    "NOT_ESTABLISHED": "not-established",
+    "PASS": "passed",
+    "FAIL": "failed"
+  }
+}

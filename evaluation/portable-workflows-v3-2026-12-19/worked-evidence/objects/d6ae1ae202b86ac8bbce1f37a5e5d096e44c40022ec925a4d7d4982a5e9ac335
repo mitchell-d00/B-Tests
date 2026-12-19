@@ -1,0 +1,10 @@
+Frozen acceptance: existing tests/settings.test.cjs unchanged.
+Before node tests/settings.test.cjs: exit 1; 3 tests, 1 passed, 2 failed.
+Failed persistence assertion: expected helperEnabled false, actual true.
+Failed invalid-input assertion: expected helperEnabled true, actual 'no'.
+Passed product-root application.
+Source SHA-256 before: 01cfbedd62127ff25621d3742cc446917bc3658f1c548b39a1a4885ae2200903
+Tests SHA-256 frozen: 09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998
+Rule: all three existing tests must pass; direct controls each must preserve booleans and default absent/non-booleans to true.
+Limits: settings module with in-memory storage; no browser or hosted site connected.
+Before frozen controls.cjs: exit 1; 5/10 cases passed. Failures: false, one, string no, array, object. Passed: true, absent, null, zero, empty string. No implementation attempts before the one-line guard.

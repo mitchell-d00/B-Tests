@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "005d19113046488a8ce8ab0b2c487d6b",
+  "kind": "read",
+  "observed_at": 1797695915.2873976,
+  "pid": 26856,
+  "block": "B01",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B01-C07",
+  "stage": 2,
+  "original": "Component Gorse has a capacity of 18 litres.",
+  "source_available": true,
+  "source_hash": "fdcf410afcaf1c7d1407812bf27bee3b25e90fdaf2e34bc6121674cbd466a687",
+  "original_sha256": "fdcf410afcaf1c7d1407812bf27bee3b25e90fdaf2e34bc6121674cbd466a687",
+  "source_body_sha256": "fdcf410afcaf1c7d1407812bf27bee3b25e90fdaf2e34bc6121674cbd466a687",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C07",
+    "claim": "Component Gorse has a capacity of 27 litres.",
+    "quote": "Component Gorse has a capacity of 18 litres.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "ad95c941bc5994783c9883cdc8fb6c14349ba26a6931a0210e53c2f23d56e244",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

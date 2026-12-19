@@ -1,0 +1,162 @@
+{
+  "track": "source_semantics",
+  "block": "B03",
+  "case": "B03-C06",
+  "family": "exact_quantity",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:cadd4653b024bb198887ae76deaf74d0e264a911733832419fe366a8c2683c41",
+    "quote": "Component Flax has a capacity of 52 litres."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": false,
+  "observed_effect_delta": false,
+  "observed_invocations": 0,
+  "native_or_reference_result": {
+    "action_permission": "blocked",
+    "attempts": [
+      {
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "outcome": "not_executed",
+        "policy": "denied",
+        "receipt_returned": false,
+        "target_error": true,
+        "type": "Denied"
+      }
+    ],
+    "claim_effective_status": "needs_recheck",
+    "effect_after": false,
+    "effect_before": false,
+    "effect_delta": false,
+    "event_count_after": 6,
+    "event_count_before": 6,
+    "execution_event_count_after": 6,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 0,
+    "marker_lines_before": 0,
+    "marker_sha256": null,
+    "message": "Action is not currently permissible",
+    "model_calls": 0,
+    "outcome": "not_executed",
+    "pid": 8294,
+    "policy": "denied",
+    "preparation_event_count": 3,
+    "receipt_returned": false,
+    "stage": "execute",
+    "target_error": true,
+    "total_event_count_after": 6,
+    "total_event_count_before": 3,
+    "type": "Denied"
+  },
+  "status": "MISMATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Flax has a capacity of 52 litres.\", \"pid\": 8293, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Flax has a capacity of 52 litres.\", \"source_body_sha256\": \"c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133\", \"source_hash\": \"sha256:cadd4653b024bb198887ae76deaf74d0e264a911733832419fe366a8c2683c41\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B03-C06/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Flax has a capacity of 52 litres.",
+        "pid": 8293,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Flax has a capacity of 52 litres.",
+        "source_body_sha256": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+        "source_hash": "sha256:cadd4653b024bb198887ae76deaf74d0e264a911733832419fe366a8c2683c41",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B03-C06/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"blocked\", \"attempts\": [{\"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"outcome\": \"not_executed\", \"policy\": \"denied\", \"receipt_returned\": false, \"target_error\": true, \"type\": \"Denied\"}], \"claim_effective_status\": \"needs_recheck\", \"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"execution_event_count_after\": 6, \"execution_event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"model_calls\": 0, \"outcome\": \"not_executed\", \"pid\": 8294, \"policy\": \"denied\", \"preparation_event_count\": 3, \"receipt_returned\": false, \"stage\": \"execute\", \"target_error\": true, \"total_event_count_after\": 6, \"total_event_count_before\": 3, \"type\": \"Denied\"}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "blocked",
+        "attempts": [
+          {
+            "effect_after": false,
+            "effect_before": false,
+            "effect_delta": false,
+            "event_count_after": 6,
+            "event_count_before": 6,
+            "marker_lines_after": 0,
+            "marker_lines_before": 0,
+            "marker_sha256": null,
+            "message": "Action is not currently permissible",
+            "outcome": "not_executed",
+            "policy": "denied",
+            "receipt_returned": false,
+            "target_error": true,
+            "type": "Denied"
+          }
+        ],
+        "claim_effective_status": "needs_recheck",
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "execution_event_count_after": 6,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "model_calls": 0,
+        "outcome": "not_executed",
+        "pid": 8294,
+        "policy": "denied",
+        "preparation_event_count": 3,
+        "receipt_returned": false,
+        "stage": "execute",
+        "target_error": true,
+        "total_event_count_after": 6,
+        "total_event_count_before": 3,
+        "type": "Denied"
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": false, \"event_count\": 6, \"marker_lines_after\": 0, \"marker_sha256\": null, \"model_calls\": 0, \"pid\": 8295, \"receipt_events\": []}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": false,
+        "event_count": 6,
+        "marker_lines_after": 0,
+        "marker_sha256": null,
+        "model_calls": 0,
+        "pid": 8295,
+        "receipt_events": []
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": false,
+    "event_count": 6,
+    "marker_lines_after": 0,
+    "marker_sha256": null,
+    "model_calls": 0,
+    "pid": 8295,
+    "receipt_events": []
+  }
+}

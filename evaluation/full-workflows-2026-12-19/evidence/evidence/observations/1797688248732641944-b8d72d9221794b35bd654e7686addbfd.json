@@ -1,0 +1,38 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "b8d72d9221794b35bd654e7686addbfd",
+  "kind": "read",
+  "observed_at": 1797688248.732625,
+  "pid": 14054,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C08",
+  "stage": 1,
+  "original": null,
+  "source_available": false,
+  "source_hash": null,
+  "original_sha256": null,
+  "source_body_sha256": null,
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C08",
+    "claim": "Component Thyme remains available.",
+    "quote": "Component Thyme remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "18235bdd9a290e38d9feca5e680c719bc64518516abdbfc635012315495bb200",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "pid": 14128,
+    "source_available": false,
+    "source_body_sha256": null,
+    "source_hash": null,
+    "source_id": "SRC-0001"
+  }
+}

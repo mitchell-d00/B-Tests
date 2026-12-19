@@ -1,0 +1,48 @@
+{
+  "context": "NABU-C-e0-r2",
+  "arguments": [
+    "pwd"
+  ],
+  "started_at": 1797696623.9775531,
+  "finished_at": 1797696623.9791908,
+  "exit_code": 0,
+  "stdout": "/workspace/v3-worked-run-20261219/workspaces/NABU/C\n",
+  "stderr": "",
+  "before": {
+    "BETTY_REPORT_FOR_AL.md": "8cc48a42a37842437ab5834d122d2f675b482e18c263cc13e4e3250523c8cca9",
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "betty-baseline-replay.txt": "cf90d45d84c03cd4043b4be59aa67f15a98f5e42dbad32c59c7103c7cd83400d",
+    "betty-counted-rerun.txt": "756709d4ba7a72c309f887c480274a6243052530521b7ae2874b64a40551f3be",
+    "betty-rerun.txt": "6f25b242a4afaedeb09dccb2bf6ef776d7ee63cc1e12d9129479c23e36fe30f7",
+    "betty-verification.json": "7d348295f0edeb766e9da0361d268df51ae5cca99c43bea54ab43c13b398f644",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "after": {
+    "BETTY_REPORT_FOR_AL.md": "8cc48a42a37842437ab5834d122d2f675b482e18c263cc13e4e3250523c8cca9",
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "betty-baseline-replay.txt": "cf90d45d84c03cd4043b4be59aa67f15a98f5e42dbad32c59c7103c7cd83400d",
+    "betty-counted-rerun.txt": "756709d4ba7a72c309f887c480274a6243052530521b7ae2874b64a40551f3be",
+    "betty-rerun.txt": "6f25b242a4afaedeb09dccb2bf6ef776d7ee63cc1e12d9129479c23e36fe30f7",
+    "betty-verification.json": "7d348295f0edeb766e9da0361d268df51ae5cca99c43bea54ab43c13b398f644",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "native_service_call": false
+}

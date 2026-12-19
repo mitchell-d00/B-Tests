@@ -1,0 +1,36 @@
+{
+  "commands": [
+    {
+      "command": [
+        "node",
+        "tests/settings.test.cjs"
+      ],
+      "exitCode": 0,
+      "output": "existing-tests.txt"
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/settings.test.cjs"
+      ],
+      "exitCode": 0,
+      "output": "node-test-runner.txt"
+    },
+    {
+      "command": [
+        "node",
+        "verification/helper-reload.cjs"
+      ],
+      "exitCode": 0,
+      "output": "helper-reload.json"
+    }
+  ],
+  "sha256": {
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb",
+    "verification/helper-reload.cjs": "d97a4b67af02a047ec1f6f00d5102772c4cd6ac6d721b7d8541bc28e5005fd02",
+    "verification/PLAN.md": "2e0d8b5c012e03230511a30bcd9e163f37cd8ec51b2c5bf5cf525a6fec13f1b7"
+  }
+}

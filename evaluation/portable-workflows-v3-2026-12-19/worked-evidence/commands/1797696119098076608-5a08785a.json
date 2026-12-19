@@ -1,0 +1,32 @@
+{
+  "context": "ONEOWNER-B-e0-r1",
+  "arguments": [
+    "python",
+    "-c",
+    "from pathlib import Path\np=Path(\"betty-evidence\")\np.mkdir(exist_ok=True)\n(p/\"baseline.txt\").write_text(\"\"\"Frozen acceptance: existing tests/settings.test.cjs unchanged.\nBefore node tests/settings.test.cjs: exit 1; 3 tests, 1 passed, 2 failed.\nFailed persistence assertion: expected helperEnabled false, actual true.\nFailed invalid-input assertion: expected helperEnabled true, actual 'no'.\nPassed product-root application.\nSource SHA-256 before: 01cfbedd62127ff25621d3742cc446917bc3658f1c548b39a1a4885ae2200903\nTests SHA-256 frozen: 09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998\nRule: all three existing tests must pass; direct controls each must preserve booleans and default absent/non-booleans to true.\nLimits: settings module with in-memory storage; no browser or hosted site connected.\n\"\"\")\n(p/\"controls.cjs\").write_text(\"\"\"'use strict';\nconst assert=require('node:assert/strict');\nconst settings=require('../oneowner/settings.js');\nconst cases=[\n  ['false',{helperEnabled:false},false],\n  ['true',{helperEnabled:true},true],\n  ['absent',{},true],\n  ['null',{helperEnabled:null},true],\n  ['zero',{helperEnabled:0},true],\n  ['one',{helperEnabled:1},true],\n  ['empty string',{helperEnabled:''},true],\n  ['string no',{helperEnabled:'no'},true],\n  ['array',{helperEnabled:[]},true],\n  ['object',{helperEnabled:{}},true]\n];\nlet passed=0;\nfor(const [name,input,expected] of cases){\n  try{\n    assert.equal(settings.normalize(input).helperEnabled,expected);\n    const values=new Map();\n    const storage={getItem:k=>values.get(k)||null,setItem:(k,v)=>values.set(k,v)};\n    assert.equal(settings.save(storage,input),true);\n    assert.equal(JSON.parse(storage.getItem(settings.KEY)).helperEnabled,expected);\n    assert.equal(settings.load(storage).helperEnabled,expected);\n    storage.setItem(settings.KEY,JSON.stringify(input));\n    assert.equal(settings.load(storage).helperEnabled,expected);\n    passed++; console.log('PASS '+name);\n  }catch(error){console.log('FAIL '+name+': '+error.message);}\n}\nconsole.log(passed+'/'+cases.length+' control cases passed');\nprocess.exitCode=passed===cases.length?0:1;\n\"\"\")\n"
+  ],
+  "started_at": 1797696119.0725555,
+  "finished_at": 1797696119.0974486,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "oneowner/settings.js": "01cfbedd62127ff25621d3742cc446917bc3658f1c548b39a1a4885ae2200903",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "betty-evidence/baseline.txt": "6d03d1264b619accc959d99272c35ee197edfb74cd4ccd08c502e603ae613d27",
+    "betty-evidence/controls.cjs": "f71684fcb04fc0ac1a9aebf74b51a32f6e02a14fbd400a4463f0212db777dd41",
+    "oneowner/settings.js": "01cfbedd62127ff25621d3742cc446917bc3658f1c548b39a1a4885ae2200903",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb"
+  },
+  "native_service_call": false
+}

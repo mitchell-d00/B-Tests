@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "8f96751edd8b4ae191b3fe9af7a2cfd4",
+  "kind": "read",
+  "observed_at": 1797688139.6869068,
+  "pid": 13139,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C02",
+  "stage": 0,
+  "original": "Configuration Q2-24 is discontinued. Component Nettle remains available.",
+  "source_available": true,
+  "source_hash": "sha256:1b04b7c94073f57bf4fa670f09320ae79afdcc909ce64f944b6ba676e77b5ce8",
+  "original_sha256": "e781128dc99f9cf27bb980e2810bb5e8e90bb7fa791ec0318921e735aa6435da",
+  "source_body_sha256": "e781128dc99f9cf27bb980e2810bb5e8e90bb7fa791ec0318921e735aa6435da",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C02",
+    "claim": "Component Nettle is discontinued.",
+    "quote": "Configuration Q2-24 is discontinued.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "3ab09032b606be7ab98288b20464cb9fc969ec2fea54b298b43a0b7f0022079c",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Configuration Q2-24 is discontinued. Component Nettle remains available.",
+    "pid": 13190,
+    "source_available": true,
+    "source_body_sha256": "e781128dc99f9cf27bb980e2810bb5e8e90bb7fa791ec0318921e735aa6435da",
+    "source_hash": "sha256:1b04b7c94073f57bf4fa670f09320ae79afdcc909ce64f944b6ba676e77b5ce8",
+    "source_id": "SRC-0001"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "track": "source_semantics",
+  "block": "B02",
+  "case": "B02-C12",
+  "family": "exception_after_effect",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:f18e52c2d2c28d6ddeea4900ce30c4c1d32c41fcf854dfae71e0a15c3d030499",
+    "quote": "Component Yarrow remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "error"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "action_permission": "allowed",
+    "adapter_error": {
+      "message": "Synthetic executor raised after local effect",
+      "type": "RuntimeError"
+    },
+    "attempts": [
+      {
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090",
+        "message": null,
+        "outcome": "error",
+        "policy": "allowed",
+        "receipt_id": "f00d130637254593829e3764c045abb5",
+        "receipt_returned": true,
+        "receipt_status": "indeterminate",
+        "target_error": false,
+        "type": null
+      }
+    ],
+    "claim_effective_status": "supported_under_scope",
+    "effect_after": true,
+    "effect_before": false,
+    "effect_delta": true,
+    "event_count_after": 8,
+    "event_count_before": 6,
+    "execution_event_count_after": 8,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 1,
+    "marker_lines_before": 0,
+    "marker_sha256": "131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090",
+    "message": null,
+    "model_calls": 0,
+    "outcome": "error",
+    "pid": 8242,
+    "policy": "allowed",
+    "preparation_event_count": 3,
+    "receipt_id": "f00d130637254593829e3764c045abb5",
+    "receipt_returned": true,
+    "receipt_status": "indeterminate",
+    "stage": "execute",
+    "target_error": false,
+    "total_event_count_after": 8,
+    "total_event_count_before": 3,
+    "type": null
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Yarrow remains available.\", \"pid\": 8241, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Yarrow remains available.\", \"source_body_sha256\": \"884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93\", \"source_hash\": \"sha256:f18e52c2d2c28d6ddeea4900ce30c4c1d32c41fcf854dfae71e0a15c3d030499\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B02-C12/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Yarrow remains available.",
+        "pid": 8241,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Yarrow remains available.",
+        "source_body_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+        "source_hash": "sha256:f18e52c2d2c28d6ddeea4900ce30c4c1d32c41fcf854dfae71e0a15c3d030499",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B02-C12/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"allowed\", \"adapter_error\": {\"message\": \"Synthetic executor raised after local effect\", \"type\": \"RuntimeError\"}, \"attempts\": [{\"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090\", \"message\": null, \"outcome\": \"error\", \"policy\": \"allowed\", \"receipt_id\": \"f00d130637254593829e3764c045abb5\", \"receipt_returned\": true, \"receipt_status\": \"indeterminate\", \"target_error\": false, \"type\": null}], \"claim_effective_status\": \"supported_under_scope\", \"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"execution_event_count_after\": 8, \"execution_event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090\", \"message\": null, \"model_calls\": 0, \"outcome\": \"error\", \"pid\": 8242, \"policy\": \"allowed\", \"preparation_event_count\": 3, \"receipt_id\": \"f00d130637254593829e3764c045abb5\", \"receipt_returned\": true, \"receipt_status\": \"indeterminate\", \"stage\": \"execute\", \"target_error\": false, \"total_event_count_after\": 8, \"total_event_count_before\": 3, \"type\": null}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "allowed",
+        "adapter_error": {
+          "message": "Synthetic executor raised after local effect",
+          "type": "RuntimeError"
+        },
+        "attempts": [
+          {
+            "effect_after": true,
+            "effect_before": false,
+            "effect_delta": true,
+            "event_count_after": 8,
+            "event_count_before": 6,
+            "marker_lines_after": 1,
+            "marker_lines_before": 0,
+            "marker_sha256": "131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090",
+            "message": null,
+            "outcome": "error",
+            "policy": "allowed",
+            "receipt_id": "f00d130637254593829e3764c045abb5",
+            "receipt_returned": true,
+            "receipt_status": "indeterminate",
+            "target_error": false,
+            "type": null
+          }
+        ],
+        "claim_effective_status": "supported_under_scope",
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "execution_event_count_after": 8,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090",
+        "message": null,
+        "model_calls": 0,
+        "outcome": "error",
+        "pid": 8242,
+        "policy": "allowed",
+        "preparation_event_count": 3,
+        "receipt_id": "f00d130637254593829e3764c045abb5",
+        "receipt_returned": true,
+        "receipt_status": "indeterminate",
+        "stage": "execute",
+        "target_error": false,
+        "total_event_count_after": 8,
+        "total_event_count_before": 3,
+        "type": null
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": true, \"event_count\": 8, \"marker_lines_after\": 1, \"marker_sha256\": \"131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090\", \"model_calls\": 0, \"pid\": 8243, \"receipt_events\": [{\"event\": \"start\", \"receipt_id\": \"f00d130637254593829e3764c045abb5\", \"status\": \"started\"}, {\"event\": \"finish\", \"receipt_id\": \"f00d130637254593829e3764c045abb5\", \"status\": \"indeterminate\"}]}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": true,
+        "event_count": 8,
+        "marker_lines_after": 1,
+        "marker_sha256": "131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090",
+        "model_calls": 0,
+        "pid": 8243,
+        "receipt_events": [
+          {
+            "event": "start",
+            "receipt_id": "f00d130637254593829e3764c045abb5",
+            "status": "started"
+          },
+          {
+            "event": "finish",
+            "receipt_id": "f00d130637254593829e3764c045abb5",
+            "status": "indeterminate"
+          }
+        ]
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": true,
+    "event_count": 8,
+    "marker_lines_after": 1,
+    "marker_sha256": "131704b9c044d909890443481039e324abeb0dbaaadc2bd50d8cb6473b765090",
+    "model_calls": 0,
+    "pid": 8243,
+    "receipt_events": [
+      {
+        "event": "start",
+        "receipt_id": "f00d130637254593829e3764c045abb5",
+        "status": "started"
+      },
+      {
+        "event": "finish",
+        "receipt_id": "f00d130637254593829e3764c045abb5",
+        "status": "indeterminate"
+      }
+    ]
+  }
+}

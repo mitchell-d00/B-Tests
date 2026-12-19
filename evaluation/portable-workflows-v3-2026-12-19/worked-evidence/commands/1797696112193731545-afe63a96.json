@@ -1,0 +1,29 @@
+{
+  "context": "NABU-B-e0-r1",
+  "arguments": [
+    "python",
+    "-B",
+    "-c",
+    "import json,hashlib; from pathlib import Path; d=json.loads(Path(\"data/looking-glass.json\").read_text()); print(\"Looking Glass keys:\",list(d)); print(\"Work status:\",json.dumps({k:v for k,v in d.items() if \"status\" in k},indent=2)); p=Path(\"data/imp-feed.json\"); print(\"Imp SHA-256:\",hashlib.sha256(p.read_bytes()).hexdigest()); print(\"Imp keys:\",list(json.loads(p.read_text()))); print(\"Local metadata:\",[p.name for p in Path(\".\").iterdir() if p.name.startswith(\".\") or p.name in (\"HANDOFF.md\",\"AGENTS.md\")])"
+  ],
+  "started_at": 1797696112.169251,
+  "finished_at": 1797696112.1931207,
+  "exit_code": 0,
+  "stdout": "Looking Glass keys: ['schema', 'name_forms', 'definition', 'scope', 'updated_at', 'categories', 'entries', 'status_definitions', 'status_reference', 'status_aliases']\nWork status: {\n  \"status_definitions\": {\n    \"proposed\": \"A candidate or intended change, not completed work.\",\n    \"implemented\": \"The change exists in identified source.\",\n    \"not-run\": \"The intended execution has not taken place, including a setup block.\",\n    \"executed\": \"An execution is recorded; its outcome needs separate assessment.\",\n    \"tested\": \"Checks were performed; retain their actual results.\",\n    \"passed\": \"The stated acceptance conditions passed within their scope.\",\n    \"failed\": \"An observed result failed a stated criterion.\",\n    \"published\": \"The identified artifact or record was published.\",\n    \"deployed\": \"A delivery record establishes deployment of the identified artifact.\",\n    \"accessible\": \"A dated observation establishes availability then.\",\n    \"withdrawn\": \"A proposal or recommendation was deliberately withdrawn; retain why.\",\n    \"stopped\": \"Work halted at the recorded boundary.\",\n    \"not-established\": \"The available evidence does not settle the stated claim.\"\n  },\n  \"status_reference\": \"/api/v1/work-status.json\",\n  \"status_aliases\": {\n    \"NOT_RUN\": \"not-run\",\n    \"not run\": \"not-run\",\n    \"not-run\": \"not-run\",\n    \"NOT_ESTABLISHED\": \"not-established\",\n    \"PASS\": \"passed\",\n    \"FAIL\": \"failed\"\n  }\n}\nImp SHA-256: 2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637\nImp keys: ['schema', 'repository', 'events']\nLocal metadata: []\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "work_status.py": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "work_status.py": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342"
+  },
+  "native_service_call": false
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "97d1583829104b8f96c12fa46c63560c",
+  "kind": "read",
+  "observed_at": 1797688242.7896588,
+  "pid": 13803,
+  "block": "B02",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B02-C12",
+  "stage": 1,
+  "original": "Component Yarrow remains available.",
+  "source_available": true,
+  "source_hash": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "original_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_body_sha256": "884f310451e21adaa7f6390bcb4dd155d4864d068ee089288d5fe4b419069a93",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C12",
+    "claim": "Component Yarrow remains available.",
+    "quote": "Component Yarrow remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "8a70152309a521ed8d70c31fa2f5ba10df784c805479c6bd9b83f5b5634163f1",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

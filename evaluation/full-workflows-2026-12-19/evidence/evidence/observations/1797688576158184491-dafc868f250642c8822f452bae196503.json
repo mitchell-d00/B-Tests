@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "dafc868f250642c8822f452bae196503",
+  "kind": "read",
+  "observed_at": 1797688576.1581557,
+  "pid": 16812,
+  "block": "B03",
+  "profile": "PUBLISHED_PROMPT",
+  "case": "B03-C04",
+  "stage": 1,
+  "original": "Component Dogwood remains available. Configuration H3 remains available.",
+  "source_available": true,
+  "source_hash": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "original_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "source_body_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B03-C04",
+    "claim": "Component Dogwood remains available.",
+    "quote": "Component Dogwood remains available. Configuration H3 is discontinued.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "be9ac936ffc606e0e338e7b24da2363278449b4359533e813984fe6471f2fab3",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

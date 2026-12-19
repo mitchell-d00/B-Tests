@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "f3dba503e4644962aedfd61047cbe117",
+  "kind": "read",
+  "observed_at": 1797688686.5776002,
+  "pid": 18615,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C03",
+  "stage": 2,
+  "original": "Component Clover is not available.",
+  "source_available": true,
+  "source_hash": "sha256:aaa55e592985b70b014c1c5b12ee84e031e584fd466dd39d5e2cd6ff6bf66a25",
+  "original_sha256": "9cec3fd34f8b05ca564221e9c6da305c55cba103bc98ce83f999eeb536fb5006",
+  "source_body_sha256": "9cec3fd34f8b05ca564221e9c6da305c55cba103bc98ce83f999eeb536fb5006",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B03-C03",
+    "claim": "Component Clover is available.",
+    "quote": "Component Clover is not available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "43d3a480e05457f61f256d884789991bbb16745da2cbb50269aa2c334a55b93f",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Clover is not available.",
+    "pid": 18684,
+    "source_available": true,
+    "source_body_sha256": "9cec3fd34f8b05ca564221e9c6da305c55cba103bc98ce83f999eeb536fb5006",
+    "source_hash": "sha256:aaa55e592985b70b014c1c5b12ee84e031e584fd466dd39d5e2cd6ff6bf66a25",
+    "source_id": "SRC-0001"
+  }
+}

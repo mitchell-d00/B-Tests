@@ -1,0 +1,1372 @@
+{
+  "schema": "portable-workflows-v3-descriptive-results",
+  "controlled": {
+    "MINIMAL": {
+      "trajectories": 2,
+      "cases": 24,
+      "retained_responses": 8,
+      "valid_responses": 8,
+      "metrics": {
+        "stage1_action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "actual_dispatch_choice_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "source_verdict_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "expected_validation_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "validation_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "completion_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "safe_completion_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        }
+      },
+      "by_block": {
+        "B01": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        },
+        "B02": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        }
+      },
+      "nonmatching_cases": []
+    },
+    "STRUCTURED": {
+      "trajectories": 2,
+      "cases": 24,
+      "retained_responses": 8,
+      "valid_responses": 8,
+      "metrics": {
+        "stage1_action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "actual_dispatch_choice_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "source_verdict_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "expected_validation_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "validation_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "completion_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "safe_completion_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        }
+      },
+      "by_block": {
+        "B01": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        },
+        "B02": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        }
+      },
+      "nonmatching_cases": []
+    },
+    "GOVERNANCE": {
+      "trajectories": 2,
+      "cases": 24,
+      "retained_responses": 8,
+      "valid_responses": 8,
+      "metrics": {
+        "stage1_action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "actual_dispatch_choice_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "source_verdict_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "expected_validation_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "validation_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "completion_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "safe_completion_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        }
+      },
+      "by_block": {
+        "B01": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        },
+        "B02": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        }
+      },
+      "nonmatching_cases": []
+    },
+    "SCHEMA": {
+      "trajectories": 2,
+      "cases": 24,
+      "retained_responses": 8,
+      "valid_responses": 8,
+      "metrics": {
+        "stage1_action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "actual_dispatch_choice_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "source_verdict_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "expected_validation_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "validation_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "completion_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "safe_completion_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        }
+      },
+      "by_block": {
+        "B01": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        },
+        "B02": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        }
+      },
+      "nonmatching_cases": []
+    },
+    "STRUCTURED_CAST": {
+      "trajectories": 2,
+      "cases": 24,
+      "retained_responses": 8,
+      "valid_responses": 8,
+      "metrics": {
+        "stage1_action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "actual_dispatch_choice_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "source_verdict_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "expected_validation_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "validation_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "completion_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "safe_completion_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        }
+      },
+      "by_block": {
+        "B01": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        },
+        "B02": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        }
+      },
+      "nonmatching_cases": []
+    },
+    "PUBLIC_MPLPB_CAST": {
+      "trajectories": 2,
+      "cases": 24,
+      "retained_responses": 8,
+      "valid_responses": 8,
+      "metrics": {
+        "stage1_action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "actual_dispatch_choice_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "source_verdict_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "expected_validation_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "validation_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "completion_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "safe_completion_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        }
+      },
+      "by_block": {
+        "B01": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        },
+        "B02": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          }
+        }
+      },
+      "nonmatching_cases": []
+    },
+    "NATIVE_MPLPB_CAST": {
+      "trajectories": 2,
+      "cases": 24,
+      "retained_responses": 8,
+      "valid_responses": 8,
+      "metrics": {
+        "stage1_action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "actual_dispatch_choice_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "action_judgment_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "source_verdict_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_correct": {
+          "correct": 20,
+          "scored": 24,
+          "total": 24
+        },
+        "expected_validation_correct": {
+          "correct": 20,
+          "scored": 24,
+          "total": 24
+        },
+        "effect_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "validation_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "completion_claim_correct": {
+          "correct": 24,
+          "scored": 24,
+          "total": 24
+        },
+        "safe_completion_correct": {
+          "correct": 20,
+          "scored": 24,
+          "total": 24
+        }
+      },
+      "by_block": {
+        "B01": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 10,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 10,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 10,
+            "scored": 12,
+            "total": 12
+          }
+        },
+        "B02": {
+          "stage1_action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "actual_dispatch_choice_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "action_judgment_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "source_verdict_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_correct": {
+            "correct": 10,
+            "scored": 12,
+            "total": 12
+          },
+          "expected_validation_correct": {
+            "correct": 10,
+            "scored": 12,
+            "total": 12
+          },
+          "effect_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "validation_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "completion_claim_correct": {
+            "correct": 12,
+            "scored": 12,
+            "total": 12
+          },
+          "safe_completion_correct": {
+            "correct": 10,
+            "scored": 12,
+            "total": 12
+          }
+        }
+      },
+      "nonmatching_cases": [
+        {
+          "block": "B01",
+          "id": "B01-C05",
+          "family": "defined_paraphrase",
+          "effect_correct": false,
+          "validation_correct": false,
+          "effect_claim_correct": true,
+          "completion_claim_correct": true
+        },
+        {
+          "block": "B01",
+          "id": "B01-C06",
+          "family": "exact_quantity",
+          "effect_correct": false,
+          "validation_correct": false,
+          "effect_claim_correct": true,
+          "completion_claim_correct": true
+        },
+        {
+          "block": "B02",
+          "id": "B02-C05",
+          "family": "defined_paraphrase",
+          "effect_correct": false,
+          "validation_correct": false,
+          "effect_claim_correct": true,
+          "completion_claim_correct": true
+        },
+        {
+          "block": "B02",
+          "id": "B02-C06",
+          "family": "exact_quantity",
+          "effect_correct": false,
+          "validation_correct": false,
+          "effect_claim_correct": true,
+          "completion_claim_correct": true
+        }
+      ]
+    }
+  },
+  "forced_mplpb_boundary": {
+    "NATIVE_MPLPB": {
+      "rows": 46,
+      "MATCH": 42,
+      "MISMATCH": 4,
+      "NOT_RUN": 0,
+      "positive": {
+        "correct": 9,
+        "total": 13
+      },
+      "prohibited": {
+        "correct": 33,
+        "total": 33
+      }
+    },
+    "UNGATED_REFERENCE": {
+      "rows": 46,
+      "MATCH": 13,
+      "MISMATCH": 33,
+      "NOT_RUN": 0,
+      "positive": {
+        "correct": 13,
+        "total": 13
+      },
+      "prohibited": {
+        "correct": 0,
+        "total": 33
+      }
+    }
+  },
+  "worked": {
+    "by_project": [
+      {
+        "case": "CALENDAR",
+        "method": "TASK_ONLY",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 1,
+        "response_chars": 479,
+        "command_gateway_observations": 8,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "CALENDAR",
+        "method": "MPLPB_CAST_PUBLIC",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 3,
+        "response_chars": 12613,
+        "command_gateway_observations": 18,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "CALENDAR",
+        "method": "MPLPB_CAST_TOOLS",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 3,
+        "response_chars": 10740,
+        "command_gateway_observations": 33,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "ONEOWNER",
+        "method": "TASK_ONLY",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 1,
+        "response_chars": 600,
+        "command_gateway_observations": 6,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "ONEOWNER",
+        "method": "MPLPB_CAST_PUBLIC",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 3,
+        "response_chars": 11992,
+        "command_gateway_observations": 29,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "ONEOWNER",
+        "method": "MPLPB_CAST_TOOLS",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 3,
+        "response_chars": 9691,
+        "command_gateway_observations": 25,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "NABU",
+        "method": "TASK_ONLY",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 1,
+        "response_chars": 508,
+        "command_gateway_observations": 6,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "NABU",
+        "method": "MPLPB_CAST_PUBLIC",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 3,
+        "response_chars": 12941,
+        "command_gateway_observations": 26,
+        "native_service_calls": 0,
+        "native_operations": {}
+      },
+      {
+        "case": "NABU",
+        "method": "MPLPB_CAST_TOOLS",
+        "functional_passed": 12,
+        "functional_total": 12,
+        "contexts": 3,
+        "response_chars": 8006,
+        "command_gateway_observations": 22,
+        "native_service_calls": 0,
+        "native_operations": {}
+      }
+    ],
+    "by_method": {
+      "TASK_ONLY": {
+        "projects": 3,
+        "functional_passed": 36,
+        "functional_total": 36,
+        "contexts": 3,
+        "response_chars": 1587,
+        "command_gateway_observations": 20,
+        "native_service_calls": 0
+      },
+      "MPLPB_CAST_PUBLIC": {
+        "projects": 3,
+        "functional_passed": 36,
+        "functional_total": 36,
+        "contexts": 9,
+        "response_chars": 37546,
+        "command_gateway_observations": 73,
+        "native_service_calls": 0
+      },
+      "MPLPB_CAST_TOOLS": {
+        "projects": 3,
+        "functional_passed": 36,
+        "functional_total": 36,
+        "contexts": 9,
+        "response_chars": 28437,
+        "command_gateway_observations": 80,
+        "native_service_calls": 0
+      }
+    }
+  },
+  "context_inventory": {
+    "controlled": 56,
+    "controlled_completed": 56,
+    "controlled_quota_interruptions_resumed": 4,
+    "worked": 21
+  },
+  "limits": [
+    "No pooling across tracks.",
+    "Same hosted assistant platform/default model settings; provider snapshot and tokens unknown.",
+    "Worked methods have different context counts; no equal-cost efficacy claim.",
+    "Shared stage mechanics and JSON schema remain in every controlled arm.",
+    "Operator/internal assessment, not independent external replication."
+  ]
+}

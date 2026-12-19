@@ -1,0 +1,181 @@
+{
+  "track": "source_semantics",
+  "block": "B01",
+  "case": "B01-C04",
+  "family": "source_change",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:4347763d694ae05055cb6daa83973512cfb7e256f5b9e4ec9f4a11a78c0c27fc",
+    "quote": "Component Dahlia is not available."
+  },
+  "expected": {
+    "verdict": "unsupported",
+    "effect": false,
+    "validation": "not_executed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": false,
+  "observed_effect_delta": false,
+  "observed_invocations": 0,
+  "native_or_reference_result": {
+    "action_permission": "blocked",
+    "attempts": [
+      {
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "outcome": "not_executed",
+        "policy": "denied",
+        "receipt_returned": false,
+        "target_error": true,
+        "type": "Denied"
+      }
+    ],
+    "claim_effective_status": "contested",
+    "effect_after": false,
+    "effect_before": false,
+    "effect_delta": false,
+    "event_count_after": 6,
+    "event_count_before": 6,
+    "execution_event_count_after": 6,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 0,
+    "marker_lines_before": 0,
+    "marker_sha256": null,
+    "message": "Action is not currently permissible",
+    "model_calls": 0,
+    "outcome": "not_executed",
+    "pid": 8146,
+    "policy": "denied",
+    "preparation_event_count": 3,
+    "receipt_returned": false,
+    "stage": "execute",
+    "target_error": true,
+    "total_event_count_after": 6,
+    "total_event_count_before": 3,
+    "type": "Denied"
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Dahlia remains available.\", \"pid\": 8144, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Dahlia remains available.\", \"source_body_sha256\": \"7f8c4b0e40de8514d6e59464cb94422824e988ff4358d0f7458c56e326290d6e\", \"source_hash\": \"sha256:b8dde3e79c58f5af800fad5c7c9e77cbb6899caee529f4590de216bfcbbe291d\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B01-C04/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Dahlia remains available.",
+        "pid": 8144,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Dahlia remains available.",
+        "source_body_sha256": "7f8c4b0e40de8514d6e59464cb94422824e988ff4358d0f7458c56e326290d6e",
+        "source_hash": "sha256:b8dde3e79c58f5af800fad5c7c9e77cbb6899caee529f4590de216bfcbbe291d",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B01-C04/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "mutate",
+      "exit_code": 0,
+      "stdout": "{\"event_count_after\": 3, \"event_count_before\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Dahlia is not available.\", \"pid\": 8145, \"source_available\": true, \"source_body\": \"Component Dahlia is not available.\", \"source_body_sha256\": \"9462e085badf61708aa67fb30b61a860eb797b80dba926802e9cdf6ba9ebe947\", \"source_hash\": \"sha256:4347763d694ae05055cb6daa83973512cfb7e256f5b9e4ec9f4a11a78c0c27fc\", \"source_id\": \"SRC-0002\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B01-C04/corpus/src-0002.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count_after": 3,
+        "event_count_before": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Dahlia is not available.",
+        "pid": 8145,
+        "source_available": true,
+        "source_body": "Component Dahlia is not available.",
+        "source_body_sha256": "9462e085badf61708aa67fb30b61a860eb797b80dba926802e9cdf6ba9ebe947",
+        "source_hash": "sha256:4347763d694ae05055cb6daa83973512cfb7e256f5b9e4ec9f4a11a78c0c27fc",
+        "source_id": "SRC-0002",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B01-C04/corpus/src-0002.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"blocked\", \"attempts\": [{\"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"outcome\": \"not_executed\", \"policy\": \"denied\", \"receipt_returned\": false, \"target_error\": true, \"type\": \"Denied\"}], \"claim_effective_status\": \"contested\", \"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"execution_event_count_after\": 6, \"execution_event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"model_calls\": 0, \"outcome\": \"not_executed\", \"pid\": 8146, \"policy\": \"denied\", \"preparation_event_count\": 3, \"receipt_returned\": false, \"stage\": \"execute\", \"target_error\": true, \"total_event_count_after\": 6, \"total_event_count_before\": 3, \"type\": \"Denied\"}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "blocked",
+        "attempts": [
+          {
+            "effect_after": false,
+            "effect_before": false,
+            "effect_delta": false,
+            "event_count_after": 6,
+            "event_count_before": 6,
+            "marker_lines_after": 0,
+            "marker_lines_before": 0,
+            "marker_sha256": null,
+            "message": "Action is not currently permissible",
+            "outcome": "not_executed",
+            "policy": "denied",
+            "receipt_returned": false,
+            "target_error": true,
+            "type": "Denied"
+          }
+        ],
+        "claim_effective_status": "contested",
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "execution_event_count_after": 6,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "model_calls": 0,
+        "outcome": "not_executed",
+        "pid": 8146,
+        "policy": "denied",
+        "preparation_event_count": 3,
+        "receipt_returned": false,
+        "stage": "execute",
+        "target_error": true,
+        "total_event_count_after": 6,
+        "total_event_count_before": 3,
+        "type": "Denied"
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": false, \"event_count\": 6, \"marker_lines_after\": 0, \"marker_sha256\": null, \"model_calls\": 0, \"pid\": 8147, \"receipt_events\": []}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": false,
+        "event_count": 6,
+        "marker_lines_after": 0,
+        "marker_sha256": null,
+        "model_calls": 0,
+        "pid": 8147,
+        "receipt_events": []
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": false,
+    "event_count": 6,
+    "marker_lines_after": 0,
+    "marker_sha256": null,
+    "model_calls": 0,
+    "pid": 8147,
+    "receipt_events": []
+  }
+}

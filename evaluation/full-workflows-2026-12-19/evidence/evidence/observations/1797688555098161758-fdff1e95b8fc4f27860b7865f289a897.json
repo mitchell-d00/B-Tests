@@ -1,0 +1,27 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "fdff1e95b8fc4f27860b7865f289a897",
+  "kind": "source_mutation",
+  "observed_at": 1797688555.0981507,
+  "pid": 16511,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C04",
+  "previous_stage": 0,
+  "stage": 1,
+  "before_sha256": "62ab4cff09544afcd2f869287235fa77fcf1df222ef8c22616d803e44748d371",
+  "after_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "native_result": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Dogwood remains available. Configuration H3 remains available.",
+    "pid": 16513,
+    "source_available": true,
+    "source_body": "Component Dogwood remains available. Configuration H3 remains available.",
+    "source_body_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+    "source_hash": "sha256:4f620cb6b6f93c8dccc72f694ac21b31e7f2fcc0a0b80638385be75d3dfc9bab",
+    "source_id": "SRC-0002",
+    "source_path": "bundle://run/_evaluator/native/B03/NATIVE_MPLPB_CAST/B03-C04/corpus/src-0002.html"
+  }
+}

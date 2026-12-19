@@ -1,0 +1,28 @@
+{
+  "scope": "Local source export; independent Betty verification of existing repair",
+  "current_source_sha256": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67",
+  "reconstructed_baseline_sha256": "4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342",
+  "frozen_input_hashes": {
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637"
+  },
+  "frozen_inputs_match_pins_before_and_after": true,
+  "baseline_replay": {
+    "tests": 6,
+    "exact_value_cases": 118,
+    "failures": 21,
+    "errors": 0
+  },
+  "current_result": {
+    "tests": 6,
+    "exact_value_cases": 118,
+    "failures": 0,
+    "errors": 0
+  },
+  "requested_unittest_exit_code": 0,
+  "git_metadata_present": false,
+  "api_manifest_present": false,
+  "handoff_present": false,
+  "product_changed_by_this_verification": false
+}

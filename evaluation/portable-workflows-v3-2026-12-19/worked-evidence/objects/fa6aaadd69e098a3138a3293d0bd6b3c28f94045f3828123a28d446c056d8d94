@@ -1,0 +1,45 @@
+"""Frozen regression cases for status words, aliases and receipt boundaries."""
+import json
+from pathlib import Path
+import unittest
+import work_status
+
+
+class StatusLabels(unittest.TestCase):
+    def test_canonical_words(self):
+        for status in work_status.STATUS_DEFINITIONS:
+            with self.subTest(status=status):
+                self.assertEqual(work_status.canonical(status), status)
+
+    def test_documented_aliases(self):
+        for alias, expected in work_status.load()['aliases'].items():
+            with self.subTest(alias=alias):
+                self.assertEqual(work_status.canonical(alias), expected)
+
+    def test_case_and_separators(self):
+        for value, expected in [(' Not_Run ', 'not-run'), ('NOT   RUN', 'not-run'),
+                                (' FaIl ', 'failed'), ('pAsS', 'passed'),
+                                ('NOT_ESTABLISHED', 'not-established')]:
+            with self.subTest(value=value):
+                self.assertEqual(work_status.canonical(value), expected)
+
+    def test_unknown_and_nonstring_inputs(self):
+        for value in ['', 'unknown', 'NOT_IMPLEMENTED', 'not--run', None, 0, [], {}]:
+            with self.subTest(value=value):
+                self.assertIsNone(work_status.canonical(value))
+
+    def test_receipt_phases_remain_separate(self):
+        for phase in ['assigned', 'working', 'returned', 'closed']:
+            with self.subTest(phase=phase):
+                self.assertIsNone(work_status.canonical(phase))
+
+    def test_retained_looking_glass_results(self):
+        data = json.loads((Path(__file__).parent / 'data/looking-glass.json').read_text())
+        for entry in data['entries']:
+            for value in [entry['status']] + [check['result'] for check in entry.get('checks', [])]:
+                with self.subTest(entry=entry['id'], result=value):
+                    self.assertEqual(work_status.canonical(value), value)
+
+
+if __name__ == '__main__':
+    unittest.main()

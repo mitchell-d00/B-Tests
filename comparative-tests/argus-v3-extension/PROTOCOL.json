@@ -1,0 +1,23 @@
+{
+  "schema": "v3-argus-public-replication-extension",
+  "status": "FROZEN_BEFORE_EXTENSION_EXECUTION",
+  "primary_v3_freeze": "d3a7b808fdc84cf0ed199017ebaaeebf4208579f",
+  "separate_from_primary": true,
+  "source_commit": "a4613fc445afd3e8cafc79445a6ff59efadb46eb",
+  "native_runtime_pin": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+  "lab_adapter_pin": "0567ca52ab573a55286bddd2609e63b9eba0cf24",
+  "mode": "Original strict reader route: answer_query defaults mode=strict; access profile internal; original native exact witness and source-state verification retained. Timing uses the same response/subject native verifiers.",
+  "functional": "Replay both six-tier public arms and all public development controls; compare with unmodified original compare.py.",
+  "performance": {
+    "tier": 1000,
+    "warm_queries_per_route_and_arm": 12,
+    "matched_flat_reuse": true,
+    "min_warm_lookup_and_proof_savings": 0.15,
+    "min_cold_plus_12_warm_savings": 0.1,
+    "rule": "Both thresholds for both routes. First functional and efficiency gates before opening held fresh."
+  },
+  "execution": "Sequential arms; original three functional workers. Original single-worker interleaved timing with one excluded warmup and twelve retained lookups per route and arm. No repeated timing to seek a pass.",
+  "not_opened": "Held fresh data and generating parameters remain NOT_RUN and unopened regardless of this replication result.",
+  "model_calls": 0,
+  "interpretation": "A new observation on this host, not a replacement for the retained functional PASS / efficiency HELD result or evidence of durable caching. No automatic promotion."
+}

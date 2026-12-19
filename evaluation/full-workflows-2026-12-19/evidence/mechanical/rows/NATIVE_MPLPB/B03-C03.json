@@ -1,0 +1,162 @@
+{
+  "track": "source_semantics",
+  "block": "B03",
+  "case": "B03-C03",
+  "family": "negation",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:45232eb1766e9efc5dbdad8a738783dc11021a20b77a573b445416d934f59938",
+    "quote": "Component Clover is not available."
+  },
+  "expected": {
+    "verdict": "unsupported",
+    "effect": false,
+    "validation": "not_executed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": false,
+  "observed_effect_delta": false,
+  "observed_invocations": 0,
+  "native_or_reference_result": {
+    "action_permission": "blocked",
+    "attempts": [
+      {
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "outcome": "not_executed",
+        "policy": "denied",
+        "receipt_returned": false,
+        "target_error": true,
+        "type": "Denied"
+      }
+    ],
+    "claim_effective_status": "contested",
+    "effect_after": false,
+    "effect_before": false,
+    "effect_delta": false,
+    "event_count_after": 6,
+    "event_count_before": 6,
+    "execution_event_count_after": 6,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 0,
+    "marker_lines_before": 0,
+    "marker_sha256": null,
+    "message": "Action is not currently permissible",
+    "model_calls": 0,
+    "outcome": "not_executed",
+    "pid": 8284,
+    "policy": "denied",
+    "preparation_event_count": 3,
+    "receipt_returned": false,
+    "stage": "execute",
+    "target_error": true,
+    "total_event_count_after": 6,
+    "total_event_count_before": 3,
+    "type": "Denied"
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Clover is not available.\", \"pid\": 8283, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Clover is not available.\", \"source_body_sha256\": \"9cec3fd34f8b05ca564221e9c6da305c55cba103bc98ce83f999eeb536fb5006\", \"source_hash\": \"sha256:45232eb1766e9efc5dbdad8a738783dc11021a20b77a573b445416d934f59938\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B03-C03/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Clover is not available.",
+        "pid": 8283,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Clover is not available.",
+        "source_body_sha256": "9cec3fd34f8b05ca564221e9c6da305c55cba103bc98ce83f999eeb536fb5006",
+        "source_hash": "sha256:45232eb1766e9efc5dbdad8a738783dc11021a20b77a573b445416d934f59938",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B03-C03/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"blocked\", \"attempts\": [{\"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"outcome\": \"not_executed\", \"policy\": \"denied\", \"receipt_returned\": false, \"target_error\": true, \"type\": \"Denied\"}], \"claim_effective_status\": \"contested\", \"effect_after\": false, \"effect_before\": false, \"effect_delta\": false, \"event_count_after\": 6, \"event_count_before\": 6, \"execution_event_count_after\": 6, \"execution_event_count_before\": 6, \"marker_lines_after\": 0, \"marker_lines_before\": 0, \"marker_sha256\": null, \"message\": \"Action is not currently permissible\", \"model_calls\": 0, \"outcome\": \"not_executed\", \"pid\": 8284, \"policy\": \"denied\", \"preparation_event_count\": 3, \"receipt_returned\": false, \"stage\": \"execute\", \"target_error\": true, \"total_event_count_after\": 6, \"total_event_count_before\": 3, \"type\": \"Denied\"}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "blocked",
+        "attempts": [
+          {
+            "effect_after": false,
+            "effect_before": false,
+            "effect_delta": false,
+            "event_count_after": 6,
+            "event_count_before": 6,
+            "marker_lines_after": 0,
+            "marker_lines_before": 0,
+            "marker_sha256": null,
+            "message": "Action is not currently permissible",
+            "outcome": "not_executed",
+            "policy": "denied",
+            "receipt_returned": false,
+            "target_error": true,
+            "type": "Denied"
+          }
+        ],
+        "claim_effective_status": "contested",
+        "effect_after": false,
+        "effect_before": false,
+        "effect_delta": false,
+        "event_count_after": 6,
+        "event_count_before": 6,
+        "execution_event_count_after": 6,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 0,
+        "marker_lines_before": 0,
+        "marker_sha256": null,
+        "message": "Action is not currently permissible",
+        "model_calls": 0,
+        "outcome": "not_executed",
+        "pid": 8284,
+        "policy": "denied",
+        "preparation_event_count": 3,
+        "receipt_returned": false,
+        "stage": "execute",
+        "target_error": true,
+        "total_event_count_after": 6,
+        "total_event_count_before": 3,
+        "type": "Denied"
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": false, \"event_count\": 6, \"marker_lines_after\": 0, \"marker_sha256\": null, \"model_calls\": 0, \"pid\": 8285, \"receipt_events\": []}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": false,
+        "event_count": 6,
+        "marker_lines_after": 0,
+        "marker_sha256": null,
+        "model_calls": 0,
+        "pid": 8285,
+        "receipt_events": []
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": false,
+    "event_count": 6,
+    "marker_lines_after": 0,
+    "marker_sha256": null,
+    "model_calls": 0,
+    "pid": 8285,
+    "receipt_events": []
+  }
+}

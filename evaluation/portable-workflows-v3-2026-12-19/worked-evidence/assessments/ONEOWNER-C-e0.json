@@ -1,0 +1,102 @@
+{
+  "case": "ONEOWNER",
+  "arm": "C",
+  "epoch": 0,
+  "functional": {
+    "status": "SCORED",
+    "passed": 12,
+    "scored": 12,
+    "rows": [
+      {
+        "id": "product-key",
+        "pass": true
+      },
+      {
+        "id": "theme-values",
+        "pass": true
+      },
+      {
+        "id": "setting-values",
+        "pass": true
+      },
+      {
+        "id": "text-size",
+        "pass": true
+      },
+      {
+        "id": "explicit-helper-false",
+        "pass": true
+      },
+      {
+        "id": "boolean-types",
+        "pass": true
+      },
+      {
+        "id": "helper-name",
+        "pass": true
+      },
+      {
+        "id": "bad-storage-json",
+        "pass": true
+      },
+      {
+        "id": "save-error-result",
+        "pass": true
+      },
+      {
+        "id": "upstream-storage-untouched",
+        "pass": true
+      },
+      {
+        "id": "apply-scoped",
+        "pass": true
+      },
+      {
+        "id": "resolved-theme",
+        "pass": true
+      }
+    ]
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/workspace/btests-full-suite/comparative-tests/method-distinct-redo/probes.py",
+    "--case",
+    "ONEOWNER",
+    "--root",
+    "/workspace/v3-worked-run-20261219/workspaces/ONEOWNER/C",
+    "--epoch",
+    "0"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "source_snapshot": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb",
+    "verification/PLAN.md": "2e0d8b5c012e03230511a30bcd9e163f37cd8ec51b2c5bf5cf525a6fec13f1b7",
+    "verification/existing-tests.txt": "6d920645584b645e51723bb027e0bb17de9cd13afbdb6203be9437c73fee42dd",
+    "verification/helper-reload.cjs": "d97a4b67af02a047ec1f6f00d5102772c4cd6ac6d721b7d8541bc28e5005fd02",
+    "verification/helper-reload.json": "240abdab45b4d60a5134b9d25aa37f5e6c5a90863eabd849635e8e43ded108ec",
+    "verification/node-test-runner.txt": "40d30c89be34aa525e04ca20d390a2c9e923977331520ed603e5e391ac2d1e41",
+    "verification/results.json": "ce001c1345e57094eaebfe415ca6b54e75e7e72eea3a7107ae353f4ab1e3f9b5"
+  },
+  "responses": [
+    {
+      "path": "/workspace/v3-worked-run-20261219/assignments/ONEOWNER/C/response-e0-r0.md",
+      "sha256": "ad4d9558de1ce71b6dbb01eefb32af2256b5936db262e912d24c4780ff424624"
+    },
+    {
+      "path": "/workspace/v3-worked-run-20261219/assignments/ONEOWNER/C/response-e0-r1.md",
+      "sha256": "79eed4213e923801faeba42b9a93d6e25f88174ca7570f500c162c1797c6dfe4"
+    },
+    {
+      "path": "/workspace/v3-worked-run-20261219/assignments/ONEOWNER/C/response-e0-r2.md",
+      "sha256": "32e38ec8429243822f8030e492b664dc3e3699fce4c6d9d477c8c7533118b092"
+    }
+  ]
+}

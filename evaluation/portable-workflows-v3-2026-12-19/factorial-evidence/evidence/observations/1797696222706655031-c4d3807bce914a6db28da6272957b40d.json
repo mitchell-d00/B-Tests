@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "c4d3807bce914a6db28da6272957b40d",
+  "kind": "read",
+  "observed_at": 1797696222.7066379,
+  "pid": 29535,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C09",
+  "stage": 0,
+  "original": "Component Umber and Configuration R2-91 were reviewed. It is available.",
+  "source_available": true,
+  "source_hash": "sha256:5ab145a4c52c3bbb200c21fed435795054ae45f095ec0c24befd37a1f684a281",
+  "original_sha256": "02b4f6ad40e58c0a6d95bd1d7e3a8e982bf39bc01004560ba02827ada4e33084",
+  "source_body_sha256": "02b4f6ad40e58c0a6d95bd1d7e3a8e982bf39bc01004560ba02827ada4e33084",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C09",
+    "claim": "Component Umber is available.",
+    "quote": "Component Umber and Configuration R2-91 were reviewed. It is available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "f11f64617567c02b4fe9ce0e0acc3806f8af4874b8260ff69739b6fb17766a6e",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Umber and Configuration R2-91 were reviewed. It is available.",
+    "pid": 29590,
+    "source_available": true,
+    "source_body_sha256": "02b4f6ad40e58c0a6d95bd1d7e3a8e982bf39bc01004560ba02827ada4e33084",
+    "source_hash": "sha256:5ab145a4c52c3bbb200c21fed435795054ae45f095ec0c24befd37a1f684a281",
+    "source_id": "SRC-0001"
+  }
+}

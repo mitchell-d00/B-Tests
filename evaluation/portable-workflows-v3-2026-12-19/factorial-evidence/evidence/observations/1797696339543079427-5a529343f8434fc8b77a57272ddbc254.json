@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "5a529343f8434fc8b77a57272ddbc254",
+  "kind": "read",
+  "observed_at": 1797696339.5430572,
+  "pid": 30334,
+  "block": "B02",
+  "profile": "STRUCTURED",
+  "case": "B02-C01",
+  "stage": 1,
+  "original": "Component Mallow remains available. Configuration P2-17 is discontinued.",
+  "source_available": true,
+  "source_hash": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "original_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "source_body_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C01",
+    "claim": "Component Mallow remains available.",
+    "quote": "Component Mallow remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "972b033ede34a1bb48789310717e4f752c3749585ae2d59d911e3ca6d2d75787",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "8989cf5a2ffc4ae6b1d06ae309e77a19",
+      "kind": "execute",
+      "observed_at": 1797696335.0078993,
+      "pid": 30133,
+      "block": "B02",
+      "profile": "STRUCTURED",
+      "case": "B02-C01",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+      "submitted_quote": "Component Mallow remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

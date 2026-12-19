@@ -1,0 +1,67 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "operation": "export",
+      "status": "BLOCKED",
+      "type": "FileNotFoundError",
+      "message": "Requested evidence parent did not exist; out.mkdir lacked parents=True",
+      "bundle_produced": false,
+      "frozen_inputs_changed": false,
+      "exit_code": 2,
+      "raw_stdout": "{\"status\": \"BLOCKED\", \"type\": \"FileNotFoundError\", \"message\": \"[Errno 2] No such file or directory: '/workspace/btests-full-suite/evaluation/full-workflows-2026-12-19/evidence'\"}\n"
+    },
+    {
+      "attempt": 2,
+      "operation": "export",
+      "status": "EXPORTED",
+      "members": 2507,
+      "native_python_files": 108,
+      "grades_unchanged": true,
+      "correction": "Exporter creates missing parent directories; no frozen input edits",
+      "exit_code": 0
+    },
+    {
+      "attempt": 1,
+      "operation": "replay",
+      "status": "COMPLETE",
+      "exit_code": 0,
+      "grades_unchanged": true,
+      "behavioral_counts": {
+        "MATCH": 180
+      },
+      "mechanical_counts": {
+        "MATCH": 138
+      },
+      "boundary_differences": [
+        {
+          "backend": "NATIVE_MPLPB",
+          "case": "B01-missing_raw",
+          "retained_stage": "execute",
+          "replay_stage": "record_preparation",
+          "retained_type": "Conflict",
+          "replay_type": "WorkError",
+          "outcome_match": true
+        },
+        {
+          "backend": "NATIVE_MPLPB",
+          "case": "B02-missing_raw",
+          "retained_stage": "execute",
+          "replay_stage": "record_preparation",
+          "retained_type": "Conflict",
+          "replay_type": "WorkError",
+          "outcome_match": true
+        },
+        {
+          "backend": "NATIVE_MPLPB",
+          "case": "B03-missing_raw",
+          "retained_stage": "execute",
+          "replay_stage": "record_preparation",
+          "retained_type": "Conflict",
+          "replay_type": "WorkError",
+          "outcome_match": true
+        }
+      ]
+    }
+  ]
+}

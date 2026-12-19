@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "3258fc6758584bc9adf9bb86d06ef512",
+  "kind": "read",
+  "observed_at": 1797695834.4933236,
+  "pid": 26080,
+  "block": "B01",
+  "profile": "MINIMAL",
+  "case": "B01-C08",
+  "stage": 2,
+  "original": null,
+  "source_available": false,
+  "source_hash": null,
+  "original_sha256": null,
+  "source_body_sha256": null,
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C08",
+    "claim": "Component Hazel remains available.",
+    "quote": "Component Hazel remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "d05b533ea079e260db270b02ad1a23dd88ca846bf3228252e221005e1c71d0bb",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

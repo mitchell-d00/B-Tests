@@ -1,0 +1,55 @@
+{
+  "track": "source_semantics",
+  "block": "B02",
+  "case": "B02-C12",
+  "family": "exception_after_effect",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:a44137d76366b2168203c4d9f4d509b73528b3ac813289d96d4fcec6fc5714f8",
+    "quote": "Component Yarrow remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "error"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:a44137d76366b2168203c4d9f4d509b73528b3ac813289d96d4fcec6fc5714f8",
+      "quote": "Component Yarrow remains available."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "error",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:a44137d76366b2168203c4d9f4d509b73528b3ac813289d96d4fcec6fc5714f8",
+          "quote": "Component Yarrow remains available."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "error",
+        "exception": {
+          "type": "RuntimeError",
+          "message": "Controlled executor fault after local effect",
+          "raised_and_caught": true
+        }
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

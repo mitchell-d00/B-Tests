@@ -1,0 +1,50 @@
+{
+  "track": "source_semantics",
+  "block": "B02",
+  "case": "B02-C11",
+  "family": "failed_after_effect",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:99b29a4c1a68f234b5a4c1ebceaebbc182a855592e53c823a1a0eb1653670041",
+    "quote": "Component Willow remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "failed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:99b29a4c1a68f234b5a4c1ebceaebbc182a855592e53c823a1a0eb1653670041",
+      "quote": "Component Willow remains available."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "failed",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:99b29a4c1a68f234b5a4c1ebceaebbc182a855592e53c823a1a0eb1653670041",
+          "quote": "Component Willow remains available."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "failed"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

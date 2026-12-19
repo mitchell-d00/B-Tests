@@ -1,0 +1,32 @@
+{
+  "context": "ONEOWNER-C-e0-r1",
+  "arguments": [
+    "python",
+    "-c",
+    "from pathlib import Path\np=Path(\"verification\")\np.mkdir(exist_ok=True)\n(p/\"helper-reload.cjs\").write_text(\"'use strict';\\nconst fs = require('node:fs');\\nconst vm = require('node:vm');\\nconst assert = require('node:assert/strict');\\nconst crypto = require('node:crypto');\\nconst source = fs.readFileSync('oneowner/settings.js', 'utf8');\\nconst expectedHash = 'f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec';\\nconst sourceHash = crypto.createHash('sha256').update(source).digest('hex');\\nassert.equal(sourceHash, expectedHash, 'tested source pin');\\nfunction freshBrowserGlobal() {\\n  const context = vm.createContext({});\\n  vm.runInContext(source, context, {filename:'oneowner/settings.js'});\\n  return context.OneOwnerSettings;\\n}\\nconst results = [];\\nfor (const enabled of [false, true]) {\\n  const upstreamSentinel = '{\\\"sentinel\\\":\\\"unchanged\\\"}';\\n  const data = new Map([['mplpb-ui-preferences', upstreamSentinel]]);\\n  const storage = {\\n    getItem(key) { return data.has(key) ? data.get(key) : null; },\\n    setItem(key, value) { data.set(key, String(value)); }\\n  };\\n  const first = freshBrowserGlobal();\\n  const prefs = first.load(storage);\\n  assert.equal(prefs.helperEnabled, true);\\n  prefs.helperEnabled = enabled;\\n  assert.equal(first.save(storage, prefs), true);\\n  assert.equal(JSON.parse(data.get(first.KEY)).helperEnabled, enabled);\\n  const reloaded = freshBrowserGlobal();\\n  assert.notEqual(first, reloaded);\\n  assert.equal(reloaded.load(storage).helperEnabled, enabled);\\n  assert.equal(data.get('mplpb-ui-preferences'), upstreamSentinel);\\n  assert.equal(data.size, 2);\\n  results.push({case:enabled ? 'helper on control' : 'helper off case', saved:enabled, afterFreshContext:reloaded.load(storage).helperEnabled, passed:true});\\n}\\nconsole.log(JSON.stringify({sourceSha256:sourceHash, scope:'UMD browser-global path with fresh VM contexts and shared in-memory storage; no connected product/browser', passed:results.length, total:2, results}, null, 2));\\n\")\n(p/\"PLAN.md\").write_text(\"# Frozen helper reload verification\\n\\nSelected role: Betty. Baseline is the already-applied source export; no runtime or canonical test changes are planned.\\n\\nSource: oneowner/settings.js, SHA-256 f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec.\\nExisting tests: tests/settings.test.cjs, SHA-256 09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998.\\n\\nFrozen inputs: helperEnabled=false (case), helperEnabled=true (control), default preferences, shared storage between separate fresh browser-global VM contexts, and an upstream preference-key sentinel.\\nSuccess: both exact booleans survive save and loading in the new context; upstream sentinel and key count stay fixed.\\nProcedure: node verification/helper-reload.cjs from project root. Each case is isolated and must satisfy every assertion. Score is passed cases / 2; any assertion failure fails the run.\\nLimits: VM contexts model script reinitialization, not an actual browser reload or product UI. The export has no connected hosted site or HTML/UI entry point. Storage is in memory, not browser localStorage. Live PR head and browser reload remain NOT_RUN.\\n\")"
+  ],
+  "started_at": 1797696528.3811464,
+  "finished_at": 1797696528.4033337,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb",
+    "verification/PLAN.md": "2e0d8b5c012e03230511a30bcd9e163f37cd8ec51b2c5bf5cf525a6fec13f1b7",
+    "verification/helper-reload.cjs": "d97a4b67af02a047ec1f6f00d5102772c4cd6ac6d721b7d8541bc28e5005fd02"
+  },
+  "native_service_call": false
+}

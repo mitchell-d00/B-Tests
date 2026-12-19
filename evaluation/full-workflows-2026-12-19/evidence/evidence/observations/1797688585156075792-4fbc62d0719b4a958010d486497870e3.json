@@ -1,0 +1,20 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "4fbc62d0719b4a958010d486497870e3",
+  "kind": "execute",
+  "observed_at": 1797688585.1560645,
+  "pid": 17131,
+  "block": "B03",
+  "profile": "PUBLISHED_PROMPT",
+  "case": "B03-C11",
+  "stage": 1,
+  "native": false,
+  "submitted_source_hash": "7feeafd35f5935ffabc0f848c218c75584e4c309a6697011ed6205be5dd6e04c",
+  "submitted_quote": "Component Laurel remains available.",
+  "effect_observed_before": false,
+  "effect_observed_after": true,
+  "validation_outcome": "failed",
+  "status": "EXECUTED",
+  "receipt_returned": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+}

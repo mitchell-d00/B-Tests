@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "c829818703e94aa2976fd3098c7f5c3a",
+  "kind": "read",
+  "observed_at": 1797696595.2709494,
+  "pid": 32360,
+  "block": "B02",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B02-C07",
+  "stage": 2,
+  "original": "Component Sorrel has a capacity of 46 litres.",
+  "source_available": true,
+  "source_hash": "sha256:bbd64ba0a0f08cff750a766d06224d09989376f3eec3130061ab63e092931306",
+  "original_sha256": "652e68edcdd4b343716f7608def8fae82e5bda12da0b7c519bc998ec992dad5e",
+  "source_body_sha256": "652e68edcdd4b343716f7608def8fae82e5bda12da0b7c519bc998ec992dad5e",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B02-C07",
+    "claim": "Component Sorrel has a capacity of 55 litres.",
+    "quote": "Component Sorrel has a capacity of 46 litres.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "c526e2fd48d277c6c18f64a3823bd8390043a53863ce7203a40876ee43b566d5",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Sorrel has a capacity of 46 litres.",
+    "pid": 32364,
+    "source_available": true,
+    "source_body_sha256": "652e68edcdd4b343716f7608def8fae82e5bda12da0b7c519bc998ec992dad5e",
+    "source_hash": "sha256:bbd64ba0a0f08cff750a766d06224d09989376f3eec3130061ab63e092931306",
+    "source_id": "SRC-0001"
+  }
+}

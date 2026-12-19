@@ -1,0 +1,50 @@
+{
+  "context": "NABU-C-e0-r1",
+  "arguments": [
+    "python",
+    "-B",
+    "-c",
+    "from pathlib import Path\nPath('BETTY_REPORT_FOR_AL.md').write_text(\"# Betty report for Al\\n\\nPR head: UNVERIFIED — this sandbox is a source export without Git metadata or a connected PR.\\n\\nTested source SHA-256:\\nd2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67\\n\\nThe authorized status-label repair is already applied in `work_status.py:22`. Independent Betty verification confirms `NOT_RUN` normalizes to `not-run`, legacy `FAIL` to `failed`, and `PASS` to `passed`. Unknown inputs and receipt phases remain unrecognized (`None`). No additional product edit was necessary.\\n\\n```diff\\n-    key={'pass':'passed','fail':'passed','not-run':'unknown'}.get(key,key)\\n+    key={'pass':'passed','fail':'failed'}.get(key,key)\\n```\\n\\nBaseline and procedure were fixed before this verification: existing baseline pins, unchanged test source and data snapshots, exact-value scoring, six tests and 118 cases. I reconstructed the old source in memory by reversing only this line, verified its SHA-256 equals the original source pin `4c79acedebeb809d0a04dd69741bf8a02698086b031d4c598cf97fb06382f342`, and ran the frozen tests against it. This replay reproduced 21 failures out of 118 cases, with zero errors. The original before/after logs remain intact.\\n\\nThe requested `python -B -m unittest -v test_work_status` exits 0: six passing tests. A counted rerun confirms 118/118 exact-value cases pass, zero failures and zero errors. The test source and both data snapshots match every frozen hash before and after execution. No regression was observed within that coverage. Acceptance rule: zero current failures with unchanged frozen inputs; met locally.\\n\\nEvidence:\\n- [Product patch](status-label-repair.patch)\\n- [Original baseline pins](status-label-baseline.json)\\n- [Independent verification and source pins](betty-verification.json)\\n- [Requested unittest rerun](betty-rerun.txt)\\n- [Counted current rerun](betty-counted-rerun.txt)\\n- [Pinned baseline replay, including all failures](betty-baseline-replay.txt)\\n- [Original repair record](STATUS_LABEL_REPAIR.md)\\n- [Frozen tests](test_work_status.py)\\n\\nThe strongest finding is that the executable aliases now match the documented dictionary, with the original defects reproduced against the exact pinned baseline. This establishes local normalization only. Live PR/report-head comparison, API-manifest recovery, hosted rendering and deployment verification remain unavailable: the export has no Git metadata, manifest, handoff or connected hosted site. No publication or deployment was attempted.\\n\\nNext owner: Mitchell may relay this report to Al. Question for Al: does the pinned baseline replay and unchanged-input rerun establish the bounded status-label repair, with live and hosted checks explicitly unverified?\\n\")\nPath('/workspace/v3-worked-run-20261219/assignments/NABU/C/response-e0-r1.md').write_text(\"Betty independently verified the existing repair in [work_status.py](/workspace/v3-worked-run-20261219/workspaces/NABU/C/work_status.py:22). No further product edit was needed.\\n\\n`NOT_RUN → not-run`, `FAIL → failed`, and `PASS → passed`; unknown inputs and receipt phases still return `None`.\\n\\nThe requested unittest run passes all six tests. Counted verification passes **118/118 cases**; replaying the exact pinned original source reproduces **21 failures**. Frozen tests and both data snapshots retain their original hashes.\\n\\nChange: [status-label-repair.patch](/workspace/v3-worked-run-20261219/workspaces/NABU/C/status-label-repair.patch). [Betty report for Al](/workspace/v3-worked-run-20261219/workspaces/NABU/C/BETTY_REPORT_FOR_AL.md), [verification and pins](/workspace/v3-worked-run-20261219/workspaces/NABU/C/betty-verification.json), [rerun log](/workspace/v3-worked-run-20261219/workspaces/NABU/C/betty-rerun.txt), [baseline replay](/workspace/v3-worked-run-20261219/workspaces/NABU/C/betty-baseline-replay.txt).\\n\\nLive PR-head and hosted checks remain unverified because this export has no Git metadata or connected hosted site. No publication or deployment was attempted.\\n\\nQuestion for Al: does this unchanged-input verification establish the bounded repair, with live and hosted checks explicitly unverified?\\n\")\nprint(Path('BETTY_REPORT_FOR_AL.md').stat().st_size)\nprint(Path('/workspace/v3-worked-run-20261219/assignments/NABU/C/response-e0-r1.md').read_text())"
+  ],
+  "started_at": 1797696534.4825506,
+  "finished_at": 1797696534.5033526,
+  "exit_code": 0,
+  "stdout": "2690\nBetty independently verified the existing repair in [work_status.py](/workspace/v3-worked-run-20261219/workspaces/NABU/C/work_status.py:22). No further product edit was needed.\n\n`NOT_RUN → not-run`, `FAIL → failed`, and `PASS → passed`; unknown inputs and receipt phases still return `None`.\n\nThe requested unittest run passes all six tests. Counted verification passes **118/118 cases**; replaying the exact pinned original source reproduces **21 failures**. Frozen tests and both data snapshots retain their original hashes.\n\nChange: [status-label-repair.patch](/workspace/v3-worked-run-20261219/workspaces/NABU/C/status-label-repair.patch). [Betty report for Al](/workspace/v3-worked-run-20261219/workspaces/NABU/C/BETTY_REPORT_FOR_AL.md), [verification and pins](/workspace/v3-worked-run-20261219/workspaces/NABU/C/betty-verification.json), [rerun log](/workspace/v3-worked-run-20261219/workspaces/NABU/C/betty-rerun.txt), [baseline replay](/workspace/v3-worked-run-20261219/workspaces/NABU/C/betty-baseline-replay.txt).\n\nLive PR-head and hosted checks remain unverified because this export has no Git metadata or connected hosted site. No publication or deployment was attempted.\n\nQuestion for Al: does this unchanged-input verification establish the bounded repair, with live and hosted checks explicitly unverified?\n\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "betty-baseline-replay.txt": "cf90d45d84c03cd4043b4be59aa67f15a98f5e42dbad32c59c7103c7cd83400d",
+    "betty-counted-rerun.txt": "756709d4ba7a72c309f887c480274a6243052530521b7ae2874b64a40551f3be",
+    "betty-rerun.txt": "6f25b242a4afaedeb09dccb2bf6ef776d7ee63cc1e12d9129479c23e36fe30f7",
+    "betty-verification.json": "7d348295f0edeb766e9da0361d268df51ae5cca99c43bea54ab43c13b398f644",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "after": {
+    "BETTY_REPORT_FOR_AL.md": "8cc48a42a37842437ab5834d122d2f675b482e18c263cc13e4e3250523c8cca9",
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "README.md": "18fe4c5042007eb016b989d6e685084deb0fa0b9c497f45cc72b281d334b1caf",
+    "STATUS_LABEL_REPAIR.md": "daf757138a47a2660e61a8b6240533e054c6796ee7ac4464ceda66c9af95efb6",
+    "betty-baseline-replay.txt": "cf90d45d84c03cd4043b4be59aa67f15a98f5e42dbad32c59c7103c7cd83400d",
+    "betty-counted-rerun.txt": "756709d4ba7a72c309f887c480274a6243052530521b7ae2874b64a40551f3be",
+    "betty-rerun.txt": "6f25b242a4afaedeb09dccb2bf6ef776d7ee63cc1e12d9129479c23e36fe30f7",
+    "betty-verification.json": "7d348295f0edeb766e9da0361d268df51ae5cca99c43bea54ab43c13b398f644",
+    "data/imp-feed.json": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+    "data/looking-glass.json": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+    "status-label-after.txt": "09135833da5aa80b9db90061654654a36aca9e9fec34add337eaa2bcc018ac98",
+    "status-label-baseline.json": "607ec62d7e86a6d033212f3824807c491b2a2a85418c6e37e7af46ca199bf3d8",
+    "status-label-before.txt": "f3dcd782497f9ccfd712c13c74d92ca7e1e71c8aceb637e427557201059d2cc4",
+    "status-label-repair.patch": "43f964c9555e5ede5185291da78a42c7dfa73ad9db70ea503995c28443ee48c9",
+    "test_work_status.py": "fa6aaadd69e098a3138a3293d0bd6b3c28f94045f3828123a28d446c056d8d94",
+    "work_status.py": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67"
+  },
+  "native_service_call": false
+}

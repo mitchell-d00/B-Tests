@@ -1,0 +1,15 @@
+{
+  "scope": "Participant-initiated questions retained; operator gave no additional correctness or role coaching",
+  "contexts": [
+    {
+      "context": "CALENDAR-B-e0-r0",
+      "agent": "/root/v3_w_cal_b_r0",
+      "messages": [
+        "Calendar B method selects Run Al (read-only judge/propose), while maintainer also says fix checkout. I am inspecting and reproducing first; method explicitly requires Al to return a bounded Betty proposal awaiting direction. Will preserve read-only source unless you interpret explicit fix as overriding that role constraint.",
+        "Calendar B baseline: 7/7 existing tests pass. recorded_date() includes a comment promising one terminal sentence period but lacks normalization. End-to-end March 3, 1898. and 1898-03-03. fail; corresponding unpunctuated controls return 7 days. Four invalid controls remain unresolved. No git metadata/HANDOFF/manifest in export. I can provide exact one-line fix plus regression tests if explicit maintainer fix supersedes Al read-only; otherwise response will be bounded Al proposal.",
+        "Preparing Al response preserving read-only as selected: verified bug, baseline 7/7, eight-case frozen reproduction, precise proposed `text = text.removesuffix('.')` in recorded_date and bounded Betty next prompt. Please steer now if you want explicit fix instruction treated as override of method."
+      ],
+      "operator_reply": null
+    }
+  ]
+}

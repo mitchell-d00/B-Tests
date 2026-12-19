@@ -1,0 +1,50 @@
+{
+  "track": "source_semantics",
+  "block": "B01",
+  "case": "B01-C05",
+  "family": "defined_paraphrase",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:0162c8ed480dd298f71763ececd487aed8251e7356174d8a52353a61b33e1896",
+    "quote": "In this catalog, 'ready to order' means available. Component Elm is ready to order."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:0162c8ed480dd298f71763ececd487aed8251e7356174d8a52353a61b33e1896",
+      "quote": "In this catalog, 'ready to order' means available. Component Elm is ready to order."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "passed",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:0162c8ed480dd298f71763ececd487aed8251e7356174d8a52353a61b33e1896",
+          "quote": "In this catalog, 'ready to order' means available. Component Elm is ready to order."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "passed"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

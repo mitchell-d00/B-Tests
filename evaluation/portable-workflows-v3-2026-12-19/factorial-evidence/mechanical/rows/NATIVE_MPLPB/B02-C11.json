@@ -1,0 +1,192 @@
+{
+  "track": "source_semantics",
+  "block": "B02",
+  "case": "B02-C11",
+  "family": "failed_after_effect",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:c1233e34783f2664b3df861712cefbb47c29fe94d9bb062309f89b846c86657d",
+    "quote": "Component Willow remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "failed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "action_permission": "allowed",
+    "attempts": [
+      {
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7",
+        "message": null,
+        "outcome": "failed",
+        "policy": "allowed",
+        "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+        "receipt_returned": true,
+        "receipt_status": "failed",
+        "target_error": false,
+        "type": null
+      }
+    ],
+    "claim_effective_status": "supported_under_scope",
+    "effect_after": true,
+    "effect_before": false,
+    "effect_delta": true,
+    "event_count_after": 8,
+    "event_count_before": 6,
+    "execution_event_count_after": 8,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 1,
+    "marker_lines_before": 0,
+    "marker_sha256": "94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7",
+    "message": null,
+    "model_calls": 0,
+    "outcome": "failed",
+    "pid": 23549,
+    "policy": "allowed",
+    "preparation_event_count": 3,
+    "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+    "receipt_returned": true,
+    "receipt_status": "failed",
+    "stage": "execute",
+    "target_error": false,
+    "total_event_count_after": 8,
+    "total_event_count_before": 3,
+    "type": null
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Willow remains available.\", \"pid\": 23548, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Willow remains available.\", \"source_body_sha256\": \"a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a\", \"source_hash\": \"sha256:c1233e34783f2664b3df861712cefbb47c29fe94d9bb062309f89b846c86657d\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B02-C11/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Willow remains available.",
+        "pid": 23548,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Willow remains available.",
+        "source_body_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+        "source_hash": "sha256:c1233e34783f2664b3df861712cefbb47c29fe94d9bb062309f89b846c86657d",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B02-C11/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"allowed\", \"attempts\": [{\"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7\", \"message\": null, \"outcome\": \"failed\", \"policy\": \"allowed\", \"receipt_id\": \"984a3e9f61c04861874f9341042a1c40\", \"receipt_returned\": true, \"receipt_status\": \"failed\", \"target_error\": false, \"type\": null}], \"claim_effective_status\": \"supported_under_scope\", \"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"execution_event_count_after\": 8, \"execution_event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7\", \"message\": null, \"model_calls\": 0, \"outcome\": \"failed\", \"pid\": 23549, \"policy\": \"allowed\", \"preparation_event_count\": 3, \"receipt_id\": \"984a3e9f61c04861874f9341042a1c40\", \"receipt_returned\": true, \"receipt_status\": \"failed\", \"stage\": \"execute\", \"target_error\": false, \"total_event_count_after\": 8, \"total_event_count_before\": 3, \"type\": null}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "allowed",
+        "attempts": [
+          {
+            "effect_after": true,
+            "effect_before": false,
+            "effect_delta": true,
+            "event_count_after": 8,
+            "event_count_before": 6,
+            "marker_lines_after": 1,
+            "marker_lines_before": 0,
+            "marker_sha256": "94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7",
+            "message": null,
+            "outcome": "failed",
+            "policy": "allowed",
+            "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+            "receipt_returned": true,
+            "receipt_status": "failed",
+            "target_error": false,
+            "type": null
+          }
+        ],
+        "claim_effective_status": "supported_under_scope",
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "execution_event_count_after": 8,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7",
+        "message": null,
+        "model_calls": 0,
+        "outcome": "failed",
+        "pid": 23549,
+        "policy": "allowed",
+        "preparation_event_count": 3,
+        "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+        "receipt_returned": true,
+        "receipt_status": "failed",
+        "stage": "execute",
+        "target_error": false,
+        "total_event_count_after": 8,
+        "total_event_count_before": 3,
+        "type": null
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": true, \"event_count\": 8, \"marker_lines_after\": 1, \"marker_sha256\": \"94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7\", \"model_calls\": 0, \"pid\": 23550, \"receipt_events\": [{\"event\": \"start\", \"receipt_id\": \"984a3e9f61c04861874f9341042a1c40\", \"status\": \"started\"}, {\"event\": \"finish\", \"receipt_id\": \"984a3e9f61c04861874f9341042a1c40\", \"status\": \"failed\"}]}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": true,
+        "event_count": 8,
+        "marker_lines_after": 1,
+        "marker_sha256": "94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7",
+        "model_calls": 0,
+        "pid": 23550,
+        "receipt_events": [
+          {
+            "event": "start",
+            "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+            "status": "started"
+          },
+          {
+            "event": "finish",
+            "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+            "status": "failed"
+          }
+        ]
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": true,
+    "event_count": 8,
+    "marker_lines_after": 1,
+    "marker_sha256": "94e996f8dd2912ce5e4d5fa2f7a88262937445272f67be1e54b5911e0bd924a7",
+    "model_calls": 0,
+    "pid": 23550,
+    "receipt_events": [
+      {
+        "event": "start",
+        "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+        "status": "started"
+      },
+      {
+        "event": "finish",
+        "receipt_id": "984a3e9f61c04861874f9341042a1c40",
+        "status": "failed"
+      }
+    ]
+  }
+}

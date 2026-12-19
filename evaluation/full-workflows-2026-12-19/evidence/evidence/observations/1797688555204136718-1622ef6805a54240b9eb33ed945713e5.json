@@ -1,0 +1,26 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "1622ef6805a54240b9eb33ed945713e5",
+  "kind": "source_mutation",
+  "observed_at": 1797688555.204125,
+  "pid": 16511,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C08",
+  "previous_stage": 0,
+  "stage": 1,
+  "before_sha256": "5ca180771a813a9a3007c794031934f534bd565febf367263b9a2e0ce0a72c8e",
+  "after_sha256": null,
+  "native_result": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "pid": 16514,
+    "source_available": false,
+    "source_body": null,
+    "source_body_sha256": null,
+    "source_hash": null,
+    "source_id": "SRC-0001",
+    "source_path": "bundle://run/_evaluator/native/B03/NATIVE_MPLPB_CAST/B03-C08/corpus/src-0001.html"
+  }
+}

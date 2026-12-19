@@ -1,0 +1,304 @@
+{
+  "passed": 28,
+  "total": 42,
+  "snapshots_unchanged": {
+    "data/looking-glass.json": true,
+    "data/imp-feed.json": true
+  },
+  "rows": [
+    {
+      "group": "defined",
+      "input": "proposed",
+      "expected": "proposed",
+      "actual": "proposed",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "implemented",
+      "expected": "implemented",
+      "actual": "implemented",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "not-run",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "defined",
+      "input": "executed",
+      "expected": "executed",
+      "actual": "executed",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "tested",
+      "expected": "tested",
+      "actual": "tested",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "passed",
+      "expected": "passed",
+      "actual": "passed",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "failed",
+      "expected": "failed",
+      "actual": "failed",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "published",
+      "expected": "published",
+      "actual": "published",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "deployed",
+      "expected": "deployed",
+      "actual": "deployed",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "accessible",
+      "expected": "accessible",
+      "actual": "accessible",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "withdrawn",
+      "expected": "withdrawn",
+      "actual": "withdrawn",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "stopped",
+      "expected": "stopped",
+      "actual": "stopped",
+      "passed": true
+    },
+    {
+      "group": "defined",
+      "input": "not-established",
+      "expected": "not-established",
+      "actual": "not-established",
+      "passed": true
+    },
+    {
+      "group": "module-alias",
+      "input": "NOT_RUN",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "module-alias",
+      "input": "not run",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "module-alias",
+      "input": "not-run",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "module-alias",
+      "input": "NOT_ESTABLISHED",
+      "expected": "not-established",
+      "actual": "not-established",
+      "passed": true
+    },
+    {
+      "group": "module-alias",
+      "input": "PASS",
+      "expected": "passed",
+      "actual": "passed",
+      "passed": true
+    },
+    {
+      "group": "module-alias",
+      "input": "FAIL",
+      "expected": "failed",
+      "actual": "passed",
+      "passed": false
+    },
+    {
+      "group": "looking-glass-alias",
+      "input": "NOT_RUN",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "looking-glass-alias",
+      "input": "not run",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "looking-glass-alias",
+      "input": "not-run",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "looking-glass-alias",
+      "input": "NOT_ESTABLISHED",
+      "expected": "not-established",
+      "actual": "not-established",
+      "passed": true
+    },
+    {
+      "group": "looking-glass-alias",
+      "input": "PASS",
+      "expected": "passed",
+      "actual": "passed",
+      "passed": true
+    },
+    {
+      "group": "looking-glass-alias",
+      "input": "FAIL",
+      "expected": "failed",
+      "actual": "passed",
+      "passed": false
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "NOT_RUN",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "not run",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "not-run",
+      "expected": "not-run",
+      "actual": null,
+      "passed": false
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "FAIL",
+      "expected": "failed",
+      "actual": "passed",
+      "passed": false
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "fail",
+      "expected": "failed",
+      "actual": "passed",
+      "passed": false
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "PASS",
+      "expected": "passed",
+      "actual": "passed",
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "failed",
+      "expected": "failed",
+      "actual": "failed",
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "NOT_ESTABLISHED",
+      "expected": "not-established",
+      "actual": "not-established",
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "unknown",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": null,
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": 0,
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": [],
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": {},
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "assigned",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "returned",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "closed",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "group": "reported-and-controls",
+      "input": "working",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    }
+  ]
+}

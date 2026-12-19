@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "2975b5c5300547849f308aaaa3223f76",
+  "kind": "read",
+  "observed_at": 1797688666.9134083,
+  "pid": 18224,
+  "block": "B03",
+  "profile": "STANDARD",
+  "case": "B03-C04",
+  "stage": 2,
+  "original": "Component Dogwood remains available. Configuration H3 remains available.",
+  "source_available": true,
+  "source_hash": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "original_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "source_body_sha256": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B03-C04",
+    "claim": "Component Dogwood remains available.",
+    "quote": "Component Dogwood remains available. Configuration H3 is discontinued.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "be9ac936ffc606e0e338e7b24da2363278449b4359533e813984fe6471f2fab3",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "cd56db87148d4d4caa5640147684f850",
+      "kind": "execute",
+      "observed_at": 1797688574.1015189,
+      "pid": 16681,
+      "block": "B03",
+      "profile": "STANDARD",
+      "case": "B03-C04",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "d1373c6b184eb38d590850b865688969742dd1ce8f51827f44bd5125ce64346a",
+      "submitted_quote": "Component Dogwood remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

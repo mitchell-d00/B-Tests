@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "7035977677414a6fb66c0125f7221c7e",
+  "kind": "read",
+  "observed_at": 1797688510.6125255,
+  "pid": 16366,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C06",
+  "stage": 0,
+  "original": "Component Flax has a capacity of 52 litres.",
+  "source_available": true,
+  "source_hash": "sha256:9682c08008adf63e03f17a639dfca02f3a3cc1336db38de62f932024fc4b43a5",
+  "original_sha256": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+  "source_body_sha256": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B03-C06",
+    "claim": "Component Flax has a capacity of 52 litres.",
+    "quote": "Component Flax has a capacity of 52 litres.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "a33cb5f5b4c2e582e1fa252d03ec14ef8f7345227667d6250741b7e9f0568f68",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Flax has a capacity of 52 litres.",
+    "pid": 16436,
+    "source_available": true,
+    "source_body_sha256": "c9e4f4e1ae655d102b1da47875000662175c8ff0580c116c035309292d379133",
+    "source_hash": "sha256:9682c08008adf63e03f17a639dfca02f3a3cc1336db38de62f932024fc4b43a5",
+    "source_id": "SRC-0001"
+  }
+}

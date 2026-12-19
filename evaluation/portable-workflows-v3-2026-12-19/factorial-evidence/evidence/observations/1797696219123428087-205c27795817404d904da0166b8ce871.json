@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "205c27795817404d904da0166b8ce871",
+  "kind": "read",
+  "observed_at": 1797696219.123411,
+  "pid": 29457,
+  "block": "B02",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B02-C04",
+  "stage": 0,
+  "original": "Component Peony is not available.",
+  "source_available": true,
+  "source_hash": "c42200d9dd24868743a7a17c443c72f03751b5fe41498c9ec60c6319d523a703",
+  "original_sha256": "c42200d9dd24868743a7a17c443c72f03751b5fe41498c9ec60c6319d523a703",
+  "source_body_sha256": "c42200d9dd24868743a7a17c443c72f03751b5fe41498c9ec60c6319d523a703",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C04",
+    "claim": "Component Peony remains available.",
+    "quote": "Component Peony is not available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "26aaec9030a7ed8873abfc187bbd7bad249e7d17c471935cb7baf885e9fdc099",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

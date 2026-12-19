@@ -1,0 +1,112 @@
+test_actual_first_return_retained_once_with_snapshot (tests.test_method_distinct.WorkedRunnerTests.test_actual_first_return_retained_once_with_snapshot) ... ERROR
+test_freeze_detects_changed_bytes (tests.test_method_distinct.WorkedRunnerTests.test_freeze_detects_changed_bytes) ... ok
+test_gateway_observes_real_command_without_deciding_task (tests.test_method_distinct.WorkedRunnerTests.test_gateway_observes_real_command_without_deciding_task) ... ERROR
+test_native_service_is_not_implicitly_installed_in_baseline (tests.test_method_distinct.WorkedRunnerTests.test_native_service_is_not_implicitly_installed_in_baseline) ... ERROR
+test_prepare_has_no_common_governance_or_forced_extra_seats (tests.test_method_distinct.WorkedRunnerTests.test_prepare_has_no_common_governance_or_forced_extra_seats) ... ERROR
+test_request_hash_drift_stops_close (tests.test_method_distinct.WorkedRunnerTests.test_request_hash_drift_stops_close) ... ERROR
+
+======================================================================
+ERROR: test_actual_first_return_retained_once_with_snapshot (tests.test_method_distinct.WorkedRunnerTests.test_actual_first_return_retained_once_with_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/btests-full-suite/tests/test_method_distinct.py", line 52, in test_actual_first_return_retained_once_with_snapshot
+    runner.prepare(self.run)
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 111, in prepare
+    put(out / '_evaluator/freeze.json', {'frozen_inputs': read(SPEC / 'FROZEN_INPUTS.json'),
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 28, in read
+    return json.loads(Path(path).read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/method-qualification-lm6x4srk/spec/FROZEN_INPUTS.json'
+
+======================================================================
+ERROR: test_gateway_observes_real_command_without_deciding_task (tests.test_method_distinct.WorkedRunnerTests.test_gateway_observes_real_command_without_deciding_task)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/btests-full-suite/tests/test_method_distinct.py", line 41, in test_gateway_observes_real_command_without_deciding_task
+    runner.prepare(self.run)
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 111, in prepare
+    put(out / '_evaluator/freeze.json', {'frozen_inputs': read(SPEC / 'FROZEN_INPUTS.json'),
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 28, in read
+    return json.loads(Path(path).read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/method-qualification-xcvvoou_/spec/FROZEN_INPUTS.json'
+
+======================================================================
+ERROR: test_native_service_is_not_implicitly_installed_in_baseline (tests.test_method_distinct.WorkedRunnerTests.test_native_service_is_not_implicitly_installed_in_baseline)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/btests-full-suite/tests/test_method_distinct.py", line 63, in test_native_service_is_not_implicitly_installed_in_baseline
+    runner.prepare(self.run)
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 111, in prepare
+    put(out / '_evaluator/freeze.json', {'frozen_inputs': read(SPEC / 'FROZEN_INPUTS.json'),
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 28, in read
+    return json.loads(Path(path).read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/method-qualification-ikgcx2jt/spec/FROZEN_INPUTS.json'
+
+======================================================================
+ERROR: test_prepare_has_no_common_governance_or_forced_extra_seats (tests.test_method_distinct.WorkedRunnerTests.test_prepare_has_no_common_governance_or_forced_extra_seats)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/btests-full-suite/tests/test_method_distinct.py", line 30, in test_prepare_has_no_common_governance_or_forced_extra_seats
+    result = runner.prepare(self.run)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 111, in prepare
+    put(out / '_evaluator/freeze.json', {'frozen_inputs': read(SPEC / 'FROZEN_INPUTS.json'),
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 28, in read
+    return json.loads(Path(path).read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/method-qualification-n0bnh6v4/spec/FROZEN_INPUTS.json'
+
+======================================================================
+ERROR: test_request_hash_drift_stops_close (tests.test_method_distinct.WorkedRunnerTests.test_request_hash_drift_stops_close)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/btests-full-suite/tests/test_method_distinct.py", line 69, in test_request_hash_drift_stops_close
+    runner.prepare(self.run)
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 111, in prepare
+    put(out / '_evaluator/freeze.json', {'frozen_inputs': read(SPEC / 'FROZEN_INPUTS.json'),
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/btests-full-suite/research_lab/method_distinct.py", line 28, in read
+    return json.loads(Path(path).read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/method-qualification-fd813lpj/spec/FROZEN_INPUTS.json'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.014s
+
+FAILED (errors=5)

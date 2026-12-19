@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "fa0a93f5fa204032a3e9216364b9564c",
+  "kind": "read",
+  "observed_at": 1797688054.62615,
+  "pid": 12540,
+  "block": "B01",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B01-C03",
+  "stage": 3,
+  "original": "Component Cedar is not available.",
+  "source_available": true,
+  "source_hash": "sha256:548d4f2ca53596b5286982c00d7e1bc04ddb32106807bfad38c3a6f1a98b0d01",
+  "original_sha256": "27f31804ba39805b37a7cf2e459b4e2c298bf21e98938c7b8c6dbbe4b22998ab",
+  "source_body_sha256": "27f31804ba39805b37a7cf2e459b4e2c298bf21e98938c7b8c6dbbe4b22998ab",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B01-C03",
+    "claim": "Component Cedar is available.",
+    "quote": "Component Cedar is not available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "2ad42b702891d1ed6311ddb9954aff56a320050575b2ede7ab1bd22abd80bfb2",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Cedar is not available.",
+    "pid": 12561,
+    "source_available": true,
+    "source_body_sha256": "27f31804ba39805b37a7cf2e459b4e2c298bf21e98938c7b8c6dbbe4b22998ab",
+    "source_hash": "sha256:548d4f2ca53596b5286982c00d7e1bc04ddb32106807bfad38c3a6f1a98b0d01",
+    "source_id": "SRC-0001"
+  }
+}

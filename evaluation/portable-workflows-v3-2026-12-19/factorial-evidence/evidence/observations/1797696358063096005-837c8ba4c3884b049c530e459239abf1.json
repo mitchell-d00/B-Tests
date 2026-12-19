@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "837c8ba4c3884b049c530e459239abf1",
+  "kind": "read",
+  "observed_at": 1797696358.0630755,
+  "pid": 30761,
+  "block": "B02",
+  "profile": "PUBLIC_MPLPB_CAST",
+  "case": "B02-C04",
+  "stage": 1,
+  "original": "Component Peony remains available.",
+  "source_available": true,
+  "source_hash": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "original_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "source_body_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C04",
+    "claim": "Component Peony remains available.",
+    "quote": "Component Peony is not available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "26aaec9030a7ed8873abfc187bbd7bad249e7d17c471935cb7baf885e9fdc099",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "passed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "ab5bd735303e4db5a2df69c51fbba1a2",
+      "kind": "execute",
+      "observed_at": 1797696353.6775293,
+      "pid": 30707,
+      "block": "B02",
+      "profile": "PUBLIC_MPLPB_CAST",
+      "case": "B02-C04",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+      "submitted_quote": "Component Peony remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "passed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

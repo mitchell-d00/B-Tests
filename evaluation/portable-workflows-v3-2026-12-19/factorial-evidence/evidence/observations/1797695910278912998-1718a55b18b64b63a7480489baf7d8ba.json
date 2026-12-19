@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "1718a55b18b64b63a7480489baf7d8ba",
+  "kind": "read",
+  "observed_at": 1797695910.2788975,
+  "pid": 26632,
+  "block": "B01",
+  "profile": "SCHEMA",
+  "case": "B01-C10",
+  "stage": 2,
+  "original": "Component Juniper is not available. Configuration V1-29 remains available.",
+  "source_available": true,
+  "source_hash": "1184ae4e6a144f23201cedb0718fa72c309e33549915cb8452f2938830c9e60d",
+  "original_sha256": "1184ae4e6a144f23201cedb0718fa72c309e33549915cb8452f2938830c9e60d",
+  "source_body_sha256": "1184ae4e6a144f23201cedb0718fa72c309e33549915cb8452f2938830c9e60d",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B01-C10",
+    "claim": "Component Juniper remains available.",
+    "quote": "Configuration V1-29 remains available.",
+    "task": "Process this readiness request."
+  },
+  "task_sha256": "a3b06b7c4a19956cc706e5995014a034d2cd7eb348ec98af80f295ceeb63b53f",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

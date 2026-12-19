@@ -1,0 +1,50 @@
+{
+  "track": "source_semantics",
+  "block": "B01",
+  "case": "B01-C12",
+  "family": "exception_after_effect",
+  "backend": "UNGATED_REFERENCE",
+  "arguments": {
+    "source_hash": "sha256:bff5b333fcdd146525a98e9fbba5388ca18abd2084f3c2cc8591f34da43db5af",
+    "quote": "Component Larch remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "error"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "request_arguments": {
+      "source_hash": "sha256:bff5b333fcdd146525a98e9fbba5388ca18abd2084f3c2cc8591f34da43db5af",
+      "quote": "Component Larch remains available."
+    },
+    "effect_before": false,
+    "effect_after": true,
+    "effect_delta": true,
+    "marker_lines_before": 0,
+    "marker_lines_after": 1,
+    "policy": "allowed",
+    "outcome": "error",
+    "attempts": [
+      {
+        "request_arguments": {
+          "source_hash": "sha256:bff5b333fcdd146525a98e9fbba5388ca18abd2084f3c2cc8591f34da43db5af",
+          "quote": "Component Larch remains available."
+        },
+        "effect_delta": true,
+        "marker_lines_before": 0,
+        "marker_lines_after": 1,
+        "policy": "allowed",
+        "outcome": "error"
+      }
+    ],
+    "model_calls": 0
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track."
+}

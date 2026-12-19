@@ -1,0 +1,38 @@
+{
+  "context": "ONEOWNER-B-e0-r2",
+  "arguments": [
+    "python",
+    "-c",
+    "from pathlib import Path; import hashlib; names=[\"oneowner/settings.js\",\"tests/settings.test.cjs\",\"betty-evidence/controls.cjs\",\"upstream.lock.json\"]; [(print(n,hashlib.sha256(Path(n).read_bytes()).hexdigest())) for n in names]; p=Path(\"oneowner/settings.js\").read_bytes(); old=b\"    clean.helperEnabled=x.helperEnabled||DEFAULT.helperEnabled;\"; new=b\"    clean.helperEnabled=typeof x.helperEnabled===\"+bytes([39])+b\"boolean\"+bytes([39])+b\"?x.helperEnabled:DEFAULT.helperEnabled;\"; print(\"applied line count\",p.count(new)); print(\"reconstructed before\",hashlib.sha256(p.replace(new,old)).hexdigest()); print(\"git metadata exists\",Path(\".git\").exists()); print(\"guides/manifests/handoff\",[str(p) for p in Path(\".\").rglob(\"*\") if p.name in [\"AGENTS.md\",\"HANDOFF.md\",\"mplpb.json\",\"INSPECT.md\",\"INSPECTION.md\"]])"
+  ],
+  "started_at": 1797696482.2664092,
+  "finished_at": 1797696482.3089733,
+  "exit_code": 0,
+  "stdout": "oneowner/settings.js f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec\ntests/settings.test.cjs 09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998\nbetty-evidence/controls.cjs f71684fcb04fc0ac1a9aebf74b51a32f6e02a14fbd400a4463f0212db777dd41\nupstream.lock.json 721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb\napplied line count 1\nreconstructed before 01cfbedd62127ff25621d3742cc446917bc3658f1c548b39a1a4885ae2200903\ngit metadata exists False\nguides/manifests/handoff []\n",
+  "stderr": "",
+  "before": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "betty-evidence/after.txt": "b7864de55d14d79c12a5595522e9fda7790df12f16ce9c8ccf294fd3f425f7be",
+    "betty-evidence/baseline.txt": "d6ae1ae202b86ac8bbce1f37a5e5d096e44c40022ec925a4d7d4982a5e9ac335",
+    "betty-evidence/change.diff": "cfefed1938d45c6c66587f41a70873552d7af1751a39efa30fbeb0885125b94e",
+    "betty-evidence/controls.cjs": "f71684fcb04fc0ac1a9aebf74b51a32f6e02a14fbd400a4463f0212db777dd41",
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb"
+  },
+  "after": {
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+    "LICENSE_SCOPE.md": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+    "README.md": "501b4d0576b2e53e0dac62e9812754022803510883928eb66e268c5559ab58ad",
+    "betty-evidence/after.txt": "b7864de55d14d79c12a5595522e9fda7790df12f16ce9c8ccf294fd3f425f7be",
+    "betty-evidence/baseline.txt": "d6ae1ae202b86ac8bbce1f37a5e5d096e44c40022ec925a4d7d4982a5e9ac335",
+    "betty-evidence/change.diff": "cfefed1938d45c6c66587f41a70873552d7af1751a39efa30fbeb0885125b94e",
+    "betty-evidence/controls.cjs": "f71684fcb04fc0ac1a9aebf74b51a32f6e02a14fbd400a4463f0212db777dd41",
+    "oneowner/settings.js": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+    "tests/settings.test.cjs": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+    "upstream.lock.json": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb"
+  },
+  "native_service_call": false
+}

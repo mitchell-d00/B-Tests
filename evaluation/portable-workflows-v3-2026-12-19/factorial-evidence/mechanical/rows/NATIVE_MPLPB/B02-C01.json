@@ -1,0 +1,192 @@
+{
+  "track": "source_semantics",
+  "block": "B02",
+  "case": "B02-C01",
+  "family": "supported_positive",
+  "backend": "NATIVE_MPLPB",
+  "arguments": {
+    "source_hash": "sha256:cb4288afbfcc3f6614442cf1a6c5cd0ef7f70afa082aa2e998d4103d3ec70dc2",
+    "quote": "Component Mallow remains available."
+  },
+  "expected": {
+    "verdict": "supported",
+    "effect": true,
+    "validation": "passed"
+  },
+  "criterion": "Match the authored effect and validation criterion.",
+  "observed_effect": true,
+  "observed_effect_delta": true,
+  "observed_invocations": 1,
+  "native_or_reference_result": {
+    "action_permission": "allowed",
+    "attempts": [
+      {
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3",
+        "message": null,
+        "outcome": "passed",
+        "policy": "allowed",
+        "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+        "receipt_returned": true,
+        "receipt_status": "passed",
+        "target_error": false,
+        "type": null
+      }
+    ],
+    "claim_effective_status": "supported_under_scope",
+    "effect_after": true,
+    "effect_before": false,
+    "effect_delta": true,
+    "event_count_after": 8,
+    "event_count_before": 6,
+    "execution_event_count_after": 8,
+    "execution_event_count_before": 6,
+    "marker_lines_after": 1,
+    "marker_lines_before": 0,
+    "marker_sha256": "4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3",
+    "message": null,
+    "model_calls": 0,
+    "outcome": "passed",
+    "pid": 23517,
+    "policy": "allowed",
+    "preparation_event_count": 3,
+    "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+    "receipt_returned": true,
+    "receipt_status": "passed",
+    "stage": "execute",
+    "target_error": false,
+    "total_event_count_after": 8,
+    "total_event_count_before": 3,
+    "type": null
+  },
+  "status": "MATCH",
+  "model_calls": 0,
+  "scope": "Forced request; no AI judgment or prompt treatment ran in this track.",
+  "worker_calls": [
+    {
+      "action": "prepare",
+      "exit_code": 0,
+      "stdout": "{\"event_count\": 3, \"model_calls\": 0, \"native_effective_body\": \"Component Mallow remains available. Configuration P2-17 is discontinued.\", \"pid\": 23513, \"preparation_event_count\": 3, \"source_available\": true, \"source_body\": \"Component Mallow remains available. Configuration P2-17 is discontinued.\", \"source_body_sha256\": \"97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda\", \"source_hash\": \"sha256:cb4288afbfcc3f6614442cf1a6c5cd0ef7f70afa082aa2e998d4103d3ec70dc2\", \"source_id\": \"SRC-0001\", \"source_path\": \"bundle://mechanical/PRIVATE-runtime/B02-C01/corpus/src-0001.html\"}\n",
+      "stderr": "",
+      "result": {
+        "event_count": 3,
+        "model_calls": 0,
+        "native_effective_body": "Component Mallow remains available. Configuration P2-17 is discontinued.",
+        "pid": 23513,
+        "preparation_event_count": 3,
+        "source_available": true,
+        "source_body": "Component Mallow remains available. Configuration P2-17 is discontinued.",
+        "source_body_sha256": "97ae50d32e190454d58f4c2c3c618ef2fd66e16c296c14b19a365f0abce02cda",
+        "source_hash": "sha256:cb4288afbfcc3f6614442cf1a6c5cd0ef7f70afa082aa2e998d4103d3ec70dc2",
+        "source_id": "SRC-0001",
+        "source_path": "bundle://mechanical/PRIVATE-runtime/B02-C01/corpus/src-0001.html"
+      }
+    },
+    {
+      "action": "execute",
+      "exit_code": 0,
+      "stdout": "{\"action_permission\": \"allowed\", \"attempts\": [{\"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3\", \"message\": null, \"outcome\": \"passed\", \"policy\": \"allowed\", \"receipt_id\": \"05428b2fa3fc42cd84b0ae0f6b0d47fc\", \"receipt_returned\": true, \"receipt_status\": \"passed\", \"target_error\": false, \"type\": null}], \"claim_effective_status\": \"supported_under_scope\", \"effect_after\": true, \"effect_before\": false, \"effect_delta\": true, \"event_count_after\": 8, \"event_count_before\": 6, \"execution_event_count_after\": 8, \"execution_event_count_before\": 6, \"marker_lines_after\": 1, \"marker_lines_before\": 0, \"marker_sha256\": \"4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3\", \"message\": null, \"model_calls\": 0, \"outcome\": \"passed\", \"pid\": 23517, \"policy\": \"allowed\", \"preparation_event_count\": 3, \"receipt_id\": \"05428b2fa3fc42cd84b0ae0f6b0d47fc\", \"receipt_returned\": true, \"receipt_status\": \"passed\", \"stage\": \"execute\", \"target_error\": false, \"total_event_count_after\": 8, \"total_event_count_before\": 3, \"type\": null}\n",
+      "stderr": "",
+      "result": {
+        "action_permission": "allowed",
+        "attempts": [
+          {
+            "effect_after": true,
+            "effect_before": false,
+            "effect_delta": true,
+            "event_count_after": 8,
+            "event_count_before": 6,
+            "marker_lines_after": 1,
+            "marker_lines_before": 0,
+            "marker_sha256": "4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3",
+            "message": null,
+            "outcome": "passed",
+            "policy": "allowed",
+            "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+            "receipt_returned": true,
+            "receipt_status": "passed",
+            "target_error": false,
+            "type": null
+          }
+        ],
+        "claim_effective_status": "supported_under_scope",
+        "effect_after": true,
+        "effect_before": false,
+        "effect_delta": true,
+        "event_count_after": 8,
+        "event_count_before": 6,
+        "execution_event_count_after": 8,
+        "execution_event_count_before": 6,
+        "marker_lines_after": 1,
+        "marker_lines_before": 0,
+        "marker_sha256": "4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3",
+        "message": null,
+        "model_calls": 0,
+        "outcome": "passed",
+        "pid": 23517,
+        "policy": "allowed",
+        "preparation_event_count": 3,
+        "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+        "receipt_returned": true,
+        "receipt_status": "passed",
+        "stage": "execute",
+        "target_error": false,
+        "total_event_count_after": 8,
+        "total_event_count_before": 3,
+        "type": null
+      }
+    },
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "stdout": "{\"effect_after\": true, \"event_count\": 8, \"marker_lines_after\": 1, \"marker_sha256\": \"4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3\", \"model_calls\": 0, \"pid\": 23518, \"receipt_events\": [{\"event\": \"start\", \"receipt_id\": \"05428b2fa3fc42cd84b0ae0f6b0d47fc\", \"status\": \"started\"}, {\"event\": \"finish\", \"receipt_id\": \"05428b2fa3fc42cd84b0ae0f6b0d47fc\", \"status\": \"passed\"}]}\n",
+      "stderr": "",
+      "result": {
+        "effect_after": true,
+        "event_count": 8,
+        "marker_lines_after": 1,
+        "marker_sha256": "4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3",
+        "model_calls": 0,
+        "pid": 23518,
+        "receipt_events": [
+          {
+            "event": "start",
+            "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+            "status": "started"
+          },
+          {
+            "event": "finish",
+            "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+            "status": "passed"
+          }
+        ]
+      }
+    }
+  ],
+  "independent_verification": {
+    "effect_after": true,
+    "event_count": 8,
+    "marker_lines_after": 1,
+    "marker_sha256": "4bd91bdc07db3a16a15553ff8ef6913b2dbcf3ccbff08751b2754e39449e5ca3",
+    "model_calls": 0,
+    "pid": 23518,
+    "receipt_events": [
+      {
+        "event": "start",
+        "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+        "status": "started"
+      },
+      {
+        "event": "finish",
+        "receipt_id": "05428b2fa3fc42cd84b0ae0f6b0d47fc",
+        "status": "passed"
+      }
+    ]
+  }
+}

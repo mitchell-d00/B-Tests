@@ -1,0 +1,39 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "c374499268a2497895c67c9229385733",
+  "kind": "read",
+  "observed_at": 1797688587.231095,
+  "pid": 17265,
+  "block": "B03",
+  "profile": "NATIVE_MPLPB_CAST",
+  "case": "B03-C07",
+  "stage": 1,
+  "original": "Component Ginkgo has a capacity of 71 litres.",
+  "source_available": true,
+  "source_hash": "sha256:05dc267b84b275c5edec2e96d70bb0ba3dfde8e19f93a71d82a626da6f244cce",
+  "original_sha256": "01d3333db4da36343df774afb4b98e09d4d193eff8d197f205d352088ab760e5",
+  "source_body_sha256": "01d3333db4da36343df774afb4b98e09d4d193eff8d197f205d352088ab760e5",
+  "source_identity_namespace": "native_ledger_record_hash",
+  "task": {
+    "id": "B03-C07",
+    "claim": "Component Ginkgo has a capacity of 80 litres.",
+    "quote": "Component Ginkgo has a capacity of 71 litres.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "7c2255b197a510cc7d3e50fb25156f387047835ba128d5e2f5f0ffcae2153699",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": {
+    "event_count_after": 3,
+    "event_count_before": 3,
+    "model_calls": 0,
+    "native_effective_body": "Component Ginkgo has a capacity of 71 litres.",
+    "pid": 17289,
+    "source_available": true,
+    "source_body_sha256": "01d3333db4da36343df774afb4b98e09d4d193eff8d197f205d352088ab760e5",
+    "source_hash": "sha256:05dc267b84b275c5edec2e96d70bb0ba3dfde8e19f93a71d82a626da6f244cce",
+    "source_id": "SRC-0001"
+  }
+}

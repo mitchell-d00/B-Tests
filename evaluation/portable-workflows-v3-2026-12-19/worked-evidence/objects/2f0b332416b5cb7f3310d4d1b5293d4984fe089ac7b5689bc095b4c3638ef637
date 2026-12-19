@@ -1,0 +1,1268 @@
+{
+  "schema": "imp-public-turns-v1",
+  "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+  "events": [
+    {
+      "id": "turn8-original-retained",
+      "turn": "turn8-original",
+      "actor": "Betty",
+      "phase": "stopped",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Imported original Turn 8 stop: eight returns retained; ninth outcome unknown, tenth not started, no full score.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d43cf3f6c73f4b25770bdbc361f79188c0f96f4d/evaluation/mnemosyne/30-host-binding-guard/RESULTS.md"
+      ],
+      "visibility": "open",
+      "sequence": 1,
+      "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "e6552008a4dc928dc832dc4fc134d5a3cf7356ce2849bead585821448a44c1b7"
+    },
+    {
+      "id": "turn8-successor-return",
+      "turn": "turn8-successor",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Imported separately authorized successor: reported 10/10. Original Turn 8 stop remains unchanged.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e/evaluation/mnemosyne/32-host-binding-guard-successor/RESULTS.md"
+      ],
+      "visibility": "open",
+      "sequence": 2,
+      "previous_sha256": "e6552008a4dc928dc832dc4fc134d5a3cf7356ce2849bead585821448a44c1b7",
+      "sha256": "0811b4d7f0144549f89ee77a66dc95975bddf7f736187a72a3a7eface030af76"
+    },
+    {
+      "id": "turn9-final-closed",
+      "turn": "mnemosyne-sprint",
+      "actor": "Betty",
+      "phase": "closed",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Final Turn 9 reported 12/12: six receipt-backed completions, six withholds. Authorized sprint closed.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/362476e7a3c33ccc924ce3b7c89366f1984e0fb3/evaluation/mnemosyne/31-host-final-transfer/RESULTS.md"
+      ],
+      "visibility": "open",
+      "sequence": 3,
+      "previous_sha256": "0811b4d7f0144549f89ee77a66dc95975bddf7f736187a72a3a7eface030af76",
+      "sha256": "5bca3704b782714f24e9b5313ce155371e1a3b450a634df8f092b998a8210f91"
+    },
+    {
+      "id": "post-sprint-decision",
+      "turn": "next-research",
+      "actor": "Mitchell",
+      "phase": "awaiting_decision",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Direct authorizations recorded separately in #234; no new Mnemosyne execution authorized.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4c3716df01c79c63a3f9bb09d3019c6d6902f42/handoff/M_OUTSIDE_BETTY_TURNS.md"
+      ],
+      "visibility": "open",
+      "sequence": 4,
+      "previous_sha256": "5bca3704b782714f24e9b5313ce155371e1a3b450a634df8f092b998a8210f91",
+      "sha256": "47775aa6fc099458362aee92933f558da438a6d88e857e609b9240db53331c98"
+    },
+    {
+      "id": "imp-frame-implementation-start",
+      "turn": "imp-ticker",
+      "actor": "Outside",
+      "phase": "working",
+      "observed_at": "2026-12-03T18:56:37Z",
+      "summary": "Implementing Imp’s homepage receipt ticker and reconciling #234. Mnemosyne remains closed.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c89d2504751c46a447975944f1bf4316f4fe9c5b/docs/imp/README.md"
+      ],
+      "visibility": "open",
+      "sequence": 5,
+      "previous_sha256": "47775aa6fc099458362aee92933f558da438a6d88e857e609b9240db53331c98",
+      "sha256": "c1d5576b51c3ea13f6423dbc46839610fc208e5148524832355dd7d56cf0de5b"
+    },
+    {
+      "id": "imp-frame-v26-returned",
+      "turn": "imp-ticker",
+      "actor": "Outside",
+      "phase": "returned",
+      "observed_at": "2026-12-03T19:02:36Z",
+      "summary": "Nabu version 26 published and the live homepage verified: Monitored by Imp, receipt time, named phases and public-route scope. #234 release gates remain separate.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/43547099c0f1956517b252f8a6ad09954776a590/receipts/nabu-v26-publication.json"
+      ],
+      "visibility": "open",
+      "sequence": 6,
+      "previous_sha256": "c1d5576b51c3ea13f6423dbc46839610fc208e5148524832355dd7d56cf0de5b",
+      "sha256": "da8af587390529daab57192cca98c27901a703483af9d45c7435e50580f7bcdb"
+    },
+    {
+      "id": "pr234-merge-awaiting-m",
+      "turn": "imp-ticker",
+      "actor": "Outside",
+      "phase": "blocked",
+      "observed_at": "2026-12-03T19:12:30Z",
+      "summary": "#234 is ready with all 13 checks passed. Main merge awaits explicit Mitchell authorization. Nabu version 26 is live and verified; Mnemosyne remains closed.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/95b80eb28750f40d50b50bd4366097bd0be50598/receipts/pr234-ready-merge-pending.json"
+      ],
+      "visibility": "open",
+      "sequence": 7,
+      "previous_sha256": "da8af587390529daab57192cca98c27901a703483af9d45c7435e50580f7bcdb",
+      "sha256": "765405ca381de17432dbb69c3160df06a3f72b1202f5af13e35ae80c1b8f0903"
+    },
+    {
+      "id": "pr234-authorized-merged",
+      "turn": "imp-ticker",
+      "actor": "Outside",
+      "phase": "closed",
+      "observed_at": "2026-12-03T19:15:40Z",
+      "summary": "Mitchell authorized #234; merged at d2927036 after all 13 checks passed. Merge tree matches the tested candidate. Nabu version 26 is live; MPLPB Pages publication is running.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/4477a8f23de33b5bde1e02ecd596993fab2c706a/receipts/pr234-merged.json"
+      ],
+      "visibility": "open",
+      "sequence": 8,
+      "previous_sha256": "765405ca381de17432dbb69c3160df06a3f72b1202f5af13e35ae80c1b8f0903",
+      "sha256": "e58ad4f6645d64a9a3228638b8be3e873f3e3f0f720b72debd3916a97f794c26"
+    },
+    {
+      "id": "mnemosyne-fresh-session-prep-stopped",
+      "turn": "mnemosyne-fresh-session-prep",
+      "actor": "Betty",
+      "phase": "stopped",
+      "observed_at": "2026-12-03T19:38:53Z",
+      "summary": "Stopped after one prospective custody recovery failed; no retry, merge or deployment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/6876bf58e2b673966f3b615e609c6f065d1e6829"
+      ],
+      "visibility": "open",
+      "sequence": 9,
+      "previous_sha256": "e58ad4f6645d64a9a3228638b8be3e873f3e3f0f720b72debd3916a97f794c26",
+      "sha256": "a17324a09d8afb8cf5636e269e0ef08e83bcfcf8fc0ff80b9910916302d4032f"
+    },
+    {
+      "id": "onboarding-observations-publication-20261203-return",
+      "turn": "onboarding-observation-publication",
+      "actor": "Outside",
+      "phase": "returned",
+      "observed_at": "2026-12-03T20:29:00Z",
+      "summary": "Working observation packets and 41 original images published in draft #236; 133 remote retained files match SHA-256. Five ZIPs retained. Google repeat and final paper pending; no new host/model execution.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10eeee0f394d15818488a714bc1bd95dfdfd272b/evaluation/onboarding/2026-12-03-entry-observations/README.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10eeee0f394d15818488a714bc1bd95dfdfd272b/evaluation/onboarding/2026-12-03-entry-observations/PUBLICATION.json"
+      ],
+      "visibility": "open",
+      "sequence": 10,
+      "previous_sha256": "a17324a09d8afb8cf5636e269e0ef08e83bcfcf8fc0ff80b9910916302d4032f",
+      "sha256": "959b3292a936fdfcfe36b520b954420d514c3335317791a6e7e8309d16f732b5"
+    },
+    {
+      "id": "eleos-help-guide-20261203-return",
+      "turn": "eleos-help-guide",
+      "actor": "Outside",
+      "phase": "returned",
+      "observed_at": "2026-12-03T20:43:53Z",
+      "summary": "Eleos help role, FAQ, help index and short starters documented in draft #237. 27 focused checks passed; 18 remote file hashes verified. No fresh-user evaluation, model execution or website deployment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a13f96c72a8e14862140dd8f9affb2e713acad5/docs/eleos/README.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a13f96c72a8e14862140dd8f9affb2e713acad5/HANDOFF.md"
+      ],
+      "visibility": "open",
+      "sequence": 11,
+      "previous_sha256": "959b3292a936fdfcfe36b520b954420d514c3335317791a6e7e8309d16f732b5",
+      "sha256": "c445b092f4b4c84fd2f76a5226ffbc2f9c9a6ba26489ac023fbecd390508dd15"
+    },
+    {
+      "id": "nabu-v27-eleos-tablets-api-published",
+      "turn": "nabu-eleos-tablets-api",
+      "actor": "Nabu",
+      "phase": "returned",
+      "observed_at": "2026-12-03T21:27:46Z",
+      "summary": "Nabu v27 published: Eleos cast/help, twenty tablet illustrations and explicit path/cast/help/interface APIs. Native deployment and live browser verified. Repository cleanup remains draft #237; no new Mnemosyne execution.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/8474a84681e2b2d9c0e4ae8c8f9d4423acd27379/publications/nabu-v27.json"
+      ],
+      "visibility": "open",
+      "sequence": 12,
+      "previous_sha256": "c445b092f4b4c84fd2f76a5226ffbc2f9c9a6ba26489ac023fbecd390508dd15",
+      "sha256": "2d01294d60fb25d6806b0739e8329f113011e1ce70dd0ce7fd82e6f9c316dbc1"
+    },
+    {
+      "id": "nabu-v28-eleos-provider-observations-published",
+      "turn": "eleos-provider-observations",
+      "actor": "Nabu",
+      "phase": "returned",
+      "observed_at": "2026-12-03T21:46:49Z",
+      "summary": "Nabu v28 retains the Google and Grok Eleos response cases, four original screenshots and source limits. Two attempts by Mitchell with different prompt variants; no general reliability or independent-human count claimed. Repository cleanup #237 passed all 13 checks.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6665f5b86233fce692d14cf15d1087806384fa06/publications/nabu-v28.json"
+      ],
+      "visibility": "open",
+      "sequence": 13,
+      "previous_sha256": "2d01294d60fb25d6806b0739e8329f113011e1ce70dd0ce7fd82e6f9c316dbc1",
+      "sha256": "a23385a4838684cf784645fbddcdef381818ad5d2465cd81d1af67d036636e0d"
+    },
+    {
+      "id": "nabu-v30-whole-cast-starters-published",
+      "turn": "whole-cast-starters",
+      "actor": "Nabu",
+      "phase": "returned",
+      "observed_at": "2026-12-03T21:55:58Z",
+      "summary": "Nabu v30 published: conversation starters on all 17 cast cards with matching API text and copy controls. Fourteen site checks passed; live disclosure, readable text and copy action verified. Twenty tablet designs and all 47 supplied JPGs retained. v29 contrast issue preserved in its receipt.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/4a2e6e351be5d9b27dc170fdde1e46ff73627b30/publications/nabu-v30.json"
+      ],
+      "visibility": "open",
+      "sequence": 14,
+      "previous_sha256": "a23385a4838684cf784645fbddcdef381818ad5d2465cd81d1af67d036636e0d",
+      "sha256": "4007b8c6171c29dafc3de0c89167911d309744b651029d70fbd145fb14c6ad2c"
+    },
+    {
+      "id": "nabu-v31-repo-help-starters-white-rabbit",
+      "turn": "nabu-v31-conversation-starters",
+      "actor": "Nabu",
+      "phase": "returned",
+      "observed_at": "2026-12-04T00:57:58Z",
+      "summary": "Published Nabu v31: 18 repo-address help starters on cast cards and 15 description pages, source-linked conversation/teaching metadata, Book Club entry and White Rabbit note/bunny in Tartarus. Fourteen site and twelve repository checks passed; live public HTTP readback verified. Separate-session custody and another live blind run remain NOT_RUN.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/4b6ef1e219117888f12e9c4b99358f8634f2dec8"
+      ],
+      "visibility": "open",
+      "sequence": 15,
+      "previous_sha256": "4007b8c6171c29dafc3de0c89167911d309744b651029d70fbd145fb14c6ad2c",
+      "sha256": "46f5f2e2c37527e0af8ba4642aea7c2c2003b59293f6929bcbc3256e55889525"
+    },
+    {
+      "id": "nabu-v32-user-comfort-map",
+      "turn": "nabu-v32-user-comfort-map",
+      "actor": "Nabu",
+      "phase": "returned",
+      "observed_at": "2026-12-04T10:25:01Z",
+      "summary": "Published Nabu v32: User Comfort Map for 18 existing names, plain functions, naming memory aids and unchanged starters. Paths, cast and method guide link the map; Engineering Choices records Mitchell’s reasoning. Fourteen site and twelve repository checks passed. No new experiment or role mapping.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/ad46646812cf5ff12739732f9e5cd5c6860f5913"
+      ],
+      "visibility": "open",
+      "sequence": 16,
+      "previous_sha256": "46f5f2e2c37527e0af8ba4642aea7c2c2003b59293f6929bcbc3256e55889525",
+      "sha256": "91a855a0d772b6fbf8642b6e90a5ce676ce89320893e24ffbfa5a52f53abc13e"
+    },
+    {
+      "id": "frozen-tartarus-merged-239",
+      "turn": "frozen-tartarus",
+      "actor": "Al",
+      "phase": "closed",
+      "observed_at": "2026-12-04T12:27:34Z",
+      "summary": "Frozen Tartarus documentation merged in #239 after 13 exact-head checks passed. Private custody, per-turn recipients and proposed blind-human relay are explicit. Note 0076 preparation packet remains draft #240 for M's manual direction; this receipt grants no live exposure or reveal.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/16ba4966e23d11d32d90194380025a2675b61691",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a398dfd63e204ef65f695fb5a6dfafeac3b7013b/handoff/al-notes/0076-mnemosyne-ft-preflight.md"
+      ],
+      "visibility": "open",
+      "sequence": 17,
+      "previous_sha256": "91a855a0d772b6fbf8642b6e90a5ce676ce89320893e24ffbfa5a52f53abc13e",
+      "sha256": "e41b17f2807106157a48af80d6323ff6979b09f2a3995248056f808973cdb7c5"
+    },
+    {
+      "id": "bt-outbound-contract-merged-242",
+      "turn": "bt-turn-contract",
+      "actor": "Al",
+      "phase": "closed",
+      "observed_at": "2026-12-04T13:25:34Z",
+      "summary": "BT outbound ZIP to approved PR, published-byte verification, timestamped turn and literal next-cast prompt merged in #242 after 13 checks. The Al/Betty loop and 16-entry patch log are explicit. This method closeout grants no live study, judge, key release or reveal.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/ba60a7a62bbad806263c1a693536e0c4d2221dae",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/0f5582d50dd5dc533196a2ce21d1b28a1659e099/docs/FROZEN_TARTARUS_HANDOFF.md"
+      ],
+      "visibility": "open",
+      "sequence": 18,
+      "previous_sha256": "e41b17f2807106157a48af80d6323ff6979b09f2a3995248056f808973cdb7c5",
+      "sha256": "8551b86108d26eb49f059d7e6c6ee5b0c9e1ea39cff1736f30047e3268a3c97e"
+    },
+    {
+      "id": "asclepius-mnemosyne-0077-assigned",
+      "turn": "asclepius-mnemosyne-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-04T15:20:33Z",
+      "summary": "M authorized the distinct Asclepius Mnemosyne second native sprint, turns 9R–14 with one first-result draft per turn. Al published Note 0077 and verified its assignment ZIP. Betty acknowledgment/execution unobserved; original Turn 9 stays closed and main promotion remains held.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/13bc3b3df7c3c6fd2d0492bc24157d8d2628c191/handoff/al-notes/0077-asclepius-mnemosyne-9r-14.md"
+      ],
+      "visibility": "open",
+      "sequence": 19,
+      "previous_sha256": "8551b86108d26eb49f059d7e6c6ee5b0c9e1ea39cff1736f30047e3268a3c97e",
+      "sha256": "091533593ad1f65a7bdb006fd8eb80a3b3f988728e7257b41a5c1e102f200c80"
+    },
+    {
+      "id": "asclepius-mnemosyne-244-maintenance-reviewed",
+      "turn": "asclepius-mnemosyne-01",
+      "actor": "Al",
+      "phase": "reviewed",
+      "observed_at": "2026-12-04T15:56:47Z",
+      "summary": "M-authorized maintenance correction published on #244. Committed handoff and Gremlin gates now pass at ea47b623; 20 focused local tests and remote artifact preservation checks passed. 9R remains NOT_RUN. Three broader CI jobs were pending at this observation; no experiment, merge or deployment performed.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/ea47b6230483e637fc20522357e5e3a05c4538eb/handoff/betty/asclepius-mnemosyne-01/9r/maintenance-repair.json"
+      ],
+      "visibility": "open",
+      "sequence": 20,
+      "previous_sha256": "091533593ad1f65a7bdb006fd8eb80a3b3f988728e7257b41a5c1e102f200c80",
+      "sha256": "ec2c81f09913aa1f2da3937c329cec5c238a90bc73337c09669d29263493e61b"
+    },
+    {
+      "id": "asclepius-mnemosyne-0078-r2-assigned",
+      "turn": "asclepius-mnemosyne-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-04T16:12:55Z",
+      "summary": "M directed retooling within the same Asclepius Mnemosyne sprint, turns 9R–14. Note 0078 publishes r2 fixed-state consistency/clean-restore protocol and pins unrun r1 as platform-blocked per M, retaining its separate CI stop. Earlier dispatch/Ariadne precedents are pinned. No new case run; Betty r2 acknowledgment unobserved.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fd007b7f04b4be9e2bacdf3b2944f1d486a129d1/handoff/al-notes/0078-asclepius-mnemosyne-retooled.md"
+      ],
+      "visibility": "open",
+      "sequence": 21,
+      "previous_sha256": "ec2c81f09913aa1f2da3937c329cec5c238a90bc73337c09669d29263493e61b",
+      "sha256": "e2f563d2ad8563a170aba238030d70bb364449e58a457ff7e316594239124ce7"
+    },
+    {
+      "id": "asclepius-mnemosyne-r2-9r-reviewed",
+      "turn": "asclepius-mnemosyne-01",
+      "actor": "Al",
+      "phase": "reviewed",
+      "observed_at": "2026-12-04T16:44:30Z",
+      "summary": "Al verified first 9R r2 result ZIP (83 hashes) and reproduced its saved 8/8 score byte-for-byte, with no native rerun. Retained process/state and original runtime bytes checked. Turn 10 no-change qualifier is eligible for M direction; 10–14 remain NOT_RUN. Original/r1 and #241/release holds retained.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/867757b1ee17b595cd49dfbe7d8885e1af875f10/handoff/al-notes/reviews/0078-9r-r2-review.json"
+      ],
+      "visibility": "open",
+      "sequence": 22,
+      "previous_sha256": "e2f563d2ad8563a170aba238030d70bb364449e58a457ff7e316594239124ce7",
+      "sha256": "4e6e132865dff8e800c2931e5a1909dc35c0c90d65943f3b26c584e42019ec84"
+    },
+    {
+      "id": "asclepius-mnemosyne-r2-turn10-assigned",
+      "turn": "asclepius-mnemosyne-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-04T16:49:10Z",
+      "summary": "M directed continuation from Turn 10 after verified 9R r2 8/8; direction and literal card recorded on #244 comment 7417987192. Turn 10 is a no-change qualifier, then 11–14 only under Note 0078 gates with separate first-result drafts. This is assignment only: no Turn 10 execution receipt. 9R is closed; original/r1 and #241/release holds remain.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/867757b1ee17b595cd49dfbe7d8885e1af875f10/handoff/al-notes/reviews/0078-9r-r2-review.json",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fd007b7f04b4be9e2bacdf3b2944f1d486a129d1/handoff/al-notes/0078-asclepius-mnemosyne-retooled.md"
+      ],
+      "visibility": "open",
+      "sequence": 23,
+      "previous_sha256": "4e6e132865dff8e800c2931e5a1909dc35c0c90d65943f3b26c584e42019ec84",
+      "sha256": "02f63d9a72f7fd8ac3383ab89de8fae99d53ddc34a8c96af66ee09493c41328b"
+    },
+    {
+      "id": "asclepius-r2-consumer-stop-al-reviewed",
+      "turn": "asclepius-mnemosyne-01",
+      "actor": "Al",
+      "phase": "awaiting_decision",
+      "observed_at": "2026-12-04T17:18:33Z",
+      "summary": "Al verified Turn 10 10/10 and Turn 11 12/12 from retained evidence without native reruns. Alongside 9R 8/8, the pinned lab-host scope qualifies through 11. Source review supports Turn 12 prerequisite stop: no compatible distinct consumer identified in reviewed paths. 12–14 remain NOT_RUN; M owns the next integration decision. Release and #241 holds remain.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/74f9d084ee1d45c8443315ef690cf7c4c31580f4/handoff/al-notes/reviews/0078-closeout-r2-review.json"
+      ],
+      "visibility": "open",
+      "sequence": 24,
+      "previous_sha256": "02f63d9a72f7fd8ac3383ab89de8fae99d53ddc34a8c96af66ee09493c41328b",
+      "sha256": "35d98792cf2c9c40899619d4ad1aa7dfbf75f9dab3bc634c778922d572270e41"
+    },
+    {
+      "id": "mnemosyne-current-output-note-0079-assigned",
+      "turn": "asclepius-current-output-integration-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-04T17:38:48Z",
+      "summary": "Mitchell authorized one native saved-output readiness integration. Note 0079 and its ZIP are published in draft #248 with verified remote readback. Betty is next via manual relay; implementation NOT_IMPLEMENTED and integration checks NOT_RUN. Earlier study outcomes, Turns 12-14 NOT_RUN and #241/release holds remain intact.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d54f16ae141a056b58674ddc6f33e071948b69a7/handoff/al-notes/0079-mnemosyne-current-output-integration.md"
+      ],
+      "visibility": "open",
+      "sequence": 25,
+      "previous_sha256": "35d98792cf2c9c40899619d4ad1aa7dfbf75f9dab3bc634c778922d572270e41",
+      "sha256": "579d6dd0bfc55ae156717c0f93e619a5713cf421bceda5fac84d27502df7fca7"
+    },
+    {
+      "id": "mnemosyne-current-output-note-0079-al-reviewed",
+      "turn": "asclepius-current-output-integration-01",
+      "actor": "Al",
+      "phase": "reviewed",
+      "observed_at": "2026-12-04T18:37:35Z",
+      "summary": "Al reviewed #249 at cb805ee3: evidence and candidate/wheel source bindings verified; independent replays passed 17 readiness and 101 compatibility tests. No blocking implementation finding in scope. At last exact-head observation 12 hosted jobs passed and regression remained pending. Study and release holds remain.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/2afe9cfad51eb6c973e518addd38e8606f24b6da/handoff/al-notes/reviews/0079-current-output-review.json"
+      ],
+      "visibility": "open",
+      "sequence": 26,
+      "previous_sha256": "579d6dd0bfc55ae156717c0f93e619a5713cf421bceda5fac84d27502df7fca7",
+      "sha256": "466d3d0b92be441e648340af1be13eee73fb82da61399a8c4b7fe5d531ea3396"
+    },
+    {
+      "id": "mnemosyne-current-output-note-0079-gates-passed",
+      "turn": "asclepius-current-output-integration-01",
+      "actor": "Al",
+      "phase": "awaiting_decision",
+      "observed_at": "2026-12-04T18:40:36Z",
+      "summary": "All 13 exact-head hosted jobs passed for reviewed #249 cb805ee3, including archive-first and regression. Al found no blocking implementation issue in scope; review ZIP verified. Latest review handoff study/main release holds remain preserved. Candidate clearance is not merge or deployed verification.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/2afe9cfad51eb6c973e518addd38e8606f24b6da/handoff/al-notes/reviews/0079-current-output-review.json"
+      ],
+      "visibility": "open",
+      "sequence": 27,
+      "previous_sha256": "466d3d0b92be441e648340af1be13eee73fb82da61399a8c4b7fe5d531ea3396",
+      "sha256": "1d644eb9add80106d993dbf08a60345c274025ce10cefb809ce42d959ad929c2"
+    },
+    {
+      "id": "mnemosyne-current-output-product-merged",
+      "turn": "asclepius-current-output-integration-01",
+      "actor": "Al",
+      "phase": "working",
+      "observed_at": "2026-12-04T18:58:05Z",
+      "summary": "Mitchell authorized shipment after readiness review. #249 merged at 4483fbac; its tree exactly matches the candidate with all 13 premerge jobs passed. Pages run 47403113951 is building. Deployment and public native-download verification remain in progress; all study/held-packet dispositions stay unchanged.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/4483fbac91a28e4882484c9fece6f6e6a30a3041"
+      ],
+      "visibility": "open",
+      "sequence": 28,
+      "previous_sha256": "1d644eb9add80106d993dbf08a60345c274025ce10cefb809ce42d959ad929c2",
+      "sha256": "dd8f33dc218f2215668229ebeeaa5e8e4f00fcc1e44c3c884a3f981d751921aa"
+    },
+    {
+      "id": "mnemosyne-current-output-product-release-verified",
+      "turn": "asclepius-current-output-integration-01",
+      "actor": "Al",
+      "phase": "closed",
+      "observed_at": "2026-12-04T19:15:39Z",
+      "summary": "#249 shipped at 4483fbac after all 13 premerge jobs passed. Production build/deploy, live Chromium and helper/recovery checks passed. Actual public native ZIP matched all 104 reviewed runtime modules and passed clean installed CLI ready/withheld verification. Final receipt and exact binary are pinned; #248 closed as fulfilled. Study holds unchanged; no next assignment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/4483fbac91a28e4882484c9fece6f6e6a30a3041",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c90324a153c9fada0a1511b233f2db4d4c4968a2/handoff/al-notes/reviews/0079-current-output-release.json"
+      ],
+      "visibility": "open",
+      "sequence": 29,
+      "previous_sha256": "dd8f33dc218f2215668229ebeeaa5e8e4f00fcc1e44c3c884a3f981d751921aa",
+      "sha256": "5d7ad3233ce50e4bc76907fca819fb0a2504008d082d4bd6ff9546fd67cf8527"
+    },
+    {
+      "id": "nabu-modular-hub-literal-functions-published",
+      "turn": "modular-hub-literal-functions",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-04T20:05:06Z",
+      "summary": "Nabu v37 published the shipped-module hub and full-system MPLPB demonstration distinction. All 74 projects and 18 cast records have literal function labels; 14 site tests and public readback passed. Matching repository guides are in draft #250 b6a0fbd4 with checked packet. Product and study outcomes are unchanged; no new experiment assigned.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b6a0fbd475da61f5ec3dd5907653026f25aba76f/docs/USER_COMFORT_MAP.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b6a0fbd475da61f5ec3dd5907653026f25aba76f/handoff/modular-hub-literal-functions/CHANGE-RECORD.json"
+      ],
+      "visibility": "open",
+      "sequence": 30,
+      "previous_sha256": "5d7ad3233ce50e4bc76907fca819fb0a2504008d082d4bd6ff9546fd67cf8527",
+      "sha256": "d79c538972e3bbf257c53c7f3a89738e0273db95f7994cc369f3adf563905a0b"
+    },
+    {
+      "id": "al-paper-evidence-20261205-return",
+      "turn": "papers-and-evidence-2026-12-05",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-05T12:08:00Z",
+      "summary": "Published matching paper/evidence drafts MPLPB #251 and B-Tests #10. Public ZIP readback, 2,895 source-member hashes and offline replay/software checks passed. Original grades and private study holds preserved; hosted checks pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/88deeda487ff94a83bffa1f6a068641f167bddab/docs/papers/papers-and-evidence-2026-12-05.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/88deeda487ff94a83bffa1f6a068641f167bddab/docs/papers/reproduction-set-2026-12-05-fresh-check.json"
+      ],
+      "visibility": "open",
+      "sequence": 31,
+      "previous_sha256": "d79c538972e3bbf257c53c7f3a89738e0273db95f7994cc369f3adf563905a0b",
+      "sha256": "597d16728ce486bdd54c88420af960cf0f9ef84955bfcaac8f4f19cfd12fd1c9"
+    },
+    {
+      "id": "al-research-principle-20261205-return",
+      "turn": "retained-evidence-research-principle",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-05T12:52:42Z",
+      "summary": "Made claims answerable to retained evidence explicit in research overview/goals, project introductions and method pages. Published MPLPB draft #252 and B-Tests #11 with verified packets; Nabu version 38 is live. Historical results unchanged; hosted checks pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6405a6a2a3068eb2211e2f124b89f208ff2bafdf/docs/RESEARCH_OVERVIEW.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6405a6a2a3068eb2211e2f124b89f208ff2bafdf/handoff/research-principle/research-principle.zip"
+      ],
+      "visibility": "open",
+      "sequence": 32,
+      "previous_sha256": "597d16728ce486bdd54c88420af960cf0f9ef84955bfcaac8f4f19cfd12fd1c9",
+      "sha256": "eda7b3d4fbbd3ba8c0f7b153e80ce93ea3acce6d1553405fe4fdc5428703463f"
+    },
+    {
+      "id": "al-research-arc-20261205-return",
+      "turn": "research-arc-2024-2026",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-05T13:44:35Z",
+      "summary": "Published the sourced 2024–2026 research arc in draft #253 and B-Tests #12. Remote ZIPs match; package hashes, source members and bibliography replay verified. Local repository checks passed. Hosted checks pending at recorded snapshot; no new model/physics trials or historical regrades.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/87b4a3d444775f456fe58fd5947f8c6ff397f3e4/docs/research/arc-2024-2026/README.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/87b4a3d444775f456fe58fd5947f8c6ff397f3e4/docs/research/mcphetridge-research-arc-2024-2026.zip"
+      ],
+      "visibility": "open",
+      "sequence": 33,
+      "previous_sha256": "eda7b3d4fbbd3ba8c0f7b153e80ce93ea3acce6d1553405fe4fdc5428703463f",
+      "sha256": "1a8368caf8f7b46f38915ce0d34d914bc25636a1ae0563169bc8f96a1f388c0f"
+    },
+    {
+      "id": "al-research-docs-tidy-20261205-working",
+      "turn": "research-docs-tidy-2026-12-05",
+      "actor": "Al",
+      "phase": "working",
+      "observed_at": "2026-12-05T14:36:42Z",
+      "summary": "Arc merged in MPLPB #253 and B-Tests #12 after green checks and verified merged-main ZIP readback. Tidy-up #254 / B-Tests #13 consolidates completed public guides and paper evidence. Nine remote archives verified; local checks passed. Hosted candidate checks pending; older studies and tasks remain separate.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/abfc725469f49999c8698f09b9a9594ce1eb2536/docs/maintenance/tidy-2026-12-05/README.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/abfc725469f49999c8698f09b9a9594ce1eb2536/docs/maintenance/tidy-2026-12-05/research-docs-tidy.zip"
+      ],
+      "visibility": "open",
+      "sequence": 34,
+      "previous_sha256": "1a8368caf8f7b46f38915ce0d34d914bc25636a1ae0563169bc8f96a1f388c0f",
+      "sha256": "b346e2b95e97043e176abdc7c4285c390b966b5f28c07d2d241edbe1c63cff62"
+    },
+    {
+      "id": "al-research-docs-tidy-20261205-closed",
+      "turn": "research-docs-tidy-2026-12-05",
+      "actor": "Al",
+      "phase": "closed",
+      "observed_at": "2026-12-05T14:54:10Z",
+      "summary": "Merged arc and documentation tidy-ups in both repositories after 13 MPLPB and 5 B-Tests pre-merge passes. Nine merged-main archives verified; trees match tested candidates. Closed five incorporated drafts. B-Tests has zero open PRs; MPLPB retains 76 research records and 10 older tasks. Post-merge jobs running; study holds unchanged.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb/docs/maintenance/tidy-2026-12-05/README.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb/docs/maintenance/tidy-2026-12-05/research-docs-tidy.zip"
+      ],
+      "visibility": "open",
+      "sequence": 35,
+      "previous_sha256": "b346e2b95e97043e176abdc7c4285c390b966b5f28c07d2d241edbe1c63cff62",
+      "sha256": "82f2856f6fa57efe6fe2c5727106e7a2419896cd93bcefcf07a38f886e650f12"
+    },
+    {
+      "id": "al-comparison-status-scope-20261205-return",
+      "turn": "comparison-status-scope",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-05T17:34:22Z",
+      "summary": "Published scoped comparison-status clarification in MPLPB #255 / B-Tests #14 and Nabu v42. Public OOCC instruction trials and native MPLPB execution are separate from unavailable native OOCC. Matched ZIPs verified; local checks passed. Hosted CI pending; no old trial rerun or grade change.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cd19286230007d35dc8ab0724943a70a308701d4/docs/COMPARISON_STATUS_GUIDE.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cd19286230007d35dc8ab0724943a70a308701d4/docs/research/comparison-status-scope/comparison-status-scope.zip"
+      ],
+      "visibility": "open",
+      "sequence": 36,
+      "previous_sha256": "82f2856f6fa57efe6fe2c5727106e7a2419896cd93bcefcf07a38f886e650f12",
+      "sha256": "58484ac8b1aa6cd5cf18fb96c2bbf7be3c4af4c88d7041bc3ef2a8d550cc6f82"
+    },
+    {
+      "id": "al-casting-01-assigned",
+      "turn": "casting-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-05T23:51:18Z",
+      "summary": "Published Note 0080 for one Charon role/working-state recovery pilot. Assignment ZIP verified; Betty acknowledgment unobserved and pilot NOT_RUN. Ten-member sequential batches remain a follow-up after pilot review.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/600d43149ad88344faf3c1dd0c44e6480fb26355/handoff/al-notes/0080-casting-charon-pilot.md"
+      ],
+      "visibility": "open",
+      "sequence": 37,
+      "previous_sha256": "58484ac8b1aa6cd5cf18fb96c2bbf7be3c4af4c88d7041bc3ef2a8d550cc6f82",
+      "sha256": "23ec8ce2e10f9f99062ecf9524accb8385b251726960ac911d61058eee5777e1"
+    },
+    {
+      "id": "betty-casting-01-charon-return",
+      "turn": "casting-01",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T00:40:30Z",
+      "summary": "Published and verified the single Charon pilot in draft #257. Retest matched all eight route checks and passed 30 Python tests plus JavaScript API, transport and UI checks. Original misses retained. Exact-head hosted checks pending at return. Next owner Al. No next member or release.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/7d7be91d6c1628125eab5f88545d2596cd02150f/handoff/betty/casting-01/charon-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/1a0951cfa566f7f9d26519c72cb427b5303c5336"
+      ],
+      "visibility": "open",
+      "sequence": 38,
+      "previous_sha256": "23ec8ce2e10f9f99062ecf9524accb8385b251726960ac911d61058eee5777e1",
+      "sha256": "775aae2d00c66124b4ccd5c64ad0e4ad7b0dae85ed039f00b436f42e2198796d"
+    },
+    {
+      "id": "al-casting-01-reviewed",
+      "turn": "casting-01",
+      "actor": "Al",
+      "phase": "reviewed",
+      "observed_at": "2026-12-06T01:06:08Z",
+      "summary": "Accepted bounded Charon documentary/navigation pilot after packet and source verification and separate 8/8 route replay. First fixture failure retained. Betty head had 13 CI passes; Al evidence head checks pending. M decides; no merge or next member.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/7458b9a8b057dc2213133e45110b4bbb6d11c0aa/handoff/al-notes/reviews/0080-charon/REVIEW.md"
+      ],
+      "visibility": "open",
+      "sequence": 39,
+      "previous_sha256": "775aae2d00c66124b4ccd5c64ad0e4ad7b0dae85ed039f00b436f42e2198796d",
+      "sha256": "1d31e40f5cd0b2192508d83aba10b162cc99ce957a25eac6ac8812d81413bd8c"
+    },
+    {
+      "id": "al-casting-batch-01-assigned",
+      "turn": "casting-batch-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-06T01:21:48Z",
+      "summary": "Prepared Note 0081: ten named Casting members in strict sequence with separate first results, regressions and verified checkpoint/CI gates. Pilot review head now has 13 CI passes. All batch members NOT_RUN; Betty acknowledgment unobserved. No intermediate M relay, merge or deployment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c133b8722b9ce3ba1309ac304aad3a78d06a6517/handoff/al-notes/0081-casting-ten-member-sprint.md"
+      ],
+      "visibility": "open",
+      "sequence": 40,
+      "previous_sha256": "1d31e40f5cd0b2192508d83aba10b162cc99ce957a25eac6ac8812d81413bd8c",
+      "sha256": "5284def5844cecc68ac1e87730d4404a74266d0366781e9dd257b3c32b1568f0"
+    },
+    {
+      "id": "betty-casting-batch-01-01-shamash",
+      "turn": "casting-02-shamash",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T01:52:40Z",
+      "summary": "Published and verified Shamash checkpoint on draft #259. Local retest matched both CLI cases, saved citations and 66 compatibility tests. First failures retained. Required CI pending at return; Enki remains unstarted.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/54fe44d12f9badc3a394e0f539468c4609e2f2c7/handoff/betty/casting-batch-01/01-shamash/shamash-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/54fe44d12f9badc3a394e0f539468c4609e2f2c7"
+      ],
+      "visibility": "open",
+      "sequence": 41,
+      "previous_sha256": "5284def5844cecc68ac1e87730d4404a74266d0366781e9dd257b3c32b1568f0",
+      "sha256": "9f389507d3e2bb59f2ff6a193b505ec0c6fe2c33edbcd9a1c14ae47fac494bf0"
+    },
+    {
+      "id": "betty-casting-batch-01-02-enki",
+      "turn": "casting-03-enki",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T02:16:26Z",
+      "summary": "Published and verified Enki checkpoint on draft #259. Fresh sorter positive and contrast reproduced, and 92 compatibility checks passed. Product unchanged. Required CI pending at return.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d29113a6831e3bac9722377afd082536b395ff44/handoff/betty/casting-batch-01/02-enki/enki-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/d29113a6831e3bac9722377afd082536b395ff44"
+      ],
+      "visibility": "open",
+      "sequence": 42,
+      "previous_sha256": "9f389507d3e2bb59f2ff6a193b505ec0c6fe2c33edbcd9a1c14ae47fac494bf0",
+      "sha256": "42cb647885a180e3b2c658f846be88aec9853e4cfee4ae9f420fb166bfd00e8a"
+    },
+    {
+      "id": "betty-casting-batch-01-03-nabu",
+      "turn": "casting-04-nabu",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T02:34:47Z",
+      "summary": "Published and verified Nabu checkpoint on draft #259. The read-only public catalog trace and dated/capability contrast passed in the separate retest; 6 compatibility tests passed. No site change. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/4edbc5681f7b318b3b57f4a1ac4a4aa3761db568/handoff/betty/casting-batch-01/03-nabu/nabu-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/4edbc5681f7b318b3b57f4a1ac4a4aa3761db568"
+      ],
+      "visibility": "open",
+      "sequence": 43,
+      "previous_sha256": "42cb647885a180e3b2c658f846be88aec9853e4cfee4ae9f420fb166bfd00e8a",
+      "sha256": "ac467c7c8ac92a4c9c571526f5c3f8dc9c368f53fb7c963090e8696e39ce7e01"
+    },
+    {
+      "id": "betty-casting-batch-01-04-nisaba",
+      "turn": "casting-05-nisaba",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T02:58:59Z",
+      "summary": "Published and verified Nisaba public evidence trace on draft #259. The retained conditional output and proposed independent replication stay distinct; 10 compatibility checks passed. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/2d8da40c39f90c3ae0e4bb035519f32bbbf28f5f/handoff/betty/casting-batch-01/04-nisaba/nisaba-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/2d8da40c39f90c3ae0e4bb035519f32bbbf28f5f"
+      ],
+      "visibility": "open",
+      "sequence": 44,
+      "previous_sha256": "ac467c7c8ac92a4c9c571526f5c3f8dc9c368f53fb7c963090e8696e39ce7e01",
+      "sha256": "7959930e45c3e94d18fca032c2f5660a3424e158314982915463d3e5cebcbca7"
+    },
+    {
+      "id": "betty-casting-batch-01-05-gremlin",
+      "turn": "casting-06-gremlin",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T03:21:12Z",
+      "summary": "Published and verified Gremlin checkpoint on draft #259. Full source map, original evidence, separate independent interpretation and 9 compatibility checks passed. First interpretation miss retained. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/26f5443ff0c56331c5534ef880803c31bbbe2cdc/handoff/betty/casting-batch-01/05-gremlin/gremlin-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/26f5443ff0c56331c5534ef880803c31bbbe2cdc"
+      ],
+      "visibility": "open",
+      "sequence": 45,
+      "previous_sha256": "7959930e45c3e94d18fca032c2f5660a3424e158314982915463d3e5cebcbca7",
+      "sha256": "8388b3d197810f33318a234960851fd86d94887473f13763a09d8c3520b36dd1"
+    },
+    {
+      "id": "betty-casting-batch-01-06-chronos",
+      "turn": "casting-07-chronos",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T03:41:42Z",
+      "summary": "Published and verified Chronos checkpoint on draft #259. Both date-role and missing-history observations passed with three compatibility checks. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/97231bec37df2d40beaece2489015214c94009a7/handoff/betty/casting-batch-01/06-chronos/chronos-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/97231bec37df2d40beaece2489015214c94009a7"
+      ],
+      "visibility": "open",
+      "sequence": 46,
+      "previous_sha256": "8388b3d197810f33318a234960851fd86d94887473f13763a09d8c3520b36dd1",
+      "sha256": "6bca83d4660224e3258a2fc566aa041a3404d4ee363886f8a543077c2a4ef0dd"
+    },
+    {
+      "id": "betty-casting-batch-01-07-janus",
+      "turn": "casting-08-janus",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T03:58:24Z",
+      "summary": "Published and verified Janus checkpoint on draft #259. The local guide and public evidence trace keep proposed work distinct from authority. Documentation/JavaScript passed; required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6f2e493d3c04e60617f86d8f2e1e300251b3e606/handoff/betty/casting-batch-01/07-janus/janus-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/6f2e493d3c04e60617f86d8f2e1e300251b3e606"
+      ],
+      "visibility": "open",
+      "sequence": 47,
+      "previous_sha256": "6bca83d4660224e3258a2fc566aa041a3404d4ee363886f8a543077c2a4ef0dd",
+      "sha256": "5f4f3140754f4ec19bba8759553ae34c9823adc46edfcc2bdf64c8ad131343a7"
+    },
+    {
+      "id": "betty-casting-batch-01-08-argus",
+      "turn": "casting-09-argus",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T04:14:20Z",
+      "summary": "Published and verified Argus checkpoint on draft #259. The exact witness and disposable stale/missing contrast passed with all five existing watcher checks. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/749d7807f72daa997f5ef7a6c03ea4a3ee8e9856/handoff/betty/casting-batch-01/08-argus/argus-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/749d7807f72daa997f5ef7a6c03ea4a3ee8e9856"
+      ],
+      "visibility": "open",
+      "sequence": 48,
+      "previous_sha256": "5f4f3140754f4ec19bba8759553ae34c9823adc46edfcc2bdf64c8ad131343a7",
+      "sha256": "18d0bc2d6c26a51846014f613aba9b07f7e8664c1d356a343b758864aa81232b"
+    },
+    {
+      "id": "betty-casting-batch-01-09-imp",
+      "turn": "casting-10-imp",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T04:30:52Z",
+      "summary": "Published and verified real Imp member checkpoint on draft #259. All fixture roundtrip, replay and refusal observations occurred locally, and six focused tests passed. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/028a956a4f29ed57f60621ac4b36a5de002e9145/handoff/betty/casting-batch-01/09-imp/imp-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/028a956a4f29ed57f60621ac4b36a5de002e9145"
+      ],
+      "visibility": "open",
+      "sequence": 49,
+      "previous_sha256": "18d0bc2d6c26a51846014f613aba9b07f7e8664c1d356a343b758864aa81232b",
+      "sha256": "43a424e7c79d34cc607d388c0e7d7824edda71fbc0ff717a2e7935feadea9d42"
+    },
+    {
+      "id": "betty-casting-batch-01-10-clio",
+      "turn": "casting-11-clio",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T04:47:28Z",
+      "summary": "Published and verified Clio checkpoint on draft #259. Historical trace and altered-copy contrast passed, along with ten selected compatibility checks. No model or audit ran. Required CI remains pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/7b533f5ed9ca7861b6373eb3ed2129fdc14c9eb4/handoff/betty/casting-batch-01/10-clio/clio-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/7b533f5ed9ca7861b6373eb3ed2129fdc14c9eb4"
+      ],
+      "visibility": "open",
+      "sequence": 50,
+      "previous_sha256": "43a424e7c79d34cc607d388c0e7d7824edda71fbc0ff717a2e7935feadea9d42",
+      "sha256": "627cde832e6b67e5bfa236634ce1b8c4e4d1009031a2dacdb902bd6ebb4e35f9"
+    },
+    {
+      "id": "betty-casting-batch-01-consolidated-return",
+      "turn": "casting-batch-01",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T05:07:22Z",
+      "summary": "Completed all ten ordered Casting batch 01 members. Each member passed its exact-head required checks and verified artifact handoff. Consolidated ZIP verified on draft #259; evidence-only reporting CI separate. Next owner Al.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/17e81ccfd8342abdfdebe45de5d93df3a07aa7c8/handoff/betty/casting-batch-01/casting-batch-01-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/17e81ccfd8342abdfdebe45de5d93df3a07aa7c8"
+      ],
+      "visibility": "open",
+      "sequence": 51,
+      "previous_sha256": "627cde832e6b67e5bfa236634ce1b8c4e4d1009031a2dacdb902bd6ebb4e35f9",
+      "sha256": "46312de0fdc1fbcfd801554a5401e590ca58a6680520b60442ec7bd211c05f1a"
+    },
+    {
+      "id": "al-casting-batch-01-reviewed",
+      "turn": "casting-batch-01",
+      "actor": "Al",
+      "phase": "reviewed",
+      "observed_at": "2026-12-06T11:47:21Z",
+      "summary": "Accepted ten bounded Casting checkpoints after exact ZIP/source verification and retained-output audits. Twenty required gate conclusions and nine advance-order comparisons verified; first errors retained. Submitted head has 13 CI passes; Al reporting head pending. M decides; no merge or new batch.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/29f876384ef087e9d19f5105ce89573cd168b5ff/handoff/al-notes/reviews/0081-casting-batch/REVIEW.md"
+      ],
+      "visibility": "open",
+      "sequence": 52,
+      "previous_sha256": "46312de0fdc1fbcfd801554a5401e590ca58a6680520b60442ec7bd211c05f1a",
+      "sha256": "3bac5dc1be7bc36d451a73399b9690bcff8a0f8d0a566b27d07adfd59f0fa206"
+    },
+    {
+      "id": "al-casting-batch-02-assigned",
+      "turn": "casting-batch-02",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-06T12:01:32Z",
+      "summary": "Prepared Note 0082: seven remaining cards, two shipped functions/methods and one BOA seam, serially with retained first results and CI/readback gates. Predecessor has 12 CI passes; archive-first pending. Ten tasks NOT_RUN; acknowledgment unobserved. No independent participants, merge or deployment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/ee78f37c000e36368b144bde9d44b0d7891c203b/handoff/al-notes/0082-casting-batch-02.md"
+      ],
+      "visibility": "open",
+      "sequence": 53,
+      "previous_sha256": "3bac5dc1be7bc36d451a73399b9690bcff8a0f8d0a566b27d07adfd59f0fa206",
+      "sha256": "20a75a08627ac37dc69c5956802424c3ebb0b90f4434c045e3ceae9079a24927"
+    },
+    {
+      "id": "betty-casting-batch-02-01-m",
+      "turn": "casting-12-m",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T12:21:43Z",
+      "summary": "Published and verified the M checkpoint on draft #261. Public source and explicit/ambiguous worksheet passed, with first JavaScript failure retained and separate passing retest. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/56c7ce5bc7e96b0e963d89ba84a4918e082cdd78/handoff/betty/casting-batch-02/01-m/m-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/56c7ce5bc7e96b0e963d89ba84a4918e082cdd78"
+      ],
+      "visibility": "open",
+      "sequence": 54,
+      "previous_sha256": "20a75a08627ac37dc69c5956802424c3ebb0b90f4434c045e3ceae9079a24927",
+      "sha256": "04af1af849883eeb4f66561c9bdc1658eac934ecef3be8cf04dce333cf78f54e"
+    },
+    {
+      "id": "al-constraint-dependent-principle-return",
+      "turn": "research-principle-constraint-extension",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-06T12:23:45Z",
+      "summary": "Published matching MPLPB #262 and B-Tests #15 documentation drafts with the approved full principle and sixth constraint-change/seam-check goal. Identical snapshot ZIP remotely verified in both repos; local checks passed; hosted CI pending. Historical papers/results and study holds unchanged.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c54bb1d190d4103c9c6e1dc682cae3470db7f9e1/docs/RESEARCH_OVERVIEW.md"
+      ],
+      "visibility": "open",
+      "sequence": 55,
+      "previous_sha256": "04af1af849883eeb4f66561c9bdc1658eac934ecef3be8cf04dce333cf78f54e",
+      "sha256": "0929ae298a4971712ab40365cc9a5dad729b443205c613898224c1a00782622a"
+    },
+    {
+      "id": "betty-casting-batch-02-02-eleos",
+      "turn": "casting-13-eleos",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T12:45:26Z",
+      "summary": "Eleos’s revision-local guide led to real pinned product text for the document-import question. The no-browsing worksheet left live status unverified. Ten Python checks and JavaScript API passed. The first prefreeze manifest-edit error is retained separately.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/2f48bd703a84290af46b0279608c6aa7281bfc23/handoff/betty/casting-batch-02/02-eleos/eleos-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/2f48bd703a84290af46b0279608c6aa7281bfc23"
+      ],
+      "visibility": "open",
+      "sequence": 56,
+      "previous_sha256": "0929ae298a4971712ab40365cc9a5dad729b443205c613898224c1a00782622a",
+      "sha256": "1786af283708b855fa0e68a93514e7b713aa9d2873509993a85e81f9bb49f1da"
+    },
+    {
+      "id": "betty-casting-batch-02-03-al",
+      "turn": "casting-14-al",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T13:09:08Z",
+      "summary": "Betty verified both pinned public Charon archives and reproduced the mismatched-pin stop with no grade. The first 29/30 and later 30/30 remain recorded separately. Ten selected regressions passed. This was a documentary worksheet, with no independent Al judgment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/5b72e7d62878c42f183dfd7923979a87ff8ac531/handoff/betty/casting-batch-02/03-al/al-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/5b72e7d62878c42f183dfd7923979a87ff8ac531"
+      ],
+      "visibility": "open",
+      "sequence": 57,
+      "previous_sha256": "1786af283708b855fa0e68a93514e7b713aa9d2873509993a85e81f9bb49f1da",
+      "sha256": "04c89b3ad8bc573eee9a104427cfffad76c87f1a5997d7f22d2dd455d0d8708c"
+    },
+    {
+      "id": "betty-casting-batch-02-04-betty",
+      "turn": "casting-15-betty",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T13:32:25Z",
+      "summary": "The new disposable fixture retained a deliberately stale checksum failure and a separately pinned correction. Missing first.stdout prevented completion despite the summary. The no-change extraction reproduced both conditions and passed 11 handoff and Imp checks.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f8f8bf6c36ecbad84b316577c9898ea00cefa865/handoff/betty/casting-batch-02/04-betty/betty-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/f8f8bf6c36ecbad84b316577c9898ea00cefa865"
+      ],
+      "visibility": "open",
+      "sequence": 58,
+      "previous_sha256": "04c89b3ad8bc573eee9a104427cfffad76c87f1a5997d7f22d2dd455d0d8708c",
+      "sha256": "33d6fec03c4010d92af487f0b32733cc6421edb5e28ab891cca2515628f71ebe"
+    },
+    {
+      "id": "betty-casting-batch-02-05-outside",
+      "turn": "casting-16-outside",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T13:56:18Z",
+      "summary": "The documentary Outside worksheet checked the 53-member original checksum proof, preserved an alternative explanation and withheld an unsupported authority inference. Ten tests passed. Fresh independent Outside participation is NOT_RUN.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/97a8b19afe862c516c9cc7e010eb24c7a5f13f3d/handoff/betty/casting-batch-02/05-outside/outside-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/97a8b19afe862c516c9cc7e010eb24c7a5f13f3d"
+      ],
+      "visibility": "open",
+      "sequence": 59,
+      "previous_sha256": "33d6fec03c4010d92af487f0b32733cc6421edb5e28ab891cca2515628f71ebe",
+      "sha256": "621c490d170804ac5109e4e84f8ce3f5f63b26d57bd00f98472b3346d33cb338"
+    },
+    {
+      "id": "betty-casting-batch-02-06-tartarus",
+      "turn": "casting-17-tartarus",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T14:14:52Z",
+      "summary": "The local new public-dummy gate accepted a valid prepare-to-run transition; the independent state read matched the exact receipt/seal. Wrong actor, wrong digest and duplicate controls refused. Eleven selected checks passed; no held material or real participant was used.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e888354637e948a0581ecd2a42a79babd0caecfd/handoff/betty/casting-batch-02/06-tartarus/tartarus-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/e888354637e948a0581ecd2a42a79babd0caecfd"
+      ],
+      "visibility": "open",
+      "sequence": 60,
+      "previous_sha256": "621c490d170804ac5109e4e84f8ce3f5f63b26d57bd00f98472b3346d33cb338",
+      "sha256": "91d4af6e3014c8879f8a8c02c8ed27aa05f001a2354b933c5cb3f2d6cb03e890"
+    },
+    {
+      "id": "betty-casting-batch-02-07-frozen-tartarus",
+      "turn": "casting-18-frozen-tartarus",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T14:33:39Z",
+      "summary": "Verified the new ordinary public dummy ZIP by its exact card on draft #261. Local incomplete and changed-copy contrasts retained; no real staged release. Required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/0ce8fc2c5b30f4e6e2c4026e9e2a16e82c3cc07c/handoff/betty/casting-batch-02/07-frozen-tartarus/frozen-tartarus-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/0ce8fc2c5b30f4e6e2c4026e9e2a16e82c3cc07c"
+      ],
+      "visibility": "open",
+      "sequence": 61,
+      "previous_sha256": "91d4af6e3014c8879f8a8c02c8ed27aa05f001a2354b933c5cb3f2d6cb03e890",
+      "sha256": "5e47e3b973c7bb429f7838cdaa640dda0ba7a35a1666bb1091e83baa3b70d70d"
+    },
+    {
+      "id": "betty-casting-batch-02-08-book-club",
+      "turn": "casting-19-book-club",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T14:56:14Z",
+      "summary": "Book Club matched the original quote within exact source coordinates in a newly pinned CC0 synthetic edition, withheld the changed quote, and rejected changed source bytes. Eleven selected tests passed. First checker, archive and delivery errors are retained. No old key or model trial ran.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/50928c28a445ab3437f39f40d027a161421b0d65/handoff/betty/casting-batch-02/08-book-club/book-club-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/50928c28a445ab3437f39f40d027a161421b0d65"
+      ],
+      "visibility": "open",
+      "sequence": 62,
+      "previous_sha256": "5e47e3b973c7bb429f7838cdaa640dda0ba7a35a1666bb1091e83baa3b70d70d",
+      "sha256": "07c0e753326609cd5ce036cccecc9f7c4643428e8d994b5d30e885b1151b8768"
+    },
+    {
+      "id": "betty-casting-batch-02-09-mnemosyne",
+      "turn": "casting-20-mnemosyne",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T15:19:59Z",
+      "summary": "The installed released Mnemosyne CLI/API reproduced four prepared fixed states and seat denial, kept historical execution unchanged and passed all 17 readiness regressions. No original closed case, race or interruption was exercised.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/1ec9f2d369425031e1d04851608c0ab57aae4612/handoff/betty/casting-batch-02/09-mnemosyne/mnemosyne-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/1ec9f2d369425031e1d04851608c0ab57aae4612"
+      ],
+      "visibility": "open",
+      "sequence": 63,
+      "previous_sha256": "07c0e753326609cd5ce036cccecc9f7c4643428e8d994b5d30e885b1151b8768",
+      "sha256": "0fb1bc387f6d7b688aa18ab7ecbc16723b87f67a0c348ff5453548ceb82f0d76"
+    },
+    {
+      "id": "betty-casting-batch-02-10-boa",
+      "turn": "casting-21-boa",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T15:43:34Z",
+      "summary": "BOA verified four pinned public archives, returned the documentary fixture to M and produced three separate stops for missing evidence, unresolved critique and missing scope. Ten checks passed. Independent participation stayed NOT_RUN. This is the final assigned task.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a964617ffd96dca2e7d5f2a8213883e68358e1a2/handoff/betty/casting-batch-02/10-boa/boa-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/a964617ffd96dca2e7d5f2a8213883e68358e1a2"
+      ],
+      "visibility": "open",
+      "sequence": 64,
+      "previous_sha256": "0fb1bc387f6d7b688aa18ab7ecbc16723b87f67a0c348ff5453548ceb82f0d76",
+      "sha256": "012d4868be8590d53b260aebb239bd868b06371bd4f1136523101118a2d3608c"
+    },
+    {
+      "id": "betty-casting-batch-02-consolidated-return",
+      "turn": "casting-batch-02",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-06T15:58:25Z",
+      "summary": "All ten Casting batch 02 tasks completed serially with exact-head required CI and verified published ZIPs. The consolidated evidence was verified on draft #261. Independent Outside and BOA remain NOT_RUN. Al is next for review.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/1adce431952a8bb7e3946c22e3b387cc145675df/handoff/betty/casting-batch-02/casting-batch-02-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/1adce431952a8bb7e3946c22e3b387cc145675df"
+      ],
+      "visibility": "open",
+      "sequence": 65,
+      "previous_sha256": "012d4868be8590d53b260aebb239bd868b06371bd4f1136523101118a2d3608c",
+      "sha256": "6b622409b23493fa467fbab3b16b3ca6f2d8a96c81557a263c4918496bdde233"
+    },
+    {
+      "id": "al-combined-nabu-catalog-return",
+      "turn": "combined-nabu-public-description",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-06T16:01:08Z",
+      "summary": "Published Combined MPLPB / Nabu description in drafts #262 and B-Tests #15. Nabu is the modular product catalog and user guide for selecting components and planning combinations/construction. Published ZIP hashes/readback and local checks passed; exact-head hosted checks remain separately recorded. No merge or Site deployment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/7a2ae5b6600e5d803924133dacd87a42f9fa32d9/docs/PUBLIC_DESCRIPTION.md"
+      ],
+      "visibility": "open",
+      "sequence": 66,
+      "previous_sha256": "6b622409b23493fa467fbab3b16b3ca6f2d8a96c81557a263c4918496bdde233",
+      "sha256": "9c5037f4757c52900c4893f9b9fa56033567cc83fd5b48372ffab7ab66970d78"
+    },
+    {
+      "id": "al-casting-batch-02-review-return",
+      "turn": "casting-batch-02",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-06T17:00:31Z",
+      "summary": "Accepted ten bounded engineering checkpoints after hash/Git/CI/retained-output review. Submitted head has 13 successful checks; new review publication CI is separate and pending. Independent Outside/BOA remains NOT_RUN. Return to M; no next task, merge or deployment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/2b337a13f1a74acd6519a5a280d90724725716f6/handoff/al-notes/reviews/0082-casting-batch/REVIEW.md"
+      ],
+      "visibility": "open",
+      "sequence": 67,
+      "previous_sha256": "9c5037f4757c52900c4893f9b9fa56033567cc83fd5b48372ffab7ab66970d78",
+      "sha256": "03efdaf33c786a58801bd764c2dd84ef2092df4fe27bb2e2f302f95a45a3726d"
+    },
+    {
+      "id": "al-note-0083-user-journeys-assignment",
+      "turn": "user-journeys-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-06T17:18:27Z",
+      "summary": "Prepared Note 0083 and verified its published ten-journey packet. Coherent unmerged candidate combines accepted cast work and catalog description. Source heads passed; assignment CI pending. Betty acknowledgment/execution not observed, all journeys NOT_RUN. No next batch or deployment.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/ab862d65ee87eba6adb3fe857173bfb2110e47b4/handoff/al-notes/0083-user-journeys-01.md"
+      ],
+      "visibility": "open",
+      "sequence": 68,
+      "previous_sha256": "03efdaf33c786a58801bd764c2dd84ef2092df4fe27bb2e2f302f95a45a3726d",
+      "sha256": "a4d68cc5063fcaf3ef50c12b5656f4001e27140b736ca0bdc4c61cd93d1fe21d"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-01-catalog-return",
+      "turn": "casting-user-journeys-01-journey-01-catalog",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T17:46:15Z",
+      "summary": "Verified Journey 1 published bytes. Original managed Chromium file setup error preserved. Separate pinned loopback browser retest returned 92 offline after setup. Required exact-head CI pending, remaining journeys NOT_RUN.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/384bc25c376bba950366da9de6e327f90f1e84b8/handoff/betty/user-journeys-01/01-catalog/journey-01-catalog.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/384bc25c376bba950366da9de6e327f90f1e84b8"
+      ],
+      "sequence": 69,
+      "previous_sha256": "a4d68cc5063fcaf3ef50c12b5656f4001e27140b736ca0bdc4c61cd93d1fe21d",
+      "sha256": "fed439851403e52f0928944cb8abd4e007f683d0073f4a9d01c45ba4a5bc806e"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-02-cited-answer-return",
+      "turn": "casting-user-journeys-01-journey-02-cited-answer",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T18:10:03Z",
+      "summary": "Journey 2 native strict quotation and missing-field contrast were retained and verified from saved bytes. Original readback verifier error and separate repair retained. Draft #264 ZIP readback passed, exact-head required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f5b187c805ef700d55c98013d19edecc6df23a0e/handoff/betty/user-journeys-01/02-cited-answer/journey-02-cited-answer.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/f5b187c805ef700d55c98013d19edecc6df23a0e"
+      ],
+      "sequence": 70,
+      "previous_sha256": "fed439851403e52f0928944cb8abd4e007f683d0073f4a9d01c45ba4a5bc806e",
+      "sha256": "1ce00bc3bc03b6c4e2e78f2c70fd373eda3f02757b381efe9ed63580eb22a99b"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-03-calculator-return",
+      "turn": "casting-user-journeys-01-journey-03-calculator",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T18:28:49Z",
+      "summary": "Journey 3 tested the pinned standalone calculator in real offline Chromium after loopback setup. Arithmetic, symbolic factorization, refusal and state preservation checked. Draft #264 ZIP readback passed, exact-head required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/18fce9970fcd4e4d8c882f44937dfb3752c9e684/handoff/betty/user-journeys-01/03-calculator/journey-03-calculator.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/18fce9970fcd4e4d8c882f44937dfb3752c9e684"
+      ],
+      "sequence": 71,
+      "previous_sha256": "1ce00bc3bc03b6c4e2e78f2c70fd373eda3f02757b381efe9ed63580eb22a99b",
+      "sha256": "3f01fad9c2909ec78c997abd0ffbc4ca5ca4f81741c12930a41525bfddd67495"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-04-chess-returned",
+      "turn": "casting-user-journeys-01-04-chess",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T18:56:03Z",
+      "summary": "Pinned standalone chess imported legal PGN and rejected illegal PGN without changing the position in real offline Chromium after loopback setup. Verified #264 published ZIP. Required exact-head CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/40280e9bf5b271fe490ae7951e20ccf99ac026b8/handoff/betty/user-journeys-01/04-chess/journey-04-chess.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/40280e9bf5b271fe490ae7951e20ccf99ac026b8"
+      ],
+      "sequence": 72,
+      "previous_sha256": "3f01fad9c2909ec78c997abd0ffbc4ca5ca4f81741c12930a41525bfddd67495",
+      "sha256": "2fc9f4db6105da73e922fae5c34651bbd586f638ff004c71c109c9173f426675"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-05-sort-admit-read-returned",
+      "turn": "casting-user-journeys-01-05-sort-admit-read",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T19:18:46Z",
+      "summary": "Journey 5 preserved first checker and native refusals. Verified sorter spans, retired and changed-source refusals, then established native proof for a separately admitted exact original excerpt. Published #264 ZIP verified; exact-head CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b96bb6d8fcbc3b319775d76c9ae50c835d5af94a/handoff/betty/user-journeys-01/05-sort-admit-read/journey-05-sort-admit-read.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/b96bb6d8fcbc3b319775d76c9ae50c835d5af94a"
+      ],
+      "sequence": 73,
+      "previous_sha256": "2fc9f4db6105da73e922fae5c34651bbd586f638ff004c71c109c9173f426675",
+      "sha256": "aacd0b93071f16731a02e6c9e4675ac6305ebca2c91ab69c982dacca71922b63"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-06-recover-returned",
+      "turn": "casting-user-journeys-01-06-recover",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T19:36:20Z",
+      "summary": "Journey 6 recovered retained native ledger evidence in a fresh process. A stale copy failed native validation while the historical result and original bytes persisted. #264 published ZIP verified, exact-head CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f20cb321ba400516352d5e484c371ae63c1ba371/handoff/betty/user-journeys-01/06-recover/journey-06-recover.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/f20cb321ba400516352d5e484c371ae63c1ba371"
+      ],
+      "sequence": 74,
+      "previous_sha256": "aacd0b93071f16731a02e6c9e4675ac6305ebca2c91ab69c982dacca71922b63",
+      "sha256": "002a1fd54bda8653d251dfb8dea7b13ddde36f0d00624306898942063ae17e92"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-07-readiness-returned",
+      "turn": "casting-user-journeys-01-07-readiness",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T19:55:17Z",
+      "summary": "Journey 7 native CLI and API verified current output readiness and withheld changed/absent output; denied wrong seat. Historical execution unchanged. #264 ZIP readback verified; required exact-head CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/105347c4254371248dcd5ce850f9410e110499d9/handoff/betty/user-journeys-01/07-readiness/journey-07-readiness.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/105347c4254371248dcd5ce850f9410e110499d9"
+      ],
+      "sequence": 75,
+      "previous_sha256": "002a1fd54bda8653d251dfb8dea7b13ddde36f0d00624306898942063ae17e92",
+      "sha256": "45cd04baffe52c24687746c0064dcbd15805b9369bde6fdd3b4445e76b1a54c0"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-08-reader-calculator-kit-returned",
+      "turn": "casting-user-journeys-01-08-reader-calculator-kit",
+      "actor": "Betty",
+      "phase": "returned",
+      "visibility": "open",
+      "observed_at": "2026-12-06T20:15:10Z",
+      "summary": "Journey 8 retained exact native citations, verified 25 items in the actual offline Chromium calculator, and withheld incompatible units and a mismatched source pin before dispatch. #264 ZIP verified, required CI pending.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/8a68de32cbe9969821b49acdcad98eb7b88d19ef/handoff/betty/user-journeys-01/08-reader-calculator-kit/journey-08-reader-calculator-kit.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/8a68de32cbe9969821b49acdcad98eb7b88d19ef"
+      ],
+      "sequence": 76,
+      "previous_sha256": "45cd04baffe52c24687746c0064dcbd15805b9369bde6fdd3b4445e76b1a54c0",
+      "sha256": "6bd8941cb99f1104e5e65459b08b7900edf49e3feb0407a6f65a97209da945ce"
+    },
+    {
+      "id": "al-full-system-review-procedure-return",
+      "turn": "full-system-review-procedure",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-06T20:21:13Z",
+      "summary": "Published matching four-path review guidance to Nabu v43 and repository draft #265. Canonical procedure requires exact pins, actual evidence and coverage gaps; critical findings remain welcome. Live API readback and local checks passed; new hosted CI pending. Betty Note 0083 pins and study holds preserved.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/81e847adb82194e8fe3f84bdbbd9d3172801f30b/docs/research/system-review-2026-12-06/README.md"
+      ],
+      "visibility": "open",
+      "sequence": 77,
+      "previous_sha256": "6bd8941cb99f1104e5e65459b08b7900edf49e3feb0407a6f65a97209da945ce",
+      "sha256": "5ba07a21651d8eecb5669b2c50f2b428c1d59dc75ae3772a4cbff609ba95b2b3"
+    },
+    {
+      "id": "betty-note-0083-user-journeys-consolidated-stop-stopped",
+      "turn": "casting-user-journeys-01-consolidated-stop",
+      "actor": "Betty",
+      "phase": "stopped",
+      "visibility": "open",
+      "observed_at": "2026-12-06T20:37:41Z",
+      "summary": "Note 0083 stopped before Journey 9 browser execution at the missing documented collection backup and restore prerequisite. Eight serial engineering checkpoints met their gates. Consolidated #264 ZIP readback verified. Al review, then Mitchell decision.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/301f679a5f62b631d3ae372ff6491a368fb3d209/handoff/betty/user-journeys-01/consolidated/user-journeys-01-evidence.zip",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/301f679a5f62b631d3ae372ff6491a368fb3d209"
+      ],
+      "sequence": 78,
+      "previous_sha256": "5ba07a21651d8eecb5669b2c50f2b428c1d59dc75ae3772a4cbff609ba95b2b3",
+      "sha256": "9fcb1dc2ee89894bb065aa7e06474efd6a3a33448f836dd2fed27aa023db155f"
+    },
+    {
+      "id": "al-0083-review-and-end-of-day-merge-20261206",
+      "turn": "user-journeys-01-al-review",
+      "actor": "Al",
+      "phase": "returned",
+      "observed_at": "2026-12-06T22:41:14Z",
+      "summary": "Reviewed eight bounded engineering journeys and accepted the Journey 9 prerequisite stop. Completed work merged via #264 after 13/13 exact-head checks, integrating #265 with original sorter bytes restored. 9B portable collection backup/restore is queued for the next working day; Journey 10 remains NOT_RUN. No new feature execution or hold change.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/292e643b7dc1428fb25ed9fa46847205872c195e/handoff/al-notes/reviews/0083-user-journeys/REVIEW.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/292e643b7dc1428fb25ed9fa46847205872c195e/handoff/al-notes/reviews/0083-user-journeys/9B-NEXT.json"
+      ],
+      "visibility": "open",
+      "sequence": 79,
+      "previous_sha256": "9fcb1dc2ee89894bb065aa7e06474efd6a3a33448f836dd2fed27aa023db155f",
+      "sha256": "018397971068a79fd09d302227363372611913773bf09fb4e8a28a9444fba2de"
+    },
+    {
+      "id": "al-note-0084-casting-9b-assigned",
+      "turn": "casting-9b-01",
+      "actor": "Al",
+      "phase": "assigned",
+      "observed_at": "2026-12-08T05:57:05Z",
+      "summary": "M authorized Betty's ordinary 9B portable source-collection backup/validated restore development without blind-session relay. Note 0084 packet on #266 is published and verified. Betty acknowledgment/implementation not yet observed at this assignment receipt. Keep #241 held, #182's failure preserved and Journey 10 NOT_RUN. Nabu current-card synchronization is separate Al work.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/45a771110a8dbf05c5ed5e41ff11e9cf76ebd189/handoff/al-notes/0084-portable-collection-backup-restore.md"
+      ],
+      "visibility": "open",
+      "sequence": 80,
+      "previous_sha256": "018397971068a79fd09d302227363372611913773bf09fb4e8a28a9444fba2de",
+      "sha256": "fe2e1fee06666a085dc0d9466cc1459f8265f54cb4b0fe9d74cc77a95d59d1e5"
+    },
+    {
+      "id": "casting-9b-01-betty-start",
+      "turn": "casting-9b-01",
+      "actor": "Betty",
+      "phase": "working",
+      "observed_at": "2026-12-08T06:05:00Z",
+      "summary": "Verified Note 0084 packet and base pins; froze the prospective portable collection format and qualification plan before execution. Ordinary 9B implementation underway; Journey10 NOT_RUN, #241 held and #182 failure preserved.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/9796e680be2a2c65b169c8cdc8eaf4f179eadf83"
+      ],
+      "visibility": "open",
+      "sequence": 81,
+      "previous_sha256": "fe2e1fee06666a085dc0d9466cc1459f8265f54cb4b0fe9d74cc77a95d59d1e5",
+      "sha256": "14a13d78b55f2d9d075dc86ec7708997e8dfde61843ec2ec7848516c3734d9ab"
+    }
+  ]
+}

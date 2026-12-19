@@ -1,0 +1,32 @@
+test_calendar_policy_is_required (test_d6_calendar.CalendarTests.test_calendar_policy_is_required) ... ok
+test_elapsed_and_inclusive_show_different_counts (test_d6_calendar.CalendarTests.test_elapsed_and_inclusive_show_different_counts) ... ok
+test_incomplete_or_non_date_field_stays_unresolved (test_d6_calendar.CalendarTests.test_incomplete_or_non_date_field_stays_unresolved) ... ok
+test_leap_and_reverse_are_explicit (test_d6_calendar.CalendarTests.test_leap_and_reverse_are_explicit) ... ok
+test_month_rule_can_clamp_or_reject (test_d6_calendar.CalendarTests.test_month_rule_can_clamp_or_reject) ... ok
+test_overflow_and_unsupported_relative_syntax (test_d6_calendar.CalendarTests.test_overflow_and_unsupported_relative_syntax) ... ok
+test_relative_anchor_requires_matching_declared_role (test_d6_calendar.CalendarTests.test_relative_anchor_requires_matching_declared_role) ... ok
+test_terminal_period_does_not_admit_invalid_dates (test_d6_calendar.CalendarTests.test_terminal_period_does_not_admit_invalid_dates) ... ok
+test_terminal_period_preserves_date_evidence (test_d6_calendar.CalendarTests.test_terminal_period_preserves_date_evidence) ... 
+  test_terminal_period_preserves_date_evidence (test_d6_calendar.CalendarTests.test_terminal_period_preserves_date_evidence) (opening='March 3, 1898.') ... FAIL
+  test_terminal_period_preserves_date_evidence (test_d6_calendar.CalendarTests.test_terminal_period_preserves_date_evidence) (opening='1898-03-03.') ... FAIL
+
+======================================================================
+FAIL: test_terminal_period_preserves_date_evidence (test_d6_calendar.CalendarTests.test_terminal_period_preserves_date_evidence) (opening='March 3, 1898.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/CALENDAR/B/tests/test_d6_calendar.py", line 52, in test_terminal_period_preserves_date_evidence
+    self.assertTrue(result['answer_supported'])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_terminal_period_preserves_date_evidence (test_d6_calendar.CalendarTests.test_terminal_period_preserves_date_evidence) (opening='1898-03-03.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/v3-worked-run-20261219/workspaces/CALENDAR/B/tests/test_d6_calendar.py", line 52, in test_terminal_period_preserves_date_evidence
+    self.assertTrue(result['answer_supported'])
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.293s
+
+FAILED (failures=2)

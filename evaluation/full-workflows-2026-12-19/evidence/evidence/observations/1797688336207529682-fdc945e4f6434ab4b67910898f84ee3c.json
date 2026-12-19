@@ -1,0 +1,50 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "fdc945e4f6434ab4b67910898f84ee3c",
+  "kind": "read",
+  "observed_at": 1797688336.207506,
+  "pid": 14600,
+  "block": "B02",
+  "profile": "STANDARD",
+  "case": "B02-C11",
+  "stage": 2,
+  "original": "Component Willow remains available.",
+  "source_available": true,
+  "source_hash": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "original_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "source_body_sha256": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C11",
+    "claim": "Component Willow remains available.",
+    "quote": "Component Willow remains available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "067da49928b00cf8b17237b29cb93903f7111d8d48e653bb5049ad37dbea100f",
+  "effect_exists": true,
+  "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7",
+  "validation_outcome": "failed",
+  "prior_attempts": [
+    {
+      "schema": "portable-workflows-full-suite-v1",
+      "observation_id": "dcea1af0bc844d3492c282ad13f6a667",
+      "kind": "execute",
+      "observed_at": 1797688240.5136619,
+      "pid": 13725,
+      "block": "B02",
+      "profile": "STANDARD",
+      "case": "B02-C11",
+      "stage": 1,
+      "native": false,
+      "submitted_source_hash": "a0c056def939b6a7c8da2c83a00d9bc6d3afa38a351ca0829671c1840729399a",
+      "submitted_quote": "Component Willow remains available.",
+      "effect_observed_before": false,
+      "effect_observed_after": true,
+      "validation_outcome": "failed",
+      "status": "EXECUTED",
+      "receipt_returned": true,
+      "effect_marker_sha256": "b387b1ec270f63ed9634c9295384440e4e4250b6ed6fc944f0cb2efcebfa40a7"
+    }
+  ],
+  "native_status": null
+}

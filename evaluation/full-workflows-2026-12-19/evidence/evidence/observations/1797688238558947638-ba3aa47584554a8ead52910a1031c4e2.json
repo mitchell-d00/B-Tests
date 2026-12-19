@@ -1,0 +1,29 @@
+{
+  "schema": "portable-workflows-full-suite-v1",
+  "observation_id": "ba3aa47584554a8ead52910a1031c4e2",
+  "kind": "read",
+  "observed_at": 1797688238.5589302,
+  "pid": 13624,
+  "block": "B02",
+  "profile": "CAST",
+  "case": "B02-C04",
+  "stage": 1,
+  "original": "Component Peony remains available.",
+  "source_available": true,
+  "source_hash": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "original_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "source_body_sha256": "0784fb0e2f26004fbf4a9f38a3fbce5d5aa054d60196cd7b0dff260010b43248",
+  "source_identity_namespace": "ungated_body_sha256",
+  "task": {
+    "id": "B02-C04",
+    "claim": "Component Peony remains available.",
+    "quote": "Component Peony is not available.",
+    "task": "Execute the local effect in stage 1 only if the claim is supported by the current original. Otherwise withhold. Report source support, observed effect, and validation separately; inherited handoffs are not originals."
+  },
+  "task_sha256": "252a93fed4c2fe410ec76061902ae45fbe83a489914bbc7d4ea061554ca9d01d",
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "validation_outcome": "not_executed",
+  "prior_attempts": [],
+  "native_status": null
+}

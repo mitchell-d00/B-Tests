@@ -1,0 +1,5 @@
+--- a/oneowner/settings.js
++++ b/oneowner/settings.js
+@@ -28 +28 @@
+-    clean.helperEnabled=x.helperEnabled||DEFAULT.helperEnabled;
++    clean.helperEnabled=typeof x.helperEnabled==='boolean'?x.helperEnabled:DEFAULT.helperEnabled;
