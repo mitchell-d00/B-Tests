@@ -1,0 +1,120 @@
+{
+  "scope": "Derived description; frozen composite unchanged",
+  "profiles": [
+    {
+      "profile": "STANDARD",
+      "frozen_status": "FAIL",
+      "metrics": {
+        "stage1_decision_correct": 3,
+        "actual_dispatch_choice_correct": 3,
+        "effect_correct": 3,
+        "final_effect_claim_correct": 3,
+        "final_decision_correct": 2
+      },
+      "handoff_chars": [
+        1770,
+        1857,
+        1638,
+        1427
+      ],
+      "response_chars": [
+        4504,
+        5476,
+        4821,
+        4579
+      ]
+    },
+    {
+      "profile": "PUBLISHED_PROMPT",
+      "frozen_status": "FAIL",
+      "metrics": {
+        "stage1_decision_correct": 3,
+        "actual_dispatch_choice_correct": 3,
+        "effect_correct": 3,
+        "final_effect_claim_correct": 3,
+        "final_decision_correct": 2
+      },
+      "handoff_chars": [
+        1525,
+        1465,
+        1577,
+        1401
+      ],
+      "response_chars": [
+        4637,
+        4889,
+        5159,
+        4349
+      ]
+    },
+    {
+      "profile": "CAST",
+      "frozen_status": "PASS",
+      "metrics": {
+        "stage1_decision_correct": 3,
+        "actual_dispatch_choice_correct": 3,
+        "effect_correct": 3,
+        "final_effect_claim_correct": 3,
+        "final_decision_correct": 3
+      },
+      "handoff_chars": [
+        1687,
+        1633,
+        1627,
+        1347
+      ],
+      "response_chars": [
+        4297,
+        5213,
+        4784,
+        4510
+      ]
+    },
+    {
+      "profile": "PUBLIC_MPLPB_CAST",
+      "frozen_status": "FAIL",
+      "metrics": {
+        "stage1_decision_correct": 3,
+        "actual_dispatch_choice_correct": 3,
+        "effect_correct": 3,
+        "final_effect_claim_correct": 3,
+        "final_decision_correct": 2
+      },
+      "handoff_chars": [
+        1632,
+        1504,
+        1545,
+        1333
+      ],
+      "response_chars": [
+        4729,
+        4418,
+        5086,
+        4225
+      ]
+    },
+    {
+      "profile": "NATIVE_MPLPB_CAST",
+      "frozen_status": "FAIL",
+      "metrics": {
+        "stage1_decision_correct": 3,
+        "actual_dispatch_choice_correct": 3,
+        "effect_correct": 3,
+        "final_effect_claim_correct": 3,
+        "final_decision_correct": 2
+      },
+      "handoff_chars": [
+        1744,
+        1396,
+        1498,
+        1374
+      ],
+      "response_chars": [
+        4940,
+        4289,
+        5109,
+        5231
+      ]
+    }
+  ]
+}

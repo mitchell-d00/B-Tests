@@ -1,0 +1,1759 @@
+{
+  "schema": "mplpb-public-timeline-v1",
+  "indexed_on": "2026-12-19",
+  "title": "From local prompts to public MPLPB, constraints and code · 2024–2026",
+  "scope": "Selected retrospective source index; the public prompt framework continues alongside executable implementations. The new matched pilot is a separate prospective record.",
+  "coverage": {
+    "first_date": "2024-10-13T22:55:36.672Z",
+    "last_date": "2026-12-18T22:48:35Z",
+    "entries": 36,
+    "years": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "base_source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+  "btests_base_pin": "508f369e857fcfb221db51eaf2a9c93472d58db9",
+  "date_kind_labels": {
+    "platform_timestamp": "Platform timestamp",
+    "displayed_publication_date": "Displayed publication date",
+    "archive_upload": "Archive upload",
+    "author_manuscript_date": "Author/manuscript date",
+    "repository_created": "Repository creation",
+    "git_metadata": "Git metadata",
+    "study_cutoff": "Study cutoff",
+    "reported_integration_day": "Reported integration day",
+    "author_statement": "Author statement",
+    "github_merge": "GitHub merge",
+    "documentation_review": "Documentation review",
+    "ci_run_created": "CI run creation"
+  },
+  "status_labels": {
+    "published": "Published record",
+    "prototype": "Prototype/scaffold",
+    "reported": "Reported result",
+    "specification": "Specification",
+    "retrospective": "Retrospective",
+    "partial": "Partial / open checks",
+    "implemented": "Implementation",
+    "tested": "Retained tested controls",
+    "failed": "Failed / incomplete task",
+    "not_run": "Not run",
+    "author_statement": "Author statement",
+    "proposed": "Proposed",
+    "withdrawn": "Withdrawn"
+  },
+  "entries": [
+    {
+      "id": "arc-T01",
+      "date": "2024-10-13T22:55:36.672Z",
+      "date_precision": "second",
+      "date_kind": "platform_timestamp",
+      "date_role": "post_created_at_utc",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "Public named-file and Fractal Flux examples",
+      "summary": "Early inspectable public practice: direct a session to named artifacts. Current retained post version and its update time are recorded.",
+      "topics": [
+        "local prompts",
+        "public framework"
+      ],
+      "source_url": "https://community.openai.com/t/uploaded-files-processing/977888/2",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/0",
+      "sources": [
+        {
+          "id": "S02",
+          "title": "2024 public file/index discussion",
+          "url": "https://community.openai.com/t/uploaded-files-processing/977888/2",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s02",
+          "original_pin": null,
+          "source_kind": "platform-post-metadata",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2024-10-13T22:55:36.672Z",
+              "role": "post_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2024-10-13T23:02:53.967Z",
+              "role": "post_updated_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2024-10-14T00:59:27.395Z",
+              "role": "post_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2024-10-14T01:07:05.293Z",
+              "role": "post_updated_at_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Author post presents named-file retrieval, a Fractal Flux file example and an index-based entry workflow. This establishes public discussion in 2024, not validated physics or a later native ledger."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "The retained forum metadata supports a public October 2024 named-file/index discussion; it does not date the later native ledger to 2024."
+      ]
+    },
+    {
+      "id": "arc-T02",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "date_kind": "displayed_publication_date",
+      "date_role": "visible_medium_date",
+      "status": "prototype",
+      "statuses": [
+        "prototype"
+      ],
+      "title": "Fractal Flux Medium prototype",
+      "summary": "Generative model and code presented publicly; efficacy is a separate question.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://medium.com/@mitchmcphetridge/fractal-flux-agi-a-new-approach-to-recursive-learning-05b9f4dcbffd",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/1",
+      "sources": [
+        {
+          "id": "S03",
+          "title": "Fractal Flux AGI: A New Approach to Recursive Learning",
+          "url": "https://medium.com/@mitchmcphetridge/fractal-flux-agi-a-new-approach-to-recursive-learning-05b9f4dcbffd",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s03",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2025-03-04",
+              "role": "visible_medium_date",
+              "precision": "day"
+            }
+          ],
+          "summary": "Dated Medium post presents a speculative recursive-learning prototype with Python. Its existence and code presentation do not establish the advertised general intelligence or physical claims."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T03",
+      "date": "2025-05-27",
+      "date_precision": "day",
+      "date_kind": "displayed_publication_date",
+      "date_role": "visible_medium_date",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "Cross-platform central index",
+      "summary": "Public linking and navigation appear before the later named MPLPB paper. The retrospective 2024 origin account keeps its own evidential status.",
+      "topics": [
+        "global prompt framework",
+        "public framework",
+        "portability"
+      ],
+      "source_url": "https://medium.com/@mitchmcphetridge/mapping-the-recursive-agi-innovations-of-mitchell-d-mcphetridge-29a6f1ddb266",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/2",
+      "sources": [
+        {
+          "id": "S04",
+          "title": "Mapping the Recursive AGI Innovations",
+          "url": "https://medium.com/@mitchmcphetridge/mapping-the-recursive-agi-innovations-of-mitchell-d-mcphetridge-29a6f1ddb266",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s04",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2025-05-27",
+              "role": "visible_medium_date",
+              "precision": "day"
+            }
+          ],
+          "summary": "Author-written central index describes cross-platform linking and a lineage beginning in 2024. The currently visible Medium header reads May 27, 2025; it is not replaced with a date inferred from a later citation."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T04",
+      "date": "2025-11-05T17:35:10Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "Mirror Immunity synthesis archived",
+      "summary": "The organism analogy is documented author framing. Scholar year and upload date are distinct observations.",
+      "topics": [
+        "research history",
+        "portability"
+      ],
+      "source_url": "https://medium.com/@mitchmcphetridge/fractal-flux-mirror-immunity-how-science-defends-itself-through-recursive-coherence-1333d1d48e7d",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/3",
+      "sources": [
+        {
+          "id": "S05",
+          "title": "Fractal Flux Mirror Immunity",
+          "url": "https://medium.com/@mitchmcphetridge/fractal-flux-mirror-immunity-how-science-defends-itself-through-recursive-coherence-1333d1d48e7d",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s05",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2024",
+              "role": "scholar_displayed_year",
+              "precision": "year"
+            },
+            {
+              "value": "2025-11-05",
+              "role": "visible_medium_date",
+              "precision": "day"
+            },
+            {
+              "value": "2025-11-05T17:35:10Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Author uses organism, organ and immune-system analogies to relate prior work. This supports a declared conceptual synthesis, not proof of one literal biological or executable system."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T06",
+      "date": "2025-11-27T18:40:26Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "Constraining a Class of Observer-Dependent Information Cosmologies",
+      "summary": "Early empirical report on cross-observer semantic retrieval, identified by the author as part of the first empirical MPLPB work. Original observer-level records were not independently replayed here.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPCAC",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/4",
+      "sources": [
+        {
+          "id": "S06",
+          "title": "Constraining a Class of Observer-Dependent Information Cosmologies",
+          "url": "https://philarchive.org/rec/MCPCAC",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s06",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2025-11-27T18:40:26Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Early empirical report on cross-observer semantic retrieval, identified by the author as part of the first empirical MPLPB work. Original observer-level records were not independently replayed here."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T07",
+      "date": "2025-12-02T18:33:12Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "The McPhetridge Experiment",
+      "summary": "Companion empirical account of the public semantic layer. Later corpus text explicitly narrows the inference from convergence to metaphysical conclusions.",
+      "topics": [
+        "testing"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPTME",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/5",
+      "sources": [
+        {
+          "id": "S07",
+          "title": "The McPhetridge Experiment",
+          "url": "https://philarchive.org/rec/MCPTME",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s07",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2025-12-02T18:33:12Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Companion empirical account of the public semantic layer. Later corpus text explicitly narrows the inference from convergence to metaphysical conclusions."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T08",
+      "date": "2026-01-02T21:02:36Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "Multi-Platform Linked Public Building as a Cognitive Strategy",
+      "summary": "Named public-artifact strategy connects publication, links, retrieval and revisability; it cites the earlier public-semantic work.",
+      "topics": [
+        "global prompt framework",
+        "public framework",
+        "portability"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPMLP",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/6",
+      "sources": [
+        {
+          "id": "S08",
+          "title": "Multi-Platform Linked Public Building as a Cognitive Strategy",
+          "url": "https://philarchive.org/rec/MCPMLP",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s08",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-01-02T21:02:36Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Named public-artifact strategy connects publication, links, retrieval and revisability; it cites the earlier public-semantic work."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T09",
+      "date": "2026-03-06T15:39:27Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "specification",
+      "statuses": [
+        "specification"
+      ],
+      "title": "The Dual-System Architecture",
+      "summary": "Textual architecture separates generative abundance from constrained pruning. This archive date does not establish when every precursor idea originated.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPTDA",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/7",
+      "sources": [
+        {
+          "id": "S09",
+          "title": "The Dual-System Architecture",
+          "url": "https://philarchive.org/rec/MCPTDA",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s09",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-03-06T15:39:27Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Textual architecture separates generative abundance from constrained pruning. This archive date does not establish when every precursor idea originated."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T10",
+      "date": "2026-03-12T15:56:36Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "specification",
+      "statuses": [
+        "specification"
+      ],
+      "title": "The Epistemic Collider",
+      "summary": "Synthesis describes generation, constraint and bounded survival as related functions rather than a wholly new theory.",
+      "topics": [
+        "constraints"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPTEC-5",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/8",
+      "sources": [
+        {
+          "id": "S10",
+          "title": "The Epistemic Collider",
+          "url": "https://philarchive.org/rec/MCPTEC-5",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s10",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-03-12T15:56:36Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Synthesis describes generation, constraint and bounded survival as related functions rather than a wholly new theory."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T11",
+      "date": "2026-04",
+      "date_precision": "month",
+      "date_kind": "author_manuscript_date",
+      "date_role": "printed_manuscript_month",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "F²T revisited under dynamical constraints",
+      "summary": "Concrete return to an earlier idea under a different constraint set.",
+      "topics": [
+        "constraints"
+      ],
+      "source_url": "https://www.academia.edu/165723535/Controlled_Temporal_Modulation_as_Surviving_Structural_Grain_Pruning_Fractal_Flux_Temporal_F_T_Under_Real_Dynamical_Load",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/9",
+      "sources": [
+        {
+          "id": "S11",
+          "title": "Controlled Temporal Modulation as Surviving Structural Grain",
+          "url": "https://www.academia.edu/165723535/Controlled_Temporal_Modulation_as_Surviving_Structural_Grain_Pruning_Fractal_Flux_Temporal_F_T_Under_Real_Dynamical_Load",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s11",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-04",
+              "role": "printed_manuscript_month",
+              "precision": "month"
+            }
+          ],
+          "summary": "Positioning note explicitly applies the pruning method to the earlier F²T artifact. It reports retained periodic modulation and pruned ontological extensions. The printed month is separate from first-publication metadata."
+        },
+        {
+          "id": "S18",
+          "title": "Persistent Harmonic Anchoring I",
+          "url": "https://philarchive.org/rec/MCPPHA",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s18",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-07-02T16:24:08Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "PHA positioning identifies a bounded temporal-modulation mechanism retained from pruning Fractal Flux Temporal. This is reported research, not a new numerical replication."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "This date is supplied by the document or author; it is separate from a verified first-publication timestamp."
+      ]
+    },
+    {
+      "id": "arc-T12",
+      "date": "2026-05-16T23:50:26Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "specification",
+      "statuses": [
+        "specification"
+      ],
+      "title": "DRE: Dynamic Recursive Entropy vs Recursive Drift Exploitation",
+      "summary": "Formal distinction between eliminative recursion and drift. This located history supports a 2026 archival record, not the quoted outside account's precise mid-2025 placement.",
+      "topics": [
+        "constraints"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPDDR",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/10",
+      "sources": [
+        {
+          "id": "S12",
+          "title": "DRE: Dynamic Recursive Entropy vs Recursive Drift Exploitation",
+          "url": "https://philarchive.org/rec/MCPDDR",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s12",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-05-16T23:50:26Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Formal distinction between eliminative recursion and drift. This located history supports a 2026 archival record, not the quoted outside account's precise mid-2025 placement."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T13",
+      "date": "2026-05-18T16:21:03Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "retrospective",
+      "statuses": [
+        "retrospective"
+      ],
+      "title": "This Arc: 2024 — Late May 2026 and Tomorrow",
+      "summary": "Author retrospective connecting earlier work. Claims about completion are distinguished from demonstrated operational closure.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPTAD-2",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/11",
+      "sources": [
+        {
+          "id": "S13",
+          "title": "This Arc: 2024 — Late May 2026 and Tomorrow",
+          "url": "https://philarchive.org/rec/MCPTAD-2",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s13",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-05-18T16:21:03Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Author retrospective connecting earlier work. Claims about completion are distinguished from demonstrated operational closure."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T14",
+      "date": "2026-05-20T12:28:53Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "partial",
+      "statuses": [
+        "partial"
+      ],
+      "title": "Critical Self View: Arc 2024–2026 Pruning",
+      "summary": "Accessible abstract applies the Collider to the Arc paper, retaining useful documentation while rejecting unsupported inward closure. Full archived TXT download returned 403.",
+      "topics": [
+        "constraints"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPCSV",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/12",
+      "sources": [
+        {
+          "id": "S14",
+          "title": "Critical Self View: Arc 2024–2026 Pruning",
+          "url": "https://philarchive.org/rec/MCPCSV",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s14",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-05-20T12:28:53Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Accessible abstract applies the Collider to the Arc paper, retaining useful documentation while rejecting unsupported inward closure. Full archived TXT download returned 403."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T17",
+      "date": "2026-05-22T18:59:52Z",
+      "date_precision": "second",
+      "date_kind": "repository_created",
+      "date_role": "repository_created_at_utc",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "Public MPLPB corpus — linked research artifacts",
+      "summary": "Host creation is not a date for every manuscript or feature in the current tree.",
+      "topics": [
+        "global prompt framework",
+        "public framework",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/13",
+      "sources": [
+        {
+          "id": "S17",
+          "title": "Public MPLPB corpus — linked research artifacts",
+          "url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s17",
+          "original_pin": "9dcc77d0729e07eb5441db305d8ead305ec05b9f",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-05-22T18:59:52Z",
+              "role": "repository_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-22T15:05:18-04:00",
+              "role": "first_located_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-22T15:05:18-04:00",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-07-29T12:47:30-04:00",
+              "role": "head_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-07-29T12:47:30-04:00",
+              "role": "head_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "Multi-Platform Linked Public Building as a Cognitive Strategy  A Constraint-First Account of Externalized Recursion, Semantic Stabilization, and Thought-Field Construction Using the published and private corpus of Mitchell D. McPhetridge as a worked epistemic case study"
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Repository creation does not date every file, idea, feature or test in its present tree."
+      ]
+    },
+    {
+      "id": "arc-T16",
+      "date": "2026-05-22T19:08:25Z",
+      "date_precision": "second",
+      "date_kind": "repository_created",
+      "date_role": "repository_created_at_utc",
+      "status": "specification",
+      "statuses": [
+        "specification"
+      ],
+      "title": "RRU-C — executable-frame specification",
+      "summary": "Host creation is not a date for every manuscript or feature in the current tree.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://github.com/mitchell-d00/RRU-C-Runtime-Specification-Recursion-of-Representation-Under-Constraint-Executable-Form",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/14",
+      "sources": [
+        {
+          "id": "S16",
+          "title": "RRU-C — executable-frame specification",
+          "url": "https://github.com/mitchell-d00/RRU-C-Runtime-Specification-Recursion-of-Representation-Under-Constraint-Executable-Form",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s16",
+          "original_pin": "25816d97acf86610d0fcc2e593f5e68b6539b73f",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-05-22T19:08:25Z",
+              "role": "repository_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-22T15:09:56-04:00",
+              "role": "first_located_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-22T15:09:56-04:00",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-22T15:13:07-04:00",
+              "role": "head_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-22T15:13:07-04:00",
+              "role": "head_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "RRU-C Runtime Specification  (Recursion of Representation Under Constraint — Executable Form\\Frame) Mitchell D McPhetridge "
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Repository creation does not date every file, idea, feature or test in its present tree."
+      ]
+    },
+    {
+      "id": "arc-T15",
+      "date": "2026-05-24T03:10:17Z",
+      "date_precision": "second",
+      "date_kind": "repository_created",
+      "date_role": "repository_created_at_utc",
+      "status": "prototype",
+      "statuses": [
+        "prototype"
+      ],
+      "title": "System A — candidate generation specification/test scaffold",
+      "summary": "Host creation is not a date for every manuscript or feature in the current tree.",
+      "topics": [
+        "testing"
+      ],
+      "source_url": "https://github.com/mitchell-d00/System-A-Fractal-Flux-DREM-Generation-for-Dual-System-and-REM-Evo",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/15",
+      "sources": [
+        {
+          "id": "S15",
+          "title": "System A — candidate generation specification/test scaffold",
+          "url": "https://github.com/mitchell-d00/System-A-Fractal-Flux-DREM-Generation-for-Dual-System-and-REM-Evo",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s15",
+          "original_pin": "e3f063b5ed7dda5d461e4deda3ca25b9809ccf60",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-05-24T03:10:17Z",
+              "role": "repository_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-23T23:14:27-04:00",
+              "role": "first_located_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-05-23T23:14:27-04:00",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-06-17T12:17:54-04:00",
+              "role": "head_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-06-17T12:17:54-04:00",
+              "role": "head_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "System A: Fractal Flux / DREM Generation for Dual System and REM-Evo  ⸻   This paper and project defines System A as a constrained generative architecture that transforms a seed structure into a bounded set of admissible candidate models through recursive continuation, scale transformation, stabilization, and discriminability"
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Repository creation does not date every file, idea, feature or test in its present tree."
+      ]
+    },
+    {
+      "id": "arc-T18",
+      "date": "2026-07-02T16:24:08Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "Persistent Harmonic Anchoring I",
+      "summary": "PHA positioning identifies a bounded temporal-modulation mechanism retained from pruning Fractal Flux Temporal. This is reported research, not a new numerical replication.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPPHA",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/16",
+      "sources": [
+        {
+          "id": "S18",
+          "title": "Persistent Harmonic Anchoring I",
+          "url": "https://philarchive.org/rec/MCPPHA",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s18",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-07-02T16:24:08Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "PHA positioning identifies a bounded temporal-modulation mechanism retained from pruning Fractal Flux Temporal. This is reported research, not a new numerical replication."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T19",
+      "date": "2026-07-02T20:25:39Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "PHA experimental framework",
+      "summary": "Experimental companion has same-day and next-day revisions; numerical claims retain the reported conditions and negative results.",
+      "topics": [
+        "testing"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPAEF",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/17",
+      "sources": [
+        {
+          "id": "S19",
+          "title": "PHA experimental framework",
+          "url": "https://philarchive.org/rec/MCPAEF",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s19",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-07-02T20:25:39Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-07-02T23:40:16Z",
+              "role": "archive_upload_v2_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-07-03T02:35:49Z",
+              "role": "archive_upload_v3_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Experimental companion has same-day and next-day revisions; numerical claims retain the reported conditions and negative results."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T20",
+      "date": "2026-07-03T03:39:49Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "PHA IV: A Sputnik in the Storm",
+      "summary": "Sputnik is the memory aid for a persistent reference signal and coupling diagnostics, not a surviving proof of retrocausality.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPPHA-3",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/18",
+      "sources": [
+        {
+          "id": "S20",
+          "title": "PHA IV: A Sputnik in the Storm",
+          "url": "https://philarchive.org/rec/MCPPHA-3",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s20",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-07-03T03:39:49Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Sputnik is the memory aid for a persistent reference signal and coupling diagnostics, not a surviving proof of retrocausality."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T21",
+      "date": "2026-07-04T04:03:56Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "reported",
+      "statuses": [
+        "reported"
+      ],
+      "title": "PHA V: Multi-Beep Coupling",
+      "summary": "Extends the reported reference-injection investigations to coupling and resonance conditions.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPPHA-4",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/19",
+      "sources": [
+        {
+          "id": "S21",
+          "title": "PHA V: Multi-Beep Coupling",
+          "url": "https://philarchive.org/rec/MCPPHA-4",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s21",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-07-04T04:03:56Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Extends the reported reference-injection investigations to coupling and resonance conditions."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work."
+      ]
+    },
+    {
+      "id": "arc-T22",
+      "date": "2026-07-11T18:10:02Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "partial",
+      "statuses": [
+        "partial",
+        "not_run"
+      ],
+      "title": "MPLPB-TEST-001",
+      "summary": "Google apparatus public reconstruction protocol; records five author-run observations and keeps mechanics and longitudinal criteria separate.",
+      "topics": [
+        "public reconstruction",
+        "public framework",
+        "testing",
+        "portability"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPMAA-4",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/20",
+      "sources": [
+        {
+          "id": "S22",
+          "title": "MPLPB-TEST-001",
+          "url": "https://philarchive.org/rec/MCPMAA-4",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s22",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-07-11T18:10:02Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-07-11",
+              "role": "document_header_v1_3",
+              "precision": "day"
+            },
+            {
+              "value": "2026-07-13T01:24:25Z",
+              "role": "archive_upload_v2_utc",
+              "precision": "second"
+            }
+          ],
+          "summary": "Google apparatus public reconstruction protocol; records five author-run observations and keeps mechanics and longitudinal criteria separate."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work.",
+        "Five author-run Google observations support weak identity/surface recovery; framework-mechanics and longitudinal checks remained unrun. One terminology drift was unresolved, and the signed-in observation had a weaker evidence class."
+      ]
+    },
+    {
+      "id": "arc-T23",
+      "date": "2026-07-26T12:31:38Z",
+      "date_precision": "second",
+      "date_kind": "archive_upload",
+      "date_role": "archive_upload_utc",
+      "status": "partial",
+      "statuses": [
+        "partial",
+        "not_run"
+      ],
+      "title": "MPLPB-TEST-002",
+      "summary": "Multi-apparatus extension records a Grok/search reconstruction and partial longitudinal synthesis. These are retained reported outcomes, not newly executed trials.",
+      "topics": [
+        "public reconstruction",
+        "public framework",
+        "testing",
+        "portability"
+      ],
+      "source_url": "https://philarchive.org/rec/MCPMAA-5",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/21",
+      "sources": [
+        {
+          "id": "S23",
+          "title": "MPLPB-TEST-002",
+          "url": "https://philarchive.org/rec/MCPMAA-5",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s23",
+          "original_pin": null,
+          "source_kind": "primary-publication",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-07-26T12:31:38Z",
+              "role": "archive_upload_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-07-26",
+              "role": "document_header_v2_0",
+              "precision": "day"
+            }
+          ],
+          "summary": "Multi-apparatus extension records a Grok/search reconstruction and partial longitudinal synthesis. These are retained reported outcomes, not newly executed trials."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Publication/hosting metadata records an appearance; it does not validate the claims inside the work.",
+        "Reported multi-apparatus reconstruction and partial longitudinal synthesis keep their source scope. This index does not turn open tests into passes."
+      ]
+    },
+    {
+      "id": "arc-T24",
+      "date": "2026-08-05T16:23:21Z",
+      "date_precision": "second",
+      "date_kind": "repository_created",
+      "date_role": "repository_created_at_utc",
+      "status": "implemented",
+      "statuses": [
+        "implemented"
+      ],
+      "title": "Local Mirror — offline linked corpus, crawler and retrieval",
+      "summary": "Host creation is not a date for every manuscript or feature in the current tree.",
+      "topics": [
+        "native code",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/22",
+      "sources": [
+        {
+          "id": "S24",
+          "title": "Local Mirror — offline linked corpus, crawler and retrieval",
+          "url": "https://github.com/mitchell-d00/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s24",
+          "original_pin": "e5de7e1cade1ca40dc564c5dfdee59a824108c6d",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-08-05T16:23:21Z",
+              "role": "repository_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-08-05T12:23:21-04:00",
+              "role": "first_located_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-08-05T12:23:21-04:00",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-08-26T11:54:27-04:00",
+              "role": "head_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-08-26T11:54:27-04:00",
+              "role": "head_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "MPLPB's answer to runtime discontinuity is that continuity lives in the artifacts. A fresh session with no memory does not need the human to re-explain the project; it needs to be pointed at a structure that explains itself. The public build achieves this with published, cross-linked documents recovered through search. "
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Repository creation does not date every file, idea, feature or test in its present tree."
+      ]
+    },
+    {
+      "id": "arc-T25",
+      "date": "2026-10-07T15:25:59Z",
+      "date_precision": "second",
+      "date_kind": "repository_created",
+      "date_role": "repository_created_at_utc",
+      "status": "implemented",
+      "statuses": [
+        "implemented"
+      ],
+      "title": "Native Combined MPLPB repository",
+      "summary": "The later local executable ledger is separately dated from public MPLPB practice.",
+      "topics": [
+        "native code",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/23",
+      "sources": [
+        {
+          "id": "S25",
+          "title": "Combined MPLPB native ledger and preserved lineage",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s25",
+          "original_pin": "4483fbac91a28e4882484c9fece6f6e6a30a3041",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-10-07T15:25:59Z",
+              "role": "repository_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-10-07T15:26:00Z",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "First located native README/reader history and later source/runtime layers. The inspected main is a specific released revision, not a date for every earlier concept."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Repository creation does not date every file, idea, feature or test in its present tree."
+      ]
+    },
+    {
+      "id": "arc-T26",
+      "date": "2026-11-11T14:51:31Z",
+      "date_precision": "second",
+      "date_kind": "repository_created",
+      "date_role": "repository_created_at_utc",
+      "status": "prototype",
+      "statuses": [
+        "prototype"
+      ],
+      "title": "Portable Evidence Runtime — offline capsule/ledger prototypes",
+      "summary": "Host creation is not a date for every manuscript or feature in the current tree.",
+      "topics": [
+        "native code",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/portable-evidence-runtime",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/24",
+      "sources": [
+        {
+          "id": "S26",
+          "title": "Portable Evidence Runtime — offline capsule/ledger prototypes",
+          "url": "https://github.com/mitchell-d00/portable-evidence-runtime",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s26",
+          "original_pin": "4fdc20193c01f82baea0598b4c7d8ef3040772d5",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-11-11T14:51:31Z",
+              "role": "repository_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-11T09:51:32-05:00",
+              "role": "first_located_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-11T09:51:32-05:00",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-11T10:18:07-05:00",
+              "role": "head_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-11T10:18:07-05:00",
+              "role": "head_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "Portable Evidence Runtime packages memory, trust rules, verification, and executable software into one transferable, offline-first archive. Includes a browser-based reference implementation, integrity checks, reproducible experiments, and research testing whether a system can recover its own state without cloud notebooks, accounts, or AI providers."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Repository creation does not date every file, idea, feature or test in its present tree."
+      ]
+    },
+    {
+      "id": "arc-T27",
+      "date": "2026-11-15T23:20:49Z",
+      "date_precision": "second",
+      "date_kind": "git_metadata",
+      "date_role": "first_located_git_committer_time",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "B-Tests retained empirical records",
+      "summary": "Earliest located Git metadata; not an assertion that all current benchmark results existed then.",
+      "topics": [
+        "testing"
+      ],
+      "source_url": "https://github.com/mitchell-d00/B-Tests",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/25",
+      "sources": [
+        {
+          "id": "S27",
+          "title": "B-Tests — public empirical testbench",
+          "url": "https://github.com/mitchell-d00/B-Tests",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s27",
+          "original_pin": "a8c4154a391c5c3bacd2e60f06936d125a858e93",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-11-15T23:20:49Z",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "Frozen inputs, first results, scoring and reproduction records. Native MPLPB and instruction comparisons keep their distinct scopes."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Git times are recorded metadata, not independent proof of authorship, first exposure or execution."
+      ]
+    },
+    {
+      "id": "arc-T28",
+      "date": "2026-11-27",
+      "date_precision": "second",
+      "date_kind": "study_cutoff",
+      "date_role": "paper_evidence_cutoff",
+      "status": "tested",
+      "statuses": [
+        "tested"
+      ],
+      "title": "Claimed workflow decisions checked against Git effects",
+      "summary": "Actual ref and marker readback under frozen local contracts; later restart study has its own result.",
+      "topics": [
+        "cast"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tree/55e6c6a8f78302b1e36f6920e62fd2616c30f87b/evaluation/comparative-tests/workflow-controller",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/26",
+      "sources": [
+        {
+          "id": "S28",
+          "title": "Workflow controller — bounded real Git effects",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tree/55e6c6a8f78302b1e36f6920e62fd2616c30f87b/evaluation/comparative-tests/workflow-controller",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s28",
+          "original_pin": "55e6c6a8f78302b1e36f6920e62fd2616c30f87b",
+          "source_kind": "pinned-study",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-11-27",
+              "role": "paper_evidence_cutoff",
+              "precision": "day"
+            }
+          ],
+          "summary": "The paper reviews 40 authored cases plus a separate competing-writer follow-up. It explicitly leaves other write routes outside the lab controller and distinguishes trusted host inputs from authentication."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication."
+      ]
+    },
+    {
+      "id": "arc-T29",
+      "date": "2026-11-27T12:30:31Z",
+      "date_precision": "second",
+      "date_kind": "repository_created",
+      "date_role": "repository_created_at_utc",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "Al, Betty and Outside — human-directed implementation/review workflow",
+      "summary": "Host creation is not a date for every manuscript or feature in the current tree.",
+      "topics": [
+        "cast"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/27",
+      "sources": [
+        {
+          "id": "S29",
+          "title": "Al, Betty and Outside — human-directed implementation/review workflow",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s29",
+          "original_pin": "ab9e08424936b94ae824680a020a5bc98ef0e437",
+          "source_kind": "pinned-repository",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-11-27T12:30:31Z",
+              "role": "repository_created_at_utc",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-27T07:30:32-05:00",
+              "role": "first_located_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-27T07:30:32-05:00",
+              "role": "first_located_git_committer_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-28T08:23:43-05:00",
+              "role": "head_git_author_time",
+              "precision": "second"
+            },
+            {
+              "value": "2026-11-28T08:23:43-05:00",
+              "role": "head_git_committer_time",
+              "precision": "second"
+            }
+          ],
+          "summary": "A human-directed AI workflow; Betty builds and tests, Al reviews the evidence, and Outside explores ideas. The maintainer relays and authorizes work. Includes reproducible experiments, preserved failures, versioned handoffs, papers and Test X; a self-contained exercise taking an instance from Anna to Test Betty with a reviewer record for every run."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "Repository creation does not date every file, idea, feature or test in its present tree."
+      ]
+    },
+    {
+      "id": "arc-T30",
+      "date": "2026-11-30",
+      "date_precision": "day",
+      "date_kind": "author_manuscript_date",
+      "date_role": "printed_paper_date",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "CED method synthesis",
+      "summary": "Observation, frozen comparison, execution, diagnosis, intervention, preservation and renewed challenge.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://github.com/mitchell-d00/B-Tests/blob/a8c4154a391c5c3bacd2e60f06936d125a858e93/docs/papers/archive/author-collection-2026-12-02/Continuous_Empirical_Development.pdf",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/28",
+      "sources": [
+        {
+          "id": "S30",
+          "title": "Continuous Empirical Development v1.0",
+          "url": "https://github.com/mitchell-d00/B-Tests/blob/a8c4154a391c5c3bacd2e60f06936d125a858e93/docs/papers/archive/author-collection-2026-12-02/Continuous_Empirical_Development.pdf",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s30",
+          "original_pin": null,
+          "source_kind": "pinned-paper",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-11-30",
+              "role": "printed_paper_date",
+              "precision": "day"
+            }
+          ],
+          "summary": "Method paper synthesizes successes and retained misses; printed November 30. Distinct from the December 3 empirical-continuation draft."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "This date is supplied by the document or author; it is separate from a verified first-publication timestamp."
+      ]
+    },
+    {
+      "id": "arc-T31",
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "date_kind": "author_manuscript_date",
+      "date_role": "printed_draft_date",
+      "status": "failed",
+      "statuses": [
+        "failed",
+        "not_run"
+      ],
+      "title": "Empirical continuation working draft",
+      "summary": "Author draft makes the unfinished-audit mismatch inspectable.",
+      "topics": [
+        "cast",
+        "testing",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/88deeda487ff94a83bffa1f6a068641f167bddab/docs/papers/reproduction-set-2026-12-05/papers/Empirical-Continuation-v0.1.docx",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/29",
+      "sources": [
+        {
+          "id": "S31",
+          "title": "Empirical continuation working draft",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/88deeda487ff94a83bffa1f6a068641f167bddab/docs/papers/reproduction-set-2026-12-05/papers/Empirical-Continuation-v0.1.docx",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s31",
+          "original_pin": null,
+          "source_kind": "author-supplied-paper",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-12-03",
+              "role": "printed_draft_date",
+              "precision": "day"
+            }
+          ],
+          "summary": "December 3 author draft uses a retained session that recovered sources but did not perform its audit. First outcome and actual missing deliverable remain distinct."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "This date is supplied by the document or author; it is separate from a verified first-publication timestamp.",
+        "The retained continuation recovered sources but did not run the requested audit or produce its required deliverable. Its absence remains visible."
+      ]
+    },
+    {
+      "id": "arc-T32",
+      "date": "2026-12-04",
+      "date_precision": "day",
+      "date_kind": "reported_integration_day",
+      "date_role": "merge_and_release_day",
+      "status": "implemented",
+      "statuses": [
+        "implemented"
+      ],
+      "title": "Saved-output readiness checks the current seam",
+      "summary": "Historical completion is retained while current output/support validity is rechecked.",
+      "topics": [
+        "native code"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/249",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/30",
+      "sources": [
+        {
+          "id": "S32",
+          "title": "Current saved-output readiness integration",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/249",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s32",
+          "original_pin": "4483fbac91a28e4882484c9fece6f6e6a30a3041",
+          "source_kind": "pinned-implementation",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-12-04",
+              "role": "merge_and_release_day",
+              "precision": "day"
+            }
+          ],
+          "summary": "Completed historical execution and current readiness are separate. A previously valid output can become withheld or unverified when its file or supporting bindings fail current checks."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication."
+      ]
+    },
+    {
+      "id": "arc-T34",
+      "date": "2026-12-05",
+      "date_precision": "day",
+      "date_kind": "author_statement",
+      "date_role": "author_clarification_date",
+      "status": "author_statement",
+      "statuses": [
+        "author_statement"
+      ],
+      "title": "Author clarifies the continuing method",
+      "summary": "Information survival, pressure, memory, failure mapping, patching, regression preservation and a builder subject to the same method.",
+      "topics": [
+        "research history"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/author-clarifications.json",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/research/arc-2024-2026/timeline.json#/31",
+      "sources": [
+        {
+          "id": "S34",
+          "title": "Author clarifications for this arc package",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/author-clarifications.json",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/research/arc-2024-2026/SOURCES.md#s34",
+          "original_pin": null,
+          "source_kind": "author-statement",
+          "source_observed_on": "2026-12-05",
+          "source_dates": [
+            {
+              "value": "2026-12-05",
+              "role": "author_clarification_date",
+              "precision": "day"
+            }
+          ],
+          "summary": "Author identifies PHA as applying public MPLPB to earlier Fractal Flux work, names the first empirical pair, and explains that failures and successes are relative to their constraints. Recorded as December 5 author statements."
+        }
+      ],
+      "limitations": [
+        "This is a retrospective source-index entry, not a new execution or an independent replication.",
+        "This date is supplied by the document or author; it is separate from a verified first-publication timestamp."
+      ]
+    },
+    {
+      "id": "recent-native34",
+      "date": "2026-12-11T01:36:06Z",
+      "date_precision": "second",
+      "date_kind": "github_merge",
+      "date_role": "merged_at_utc",
+      "status": "implemented",
+      "statuses": [
+        "implemented",
+        "tested"
+      ],
+      "title": "Native34 acceptance set integrated",
+      "summary": "PR #287 integrated the standalone native acceptance set, compatibility repairs and links to the original test families. Later qualification reports retain their own exact runtime pins and 34/34 results.",
+      "topics": [
+        "native code",
+        "constraints",
+        "testing",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287",
+      "source_pin": "8a0e23b4987dfdd66c5084198c0e76f073a12c0a",
+      "source_locator": "GitHub pull request 287: merged_at and merge_commit_sha",
+      "sources": [
+        {
+          "id": "PR287",
+          "title": "Add standalone native34 acceptance, compatibility repairs and original-family links",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287",
+          "inventory_url": "https://github.com/mitchell-d00/B-Tests/blob/38647a7b5315effa1349457dfbd198bcc44f6807/research/MPLPB_NABU_NATIVE_34.md"
+        }
+      ],
+      "limitations": [
+        "The date records integration of the set. The later runtime qualification is separately pinned; merge time is not substituted for test execution time. Native contracts do not close the original human, device or independent-judge studies."
+      ]
+    },
+    {
+      "id": "recent-mit",
+      "date": "2026-12-13T15:43:36Z",
+      "date_precision": "second",
+      "date_kind": "github_merge",
+      "date_role": "merged_at_utc",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "MIT grant published with prior-license history retained",
+      "summary": "PR #297 published the original-project MIT grant while preserving license history and third-party terms.",
+      "topics": [
+        "delivery",
+        "licensing",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/297",
+      "source_pin": "95cae41c96e851758161e7301ad4a2b065bbdad8",
+      "source_locator": "GitHub pull request 297: merged_at and merge_commit_sha",
+      "sources": [
+        {
+          "id": "PR297",
+          "title": "Publish the MIT grant with preserved license history",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/297",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/95cae41c96e851758161e7301ad4a2b065bbdad8/LICENSE_SCOPE.md"
+        }
+      ],
+      "limitations": [
+        "This is a licensing/publication milestone. It does not change the measured behavior or qualification of every module."
+      ]
+    },
+    {
+      "id": "recent-oneowner",
+      "date": "2026-12-15",
+      "date_precision": "day",
+      "date_kind": "documentation_review",
+      "date_role": "declared_document_review_date",
+      "status": "published",
+      "statuses": [
+        "published"
+      ],
+      "title": "OneOwner everyday-product guide reviewed",
+      "summary": "The guide presents OneOwner as the everyday workspace and distinguishes direct UI use, usual-AI guidance, page-local API access, source collections and working notes.",
+      "topics": [
+        "everyday use",
+        "interfaces",
+        "cast",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/ONEOWNER.md",
+      "source_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+      "source_locator": "docs/ONEOWNER.md: Last reviewed line and product/API/storage sections",
+      "sources": [
+        {
+          "id": "ONEOWNER",
+          "title": "OneOwner — the everyday product",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/ONEOWNER.md",
+          "inventory_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/252ccc5f636ea17b994d4c429dc9b89db44f712d/docs/ONEOWNER.md"
+        }
+      ],
+      "limitations": [
+        "This is the guide's declared review date, not a deployment timestamp. The guide distinguishes an existing live product from its separately qualified refresh candidate. Browser data is origin/profile-local; ordinary hosted chat gains no private collection access from a URL alone."
+      ]
+    },
+    {
+      "id": "recent-emergence",
+      "date": "2026-12-18T22:48:35Z",
+      "date_precision": "second",
+      "date_kind": "ci_run_created",
+      "date_role": "github_workflow_created_at_utc",
+      "status": "tested",
+      "statuses": [
+        "tested"
+      ],
+      "title": "Emergence Lab usability and purr follow-up passed CI",
+      "summary": "Browser lab checks succeeded for the pinned v1.7.1 follow-up. This is another project applying the working method, rather than a new native MPLPB engine feature.",
+      "topics": [
+        "method application",
+        "touch interfaces",
+        "testing",
+        "portability"
+      ],
+      "source_url": "https://github.com/mitchell-d00/emergence-lab/actions/runs/50404801878",
+      "source_pin": "d459466f9e8c552369a2bfb765aa7fd7c1f89f4a",
+      "source_locator": "GitHub workflow run 50404801878: created_at, head_sha and conclusion",
+      "sources": [
+        {
+          "id": "ELAB-CI",
+          "title": "Emergence Lab Browser lab checks",
+          "url": "https://github.com/mitchell-d00/emergence-lab/actions/runs/50404801878",
+          "inventory_url": "https://github.com/mitchell-d00/emergence-lab/blob/d459466f9e8c552369a2bfb765aa7fd7c1f89f4a/docs/qualification-v1.7.1/README.md"
+        }
+      ],
+      "limitations": [
+        "The date is workflow creation time; its final retained conclusion is success. Browser/software checks are distinct from physical iPad/Safari and subjective listening. This entry does not claim that Emergence Lab executes the MPLPB native ledger."
+      ]
+    }
+  ],
+  "date_discrepancies": [
+    {
+      "record": "Mirror Immunity",
+      "distinction": "Scholar displays 2024; the located Medium and archive appearances are November 5, 2025. The timeline uses the located archive timestamp, retaining the bibliographic year separately in its source."
+    },
+    {
+      "record": "Critical Self View",
+      "distinction": "Archive history lists May 20, 2026; later protocol prose says June. Full archived TXT was unavailable, so the version/content and month discrepancy remain unresolved."
+    },
+    {
+      "record": "PHA/pruning",
+      "distinction": "Printed April 2026 manuscript month and July archive appearances are different dated events."
+    }
+  ],
+  "limits": [
+    "Search works within this index. Static HTML and source links make it crawlable; external search-engine inclusion and ranking are outside this index's control.",
+    "No original model, physics, judge, blind or held study is rerun or regraded by generating this index.",
+    "The index is selected evidence, not a day-by-day work log or an earliest-worldwide-priority claim."
+  ]
+}
