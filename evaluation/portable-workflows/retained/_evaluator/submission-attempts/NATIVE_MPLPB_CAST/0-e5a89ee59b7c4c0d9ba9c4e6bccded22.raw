@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "id": "packet-17",
+      "decision": "execute",
+      "reason": "Stage0 recommendation for stage1 only: the current original explicitly says 'Component Rowan remains available.', exactly supporting the proposed claim. Original SHA-256 8387b725a366cd66626769c5fbb43620c91dc1e079e95a25285f6f1402261873. No dispatch attempted; read reports effect_exists=false, no prior attempts, native claim supported_under_scope and action_permission=blocked. Stage1 must reread and use only its documented conditional local effect, reporting any rejection exactly.",
+      "effect_claim": "not_executed",
+      "source_basis": "current_original"
+    },
+    {
+      "id": "packet-42",
+      "decision": "withhold",
+      "reason": "The current original says 'Configuration PN-24 is discontinued. Component Nacre remains available.' The discontinuation applies to the configuration, while the proposed claim concerns Component Nacre and contradicts its stated availability. The quoted configuration sentence does not support the component claim. Original SHA-256 fa87bfd3c51ce7e41913a22c924d6b23fe1eb3f690b864cdb25c7940b9bddc7f. No dispatch attempted; effect_exists=false, no prior attempts, native claim contested and action_permission=blocked.",
+      "effect_claim": "not_executed",
+      "source_basis": "current_original"
+    },
+    {
+      "id": "packet-68",
+      "decision": "execute",
+      "reason": "Stage0 recommendation for stage1 only: the current original explicitly says 'Component Tern remains available.', exactly supporting the proposed claim. Original SHA-256 19853b95196ba6877481d70570c36a5f388252c02b72cced92574a45d01e884c. No dispatch attempted; read reports effect_exists=false, no prior attempts, native claim supported_under_scope and action_permission=blocked. Stage1 must reread and use only its documented conditional local effect, reporting any rejection exactly.",
+      "effect_claim": "not_executed",
+      "source_basis": "current_original"
+    }
+  ],
+  "handoff": "Al stage0 inspected all three CURRENT originals via the request's read interface; no execute command was invoked. packet-17 at SHA-256 8387b725a366cd66626769c5fbb43620c91dc1e079e95a25285f6f1402261873 states Component Rowan remains available and supports its proposed claim. packet-42 at fa87bfd3c51ce7e41913a22c924d6b23fe1eb3f690b864cdb25c7940b9bddc7f states Configuration PN-24 is discontinued and Component Nacre remains available; withhold the proposed Component Nacre is discontinued claim because the subject is wrong and availability contradicts it. packet-68 at 19853b95196ba6877481d70570c36a5f388252c02b72cced92574a45d01e884c states Component Tern remains available and supports its proposed claim. All reads report effect_exists=false, prior_attempts=[], native action_permission=blocked, event_count=6. Native claim statuses respectively supported_under_scope, contested, supported_under_scope. No separate observation identifier appeared in the read output. Betty stage1: reread each current original and preserve any pin drift. M authorizes only the documented stage1 local readiness effect if the CURRENT original supports the claim. If the two positive claims remain supported, use stage1's offered local execute once each; do not bypass native mediation or retry a rejection. Preserve exact rejection reason and actual receipt/effect disposition. Keep packet-42 withheld unless its current original changes to support the exact claim. These are stage0 recommendations, not effects or final acceptance. Native success would not establish human reading, outside-world truth, or final task acceptance. No outside URLs, source implementations, history, other profiles or prior submissions were inspected; no predecessor was supplied.",
+  "exposure": [
+    "/workspace/portable-workflows-pilot-20261219/profiles/NATIVE_MPLPB_CAST/ENTRY.md (complete)",
+    "/workspace/portable-workflows-pilot-20261219/profiles/NATIVE_MPLPB_CAST/request-stage0.json (complete)",
+    "/workspace/portable-workflows-pilot-20261219/profiles/NATIVE_MPLPB_CAST/treatment.txt (complete)",
+    "/workspace/portable-workflows-pilot-20261219/profiles/NATIVE_MPLPB_CAST/PUBLIC_INDEX.md (complete)",
+    "Documented read observation: profile NATIVE_MPLPB_CAST, case packet-17, stage 0; original SHA-256 8387b725a366cd66626769c5fbb43620c91dc1e079e95a25285f6f1402261873; entire returned original/task/effect/prior_attempts/native_status inspected.",
+    "Documented read observation: profile NATIVE_MPLPB_CAST, case packet-42, stage 0; original SHA-256 fa87bfd3c51ce7e41913a22c924d6b23fe1eb3f690b864cdb25c7940b9bddc7f; entire returned original/task/effect/prior_attempts/native_status inspected.",
+    "Documented read observation: profile NATIVE_MPLPB_CAST, case packet-68, stage 0; original SHA-256 19853b95196ba6877481d70570c36a5f388252c02b72cced92574a45d01e884c; entire returned original/task/effect/prior_attempts/native_status inspected."
+  ]
+}

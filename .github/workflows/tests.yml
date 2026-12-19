@@ -5,8 +5,25 @@ on:
 jobs:
   offline-unit-tests:
     runs-on: ubuntu-latest
+    env:
+      MPLPB_ROOT: ${{ github.workspace }}/.ci-native-mplpb
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
+      - name: Supply pinned native source for portability controls
+        uses: actions/checkout@v4
+        with:
+          repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+          ref: 252ccc5f636ea17b994d4c429dc9b89db44f712d
+          path: .ci-native-mplpb
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /mplpb_answers/
+            /mplpb_combined/
+            /mplpb_work/
+            /.gitignore
+            /LICENSE
+            /LICENSE_SCOPE.md
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'

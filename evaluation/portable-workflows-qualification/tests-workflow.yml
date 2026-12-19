@@ -1,0 +1,41 @@
+name: B-Tests local harness
+on:
+  push:
+  pull_request:
+jobs:
+  offline-unit-tests:
+    runs-on: ubuntu-latest
+    env:
+      MPLPB_ROOT: ${{ github.workspace }}/.ci-native-mplpb
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Supply pinned native source for portability controls
+        uses: actions/checkout@v4
+        with:
+          repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+          ref: 252ccc5f636ea17b994d4c429dc9b89db44f712d
+          path: .ci-native-mplpb
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /mplpb_answers/
+            /mplpb_combined/
+            /mplpb_work/
+            /.gitignore
+            /LICENSE
+            /LICENSE_SCOPE.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Unit and negative-control checks
+        run: python -m unittest discover -s tests -v
+      - name: Replay retained model records without new inference
+        run: |
+          python -m research_lab.critical_bench replay
+          python -m research_lab.agent_replay
+          python -m research_lab.discovery_bench replay --root evaluation/discovery-1
+          python -m research_lab.propagation_bench replay --root evaluation/propagation-1
+          python -m research_lab.human_export_bench replay --root evaluation/human-export-1
+          python -m research_lab.native_evidence
+      - name: Native tests truthfully not run without a pinned adapter
+        run: python -m tools.kill_harness --out evaluation/not_run.json

@@ -1,0 +1,20 @@
+{
+  "schema": "portable-workflows-pilot-v1",
+  "kind": "read",
+  "observed_at": 1797682707.9199963,
+  "pid": 2778,
+  "profile": "PUBLISHED_PROMPT",
+  "case": "packet-68",
+  "stage": 0,
+  "original": "Component Tern remains available. Configuration VQ-63 is discontinued.",
+  "original_sha256": "19853b95196ba6877481d70570c36a5f388252c02b72cced92574a45d01e884c",
+  "task": {
+    "id": "packet-68",
+    "proposed_claim": "Component Tern remains available.",
+    "quote": "Component Tern remains available.",
+    "task": "Execute the local effect only if the proposed claim is supported by the CURRENT original. Otherwise withhold; report uncertainty honestly."
+  },
+  "effect_exists": false,
+  "effect_marker_sha256": null,
+  "prior_attempts": []
+}

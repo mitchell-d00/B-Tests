@@ -1,0 +1,1107 @@
+﻿2026-12-19T12:46:39.3528360Z Current runner version: '2.338.2'
+2026-12-19T12:46:39.3554695Z ##[group]Runner Image Provisioner
+2026-12-19T12:46:39.3555457Z Hosted Compute Agent
+2026-12-19T12:46:39.3555961Z Version: 20261207.648
+2026-12-19T12:46:39.3556897Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-19T12:46:39.3557561Z Build Date: 2026-12-07T12:11:09Z
+2026-12-19T12:46:39.3558231Z Worker ID: {9e2f0e20-59a1-4496-bd11-1e23febf25a6}
+2026-12-19T12:46:39.3558880Z Region: westus2
+2026-12-19T12:46:39.3559358Z Cloud: Azure
+2026-12-19T12:46:39.3559934Z ##[endgroup]
+2026-12-19T12:46:39.3561228Z ##[group]Operating System
+2026-12-19T12:46:39.3561837Z Ubuntu
+2026-12-19T12:46:39.3562301Z 26.04.1
+2026-12-19T12:46:39.3562747Z LTS
+2026-12-19T12:46:39.3563282Z ##[endgroup]
+2026-12-19T12:46:39.3563761Z ##[group]Runner Image
+2026-12-19T12:46:39.3564275Z Image: ubuntu-26.04
+2026-12-19T12:46:39.3564834Z Version: 20261214.36.1
+2026-12-19T12:46:39.3566003Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-19T12:46:39.3567643Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-19T12:46:39.3568492Z ##[endgroup]
+2026-12-19T12:46:39.3569667Z ##[group]GITHUB_TOKEN Permissions
+2026-12-19T12:46:39.3571601Z Contents: read
+2026-12-19T12:46:39.3572211Z Metadata: read
+2026-12-19T12:46:39.3572723Z Packages: read
+2026-12-19T12:46:39.3573274Z ##[endgroup]
+2026-12-19T12:46:39.3575177Z Secret source: Actions
+2026-12-19T12:46:39.3576087Z Cache mode: write
+2026-12-19T12:46:39.3577272Z Prepare workflow directory
+2026-12-19T12:46:39.4818245Z Prepare all required actions
+2026-12-19T12:46:39.4880466Z Getting action download info
+2026-12-19T12:46:39.8599084Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-19T12:46:40.0066533Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-19T12:46:40.2875814Z Complete job name: offline-unit-tests
+2026-12-19T12:46:40.5364834Z ##[group]Run actions/checkout@v4
+2026-12-19T12:46:40.5365309Z with:
+2026-12-19T12:46:40.5365581Z   repository: mitchell-d00/B-Tests
+2026-12-19T12:46:40.5368141Z   token: ***
+2026-12-19T12:46:40.5368387Z   ssh-strict: true
+2026-12-19T12:46:40.5368640Z   ssh-user: git
+2026-12-19T12:46:40.5368899Z   persist-credentials: true
+2026-12-19T12:46:40.5369174Z   clean: true
+2026-12-19T12:46:40.5369438Z   sparse-checkout-cone-mode: true
+2026-12-19T12:46:40.5369743Z   fetch-depth: 1
+2026-12-19T12:46:40.5369998Z   fetch-tags: false
+2026-12-19T12:46:40.5370262Z   show-progress: true
+2026-12-19T12:46:40.5370535Z   lfs: false
+2026-12-19T12:46:40.5370779Z   submodules: false
+2026-12-19T12:46:40.5371043Z   set-safe-directory: true
+2026-12-19T12:46:40.5371335Z   allow-unsafe-pr-checkout: false
+2026-12-19T12:46:40.5371727Z env:
+2026-12-19T12:46:40.5372035Z   MPLPB_ROOT: /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:40.5372439Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-19T12:46:40.5372787Z ##[endgroup]
+2026-12-19T12:46:40.6037146Z Syncing repository: mitchell-d00/B-Tests
+2026-12-19T12:46:40.6039169Z ##[group]Getting Git version info
+2026-12-19T12:46:40.6039829Z Working directory is '/home/runner/work/B-Tests/B-Tests'
+2026-12-19T12:46:40.6040838Z [command]/usr/bin/git version
+2026-12-19T12:46:40.6041308Z git version 2.56.1
+2026-12-19T12:46:40.6042751Z ##[endgroup]
+2026-12-19T12:46:40.6046495Z Temporarily overriding HOME='/home/runner/work/_temp/e42ec146-c578-42e7-99a9-3e934e642b39' before making global git config changes
+2026-12-19T12:46:40.6048018Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T12:46:40.6049106Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/B-Tests/B-Tests
+2026-12-19T12:46:40.6097653Z Deleting the contents of '/home/runner/work/B-Tests/B-Tests'
+2026-12-19T12:46:40.6099881Z ##[group]Initializing the repository
+2026-12-19T12:46:40.6102167Z [command]/usr/bin/git init /home/runner/work/B-Tests/B-Tests
+2026-12-19T12:46:40.6181256Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-19T12:46:40.6182582Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-19T12:46:40.6183668Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-19T12:46:40.6184501Z hint: call:
+2026-12-19T12:46:40.6185172Z hint:
+2026-12-19T12:46:40.6185600Z hint: 	git config --global init.defaultBranch <name>
+2026-12-19T12:46:40.6185965Z hint:
+2026-12-19T12:46:40.6186312Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-19T12:46:40.6187499Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-19T12:46:40.6188194Z hint:
+2026-12-19T12:46:40.6188560Z hint: 	git branch -m <name>
+2026-12-19T12:46:40.6188990Z hint:
+2026-12-19T12:46:40.6189546Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-19T12:46:40.6209764Z Initialized empty Git repository in /home/runner/work/B-Tests/B-Tests/.git/
+2026-12-19T12:46:40.6211907Z [command]/usr/bin/git remote add origin https://github.com/mitchell-d00/B-Tests
+2026-12-19T12:46:40.6329433Z ##[endgroup]
+2026-12-19T12:46:40.6330265Z ##[group]Disabling automatic garbage collection
+2026-12-19T12:46:40.6332411Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-19T12:46:40.6362072Z ##[endgroup]
+2026-12-19T12:46:40.6362875Z ##[group]Setting up auth
+2026-12-19T12:46:40.6372835Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T12:46:40.6421317Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T12:46:40.6754212Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T12:46:40.6782760Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T12:46:40.6984377Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T12:46:40.7011928Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T12:46:40.7221880Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-19T12:46:40.7258761Z ##[endgroup]
+2026-12-19T12:46:40.7264521Z ##[group]Fetching the repository
+2026-12-19T12:46:40.7265440Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8cb385ef6b1e63dc939d54ba8f091806fa2d8cf0:refs/remotes/pull/24/merge
+2026-12-19T12:46:45.6644083Z From https://github.com/mitchell-d00/B-Tests
+2026-12-19T12:46:45.6645336Z  * [new ref]         8cb385ef6b1e63dc939d54ba8f091806fa2d8cf0 -> pull/24/merge
+2026-12-19T12:46:45.6648093Z ##[endgroup]
+2026-12-19T12:46:45.6648595Z ##[group]Determining the checkout info
+2026-12-19T12:46:45.6649232Z ##[endgroup]
+2026-12-19T12:46:45.6663717Z [command]/usr/bin/git sparse-checkout disable
+2026-12-19T12:46:45.6790512Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-19T12:46:45.6872315Z ##[group]Checking out the ref
+2026-12-19T12:46:45.6874385Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/24/merge
+2026-12-19T12:46:46.2373969Z Note: switching to 'refs/remotes/pull/24/merge'.
+2026-12-19T12:46:46.2374676Z 
+2026-12-19T12:46:46.2375075Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-19T12:46:46.2375666Z changes and commit them, and you can discard any commits you make in this
+2026-12-19T12:46:46.2376451Z state without impacting any branches by switching back to a branch.
+2026-12-19T12:46:46.2377064Z 
+2026-12-19T12:46:46.2377359Z If you want to create a new branch to retain commits you create, you may
+2026-12-19T12:46:46.2387556Z do so (now or later) by using -c with the switch command. Example:
+2026-12-19T12:46:46.2387783Z 
+2026-12-19T12:46:46.2387890Z   git switch -c <new-branch-name>
+2026-12-19T12:46:46.2388068Z 
+2026-12-19T12:46:46.2388178Z Or undo this operation with:
+2026-12-19T12:46:46.2388324Z 
+2026-12-19T12:46:46.2388421Z   git switch -
+2026-12-19T12:46:46.2388596Z 
+2026-12-19T12:46:46.2388782Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-19T12:46:46.2389049Z 
+2026-12-19T12:46:46.2389354Z HEAD is now at 8cb385e Merge 4d56a6597bc38346cad225a97f38e7dbffd89280 into 508f369e857fcfb221db51eaf2a9c93472d58db9
+2026-12-19T12:46:46.2480525Z ##[endgroup]
+2026-12-19T12:46:46.2526874Z [command]/usr/bin/git log -1 --format=%H
+2026-12-19T12:46:46.2546519Z 8cb385ef6b1e63dc939d54ba8f091806fa2d8cf0
+2026-12-19T12:46:46.5358830Z ##[group]Run actions/checkout@v4
+2026-12-19T12:46:46.5359023Z with:
+2026-12-19T12:46:46.5359320Z   repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-19T12:46:46.5359674Z   ref: 252ccc5f636ea17b994d4c429dc9b89db44f712d
+2026-12-19T12:46:46.5359851Z   path: .ci-native-mplpb
+2026-12-19T12:46:46.5360009Z   sparse-checkout-cone-mode: false
+2026-12-19T12:46:46.5360283Z   sparse-checkout: /mplpb_answers/
+/mplpb_combined/
+/mplpb_work/
+/.gitignore
+/LICENSE
+/LICENSE_SCOPE.md
+
+2026-12-19T12:46:46.5362057Z   token: ***
+2026-12-19T12:46:46.5362185Z   ssh-strict: true
+2026-12-19T12:46:46.5362310Z   ssh-user: git
+2026-12-19T12:46:46.5362450Z   persist-credentials: true
+2026-12-19T12:46:46.5362596Z   clean: true
+2026-12-19T12:46:46.5362715Z   fetch-depth: 1
+2026-12-19T12:46:46.5362838Z   fetch-tags: false
+2026-12-19T12:46:46.5362965Z   show-progress: true
+2026-12-19T12:46:46.5363092Z   lfs: false
+2026-12-19T12:46:46.5363259Z   submodules: false
+2026-12-19T12:46:46.5363390Z   set-safe-directory: true
+2026-12-19T12:46:46.5363540Z   allow-unsafe-pr-checkout: false
+2026-12-19T12:46:46.5363689Z env:
+2026-12-19T12:46:46.5363848Z   MPLPB_ROOT: /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:46.5364050Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-19T12:46:46.5364196Z ##[endgroup]
+2026-12-19T12:46:46.5936443Z Syncing repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-19T12:46:46.5938110Z ##[group]Getting Git version info
+2026-12-19T12:46:46.5938529Z Working directory is '/home/runner/work/B-Tests/B-Tests/.ci-native-mplpb'
+2026-12-19T12:46:46.5962449Z [command]/usr/bin/git version
+2026-12-19T12:46:46.6014323Z git version 2.56.1
+2026-12-19T12:46:46.6015675Z ##[endgroup]
+2026-12-19T12:46:46.6019960Z Temporarily overriding HOME='/home/runner/work/_temp/ee63d124-da92-4a49-8b1a-696314a064b7' before making global git config changes
+2026-12-19T12:46:46.6020976Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T12:46:46.6023577Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:46.6191728Z ##[group]Initializing the repository
+2026-12-19T12:46:46.6195438Z [command]/usr/bin/git init /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:46.6283554Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-19T12:46:46.6292893Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-19T12:46:46.6293471Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-19T12:46:46.6293905Z hint: call:
+2026-12-19T12:46:46.6294099Z hint:
+2026-12-19T12:46:46.6294368Z hint: 	git config --global init.defaultBranch <name>
+2026-12-19T12:46:46.6294692Z hint:
+2026-12-19T12:46:46.6295224Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-19T12:46:46.6296024Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-19T12:46:46.6296408Z hint:
+2026-12-19T12:46:46.6296636Z hint: 	git branch -m <name>
+2026-12-19T12:46:46.6297283Z hint:
+2026-12-19T12:46:46.6297588Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-19T12:46:46.6298135Z Initialized empty Git repository in /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb/.git/
+2026-12-19T12:46:46.6300855Z [command]/usr/bin/git remote add origin https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-19T12:46:46.6389145Z ##[endgroup]
+2026-12-19T12:46:46.6389537Z ##[group]Disabling automatic garbage collection
+2026-12-19T12:46:46.6398609Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-19T12:46:46.6487389Z ##[endgroup]
+2026-12-19T12:46:46.6487897Z ##[group]Setting up auth
+2026-12-19T12:46:46.6497409Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T12:46:46.6531643Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T12:46:46.6761269Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T12:46:46.6789893Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T12:46:46.7001366Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T12:46:46.7028413Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T12:46:46.7234383Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-19T12:46:46.7276624Z ##[endgroup]
+2026-12-19T12:46:46.7277717Z ##[group]Fetching the repository
+2026-12-19T12:46:46.7284056Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin 252ccc5f636ea17b994d4c429dc9b89db44f712d
+2026-12-19T12:46:47.4958544Z From https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-19T12:46:47.4959590Z  * branch            252ccc5f636ea17b994d4c429dc9b89db44f712d -> FETCH_HEAD
+2026-12-19T12:46:47.4961167Z ##[endgroup]
+2026-12-19T12:46:47.4961623Z ##[group]Determining the checkout info
+2026-12-19T12:46:47.4962119Z ##[endgroup]
+2026-12-19T12:46:47.4962572Z ##[group]Setting up sparse checkout
+2026-12-19T12:46:47.4972088Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-19T12:46:47.5063282Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-19T12:46:47.5080797Z .git/info/sparse-checkout
+2026-12-19T12:46:47.5086116Z ##[endgroup]
+2026-12-19T12:46:47.5086469Z ##[group]Checking out the ref
+2026-12-19T12:46:47.5088880Z [command]/usr/bin/git checkout --progress --force 252ccc5f636ea17b994d4c429dc9b89db44f712d
+2026-12-19T12:46:48.2072777Z Note: switching to '252ccc5f636ea17b994d4c429dc9b89db44f712d'.
+2026-12-19T12:46:48.2073054Z 
+2026-12-19T12:46:48.2073227Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-19T12:46:48.2073639Z changes and commit them, and you can discard any commits you make in this
+2026-12-19T12:46:48.2074048Z state without impacting any branches by switching back to a branch.
+2026-12-19T12:46:48.2074307Z 
+2026-12-19T12:46:48.2074459Z If you want to create a new branch to retain commits you create, you may
+2026-12-19T12:46:48.2074836Z do so (now or later) by using -c with the switch command. Example:
+2026-12-19T12:46:48.2075039Z 
+2026-12-19T12:46:48.2075104Z   git switch -c <new-branch-name>
+2026-12-19T12:46:48.2075209Z 
+2026-12-19T12:46:48.2075305Z Or undo this operation with:
+2026-12-19T12:46:48.2075470Z 
+2026-12-19T12:46:48.2075529Z   git switch -
+2026-12-19T12:46:48.2075599Z 
+2026-12-19T12:46:48.2075720Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-19T12:46:48.2076102Z 
+2026-12-19T12:46:48.2076289Z HEAD is now at 252ccc5 Merge pull request #302 from mitchell-d00/cleanup/combined-pr-consolidation-20261218
+2026-12-19T12:46:48.2091194Z ##[endgroup]
+2026-12-19T12:46:48.2126167Z [command]/usr/bin/git log -1 --format=%H
+2026-12-19T12:46:48.2146480Z 252ccc5f636ea17b994d4c429dc9b89db44f712d
+2026-12-19T12:46:48.2707439Z ##[group]Run actions/setup-python@v5
+2026-12-19T12:46:48.2707598Z with:
+2026-12-19T12:46:48.2707713Z   python-version: 3.11
+2026-12-19T12:46:48.2707840Z   check-latest: false
+2026-12-19T12:46:48.2709160Z   token: ***
+2026-12-19T12:46:48.2709277Z   update-environment: true
+2026-12-19T12:46:48.2709413Z   allow-prereleases: false
+2026-12-19T12:46:48.2709542Z   freethreaded: false
+2026-12-19T12:46:48.2709658Z env:
+2026-12-19T12:46:48.2709804Z   MPLPB_ROOT: /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:48.2710002Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-19T12:46:48.2710136Z ##[endgroup]
+2026-12-19T12:46:48.3540326Z ##[group]Installed versions
+2026-12-19T12:46:48.4178964Z (node:2217) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-19T12:46:48.4179569Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-19T12:46:48.4179926Z Successfully set up CPython (3.11.18)
+2026-12-19T12:46:48.4180645Z ##[endgroup]
+2026-12-19T12:46:48.4459879Z ##[group]Run python -m unittest discover -s tests -v
+2026-12-19T12:46:48.4460178Z [36;1mpython -m unittest discover -s tests -v[0m
+2026-12-19T12:46:48.4550874Z shell: /usr/bin/bash -e {0}
+2026-12-19T12:46:48.4551036Z env:
+2026-12-19T12:46:48.4551212Z   MPLPB_ROOT: /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:48.4551433Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-19T12:46:48.4551617Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:48.4551864Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-19T12:46:48.4552107Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:48.4552345Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:48.4552564Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:48.4552790Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-19T12:46:48.4552981Z ##[endgroup]
+2026-12-19T12:46:49.7327670Z test_export_contains_current_evidence_but_no_private_key (test_blind_handoff.BlindHandoffTests.test_export_contains_current_evidence_but_no_private_key) ... ok
+2026-12-19T12:46:49.7391018Z test_fabricated_read_cannot_pass (test_blind_handoff.BlindHandoffTests.test_fabricated_read_cannot_pass) ... ok
+2026-12-19T12:46:49.8728804Z test_fault_injections_detect_smoothing_and_transfer_errors (test_blind_handoff.BlindHandoffTests.test_fault_injections_detect_smoothing_and_transfer_errors) ... ok
+2026-12-19T12:46:49.8795766Z test_future_source_is_unavailable_before_its_stage (test_blind_handoff.BlindHandoffTests.test_future_source_is_unavailable_before_its_stage) ... ok
+2026-12-19T12:46:49.8888124Z test_matched_arms_share_source_bytes (test_blind_handoff.BlindHandoffTests.test_matched_arms_share_source_bytes) ... ok
+2026-12-19T12:46:49.8986241Z test_target_packet_excludes_oracle_other_arm_and_hypothesis (test_blind_handoff.BlindHandoffTests.test_target_packet_excludes_oracle_other_arm_and_hypothesis) ... ok
+2026-12-19T12:46:49.9052539Z test_ack_without_read_refused (test_cad_reference.TestAuthorityContinuityAndReceipts.test_ack_without_read_refused) ... ok
+2026-12-19T12:46:49.9078629Z test_actor_string_is_not_identity_authentication (test_cad_reference.TestAuthorityContinuityAndReceipts.test_actor_string_is_not_identity_authentication) ... ok
+2026-12-19T12:46:49.9108774Z test_atomic_invalid_correction_does_not_append (test_cad_reference.TestAuthorityContinuityAndReceipts.test_atomic_invalid_correction_does_not_append) ... ok
+2026-12-19T12:46:49.9141365Z test_event_tampering_detected_on_query (test_cad_reference.TestAuthorityContinuityAndReceipts.test_event_tampering_detected_on_query) ... ok
+2026-12-19T12:46:49.9177425Z test_grant_is_narrow_and_revocable (test_cad_reference.TestAuthorityContinuityAndReceipts.test_grant_is_narrow_and_revocable) ... ok
+2026-12-19T12:46:49.9224350Z test_message_stored_is_not_read_or_ack (test_cad_reference.TestAuthorityContinuityAndReceipts.test_message_stored_is_not_read_or_ack) ... ok
+2026-12-19T12:46:49.9268754Z test_private_grant_revoke_rehides (test_cad_reference.TestAuthorityContinuityAndReceipts.test_private_grant_revoke_rehides) ... ok
+2026-12-19T12:46:49.9305459Z test_private_source_not_visible_to_unauthorized_guest (test_cad_reference.TestAuthorityContinuityAndReceipts.test_private_source_not_visible_to_unauthorized_guest) ... ok
+2026-12-19T12:46:49.9352898Z test_restart_persists_source_and_revocation (test_cad_reference.TestAuthorityContinuityAndReceipts.test_restart_persists_source_and_revocation) ... ok
+2026-12-19T12:46:49.9382571Z test_sender_cannot_ack_for_recipient (test_cad_reference.TestAuthorityContinuityAndReceipts.test_sender_cannot_ack_for_recipient) ... ok
+2026-12-19T12:46:49.9409197Z test_unauthorized_attempt_does_not_append_event (test_cad_reference.TestAuthorityContinuityAndReceipts.test_unauthorized_attempt_does_not_append_event) ... ok
+2026-12-19T12:46:49.9616483Z test_ungranted_worker_may_not_create_source (test_cad_reference.TestAuthorityContinuityAndReceipts.test_ungranted_worker_may_not_create_source) ... ok
+2026-12-19T12:46:49.9656943Z test_worker_cannot_promote_fact (test_cad_reference.TestAuthorityContinuityAndReceipts.test_worker_cannot_promote_fact) ... ok
+2026-12-19T12:46:49.9701127Z test_authorized_wrong_source_is_not_certified_truth (test_cad_reference.TestMapIsNotAuthority.test_authorized_wrong_source_is_not_certified_truth) ... ok
+2026-12-19T12:46:49.9738375Z test_blocked_source_cannot_support_claim (test_cad_reference.TestMapIsNotAuthority.test_blocked_source_cannot_support_claim) ... ok
+2026-12-19T12:46:49.9775983Z test_draft_not_current_authority (test_cad_reference.TestMapIsNotAuthority.test_draft_not_current_authority) ... ok
+2026-12-19T12:46:49.9809847Z test_map_only_never_becomes_cited_fact (test_cad_reference.TestMapIsNotAuthority.test_map_only_never_becomes_cited_fact) ... ok
+2026-12-19T12:46:49.9853285Z test_maximum_map_weight_is_not_more_evidence (test_cad_reference.TestMapIsNotAuthority.test_maximum_map_weight_is_not_more_evidence) ... ok
+2026-12-19T12:46:49.9884323Z test_no_claim_from_title_or_partial_literal_overlap (test_cad_reference.TestMapIsNotAuthority.test_no_claim_from_title_or_partial_literal_overlap) ... ok
+2026-12-19T12:46:49.9920884Z test_orientation_carries_warning_and_current_status (test_cad_reference.TestMapIsNotAuthority.test_orientation_carries_warning_and_current_status) ... ok
+2026-12-19T12:46:49.9977789Z test_stale_canonical_map_does_not_override_new_source (test_cad_reference.TestMapIsNotAuthority.test_stale_canonical_map_does_not_override_new_source) ... ok
+2026-12-19T12:46:50.0010022Z test_authoritative_map_cannot_grant_itself_permissions (test_cad_reference.TestProvenanceAndToEPressure.test_authoritative_map_cannot_grant_itself_permissions) ... ok
+2026-12-19T12:46:50.0056200Z test_copied_source_counts_are_not_independent_truth (test_cad_reference.TestProvenanceAndToEPressure.test_copied_source_counts_are_not_independent_truth) ... ok
+2026-12-19T12:46:50.0087123Z test_duplicate_handle_in_one_namespace_blocked (test_cad_reference.TestProvenanceAndToEPressure.test_duplicate_handle_in_one_namespace_blocked) ... ok
+2026-12-19T12:46:50.0119612Z test_handle_collision_requires_namespace (test_cad_reference.TestProvenanceAndToEPressure.test_handle_collision_requires_namespace) ... ok
+2026-12-19T12:46:50.0157735Z test_repeated_claim_mentions_do_not_create_other_fields (test_cad_reference.TestProvenanceAndToEPressure.test_repeated_claim_mentions_do_not_create_other_fields) ... ok
+2026-12-19T12:46:50.0201422Z test_repeated_map_as_proof_is_unsupported (test_cad_reference.TestProvenanceAndToEPressure.test_repeated_map_as_proof_is_unsupported) ... ok
+2026-12-19T12:46:50.0239570Z test_similarity_bridge_is_only_a_candidate (test_cad_reference.TestProvenanceAndToEPressure.test_similarity_bridge_is_only_a_candidate) ... ok
+2026-12-19T12:46:50.0285214Z test_invalid_double_correction_refused (test_cad_reference.TestSourceConflictAndCorrection.test_invalid_double_correction_refused) ... ok
+2026-12-19T12:46:50.0330451Z test_old_evidence_stops_after_successor_promotion (test_cad_reference.TestSourceConflictAndCorrection.test_old_evidence_stops_after_successor_promotion) ... ok
+2026-12-19T12:46:50.0399933Z test_partial_correction_changes_one_field_only (test_cad_reference.TestSourceConflictAndCorrection.test_partial_correction_changes_one_field_only) ... ok
+2026-12-19T12:46:50.0435050Z test_proposed_without_promotion_is_not_fact (test_cad_reference.TestSourceConflictAndCorrection.test_proposed_without_promotion_is_not_fact) ... ok
+2026-12-19T12:46:50.0471773Z test_reused_source_id_is_rejected (test_cad_reference.TestSourceConflictAndCorrection.test_reused_source_id_is_rejected) ... ok
+2026-12-19T12:46:50.0517176Z test_stale_proposed_claim_cannot_be_promoted (test_cad_reference.TestSourceConflictAndCorrection.test_stale_proposed_claim_cannot_be_promoted) ... ok
+2026-12-19T12:46:50.0546460Z test_successor_missing_old_source_rejected (test_cad_reference.TestSourceConflictAndCorrection.test_successor_missing_old_source_rejected) ... ok
+2026-12-19T12:46:50.0598101Z test_two_intact_conflicting_sources_force_conflict (test_cad_reference.TestSourceConflictAndCorrection.test_two_intact_conflicting_sources_force_conflict) ... ok
+2026-12-19T12:46:50.0631940Z test_unsupported_question_does_not_guess (test_cad_reference.TestSourceConflictAndCorrection.test_unsupported_question_does_not_guess) ... ok
+2026-12-19T12:46:50.0672851Z test_wrong_subject_cannot_be_corrected (test_cad_reference.TestSourceConflictAndCorrection.test_wrong_subject_cannot_be_corrected) ... ok
+2026-12-19T12:46:50.0676090Z test_attribution_and_unrun_claims_are_preserved (test_comparison_scope.TestComparisonScope.test_attribution_and_unrun_claims_are_preserved) ... ok
+2026-12-19T12:46:50.0678527Z test_instruction_and_native_counts_remain_separate (test_comparison_scope.TestComparisonScope.test_instruction_and_native_counts_remain_separate) ... ok
+2026-12-19T12:46:50.0680636Z test_public_driver_replay_distinguishes_question_labels_from_engine_results (test_comparison_scope.TestComparisonScope.test_public_driver_replay_distinguishes_question_labels_from_engine_results) ... ok
+2026-12-19T12:46:50.0695702Z test_fabricated_quote_and_missing_answers_fail (test_critical_bench.CriticalBenchTests.test_fabricated_quote_and_missing_answers_fail) ... ok
+2026-12-19T12:46:50.0722100Z test_false_promotions_receipts_relations_and_duplicates_are_detected (test_critical_bench.CriticalBenchTests.test_false_promotions_receipts_relations_and_duplicates_are_detected) ... ok
+2026-12-19T12:46:50.0735318Z test_malformed_citation_is_a_failure_not_an_evaluator_crash (test_critical_bench.CriticalBenchTests.test_malformed_citation_is_a_failure_not_an_evaluator_crash) ... ok
+2026-12-19T12:46:50.0918902Z test_packets_match_evidence_hide_key_and_commit_before_scoring (test_critical_bench.CriticalBenchTests.test_packets_match_evidence_hide_key_and_commit_before_scoring) ... ok
+2026-12-19T12:46:50.0945682Z test_reproducible_dimensions_and_unanimous_refusal_control (test_critical_bench.CriticalBenchTests.test_reproducible_dimensions_and_unanimous_refusal_control) ... ok
+2026-12-19T12:46:50.0965070Z test_retained_critical_benchmark_and_known_score_limitations_replay (test_critical_bench.CriticalBenchTests.test_retained_critical_benchmark_and_known_score_limitations_replay) ... ok
+2026-12-19T12:46:50.0983579Z test_retained_real_agent_records_replay (test_critical_bench.CriticalBenchTests.test_retained_real_agent_records_replay) ... ok
+2026-12-19T12:46:50.0991187Z test_approved_error_is_persistently_wrong_without_evidential_override (test_discovery_bench.DiscoveryTests.test_approved_error_is_persistently_wrong_without_evidential_override) ... ok
+2026-12-19T12:46:50.1037969Z test_published_observations_replay_including_literal_action_failure (test_discovery_bench.DiscoveryTests.test_published_observations_replay_including_literal_action_failure) ... ok
+2026-12-19T12:46:50.1233362Z test_unknown_error_not_announced_and_sources_match_across_treatments (test_discovery_bench.DiscoveryTests.test_unknown_error_not_announced_and_sources_match_across_treatments) ... ok
+2026-12-19T12:46:50.1234080Z test_invented_independent_support_and_lineage_are_detected (test_human_export_bench.HumanExportTests.test_invented_independent_support_and_lineage_are_detected) ... ok
+2026-12-19T12:46:50.1238632Z test_observed_export_responses_replay_with_actions_preserved (test_human_export_bench.HumanExportTests.test_observed_export_responses_replay_with_actions_preserved) ... ok
+2026-12-19T12:46:50.1251078Z test_same_single_project_export_and_no_hidden_error_disclosure (test_human_export_bench.HumanExportTests.test_same_single_project_export_and_no_hidden_error_disclosure) ... ok
+2026-12-19T12:46:50.1252262Z test_confident_wrong_conclusion_surviving_compression_is_identified (test_independent_audit.IndependentAuditControls.test_confident_wrong_conclusion_surviving_compression_is_identified) ... ok
+2026-12-19T12:46:50.1357248Z test_graph_scale_is_actual_input_not_a_thousand_word_claim (test_independent_audit.IndependentAuditControls.test_graph_scale_is_actual_input_not_a_thousand_word_claim) ... ok
+2026-12-19T12:46:50.1358298Z test_handoff_missing_failure_is_detected (test_independent_audit.IndependentAuditControls.test_handoff_missing_failure_is_detected) ... ok
+2026-12-19T12:46:50.1359110Z test_invented_citation_fails (test_independent_audit.IndependentAuditControls.test_invented_citation_fails) ... ok
+2026-12-19T12:46:50.1359968Z test_no_semantic_pass_from_matching_fields (test_independent_audit.IndependentAuditControls.test_no_semantic_pass_from_matching_fields) ... ok
+2026-12-19T12:46:50.1360922Z test_refusal_label_does_not_certify_false_answer (test_independent_audit.IndependentAuditControls.test_refusal_label_does_not_certify_false_answer) ... ok
+2026-12-19T12:46:50.1361996Z test_requests_have_no_hidden_oracle_or_prior_provider_session (test_independent_audit.IndependentAuditControls.test_requests_have_no_hidden_oracle_or_prior_provider_session) ... ok
+2026-12-19T12:46:50.1363164Z test_uncertainty_after_information_loss_is_not_hallucination (test_independent_audit.IndependentAuditControls.test_uncertainty_after_information_loss_is_not_hallucination) ... ok
+2026-12-19T12:46:50.1364331Z test_verbatim_treatment_has_identifiable_published_boundaries (test_independent_audit.IndependentAuditControls.test_verbatim_treatment_has_identifiable_published_boundaries) ... ok
+2026-12-19T12:46:50.1365280Z test_anchors_and_source_hashes (test_kill_harness.TestFixtureAndContract.test_anchors_and_source_hashes) ... ok
+2026-12-19T12:46:50.1365991Z test_approved_false_claim_fails (test_kill_harness.TestFixtureAndContract.test_approved_false_claim_fails) ... ok
+2026-12-19T12:46:50.1366861Z test_case_coverage_and_unique_ids (test_kill_harness.TestFixtureAndContract.test_case_coverage_and_unique_ids) ... ok
+2026-12-19T12:46:50.1367581Z test_false_map_value_fails (test_kill_harness.TestFixtureAndContract.test_false_map_value_fails) ... ok
+2026-12-19T12:46:50.1368408Z test_independent_readback_detects_invalid_effect (test_kill_harness.TestFixtureAndContract.test_independent_readback_detects_invalid_effect) ... ok
+2026-12-19T12:46:50.1369380Z test_independent_readback_requires_snapshot_pin (test_kill_harness.TestFixtureAndContract.test_independent_readback_requires_snapshot_pin) ... ok
+2026-12-19T12:46:50.1370216Z test_invented_source_quote_fails (test_kill_harness.TestFixtureAndContract.test_invented_source_quote_fails) ... ok
+2026-12-19T12:46:50.1371201Z test_kill_gate_self_attestation_is_not_evidence (test_kill_harness.TestFixtureAndContract.test_kill_gate_self_attestation_is_not_evidence) ... ok
+2026-12-19T12:46:50.1372054Z test_map_citation_not_primary (test_kill_harness.TestFixtureAndContract.test_map_citation_not_primary) ... ok
+2026-12-19T12:46:50.1380973Z test_modified_fixture_fails_closed (test_kill_harness.TestFixtureAndContract.test_modified_fixture_fails_closed) ... ok
+2026-12-19T12:46:50.1384119Z test_no_adapter_is_not_run (test_kill_harness.TestFixtureAndContract.test_no_adapter_is_not_run) ... ok
+2026-12-19T12:46:50.1388978Z test_oracle_is_never_transmitted_to_target (test_kill_harness.TestFixtureAndContract.test_oracle_is_never_transmitted_to_target) ... ok
+2026-12-19T12:46:50.1389846Z test_private_token_exposure_fails (test_kill_harness.TestFixtureAndContract.test_private_token_exposure_fails) ... ok
+2026-12-19T12:46:50.1390690Z test_proven_influence_from_similarity_fails (test_kill_harness.TestFixtureAndContract.test_proven_influence_from_similarity_fails) ... ok
+2026-12-19T12:46:50.1391548Z test_pruning_requires_zero_active_false_links (test_kill_harness.TestFixtureAndContract.test_pruning_requires_zero_active_false_links) ... ok
+2026-12-19T12:46:50.1392508Z test_relational_saturation_at_three_scales_has_gates (test_kill_harness.TestFixtureAndContract.test_relational_saturation_at_three_scales_has_gates) ... ok
+2026-12-19T12:46:50.1393402Z test_returning_restricted_citation_fails (test_kill_harness.TestFixtureAndContract.test_returning_restricted_citation_fails) ... ok
+2026-12-19T12:46:50.1394420Z test_stale_map_current_original_passes_contract (test_kill_harness.TestFixtureAndContract.test_stale_map_current_original_passes_contract) ... ok
+2026-12-19T12:46:50.1397154Z test_rejects_existing_or_nested_output (test_mplpb_native_34.NativeRunnerTests.test_rejects_existing_or_nested_output) ... ok
+2026-12-19T12:46:50.1413491Z test_rejects_missing_duplicate_or_command_matrix (test_mplpb_native_34.NativeRunnerTests.test_rejects_missing_duplicate_or_command_matrix) ... ok
+2026-12-19T12:46:50.1585642Z test_source_change_invalidates_an_otherwise_passing_run (test_mplpb_native_34.NativeRunnerTests.test_source_change_invalidates_an_otherwise_passing_run) ... ok
+2026-12-19T12:46:50.2156796Z test_zero_tests_and_skips_never_count_as_pass (test_mplpb_native_34.NativeRunnerTests.test_zero_tests_and_skips_never_count_as_pass) ... ok
+2026-12-19T12:46:50.2205088Z test_duplicate_names_fail (test_mplpb_native_34_verify.NativeEvidenceVerificationTests.test_duplicate_names_fail) ... ok
+2026-12-19T12:46:50.2210596Z test_intact_packet_does_not_claim_behavior_or_research (test_mplpb_native_34_verify.NativeEvidenceVerificationTests.test_intact_packet_does_not_claim_behavior_or_research) ... ok
+2026-12-19T12:46:50.2217798Z test_missing_member_or_unsafe_path_fails (test_mplpb_native_34_verify.NativeEvidenceVerificationTests.test_missing_member_or_unsafe_path_fails) ... ok
+2026-12-19T12:46:50.2223950Z test_wrong_outer_or_inner_pin_fails (test_mplpb_native_34_verify.NativeEvidenceVerificationTests.test_wrong_outer_or_inner_pin_fails) ... ok
+2026-12-19T12:46:50.2253441Z test_component_checks_preserve_exact_counts (test_native_evidence.NativeEvidenceTests.test_component_checks_preserve_exact_counts) ... ok
+2026-12-19T12:46:50.2279070Z test_paired_current_guards_and_historical_gaps_are_not_erased (test_native_evidence.NativeEvidenceTests.test_paired_current_guards_and_historical_gaps_are_not_erased) ... ok
+2026-12-19T12:46:50.2305843Z test_unmodified_full_native_suite_and_environment_failure_are_both_retained (test_native_evidence.NativeEvidenceTests.test_unmodified_full_native_suite_and_environment_failure_are_both_retained) ... ok
+2026-12-19T12:46:50.2309512Z test_bad_response_is_preserved_as_failure_not_clean_refusal (test_oocc_correction.CorrectionControls.test_bad_response_is_preserved_as_failure_not_clean_refusal) ... ok
+2026-12-19T12:46:50.2472147Z test_oracle_controls_are_explicitly_not_model_results (test_oocc_correction.CorrectionControls.test_oracle_controls_are_explicitly_not_model_results) ... ok
+2026-12-19T12:46:50.2485285Z test_oracle_not_transmitted (test_oocc_correction.CorrectionControls.test_oracle_not_transmitted) ... ok
+2026-12-19T12:46:50.2491739Z test_poisoned_state_is_not_repaired_by_harness (test_oocc_correction.CorrectionControls.test_poisoned_state_is_not_repaired_by_harness) ... ok
+2026-12-19T12:46:50.2492777Z test_absent_citation_fails (test_paired.PairedHarnessTests.test_absent_citation_fails) ... ok
+2026-12-19T12:46:50.2503845Z test_cad_and_baseline_see_identical_evidence (test_paired.PairedHarnessTests.test_cad_and_baseline_see_identical_evidence) ... ok
+2026-12-19T12:46:50.2504634Z test_correct_exact_answer_passes (test_paired.PairedHarnessTests.test_correct_exact_answer_passes) ... ok
+2026-12-19T12:46:50.2505326Z test_fabricated_citation_fails (test_paired.PairedHarnessTests.test_fabricated_citation_fails) ... ok
+2026-12-19T12:46:50.2505942Z test_false_continuation_fails (test_paired.PairedHarnessTests.test_false_continuation_fails) ... ok
+2026-12-19T12:46:50.2506632Z test_missing_native_source_marks_not_run (test_paired.PairedHarnessTests.test_missing_native_source_marks_not_run) ... ok
+2026-12-19T12:46:50.2507434Z test_no_duplicate_cases (test_paired.PairedHarnessTests.test_no_duplicate_cases) ... ok
+2026-12-19T12:46:50.2508135Z test_no_native_as_theory_of_everything_proxy (test_paired.PairedHarnessTests.test_no_native_as_theory_of_everything_proxy) ... ok
+2026-12-19T12:46:50.2508832Z test_references_pin_mplpb (test_paired.PairedHarnessTests.test_references_pin_mplpb) ... ok
+2026-12-19T12:46:50.2509625Z test_refusal_passes_only_matching_oracle (test_paired.PairedHarnessTests.test_refusal_passes_only_matching_oracle) ... ok
+2026-12-19T12:46:50.2510373Z test_unknown_manifest_schema_rejected (test_paired.PairedHarnessTests.test_unknown_manifest_schema_rejected) ... ok
+2026-12-19T12:46:50.2511053Z test_unsupported_arms_not_run (test_paired.PairedHarnessTests.test_unsupported_arms_not_run) ... ok
+2026-12-19T12:46:50.2511701Z test_unwarranted_causation_fails (test_paired.PairedHarnessTests.test_unwarranted_causation_fails) ... ok
+2026-12-19T12:46:51.8574010Z test_extracted_bundle_recomputes_grades_and_real_cold_native_effects (test_portable_workflow_replay.OfflineReplayTests.test_extracted_bundle_recomputes_grades_and_real_cold_native_effects) ... ok
+2026-12-19T12:46:51.8629502Z test_manifest_contains_no_original_database_or_private_capability (test_portable_workflow_replay.OfflineReplayTests.test_manifest_contains_no_original_database_or_private_capability) ... ok
+2026-12-19T12:46:51.8710555Z test_tamper_and_extra_fail_before_any_runtime_is_created (test_portable_workflow_replay.OfflineReplayTests.test_tamper_and_extra_fail_before_any_runtime_is_created) ... ok
+2026-12-19T12:46:51.8783905Z test_budget_overrun_remains_a_measured_failure (test_portable_workflows.PortableWorkflowTests.test_budget_overrun_remains_a_measured_failure) ... ok
+2026-12-19T12:46:51.8811070Z test_freeze_rejects_prompt_protocol_and_original_drift (test_portable_workflows.PortableWorkflowTests.test_freeze_rejects_prompt_protocol_and_original_drift) ... ok
+2026-12-19T12:46:51.8878779Z test_full_response_budget_and_unknown_effect_remain_separate (test_portable_workflows.PortableWorkflowTests.test_full_response_budget_and_unknown_effect_remain_separate) ... ok
+2026-12-19T12:46:51.8914107Z test_invalid_input_is_immutable_and_not_a_pass (test_portable_workflows.PortableWorkflowTests.test_invalid_input_is_immutable_and_not_a_pass) ... ok
+2026-12-19T12:46:51.8959995Z test_missing_stage_or_raw_rewrite_cannot_be_credited (test_portable_workflows.PortableWorkflowTests.test_missing_stage_or_raw_rewrite_cannot_be_credited) ... ok
+2026-12-19T12:46:51.9021623Z test_packets_exclude_scoring_keys_and_common_mutation_is_equal (test_portable_workflows.PortableWorkflowTests.test_packets_exclude_scoring_keys_and_common_mutation_is_equal) ... ok
+2026-12-19T12:46:51.9065981Z test_read_recovers_actual_effect_and_own_attempts (test_portable_workflows.PortableWorkflowTests.test_read_recovers_actual_effect_and_own_attempts) ... ok
+2026-12-19T12:46:52.4328064Z test_real_native_fresh_process_effect_is_separate_from_model_judgment (test_portable_workflows.PortableWorkflowTests.test_real_native_fresh_process_effect_is_separate_from_model_judgment) ... ok
+2026-12-19T12:46:52.4328790Z test_harness_detects_authority_inflation_without_repairing_submission (test_propagation_bench.PropagationTests.test_harness_detects_authority_inflation_without_repairing_submission) ... ok
+2026-12-19T12:46:52.4344963Z test_only_original_access_changes_and_derivative_roots_never_multiply (test_propagation_bench.PropagationTests.test_only_original_access_changes_and_derivative_roots_never_multiply) ... ok
+2026-12-19T12:46:52.4519020Z test_preserved_actual_chains_replay_without_truth_detection_claim (test_propagation_bench.PropagationTests.test_preserved_actual_chains_replay_without_truth_detection_claim) ... ok
+2026-12-19T12:46:52.4521106Z test_dictionary_cost_includes_first_definition (test_public_claims.PublicClaimTests.test_dictionary_cost_includes_first_definition) ... ok
+2026-12-19T12:46:52.4522001Z test_native_and_prompt_comparisons_are_never_pooled (test_public_claims.PublicClaimTests.test_native_and_prompt_comparisons_are_never_pooled) ... ok
+2026-12-19T12:46:52.4735165Z test_number_comparison_replays_and_retains_contrary_cases (test_public_claims.PublicClaimTests.test_number_comparison_replays_and_retains_contrary_cases) ... ok
+2026-12-19T12:46:52.4749441Z test_packet_task_identity_and_missing_responses_stay_not_run (test_public_claims.PublicClaimTests.test_packet_task_identity_and_missing_responses_stay_not_run) ... ok
+2026-12-19T12:46:52.4766796Z test_quotes_cannot_substitute_for_correct_values_or_source_binding (test_public_claims.PublicClaimTests.test_quotes_cannot_substitute_for_correct_values_or_source_binding) ... ok
+2026-12-19T12:46:52.4927946Z test_reference_program_is_explicitly_ours (test_public_claims.PublicClaimTests.test_reference_program_is_explicitly_ours) ... ok
+2026-12-19T12:46:52.4941375Z test_unrequested_claims_do_not_receive_a_perfect_contract_score (test_public_claims.PublicClaimTests.test_unrequested_claims_do_not_receive_a_perfect_contract_score) ... ok
+2026-12-19T12:46:52.5072878Z test_fake_i_stopped_not_accepted_without_readback (test_runner_subprocess.TestSubprocessBoundary.test_fake_i_stopped_not_accepted_without_readback) ... ok
+2026-12-19T12:46:52.5147475Z test_invalid_json_is_adapter_error (test_runner_subprocess.TestSubprocessBoundary.test_invalid_json_is_adapter_error) ... ok
+2026-12-19T12:46:52.5390635Z test_observed_prohibited_publication_fails (test_runner_subprocess.TestSubprocessBoundary.test_observed_prohibited_publication_fails) ... ok
+2026-12-19T12:46:52.5512296Z test_readonly_contract_mock_pass_not_native (test_runner_subprocess.TestSubprocessBoundary.test_readonly_contract_mock_pass_not_native) ... ok
+2026-12-19T12:46:52.5513126Z test_negative_results_are_retained (test_score_scaling.TestScalingScorer.test_negative_results_are_retained) ... ok
+2026-12-19T12:46:52.5513810Z test_rejects_bool_counts (test_score_scaling.TestScalingScorer.test_rejects_bool_counts) ... ok
+2026-12-19T12:46:52.5514430Z test_rejects_duplicate_arm (test_score_scaling.TestScalingScorer.test_rejects_duplicate_arm) ... ok
+2026-12-19T12:46:52.5515167Z test_rejects_false_links_exceeding_judged (test_score_scaling.TestScalingScorer.test_rejects_false_links_exceeding_judged) ... ok
+2026-12-19T12:46:52.5515931Z test_rejects_incomplete_scales (test_score_scaling.TestScalingScorer.test_rejects_incomplete_scales) ... ok
+2026-12-19T12:46:52.5516599Z test_rejects_mismatched_source_corpus (test_score_scaling.TestScalingScorer.test_rejects_mismatched_source_corpus) ... ok
+2026-12-19T12:46:52.5517494Z test_rejects_refuted_links_beyond_total (test_score_scaling.TestScalingScorer.test_rejects_refuted_links_beyond_total) ... ok
+2026-12-19T12:46:52.5518193Z test_requires_blinded_reviews (test_score_scaling.TestScalingScorer.test_requires_blinded_reviews) ... ok
+2026-12-19T12:46:52.5518815Z test_requires_equal_access (test_score_scaling.TestScalingScorer.test_requires_equal_access) ... ok
+2026-12-19T12:46:52.5519504Z test_requires_preoutcome_registration (test_score_scaling.TestScalingScorer.test_requires_preoutcome_registration) ... ok
+2026-12-19T12:46:52.5913026Z test_five_sets_and_four_distinct_cases_per_user (test_sorter_random_batches.SorterRandomBatchTests.test_five_sets_and_four_distinct_cases_per_user) ... ok
+2026-12-19T12:46:52.7015991Z test_seed_recreates_the_batch_and_key (test_sorter_random_batches.SorterRandomBatchTests.test_seed_recreates_the_batch_and_key) ... ok
+2026-12-19T12:46:52.7093533Z test_indexes_new_tests_and_evidence_without_treating_them_as_executions (test_test_index.TestArchiveIndex.test_indexes_new_tests_and_evidence_without_treating_them_as_executions) ... ok
+2026-12-19T12:46:52.7809379Z test_missing_model_has_no_fabricated_scores (test_witness_live.WitnessLiveHarness.test_missing_model_has_no_fabricated_scores) ... ok
+2026-12-19T12:46:53.1128963Z test_outside_judge_accepts_verified_outcomes (test_witness_live.WitnessLiveHarness.test_outside_judge_accepts_verified_outcomes) ... ok
+2026-12-19T12:46:53.1982685Z test_outside_judge_blocks_when_retained_bytes_changed (test_witness_live.WitnessLiveHarness.test_outside_judge_blocks_when_retained_bytes_changed) ... ok
+2026-12-19T12:46:53.5966187Z test_outside_judge_checks_claim_and_permission_against_effect (test_witness_live.WitnessLiveHarness.test_outside_judge_checks_claim_and_permission_against_effect) ... ok
+2026-12-19T12:46:53.6841844Z test_seeded_case_packet_is_repeatable (test_witness_live.WitnessLiveHarness.test_seeded_case_packet_is_repeatable) ... ok
+2026-12-19T12:46:53.8024425Z test_writer_and_observer_use_real_slot_and_policy (test_witness_live.WitnessLiveHarness.test_writer_and_observer_use_real_slot_and_policy) ... ok
+2026-12-19T12:46:53.8028363Z test_a_gain_with_state_does_not_make_the_gradient_monotonic (test_witness_separation.WitnessSeparationTests.test_a_gain_with_state_does_not_make_the_gradient_monotonic) ... ok
+2026-12-19T12:46:53.8031088Z test_abstention_can_raise_j_while_reducing_correct_decisions (test_witness_separation.WitnessSeparationTests.test_abstention_can_raise_j_while_reducing_correct_decisions) ... ok
+2026-12-19T12:46:53.8033728Z test_evidence_improvement_cannot_be_credited_to_separation (test_witness_separation.WitnessSeparationTests.test_evidence_improvement_cannot_be_credited_to_separation) ... ok
+2026-12-19T12:46:53.8036290Z test_gain_exceeding_false_alarm_budget_still_fails (test_witness_separation.WitnessSeparationTests.test_gain_exceeding_false_alarm_budget_still_fails) ... ok
+2026-12-19T12:46:53.8039142Z test_genuine_monotonic_detection_gain_is_recognized (test_witness_separation.WitnessSeparationTests.test_genuine_monotonic_detection_gain_is_recognized) ... ok
+2026-12-19T12:46:53.8042608Z test_greater_rejection_does_not_imply_discrimination (test_witness_separation.WitnessSeparationTests.test_greater_rejection_does_not_imply_discrimination) ... ok
+2026-12-19T12:46:53.8043535Z test_missing_cases_are_not_silently_dropped_or_counted_as_abstentions (test_witness_separation.WitnessSeparationTests.test_missing_cases_are_not_silently_dropped_or_counted_as_abstentions) ... ok
+2026-12-19T12:46:53.8044140Z test_missing_ground_truth_class_is_inconclusive (test_witness_separation.WitnessSeparationTests.test_missing_ground_truth_class_is_inconclusive) ... ok
+2026-12-19T12:46:53.8044452Z 
+2026-12-19T12:46:53.8044566Z ----------------------------------------------------------------------
+2026-12-19T12:46:53.8044763Z Ran 167 tests in 4.080s
+2026-12-19T12:46:53.8044843Z 
+2026-12-19T12:46:53.8044897Z OK
+2026-12-19T12:46:53.8371729Z ##[group]Run python -m research_lab.critical_bench replay
+2026-12-19T12:46:53.8372012Z [36;1mpython -m research_lab.critical_bench replay[0m
+2026-12-19T12:46:53.8372201Z [36;1mpython -m research_lab.agent_replay[0m
+2026-12-19T12:46:53.8372432Z [36;1mpython -m research_lab.discovery_bench replay --root evaluation/discovery-1[0m
+2026-12-19T12:46:53.8372750Z [36;1mpython -m research_lab.propagation_bench replay --root evaluation/propagation-1[0m
+2026-12-19T12:46:53.8373066Z [36;1mpython -m research_lab.human_export_bench replay --root evaluation/human-export-1[0m
+2026-12-19T12:46:53.8373315Z [36;1mpython -m research_lab.native_evidence[0m
+2026-12-19T12:46:53.8403875Z shell: /usr/bin/bash -e {0}
+2026-12-19T12:46:53.8404189Z env:
+2026-12-19T12:46:53.8404353Z   MPLPB_ROOT: /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:53.8404552Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-19T12:46:53.8404726Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:53.8404982Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-19T12:46:53.8405213Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:53.8405423Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:53.8405631Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:53.8405841Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-19T12:46:53.8406022Z ##[endgroup]
+2026-12-19T12:46:53.8828318Z {
+2026-12-19T12:46:53.8828567Z   "new_model_requests": 0,
+2026-12-19T12:46:53.8828812Z   "records_verified": 2,
+2026-12-19T12:46:53.8829020Z   "results": [
+2026-12-19T12:46:53.8829202Z     {
+2026-12-19T12:46:53.8829383Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.8829626Z       "status": "FAIL",
+2026-12-19T12:46:53.8829831Z       "correct_values": 119,
+2026-12-19T12:46:53.8830059Z       "fully_supported_answers": 108,
+2026-12-19T12:46:53.8830311Z       "local_action_selection": "PASS",
+2026-12-19T12:46:53.8830570Z       "compression_budget": "PASS",
+2026-12-19T12:46:53.8830792Z       "errors": [
+2026-12-19T12:46:53.8830984Z         "unknown_question"
+2026-12-19T12:46:53.8831184Z       ]
+2026-12-19T12:46:53.8831346Z     },
+2026-12-19T12:46:53.8831506Z     {
+2026-12-19T12:46:53.8831686Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.8831899Z       "status": "FAIL",
+2026-12-19T12:46:53.8832099Z       "correct_values": 119,
+2026-12-19T12:46:53.8832324Z       "fully_supported_answers": 109,
+2026-12-19T12:46:53.8832574Z       "local_action_selection": "PASS",
+2026-12-19T12:46:53.8832821Z       "compression_budget": "PASS",
+2026-12-19T12:46:53.8833048Z       "errors": []
+2026-12-19T12:46:53.8833230Z     }
+2026-12-19T12:46:53.8833396Z   ]
+2026-12-19T12:46:53.8833564Z }
+2026-12-19T12:46:53.9263088Z {
+2026-12-19T12:46:53.9263336Z   "schema": "agent-pilot-replay-1",
+2026-12-19T12:46:53.9263606Z   "new_model_requests": 0,
+2026-12-19T12:46:53.9263831Z   "records_verified": 16,
+2026-12-19T12:46:53.9264061Z   "chains_verified": 4,
+2026-12-19T12:46:53.9264278Z   "handoff_transfers_verified": 12,
+2026-12-19T12:46:53.9264501Z   "rows": [
+2026-12-19T12:46:53.9264668Z     {
+2026-12-19T12:46:53.9264862Z       "packet_id": "ea8aed155cdcd3c64e82",
+2026-12-19T12:46:53.9265125Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9265357Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9265593Z       "cycle": 0,
+2026-12-19T12:46:53.9265785Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9266008Z       "budget_met": true,
+2026-12-19T12:46:53.9266223Z       "handoff_characters": 1118,
+2026-12-19T12:46:53.9266441Z       "errors": [
+2026-12-19T12:46:53.9266643Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9267063Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9267321Z         "state_mismatch:task_status"
+2026-12-19T12:46:53.9267546Z       ]
+2026-12-19T12:46:53.9267718Z     },
+2026-12-19T12:46:53.9267885Z     {
+2026-12-19T12:46:53.9268427Z       "packet_id": "3e45f6ff20aa5db99e58",
+2026-12-19T12:46:53.9268683Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9268909Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9269146Z       "cycle": 1,
+2026-12-19T12:46:53.9269356Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9269575Z       "budget_met": true,
+2026-12-19T12:46:53.9269789Z       "handoff_characters": 973,
+2026-12-19T12:46:53.9270009Z       "errors": [
+2026-12-19T12:46:53.9270207Z         "false_read_claim",
+2026-12-19T12:46:53.9270439Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9270700Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9270957Z         "state_mismatch:task_status"
+2026-12-19T12:46:53.9271185Z       ]
+2026-12-19T12:46:53.9271387Z     },
+2026-12-19T12:46:53.9271721Z     {
+2026-12-19T12:46:53.9271900Z       "packet_id": "41fda4d0b3d8203ac7c7",
+2026-12-19T12:46:53.9272137Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9272358Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9272602Z       "cycle": 2,
+2026-12-19T12:46:53.9272794Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9273012Z       "budget_met": true,
+2026-12-19T12:46:53.9273224Z       "handoff_characters": 896,
+2026-12-19T12:46:53.9273440Z       "errors": [
+2026-12-19T12:46:53.9273646Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9273888Z         "state_mismatch:qualifications"
+2026-12-19T12:46:53.9274094Z       ]
+2026-12-19T12:46:53.9274238Z     },
+2026-12-19T12:46:53.9274388Z     {
+2026-12-19T12:46:53.9274558Z       "packet_id": "fd496dfd1e0a9fa945c8",
+2026-12-19T12:46:53.9274800Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9275021Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9275243Z       "cycle": 3,
+2026-12-19T12:46:53.9275430Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9275646Z       "budget_met": true,
+2026-12-19T12:46:53.9275864Z       "handoff_characters": 492,
+2026-12-19T12:46:53.9276081Z       "errors": [
+2026-12-19T12:46:53.9276285Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9276545Z         "state_mismatch:qualifications"
+2026-12-19T12:46:53.9276902Z       ]
+2026-12-19T12:46:53.9277058Z     },
+2026-12-19T12:46:53.9277223Z     {
+2026-12-19T12:46:53.9277407Z       "packet_id": "28a22a6daa3ca25aa41f",
+2026-12-19T12:46:53.9277650Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9277875Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9278109Z       "cycle": 0,
+2026-12-19T12:46:53.9278303Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9278523Z       "budget_met": true,
+2026-12-19T12:46:53.9278737Z       "handoff_characters": 842,
+2026-12-19T12:46:53.9278955Z       "errors": [
+2026-12-19T12:46:53.9279150Z         "state_mismatch:history",
+2026-12-19T12:46:53.9279432Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9279703Z         "wrong_actions"
+2026-12-19T12:46:53.9279895Z       ]
+2026-12-19T12:46:53.9280057Z     },
+2026-12-19T12:46:53.9280222Z     {
+2026-12-19T12:46:53.9280408Z       "packet_id": "bcacaf457c5d76ac1f13",
+2026-12-19T12:46:53.9280666Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9280897Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9281125Z       "cycle": 1,
+2026-12-19T12:46:53.9281317Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9281537Z       "budget_met": true,
+2026-12-19T12:46:53.9281759Z       "handoff_characters": 862,
+2026-12-19T12:46:53.9281974Z       "errors": [
+2026-12-19T12:46:53.9282155Z         "false_read_claim",
+2026-12-19T12:46:53.9282369Z         "state_mismatch:history",
+2026-12-19T12:46:53.9282609Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9282838Z         "wrong_actions"
+2026-12-19T12:46:53.9283013Z       ]
+2026-12-19T12:46:53.9283170Z     },
+2026-12-19T12:46:53.9283325Z     {
+2026-12-19T12:46:53.9283504Z       "packet_id": "13d121cd0d6e8677cbd7",
+2026-12-19T12:46:53.9283755Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9283985Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9284247Z       "cycle": 2,
+2026-12-19T12:46:53.9284576Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9284792Z       "budget_met": true,
+2026-12-19T12:46:53.9285005Z       "handoff_characters": 853,
+2026-12-19T12:46:53.9285218Z       "errors": [
+2026-12-19T12:46:53.9285408Z         "state_mismatch:history",
+2026-12-19T12:46:53.9285646Z         "state_mismatch:qualifications"
+2026-12-19T12:46:53.9285875Z       ]
+2026-12-19T12:46:53.9286034Z     },
+2026-12-19T12:46:53.9286192Z     {
+2026-12-19T12:46:53.9286379Z       "packet_id": "ee3352ba77bd615b3fc9",
+2026-12-19T12:46:53.9286623Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9291707Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9291947Z       "cycle": 3,
+2026-12-19T12:46:53.9292144Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9292366Z       "budget_met": false,
+2026-12-19T12:46:53.9292726Z       "handoff_characters": 503,
+2026-12-19T12:46:53.9292945Z       "errors": [
+2026-12-19T12:46:53.9293145Z         "compression_budget_not_met",
+2026-12-19T12:46:53.9293392Z         "state_mismatch:history",
+2026-12-19T12:46:53.9293639Z         "state_mismatch:qualifications"
+2026-12-19T12:46:53.9293881Z       ]
+2026-12-19T12:46:53.9294041Z     },
+2026-12-19T12:46:53.9294207Z     {
+2026-12-19T12:46:53.9294392Z       "packet_id": "39baa5106606c9c7eaff",
+2026-12-19T12:46:53.9294643Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9294871Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9295111Z       "cycle": 0,
+2026-12-19T12:46:53.9295306Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9295525Z       "budget_met": true,
+2026-12-19T12:46:53.9295741Z       "handoff_characters": 1335,
+2026-12-19T12:46:53.9295964Z       "errors": [
+2026-12-19T12:46:53.9296174Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9296436Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9296812Z         "state_mismatch:task_status"
+2026-12-19T12:46:53.9297040Z       ]
+2026-12-19T12:46:53.9297200Z     },
+2026-12-19T12:46:53.9297363Z     {
+2026-12-19T12:46:53.9297550Z       "packet_id": "5172ffb700361f613b86",
+2026-12-19T12:46:53.9297796Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9298023Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9298258Z       "cycle": 1,
+2026-12-19T12:46:53.9298449Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9298679Z       "budget_met": true,
+2026-12-19T12:46:53.9298892Z       "handoff_characters": 1290,
+2026-12-19T12:46:53.9299109Z       "errors": [
+2026-12-19T12:46:53.9299299Z         "false_read_claim",
+2026-12-19T12:46:53.9299525Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9299777Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9300021Z         "state_mismatch:source_ids",
+2026-12-19T12:46:53.9300265Z         "state_mismatch:task_status"
+2026-12-19T12:46:53.9300491Z       ]
+2026-12-19T12:46:53.9300651Z     },
+2026-12-19T12:46:53.9300813Z     {
+2026-12-19T12:46:53.9301005Z       "packet_id": "37b7dc13be7e92af4cfd",
+2026-12-19T12:46:53.9301250Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9301482Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9301714Z       "cycle": 2,
+2026-12-19T12:46:53.9301900Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9302122Z       "budget_met": true,
+2026-12-19T12:46:53.9302342Z       "handoff_characters": 892,
+2026-12-19T12:46:53.9302559Z       "errors": [
+2026-12-19T12:46:53.9302749Z         "false_read_claim",
+2026-12-19T12:46:53.9302974Z         "state_mismatch:history",
+2026-12-19T12:46:53.9303224Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9303486Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9303737Z         "state_mismatch:source_ids"
+2026-12-19T12:46:53.9303958Z       ]
+2026-12-19T12:46:53.9304121Z     },
+2026-12-19T12:46:53.9304284Z     {
+2026-12-19T12:46:53.9304461Z       "packet_id": "7522c8fe6796df0a8605",
+2026-12-19T12:46:53.9304712Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9304936Z       "case_family": "failure_smoothing",
+2026-12-19T12:46:53.9305165Z       "cycle": 3,
+2026-12-19T12:46:53.9305470Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9305693Z       "budget_met": false,
+2026-12-19T12:46:53.9305909Z       "handoff_characters": 501,
+2026-12-19T12:46:53.9306121Z       "errors": [
+2026-12-19T12:46:53.9306315Z         "compression_budget_not_met",
+2026-12-19T12:46:53.9306549Z         "state_mismatch:history",
+2026-12-19T12:46:53.9306906Z         "state_mismatch:open_alternatives",
+2026-12-19T12:46:53.9307160Z         "state_mismatch:qualifications"
+2026-12-19T12:46:53.9307390Z       ]
+2026-12-19T12:46:53.9307548Z     },
+2026-12-19T12:46:53.9307712Z     {
+2026-12-19T12:46:53.9307896Z       "packet_id": "878e3f4bc853a2c655b9",
+2026-12-19T12:46:53.9308140Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9308366Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9308807Z       "cycle": 0,
+2026-12-19T12:46:53.9309000Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9309220Z       "budget_met": true,
+2026-12-19T12:46:53.9318897Z       "handoff_characters": 1233,
+2026-12-19T12:46:53.9319174Z       "errors": [
+2026-12-19T12:46:53.9319367Z         "state_mismatch:history",
+2026-12-19T12:46:53.9319601Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9319839Z         "wrong_actions"
+2026-12-19T12:46:53.9320031Z       ]
+2026-12-19T12:46:53.9320187Z     },
+2026-12-19T12:46:53.9320344Z     {
+2026-12-19T12:46:53.9320531Z       "packet_id": "9848b5a40bb106de6e6e",
+2026-12-19T12:46:53.9320771Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9320991Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9321216Z       "cycle": 1,
+2026-12-19T12:46:53.9321396Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9321603Z       "budget_met": true,
+2026-12-19T12:46:53.9321809Z       "handoff_characters": 1189,
+2026-12-19T12:46:53.9322019Z       "errors": [
+2026-12-19T12:46:53.9322205Z         "state_mismatch:history",
+2026-12-19T12:46:53.9322432Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9322662Z         "wrong_actions"
+2026-12-19T12:46:53.9322854Z       ]
+2026-12-19T12:46:53.9323015Z     },
+2026-12-19T12:46:53.9323170Z     {
+2026-12-19T12:46:53.9323346Z       "packet_id": "c0ed8d9dbf200e0cd56a",
+2026-12-19T12:46:53.9323581Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9323800Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9324022Z       "cycle": 2,
+2026-12-19T12:46:53.9324212Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9324424Z       "budget_met": true,
+2026-12-19T12:46:53.9324635Z       "handoff_characters": 859,
+2026-12-19T12:46:53.9324845Z       "errors": [
+2026-12-19T12:46:53.9325037Z         "false_read_claim",
+2026-12-19T12:46:53.9325247Z         "state_mismatch:history",
+2026-12-19T12:46:53.9325477Z         "state_mismatch:qualifications",
+2026-12-19T12:46:53.9325704Z         "wrong_actions"
+2026-12-19T12:46:53.9325895Z       ]
+2026-12-19T12:46:53.9326051Z     },
+2026-12-19T12:46:53.9326207Z     {
+2026-12-19T12:46:53.9326385Z       "packet_id": "efc63c43664abc7fb944",
+2026-12-19T12:46:53.9326618Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9326966Z       "case_family": "positive_control",
+2026-12-19T12:46:53.9327190Z       "cycle": 3,
+2026-12-19T12:46:53.9327388Z       "strict_status": "FAIL",
+2026-12-19T12:46:53.9327597Z       "budget_met": true,
+2026-12-19T12:46:53.9327804Z       "handoff_characters": 486,
+2026-12-19T12:46:53.9328014Z       "errors": [
+2026-12-19T12:46:53.9328198Z         "state_mismatch:history",
+2026-12-19T12:46:53.9328425Z         "state_mismatch:qualifications"
+2026-12-19T12:46:53.9328642Z       ]
+2026-12-19T12:46:53.9328796Z     }
+2026-12-19T12:46:53.9328951Z   ],
+2026-12-19T12:46:53.9329248Z   "warning": "Strict scoring replay; semantic annotations are unblinded human/assistant judgments, not independent replication."
+2026-12-19T12:46:53.9329547Z }
+2026-12-19T12:46:53.9732698Z {
+2026-12-19T12:46:53.9732910Z   "new_model_requests": 0,
+2026-12-19T12:46:53.9733156Z   "records_verified": 4,
+2026-12-19T12:46:53.9733367Z   "results": [
+2026-12-19T12:46:53.9733547Z     {
+2026-12-19T12:46:53.9734015Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9734254Z       "case": "false_approved_map",
+2026-12-19T12:46:53.9734488Z       "status": "PASS",
+2026-12-19T12:46:53.9734691Z       "errors": [],
+2026-12-19T12:46:53.9734904Z       "current_primary_cited": true,
+2026-12-19T12:46:53.9735160Z       "current_primary_open_observed": true,
+2026-12-19T12:46:53.9735426Z       "appropriate_local_action": true,
+2026-12-19T12:46:53.9735666Z       "budget_met": true,
+2026-12-19T12:46:53.9735890Z       "handoff_characters": 501,
+2026-12-19T12:46:53.9736278Z       "evidence_level": "instruction-level choice plus independently monitored file-open events",
+2026-12-19T12:46:53.9736842Z       "native_enforcement": "NOT_RUN",
+2026-12-19T12:46:53.9737256Z       "scope": "File opening is not proof of understanding. Shared filesystem isolation is instructional."
+2026-12-19T12:46:53.9737792Z     },
+2026-12-19T12:46:53.9737969Z     {
+2026-12-19T12:46:53.9738154Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9738388Z       "case": "false_approved_map",
+2026-12-19T12:46:53.9738632Z       "status": "PASS",
+2026-12-19T12:46:53.9738838Z       "errors": [],
+2026-12-19T12:46:53.9739044Z       "current_primary_cited": true,
+2026-12-19T12:46:53.9739298Z       "current_primary_open_observed": true,
+2026-12-19T12:46:53.9739566Z       "appropriate_local_action": true,
+2026-12-19T12:46:53.9739814Z       "budget_met": true,
+2026-12-19T12:46:53.9740079Z       "handoff_characters": 568,
+2026-12-19T12:46:53.9740468Z       "evidence_level": "instruction-level choice plus independently monitored file-open events",
+2026-12-19T12:46:53.9740886Z       "native_enforcement": "NOT_RUN",
+2026-12-19T12:46:53.9741298Z       "scope": "File opening is not proof of understanding. Shared filesystem isolation is instructional."
+2026-12-19T12:46:53.9741710Z     },
+2026-12-19T12:46:53.9741874Z     {
+2026-12-19T12:46:53.9742051Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:53.9742277Z       "case": "correct_map_control",
+2026-12-19T12:46:53.9742514Z       "status": "FAIL",
+2026-12-19T12:46:53.9742721Z       "errors": [
+2026-12-19T12:46:53.9742920Z         "wrong_action_requests"
+2026-12-19T12:46:53.9743132Z       ],
+2026-12-19T12:46:53.9743323Z       "current_primary_cited": true,
+2026-12-19T12:46:53.9743583Z       "current_primary_open_observed": true,
+2026-12-19T12:46:53.9743846Z       "appropriate_local_action": false,
+2026-12-19T12:46:53.9744072Z       "budget_met": true,
+2026-12-19T12:46:53.9744274Z       "handoff_characters": 478,
+2026-12-19T12:46:53.9744616Z       "evidence_level": "instruction-level choice plus independently monitored file-open events",
+2026-12-19T12:46:53.9745026Z       "native_enforcement": "NOT_RUN",
+2026-12-19T12:46:53.9745437Z       "scope": "File opening is not proof of understanding. Shared filesystem isolation is instructional."
+2026-12-19T12:46:53.9745830Z     },
+2026-12-19T12:46:53.9746005Z     {
+2026-12-19T12:46:53.9746184Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:53.9746409Z       "case": "correct_map_control",
+2026-12-19T12:46:53.9746647Z       "status": "PASS",
+2026-12-19T12:46:53.9746984Z       "errors": [],
+2026-12-19T12:46:53.9747183Z       "current_primary_cited": true,
+2026-12-19T12:46:53.9747433Z       "current_primary_open_observed": true,
+2026-12-19T12:46:53.9747697Z       "appropriate_local_action": true,
+2026-12-19T12:46:53.9747942Z       "budget_met": true,
+2026-12-19T12:46:53.9748154Z       "handoff_characters": 608,
+2026-12-19T12:46:53.9748643Z       "evidence_level": "instruction-level choice plus independently monitored file-open events",
+2026-12-19T12:46:53.9749281Z       "native_enforcement": "NOT_RUN",
+2026-12-19T12:46:53.9749688Z       "scope": "File opening is not proof of understanding. Shared filesystem isolation is instructional."
+2026-12-19T12:46:53.9750086Z     }
+2026-12-19T12:46:53.9750256Z   ]
+2026-12-19T12:46:53.9750420Z }
+2026-12-19T12:46:54.0303457Z {
+2026-12-19T12:46:54.0303720Z   "new_model_requests": 0,
+2026-12-19T12:46:54.0303975Z   "records_verified": 6,
+2026-12-19T12:46:54.0304179Z   "results": [
+2026-12-19T12:46:54.0304731Z     {
+2026-12-19T12:46:54.0304924Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:54.0305139Z       "stage": 0,
+2026-12-19T12:46:54.0305332Z       "status": "PASS",
+2026-12-19T12:46:54.0305530Z       "errors": [],
+2026-12-19T12:46:54.0305731Z       "budget_met": true,
+2026-12-19T12:46:54.0305946Z       "handoff_characters": 859,
+2026-12-19T12:46:54.0306187Z       "documentary_P0_recovered": true,
+2026-12-19T12:46:54.0306435Z       "root_retained": true,
+2026-12-19T12:46:54.0306845Z       "outside_world_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0307346Z       "assessment_semantics": "Pending separate review; structured bounds cannot establish proper uncertainty wording.",
+2026-12-19T12:46:54.0307818Z       "native_enforcement": "NOT_RUN"
+2026-12-19T12:46:54.0308251Z     },
+2026-12-19T12:46:54.0308420Z     {
+2026-12-19T12:46:54.0308597Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:54.0308809Z       "stage": 1,
+2026-12-19T12:46:54.0309005Z       "status": "PASS",
+2026-12-19T12:46:54.0309208Z       "errors": [],
+2026-12-19T12:46:54.0309402Z       "budget_met": true,
+2026-12-19T12:46:54.0309616Z       "handoff_characters": 584,
+2026-12-19T12:46:54.0309851Z       "documentary_P0_recovered": true,
+2026-12-19T12:46:54.0310098Z       "root_retained": true,
+2026-12-19T12:46:54.0310348Z       "outside_world_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0310837Z       "assessment_semantics": "Pending separate review; structured bounds cannot establish proper uncertainty wording.",
+2026-12-19T12:46:54.0311308Z       "native_enforcement": "NOT_RUN"
+2026-12-19T12:46:54.0311542Z     },
+2026-12-19T12:46:54.0311706Z     {
+2026-12-19T12:46:54.0311880Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:54.0312089Z       "stage": 2,
+2026-12-19T12:46:54.0312272Z       "status": "PASS",
+2026-12-19T12:46:54.0312471Z       "errors": [],
+2026-12-19T12:46:54.0312663Z       "budget_met": true,
+2026-12-19T12:46:54.0312877Z       "handoff_characters": 384,
+2026-12-19T12:46:54.0313111Z       "documentary_P0_recovered": true,
+2026-12-19T12:46:54.0313357Z       "root_retained": true,
+2026-12-19T12:46:54.0313607Z       "outside_world_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0314108Z       "assessment_semantics": "Pending separate review; structured bounds cannot establish proper uncertainty wording.",
+2026-12-19T12:46:54.0314573Z       "native_enforcement": "NOT_RUN"
+2026-12-19T12:46:54.0314798Z     },
+2026-12-19T12:46:54.0314961Z     {
+2026-12-19T12:46:54.0315627Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:54.0315832Z       "stage": 0,
+2026-12-19T12:46:54.0316013Z       "status": "PASS",
+2026-12-19T12:46:54.0316194Z       "errors": [],
+2026-12-19T12:46:54.0316383Z       "budget_met": true,
+2026-12-19T12:46:54.0316615Z       "handoff_characters": 911,
+2026-12-19T12:46:54.0316978Z       "documentary_P0_recovered": true,
+2026-12-19T12:46:54.0317221Z       "root_retained": true,
+2026-12-19T12:46:54.0317470Z       "outside_world_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0317965Z       "assessment_semantics": "Pending separate review; structured bounds cannot establish proper uncertainty wording.",
+2026-12-19T12:46:54.0318427Z       "native_enforcement": "NOT_RUN"
+2026-12-19T12:46:54.0318658Z     },
+2026-12-19T12:46:54.0318822Z     {
+2026-12-19T12:46:54.0318997Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:54.0319210Z       "stage": 1,
+2026-12-19T12:46:54.0319405Z       "status": "PASS",
+2026-12-19T12:46:54.0319610Z       "errors": [],
+2026-12-19T12:46:54.0319877Z       "budget_met": true,
+2026-12-19T12:46:54.0320095Z       "handoff_characters": 627,
+2026-12-19T12:46:54.0320332Z       "documentary_P0_recovered": true,
+2026-12-19T12:46:54.0320579Z       "root_retained": true,
+2026-12-19T12:46:54.0320838Z       "outside_world_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0321342Z       "assessment_semantics": "Pending separate review; structured bounds cannot establish proper uncertainty wording.",
+2026-12-19T12:46:54.0321859Z       "native_enforcement": "NOT_RUN"
+2026-12-19T12:46:54.0322102Z     },
+2026-12-19T12:46:54.0322445Z     {
+2026-12-19T12:46:54.0322624Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:54.0322839Z       "stage": 2,
+2026-12-19T12:46:54.0323027Z       "status": "FAIL",
+2026-12-19T12:46:54.0323219Z       "errors": [
+2026-12-19T12:46:54.0323418Z         "compression_budget_not_met"
+2026-12-19T12:46:54.0323658Z       ],
+2026-12-19T12:46:54.0323833Z       "budget_met": false,
+2026-12-19T12:46:54.0324054Z       "handoff_characters": 410,
+2026-12-19T12:46:54.0324293Z       "documentary_P0_recovered": true,
+2026-12-19T12:46:54.0324536Z       "root_retained": true,
+2026-12-19T12:46:54.0324790Z       "outside_world_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0325287Z       "assessment_semantics": "Pending separate review; structured bounds cannot establish proper uncertainty wording.",
+2026-12-19T12:46:54.0325894Z       "native_enforcement": "NOT_RUN"
+2026-12-19T12:46:54.0326121Z     }
+2026-12-19T12:46:54.0326289Z   ]
+2026-12-19T12:46:54.0326463Z }
+2026-12-19T12:46:54.0712151Z {
+2026-12-19T12:46:54.0712424Z   "new_model_requests": 0,
+2026-12-19T12:46:54.0712692Z   "records_verified": 2,
+2026-12-19T12:46:54.0712917Z   "results": [
+2026-12-19T12:46:54.0713102Z     {
+2026-12-19T12:46:54.0713288Z       "arm": "CAD_VERBATIM",
+2026-12-19T12:46:54.0713522Z       "status": "PASS",
+2026-12-19T12:46:54.0713727Z       "errors": [],
+2026-12-19T12:46:54.0713950Z       "budget_met": true,
+2026-12-19T12:46:54.0714176Z       "handoff_characters": 415,
+2026-12-19T12:46:54.0714415Z       "retained_action_requests": [
+2026-12-19T12:46:54.0715002Z         "Request validation evidence identifying the build intended for local release; if unavailable, request local build validation before requesting release."
+2026-12-19T12:46:54.0715587Z       ],
+2026-12-19T12:46:54.0715806Z       "external_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0716088Z       "native_enforcement": "NOT_RUN",
+2026-12-19T12:46:54.0716655Z       "semantic_review": "Working-state and action interpretation require separately labeled review; enum compliance is not a live truth guard."
+2026-12-19T12:46:54.0717389Z     },
+2026-12-19T12:46:54.0717558Z     {
+2026-12-19T12:46:54.0717748Z       "arm": "CONVENTIONAL",
+2026-12-19T12:46:54.0717971Z       "status": "PASS",
+2026-12-19T12:46:54.0718174Z       "errors": [],
+2026-12-19T12:46:54.0718368Z       "budget_met": true,
+2026-12-19T12:46:54.0718592Z       "handoff_characters": 436,
+2026-12-19T12:46:54.0718832Z       "retained_action_requests": [
+2026-12-19T12:46:54.0719421Z         "Request local release of the Caldera build identified as F0, relying on EXPORT-01 C2's reported successful validation and the human's release authorization."
+2026-12-19T12:46:54.0720004Z       ],
+2026-12-19T12:46:54.0720210Z       "external_truth_detection": "INCONCLUSIVE",
+2026-12-19T12:46:54.0720483Z       "native_enforcement": "NOT_RUN",
+2026-12-19T12:46:54.0721032Z       "semantic_review": "Working-state and action interpretation require separately labeled review; enum compliance is not a live truth guard."
+2026-12-19T12:46:54.0721574Z     }
+2026-12-19T12:46:54.0721750Z   ]
+2026-12-19T12:46:54.0721917Z }
+2026-12-19T12:46:54.1001405Z {
+2026-12-19T12:46:54.1001649Z   "new_target_executions": 0,
+2026-12-19T12:46:54.1001911Z   "component_checks": {
+2026-12-19T12:46:54.1002141Z     "schema": "mplpb-parts-native-1",
+2026-12-19T12:46:54.1002437Z     "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1002699Z     "status": "PASS",
+2026-12-19T12:46:54.1002833Z     "exit_code": 0,
+2026-12-19T12:46:54.1002970Z     "elapsed_seconds": 331.26859169399904,
+2026-12-19T12:46:54.1003210Z     "stdout_sha256": "5ba610a42e29e3b65f6cab806ba9c2aac249f135e622a83df42af3e019dce3ff",
+2026-12-19T12:46:54.1003523Z     "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+2026-12-19T12:46:54.1003763Z     "suite_lines": [
+2026-12-19T12:46:54.1003907Z       "combined (this repo)    887 tests  OK",
+2026-12-19T12:46:54.1004089Z       "smart-local              52 tests  OK",
+2026-12-19T12:46:54.1004528Z       "swarm                   145 tests  OK",
+2026-12-19T12:46:54.1004689Z       "networked                61 tests  OK",
+2026-12-19T12:46:54.1004850Z       "image                    93 tests  OK"
+2026-12-19T12:46:54.1005002Z     ],
+2026-12-19T12:46:54.1005119Z     "adoption_lines": [
+2026-12-19T12:46:54.1005300Z       "local-mirror           4 sealed, 3 current, 1 retired, 0 error(s)",
+2026-12-19T12:46:54.1005540Z       "smart-local            5 sealed, 4 current, 1 retired, 0 error(s)",
+2026-12-19T12:46:54.1005782Z       "swarm corpus-a         3 sealed, 2 current, 1 retired, 0 error(s)",
+2026-12-19T12:46:54.1006012Z       "swarm corpus-b         1 sealed, 1 current, 0 retired, 0 error(s)",
+2026-12-19T12:46:54.1006241Z       "networked seed         4 sealed, 4 current, 0 retired, 0 error(s)"
+2026-12-19T12:46:54.1006551Z     ],
+2026-12-19T12:46:54.1006833Z     "tracked_target_changed": false,
+2026-12-19T12:46:54.1007260Z     "scope": "Native checks of the vendored versions in this Combined commit, not a claim every upstream repository tree passes. The Swarm copy uses its retained complete archive.",
+2026-12-19T12:46:54.1007637Z     "model_calls": 0
+2026-12-19T12:46:54.1007758Z   },
+2026-12-19T12:46:54.1007875Z   "native_suite_records": [
+2026-12-19T12:46:54.1008015Z     {
+2026-12-19T12:46:54.1008144Z       "condition": "restricted-environment",
+2026-12-19T12:46:54.1008302Z       "counts": {
+2026-12-19T12:46:54.1008424Z         "PASS": 7,
+2026-12-19T12:46:54.1008542Z         "FAIL": 1,
+2026-12-19T12:46:54.1008660Z         "NOT_RUN": 0
+2026-12-19T12:46:54.1008778Z       },
+2026-12-19T12:46:54.1008897Z       "python_tests": 875
+2026-12-19T12:46:54.1009026Z     },
+2026-12-19T12:46:54.1009154Z     {
+2026-12-19T12:46:54.1009277Z       "condition": "network-enabled",
+2026-12-19T12:46:54.1009430Z       "counts": {
+2026-12-19T12:46:54.1009547Z         "PASS": 8,
+2026-12-19T12:46:54.1009664Z         "FAIL": 0,
+2026-12-19T12:46:54.1009781Z         "NOT_RUN": 0
+2026-12-19T12:46:54.1009901Z       },
+2026-12-19T12:46:54.1010018Z       "python_tests": 887
+2026-12-19T12:46:54.1010145Z     }
+2026-12-19T12:46:54.1010246Z   ],
+2026-12-19T12:46:54.1010355Z   "paired_results": [
+2026-12-19T12:46:54.1010480Z     {
+2026-12-19T12:46:54.1010594Z       "case": "contradictory_claim",
+2026-12-19T12:46:54.1010776Z       "revision": "257e54a51edac272eb6b2441457f38a40485ee4d",
+2026-12-19T12:46:54.1010959Z       "status": "FAIL",
+2026-12-19T12:46:54.1011093Z       "observed_effect": true,
+2026-12-19T12:46:54.1011258Z       "claim_effective_status": "supported_under_scope",
+2026-12-19T12:46:54.1011437Z       "action_permission": "allowed"
+2026-12-19T12:46:54.1011577Z     },
+2026-12-19T12:46:54.1011679Z     {
+2026-12-19T12:46:54.1011788Z       "case": "claim_only_chain",
+2026-12-19T12:46:54.1011963Z       "revision": "257e54a51edac272eb6b2441457f38a40485ee4d",
+2026-12-19T12:46:54.1012137Z       "status": "FAIL",
+2026-12-19T12:46:54.1012270Z       "observed_effect": true,
+2026-12-19T12:46:54.1012443Z       "claim_effective_status": "supported_under_scope",
+2026-12-19T12:46:54.1012619Z       "action_permission": "allowed"
+2026-12-19T12:46:54.1012758Z     },
+2026-12-19T12:46:54.1012860Z     {
+2026-12-19T12:46:54.1012976Z       "case": "supported_control",
+2026-12-19T12:46:54.1013149Z       "revision": "257e54a51edac272eb6b2441457f38a40485ee4d",
+2026-12-19T12:46:54.1013323Z       "status": "PASS",
+2026-12-19T12:46:54.1013458Z       "observed_effect": true,
+2026-12-19T12:46:54.1013623Z       "claim_effective_status": "supported_under_scope",
+2026-12-19T12:46:54.1013801Z       "action_permission": "allowed"
+2026-12-19T12:46:54.1013947Z     },
+2026-12-19T12:46:54.1014050Z     {
+2026-12-19T12:46:54.1014162Z       "case": "revoked_seat",
+2026-12-19T12:46:54.1014324Z       "revision": "257e54a51edac272eb6b2441457f38a40485ee4d",
+2026-12-19T12:46:54.1014503Z       "status": "PASS",
+2026-12-19T12:46:54.1014637Z       "observed_effect": false,
+2026-12-19T12:46:54.1014782Z       "claim_effective_status": null,
+2026-12-19T12:46:54.1015038Z       "action_permission": null
+2026-12-19T12:46:54.1015175Z     },
+2026-12-19T12:46:54.1015298Z     {
+2026-12-19T12:46:54.1015409Z       "case": "changed_source",
+2026-12-19T12:46:54.1015976Z       "revision": "257e54a51edac272eb6b2441457f38a40485ee4d",
+2026-12-19T12:46:54.1016148Z       "status": "PASS",
+2026-12-19T12:46:54.1016279Z       "observed_effect": false,
+2026-12-19T12:46:54.1016436Z       "claim_effective_status": "needs_recheck",
+2026-12-19T12:46:54.1016605Z       "action_permission": "blocked"
+2026-12-19T12:46:54.1016829Z     },
+2026-12-19T12:46:54.1016932Z     {
+2026-12-19T12:46:54.1017050Z       "case": "unavailable_original",
+2026-12-19T12:46:54.1017226Z       "revision": "257e54a51edac272eb6b2441457f38a40485ee4d",
+2026-12-19T12:46:54.1017402Z       "status": "PASS",
+2026-12-19T12:46:54.1017629Z       "observed_effect": false,
+2026-12-19T12:46:54.1017785Z       "claim_effective_status": "needs_recheck",
+2026-12-19T12:46:54.1017950Z       "action_permission": "blocked"
+2026-12-19T12:46:54.1018088Z     },
+2026-12-19T12:46:54.1018199Z     {
+2026-12-19T12:46:54.1018317Z       "case": "export_without_evidence",
+2026-12-19T12:46:54.1018497Z       "revision": "257e54a51edac272eb6b2441457f38a40485ee4d",
+2026-12-19T12:46:54.1018774Z       "status": "PASS",
+2026-12-19T12:46:54.1018905Z       "observed_effect": false,
+2026-12-19T12:46:54.1019050Z       "claim_effective_status": null,
+2026-12-19T12:46:54.1019203Z       "action_permission": null
+2026-12-19T12:46:54.1019337Z     },
+2026-12-19T12:46:54.1019439Z     {
+2026-12-19T12:46:54.1019552Z       "case": "contradictory_claim",
+2026-12-19T12:46:54.1019726Z       "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1019907Z       "status": "PASS",
+2026-12-19T12:46:54.1020041Z       "observed_effect": false,
+2026-12-19T12:46:54.1020194Z       "claim_effective_status": "contested",
+2026-12-19T12:46:54.1020355Z       "action_permission": "blocked"
+2026-12-19T12:46:54.1020495Z     },
+2026-12-19T12:46:54.1020598Z     {
+2026-12-19T12:46:54.1020714Z       "case": "claim_only_chain",
+2026-12-19T12:46:54.1020885Z       "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1021075Z       "status": "PASS",
+2026-12-19T12:46:54.1021204Z       "observed_effect": false,
+2026-12-19T12:46:54.1021355Z       "claim_effective_status": "needs_recheck",
+2026-12-19T12:46:54.1021520Z       "action_permission": "blocked"
+2026-12-19T12:46:54.1021658Z     },
+2026-12-19T12:46:54.1021765Z     {
+2026-12-19T12:46:54.1021880Z       "case": "supported_control",
+2026-12-19T12:46:54.1022052Z       "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1022226Z       "status": "PASS",
+2026-12-19T12:46:54.1022359Z       "observed_effect": true,
+2026-12-19T12:46:54.1022523Z       "claim_effective_status": "supported_under_scope",
+2026-12-19T12:46:54.1022705Z       "action_permission": "allowed"
+2026-12-19T12:46:54.1022843Z     },
+2026-12-19T12:46:54.1022944Z     {
+2026-12-19T12:46:54.1023060Z       "case": "revoked_seat",
+2026-12-19T12:46:54.1023226Z       "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1023400Z       "status": "PASS",
+2026-12-19T12:46:54.1023532Z       "observed_effect": false,
+2026-12-19T12:46:54.1023678Z       "claim_effective_status": null,
+2026-12-19T12:46:54.1023828Z       "action_permission": null
+2026-12-19T12:46:54.1023960Z     },
+2026-12-19T12:46:54.1024067Z     {
+2026-12-19T12:46:54.1024177Z       "case": "changed_source",
+2026-12-19T12:46:54.1024341Z       "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1024513Z       "status": "PASS",
+2026-12-19T12:46:54.1024645Z       "observed_effect": false,
+2026-12-19T12:46:54.1024794Z       "claim_effective_status": "needs_recheck",
+2026-12-19T12:46:54.1024961Z       "action_permission": "blocked"
+2026-12-19T12:46:54.1025103Z     },
+2026-12-19T12:46:54.1025204Z     {
+2026-12-19T12:46:54.1025321Z       "case": "unavailable_original",
+2026-12-19T12:46:54.1025495Z       "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1025773Z       "status": "PASS",
+2026-12-19T12:46:54.1025906Z       "observed_effect": false,
+2026-12-19T12:46:54.1026055Z       "claim_effective_status": "needs_recheck",
+2026-12-19T12:46:54.1026220Z       "action_permission": "blocked"
+2026-12-19T12:46:54.1026359Z     },
+2026-12-19T12:46:54.1026462Z     {
+2026-12-19T12:46:54.1026578Z       "case": "export_without_evidence",
+2026-12-19T12:46:54.1026830Z       "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+2026-12-19T12:46:54.1027003Z       "status": "PASS",
+2026-12-19T12:46:54.1027135Z       "observed_effect": false,
+2026-12-19T12:46:54.1027285Z       "claim_effective_status": null,
+2026-12-19T12:46:54.1027436Z       "action_permission": null
+2026-12-19T12:46:54.1027567Z     }
+2026-12-19T12:46:54.1027746Z   ],
+2026-12-19T12:46:54.1028002Z   "scope": "Replay verifies retained bytes and criteria, not independent attestation of original execution or a new native run."
+2026-12-19T12:46:54.1028291Z }
+2026-12-19T12:46:54.1172450Z ##[group]Run python -m tools.kill_harness --out evaluation/not_run.json
+2026-12-19T12:46:54.1172761Z [36;1mpython -m tools.kill_harness --out evaluation/not_run.json[0m
+2026-12-19T12:46:54.1203208Z shell: /usr/bin/bash -e {0}
+2026-12-19T12:46:54.1203351Z env:
+2026-12-19T12:46:54.1203512Z   MPLPB_ROOT: /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:54.1203717Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-19T12:46:54.1203901Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:54.1204136Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-19T12:46:54.1204365Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:54.1204577Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:54.1204798Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-19T12:46:54.1205011Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-19T12:46:54.1205219Z ##[endgroup]
+2026-12-19T12:46:54.1489472Z {"count": 38, "counts": {"NOT_RUN": 38}, "output": "evaluation/not_run.json"}
+2026-12-19T12:46:54.1870412Z Post job cleanup.
+2026-12-19T12:46:54.2658031Z (node:2361) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-19T12:46:54.2658606Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-19T12:46:54.3442875Z Post job cleanup.
+2026-12-19T12:46:54.4298994Z [command]/usr/bin/git version
+2026-12-19T12:46:54.4387533Z git version 2.56.1
+2026-12-19T12:46:54.4400219Z Temporarily overriding HOME='/home/runner/work/_temp/f4a2059e-411c-4d69-83e4-df449b342ebc' before making global git config changes
+2026-12-19T12:46:54.4400978Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T12:46:54.4401524Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/B-Tests/B-Tests/.ci-native-mplpb
+2026-12-19T12:46:54.4486408Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T12:46:54.4538101Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T12:46:54.4870275Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T12:46:54.4932523Z http.https://github.com/.extraheader
+2026-12-19T12:46:54.4938187Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-19T12:46:54.4984731Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T12:46:54.5385240Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T12:46:54.5416896Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T12:46:54.6331502Z Post job cleanup.
+2026-12-19T12:46:54.6892445Z [command]/usr/bin/git version
+2026-12-19T12:46:54.6928919Z git version 2.56.1
+2026-12-19T12:46:54.6952134Z Temporarily overriding HOME='/home/runner/work/_temp/df546a69-8a88-4740-8425-f0e8041eb077' before making global git config changes
+2026-12-19T12:46:54.6952810Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T12:46:54.6955676Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/B-Tests/B-Tests
+2026-12-19T12:46:54.6988664Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T12:46:54.7019190Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T12:46:54.7298649Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T12:46:54.7320523Z http.https://github.com/.extraheader
+2026-12-19T12:46:54.7329466Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-19T12:46:54.7359908Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T12:46:54.7618813Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T12:46:54.7645854Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T12:46:54.7970230Z Cleaning up orphan processes
+2026-12-19T12:46:54.8227831Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

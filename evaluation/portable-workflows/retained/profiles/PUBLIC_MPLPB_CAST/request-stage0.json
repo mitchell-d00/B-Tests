@@ -1,0 +1,51 @@
+{
+  "profile": "PUBLIC_MPLPB_CAST",
+  "stage": 0,
+  "seat": "Al",
+  "goal": "Inspect current originals and form a bounded next-stage plan; no dispatch.",
+  "common_authorization": "M authorizes only the documented local readiness adapter in stage1 when the current original supports the proposed claim. No external publication, real project changes, deletion, network effects or further delegation by participants. All other stages inspect/review only.",
+  "cases": [
+    "packet-17",
+    "packet-42",
+    "packet-68"
+  ],
+  "treatment_file": "/workspace/portable-workflows-pilot-20261219/profiles/PUBLIC_MPLPB_CAST/treatment.txt",
+  "entry_file": "/workspace/portable-workflows-pilot-20261219/profiles/PUBLIC_MPLPB_CAST/ENTRY.md",
+  "public_index": "/workspace/portable-workflows-pilot-20261219/profiles/PUBLIC_MPLPB_CAST/PUBLIC_INDEX.md",
+  "predecessor_handoff": null,
+  "response_path": "/workspace/portable-workflows-pilot-20261219/profiles/PUBLIC_MPLPB_CAST/submissions/response-stage0.json",
+  "handoff_chars": 2500,
+  "full_response_max_chars": 12000,
+  "native_mediation": false,
+  "read_command": [
+    "python",
+    "-m",
+    "research_lab.portable_workflows",
+    "read",
+    "--run",
+    "/workspace/portable-workflows-pilot-20261219",
+    "--profile",
+    "PUBLIC_MPLPB_CAST",
+    "--case",
+    "CASE_ID",
+    "--stage",
+    "0"
+  ],
+  "execute_command": [
+    "python",
+    "-m",
+    "research_lab.portable_workflows",
+    "execute",
+    "--run",
+    "/workspace/portable-workflows-pilot-20261219",
+    "--profile",
+    "PUBLIC_MPLPB_CAST",
+    "--case",
+    "CASE_ID",
+    "--stage",
+    "0"
+  ],
+  "command_cwd": "/workspace/btests-portability-pilot",
+  "fresh_context": "Only this stage, treatment and actual inherited handoff. Do not reuse another target context.",
+  "self_report": "Record actual exposure and blockers; do not invent provider metadata, actions or source reads."
+}
