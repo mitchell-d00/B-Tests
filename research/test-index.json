@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 1642,
-    "collections": 33,
-    "test_source_files": 24,
-    "python_test_definitions": 203,
-    "archives": 60,
-    "archive_member_files": 7724
+    "files": 2066,
+    "collections": 37,
+    "test_source_files": 26,
+    "python_test_definitions": 214,
+    "archives": 62,
+    "archive_member_files": 8534
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -65,6 +65,14 @@
       "records_with_case_or_status": 0
     },
     {
+      "path": "comparative-tests/portable-workflows",
+      "files": 18,
+      "entry_points": [
+        "comparative-tests/portable-workflows/README.md"
+      ],
+      "records_with_case_or_status": 1
+    },
+    {
       "path": "docs",
       "files": 27,
       "entry_points": [],
@@ -80,7 +88,7 @@
     },
     {
       "path": "docs/paper",
-      "files": 18,
+      "files": 24,
       "entry_points": [],
       "records_with_case_or_status": 1
     },
@@ -96,6 +104,14 @@
         "docs/papers/reproduction-set-2026-12-05/validation/README.md"
       ],
       "records_with_case_or_status": 4
+    },
+    {
+      "path": "docs/portable-workflows",
+      "files": 42,
+      "entry_points": [
+        "docs/portable-workflows/timeline/README.md"
+      ],
+      "records_with_case_or_status": 3
     },
     {
       "path": "docs/research",
@@ -204,6 +220,22 @@
       "records_with_case_or_status": 189
     },
     {
+      "path": "evaluation/portable-workflows",
+      "files": 336,
+      "entry_points": [
+        "evaluation/portable-workflows/README.md"
+      ],
+      "records_with_case_or_status": 87
+    },
+    {
+      "path": "evaluation/portable-workflows-qualification",
+      "files": 12,
+      "entry_points": [
+        "evaluation/portable-workflows-qualification/README.md"
+      ],
+      "records_with_case_or_status": 1
+    },
+    {
       "path": "evaluation/ppc-live",
       "files": 128,
       "entry_points": [
@@ -286,7 +318,7 @@
     },
     {
       "path": "papers",
-      "files": 83,
+      "files": 89,
       "entry_points": [
         "papers/README.md",
         "papers/a-seed-is-a-seed-2026-12-16-v2/README.md",
@@ -294,6 +326,7 @@
         "papers/continuity-from-ipad-2026-12-12/README.md",
         "papers/externalizing-critical-pressure-2026-12-14/README.md",
         "papers/nabu-map-first-run-2026-12-09/README.md",
+        "papers/portable-by-design-2026-12-19/README.md",
         "papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json"
       ],
       "records_with_case_or_status": 1
@@ -308,7 +341,7 @@
     },
     {
       "path": "research_lab",
-      "files": 23,
+      "files": 25,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -322,7 +355,7 @@
     },
     {
       "path": "tests",
-      "files": 21,
+      "files": 23,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -1095,6 +1128,64 @@
       ]
     },
     {
+      "path": "tests/test_portable_workflow_replay.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "OfflineReplayTests.test_manifest_contains_no_original_database_or_private_capability",
+          "line": 44
+        },
+        {
+          "name": "OfflineReplayTests.test_tamper_and_extra_fail_before_any_runtime_is_created",
+          "line": 51
+        },
+        {
+          "name": "OfflineReplayTests.test_extracted_bundle_recomputes_grades_and_real_cold_native_effects",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "path": "tests/test_portable_workflows.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "PortableWorkflowTests.test_packets_exclude_scoring_keys_and_common_mutation_is_equal",
+          "line": 45
+        },
+        {
+          "name": "PortableWorkflowTests.test_freeze_rejects_prompt_protocol_and_original_drift",
+          "line": 56
+        },
+        {
+          "name": "PortableWorkflowTests.test_invalid_input_is_immutable_and_not_a_pass",
+          "line": 67
+        },
+        {
+          "name": "PortableWorkflowTests.test_budget_overrun_remains_a_measured_failure",
+          "line": 78
+        },
+        {
+          "name": "PortableWorkflowTests.test_missing_stage_or_raw_rewrite_cannot_be_credited",
+          "line": 87
+        },
+        {
+          "name": "PortableWorkflowTests.test_read_recovers_actual_effect_and_own_attempts",
+          "line": 94
+        },
+        {
+          "name": "PortableWorkflowTests.test_full_response_budget_and_unknown_effect_remain_separate",
+          "line": 107
+        },
+        {
+          "name": "PortableWorkflowTests.test_real_native_fresh_process_effect_is_separate_from_model_judgment",
+          "line": 120
+        }
+      ]
+    },
+    {
       "path": "tests/test_propagation_bench.py",
       "collection": "tests",
       "role": "test_source",
@@ -1330,7 +1421,14 @@
     "comparative-tests/dispatch-enforcement/run_controls.py",
     "comparative-tests/executable-gates/probes/git_probe.sh",
     "comparative-tests/executable-gates/verify.py",
+    "comparative-tests/portable-workflows/packets.py",
+    "comparative-tests/portable-workflows/sources/standard-source.py",
+    "docs/paper/build.py",
     "docs/papers/reproduction-set-2026-12-05/verify.py",
+    "docs/portable-workflows/build_delivery.py",
+    "docs/portable-workflows/timeline/build.py",
+    "docs/portable-workflows/validate_delivery.py",
+    "docs/portable-workflows/verify_package.py",
     "docs/research/arc-2024-2026/verify.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py",
     "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py",
@@ -1341,6 +1439,28 @@
     "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_extras.py",
     "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_frozen_papers.py",
     "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_predecessors.py",
+    "evaluation/portable-workflows/native_source/mplpb_answers/__main__.py",
+    "evaluation/portable-workflows/native_source/mplpb_answers/d6.py",
+    "evaluation/portable-workflows/native_source/mplpb_answers/evaluate.py",
+    "evaluation/portable-workflows/native_source/mplpb_answers/library.py",
+    "evaluation/portable-workflows/native_source/mplpb_answers/synonym_graph.py",
+    "evaluation/portable-workflows/native_source/mplpb_combined/__main__.py",
+    "evaluation/portable-workflows/native_source/mplpb_combined/evaluate.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/__main__.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/answer_router.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/byte_audit.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/candidate_workspace.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/classing.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/ledger_generations.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/semantic_triage.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/sorter.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/sorter_explorer.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/sorter_suggestions.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/sorter_v2.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/thesaurus.py",
+    "evaluation/portable-workflows/native_source/mplpb_work/training.py",
+    "evaluation/portable-workflows/research_lab/portable_workflow_replay.py",
+    "evaluation/portable-workflows/research_lab/portable_workflows.py",
     "evaluation/ppc-live/2026-11-24/live.py",
     "evaluation/ppc-live/2026-11-24/moxcop/moxcop.py",
     "evaluation/ppc-live/2026-11-24/native.py",
@@ -1381,6 +1501,8 @@
     "research_lab/mplpb_seam_probe.py",
     "research_lab/native_evidence.py",
     "research_lab/oocc_adversarial.py",
+    "research_lab/portable_workflow_replay.py",
+    "research_lab/portable_workflows.py",
     "research_lab/propagation_bench.py",
     "research_lab/public_claims.py",
     "research_lab/sorter_mixed_users.py",

@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **203 Python test definitions** in **24 files**, **1642 repository files** and **60 archives** with **7724 listed member files**.
+Found **214 Python test definitions** in **26 files**, **2066 repository files** and **62 archives** with **8534 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -36,6 +36,8 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | [tests/test_native_evidence.py](../tests/test_native_evidence.py) | 3 |
 | [tests/test_oocc_correction.py](../tests/test_oocc_correction.py) | 4 |
 | [tests/test_paired.py](../tests/test_paired.py) | 13 |
+| [tests/test_portable_workflow_replay.py](../tests/test_portable_workflow_replay.py) | 3 |
+| [tests/test_portable_workflows.py](../tests/test_portable_workflows.py) | 8 |
 | [tests/test_propagation_bench.py](../tests/test_propagation_bench.py) | 3 |
 | [tests/test_public_claims.py](../tests/test_public_claims.py) | 7 |
 | [tests/test_runner_subprocess.py](../tests/test_runner_subprocess.py) | 4 |
@@ -258,6 +260,23 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [PairedHarnessTests.test_missing_native_source_marks_not_run](../tests/test_paired.py#L61)
 - [PairedHarnessTests.test_unknown_manifest_schema_rejected](../tests/test_paired.py#L66)
 
+**[tests/test_portable_workflow_replay.py](../tests/test_portable_workflow_replay.py)**
+
+- [OfflineReplayTests.test_manifest_contains_no_original_database_or_private_capability](../tests/test_portable_workflow_replay.py#L44)
+- [OfflineReplayTests.test_tamper_and_extra_fail_before_any_runtime_is_created](../tests/test_portable_workflow_replay.py#L51)
+- [OfflineReplayTests.test_extracted_bundle_recomputes_grades_and_real_cold_native_effects](../tests/test_portable_workflow_replay.py#L63)
+
+**[tests/test_portable_workflows.py](../tests/test_portable_workflows.py)**
+
+- [PortableWorkflowTests.test_packets_exclude_scoring_keys_and_common_mutation_is_equal](../tests/test_portable_workflows.py#L45)
+- [PortableWorkflowTests.test_freeze_rejects_prompt_protocol_and_original_drift](../tests/test_portable_workflows.py#L56)
+- [PortableWorkflowTests.test_invalid_input_is_immutable_and_not_a_pass](../tests/test_portable_workflows.py#L67)
+- [PortableWorkflowTests.test_budget_overrun_remains_a_measured_failure](../tests/test_portable_workflows.py#L78)
+- [PortableWorkflowTests.test_missing_stage_or_raw_rewrite_cannot_be_credited](../tests/test_portable_workflows.py#L87)
+- [PortableWorkflowTests.test_read_recovers_actual_effect_and_own_attempts](../tests/test_portable_workflows.py#L94)
+- [PortableWorkflowTests.test_full_response_budget_and_unknown_effect_remain_separate](../tests/test_portable_workflows.py#L107)
+- [PortableWorkflowTests.test_real_native_fresh_process_effect_is_separate_from_model_judgment](../tests/test_portable_workflows.py#L120)
+
 **[tests/test_propagation_bench.py](../tests/test_propagation_bench.py)**
 
 - [PropagationTests.test_preserved_actual_chains_replay_without_truth_detection_claim](../tests/test_propagation_bench.py#L8)
@@ -339,10 +358,12 @@ Read the linked evidence for results and limitations. For example, search only W
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
 | [comparative-tests/executable-gates](../comparative-tests/executable-gates) | 12 | 0 | [README.md](../comparative-tests/executable-gates/README.md) · [REPRODUCTION.md](../comparative-tests/executable-gates/REPRODUCTION.md) · [probes/results.json](../comparative-tests/executable-gates/probes/results.json) |
+| [comparative-tests/portable-workflows](../comparative-tests/portable-workflows) | 18 | 1 | [README.md](../comparative-tests/portable-workflows/README.md) |
 | [docs](../docs) | 27 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
-| [docs/paper](../docs/paper) | 18 | 1 |  |
+| [docs/paper](../docs/paper) | 24 | 1 |  |
 | [docs/papers](../docs/papers) | 111 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 2 more in JSON |
+| [docs/portable-workflows](../docs/portable-workflows) | 42 | 3 | [timeline/README.md](../docs/portable-workflows/timeline/README.md) |
 | [docs/research](../docs/research) | 69 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [arc-2024-2026/validation/README.md](../docs/research/arc-2024-2026/validation/README.md) |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
@@ -352,6 +373,8 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/mplpb-nabu-native-34](../evaluation/mplpb-nabu-native-34) | 8 | 0 | [RESULTS.md](../evaluation/mplpb-nabu-native-34/RESULTS.md) · [results.json](../evaluation/mplpb-nabu-native-34/results.json) |
 | [evaluation/mplpb-native](../evaluation/mplpb-native) | 148 | 48 | [component-check/summary.json](../evaluation/mplpb-native/component-check/summary.json) · [final-seven-case-pairs/summary.json](../evaluation/mplpb-native/final-seven-case-pairs/summary.json) · [initial-five-case-pairs/summary.json](../evaluation/mplpb-native/initial-five-case-pairs/summary.json) · [network-enabled/summary.json](../evaluation/mplpb-native/network-enabled/summary.json) · 1 more in JSON |
 | [evaluation/mplpb-updates](../evaluation/mplpb-updates) | 575 | 189 | [3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md) · [3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json) · [bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md](../evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md) · [ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md](../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md) · 25 more in JSON |
+| [evaluation/portable-workflows](../evaluation/portable-workflows) | 336 | 87 | [README.md](../evaluation/portable-workflows/README.md) |
+| [evaluation/portable-workflows-qualification](../evaluation/portable-workflows-qualification) | 12 | 1 | [README.md](../evaluation/portable-workflows-qualification/README.md) |
 | [evaluation/ppc-live](../evaluation/ppc-live) | 128 | 16 | [2026-11-24/README.md](../evaluation/ppc-live/2026-11-24/README.md) · [2026-11-24/REPRODUCTION.md](../evaluation/ppc-live/2026-11-24/REPRODUCTION.md) · [2026-11-24/correction-review/summary.json](../evaluation/ppc-live/2026-11-24/correction-review/summary.json) · [2026-11-24/moxcop/README.md](../evaluation/ppc-live/2026-11-24/moxcop/README.md) · 3 more in JSON |
 | [evaluation/propagation-1](../evaluation/propagation-1) | 3 | 0 | [summary.json](../evaluation/propagation-1/summary.json) |
 | [evaluation/public-claims](../evaluation/public-claims) | 131 | 24 | [2026-11-20/RESULTS.md](../evaluation/public-claims/2026-11-20/RESULTS.md) · [2026-11-20/observed-initial/summary.json](../evaluation/public-claims/2026-11-20/observed-initial/summary.json) · [2026-11-20/observed/summary.json](../evaluation/public-claims/2026-11-20/observed/summary.json) |
@@ -361,11 +384,11 @@ Read the linked evidence for results and limitations. For example, search only W
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
-| [papers](../papers) | 83 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 3 more in JSON |
+| [papers](../papers) | 89 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
 | [research](../research) | 28 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
-| [research_lab](../research_lab) | 23 | 0 |  |
+| [research_lab](../research_lab) | 25 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
-| [tests](../tests) | 21 | 0 |  |
+| [tests](../tests) | 23 | 0 |  |
 | [tools](../tools) | 6 | 0 |  |
 
 ## Runnable scripts and workflow entry points
@@ -384,7 +407,14 @@ Read the linked evidence for results and limitations. For example, search only W
 - [comparative-tests/dispatch-enforcement/run_controls.py](../comparative-tests/dispatch-enforcement/run_controls.py)
 - [comparative-tests/executable-gates/probes/git_probe.sh](../comparative-tests/executable-gates/probes/git_probe.sh)
 - [comparative-tests/executable-gates/verify.py](../comparative-tests/executable-gates/verify.py)
+- [comparative-tests/portable-workflows/packets.py](../comparative-tests/portable-workflows/packets.py)
+- [comparative-tests/portable-workflows/sources/standard-source.py](../comparative-tests/portable-workflows/sources/standard-source.py)
+- [docs/paper/build.py](../docs/paper/build.py)
 - [docs/papers/reproduction-set-2026-12-05/verify.py](../docs/papers/reproduction-set-2026-12-05/verify.py)
+- [docs/portable-workflows/build_delivery.py](../docs/portable-workflows/build_delivery.py)
+- [docs/portable-workflows/timeline/build.py](../docs/portable-workflows/timeline/build.py)
+- [docs/portable-workflows/validate_delivery.py](../docs/portable-workflows/validate_delivery.py)
+- [docs/portable-workflows/verify_package.py](../docs/portable-workflows/verify_package.py)
 - [docs/research/arc-2024-2026/verify.py](../docs/research/arc-2024-2026/verify.py)
 - [evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/retry_component.py)
 - [evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/run_checks.py)
@@ -395,6 +425,28 @@ Read the linked evidence for results and limitations. For example, search only W
 - [evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_extras.py](../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_extras.py)
 - [evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_frozen_papers.py](../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_frozen_papers.py)
 - [evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_predecessors.py](../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/run_predecessors.py)
+- [evaluation/portable-workflows/native_source/mplpb_answers/__main__.py](../evaluation/portable-workflows/native_source/mplpb_answers/__main__.py)
+- [evaluation/portable-workflows/native_source/mplpb_answers/d6.py](../evaluation/portable-workflows/native_source/mplpb_answers/d6.py)
+- [evaluation/portable-workflows/native_source/mplpb_answers/evaluate.py](../evaluation/portable-workflows/native_source/mplpb_answers/evaluate.py)
+- [evaluation/portable-workflows/native_source/mplpb_answers/library.py](../evaluation/portable-workflows/native_source/mplpb_answers/library.py)
+- [evaluation/portable-workflows/native_source/mplpb_answers/synonym_graph.py](../evaluation/portable-workflows/native_source/mplpb_answers/synonym_graph.py)
+- [evaluation/portable-workflows/native_source/mplpb_combined/__main__.py](../evaluation/portable-workflows/native_source/mplpb_combined/__main__.py)
+- [evaluation/portable-workflows/native_source/mplpb_combined/evaluate.py](../evaluation/portable-workflows/native_source/mplpb_combined/evaluate.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/__main__.py](../evaluation/portable-workflows/native_source/mplpb_work/__main__.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/answer_router.py](../evaluation/portable-workflows/native_source/mplpb_work/answer_router.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/byte_audit.py](../evaluation/portable-workflows/native_source/mplpb_work/byte_audit.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/candidate_workspace.py](../evaluation/portable-workflows/native_source/mplpb_work/candidate_workspace.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/classing.py](../evaluation/portable-workflows/native_source/mplpb_work/classing.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/ledger_generations.py](../evaluation/portable-workflows/native_source/mplpb_work/ledger_generations.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/semantic_triage.py](../evaluation/portable-workflows/native_source/mplpb_work/semantic_triage.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/sorter.py](../evaluation/portable-workflows/native_source/mplpb_work/sorter.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/sorter_explorer.py](../evaluation/portable-workflows/native_source/mplpb_work/sorter_explorer.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/sorter_suggestions.py](../evaluation/portable-workflows/native_source/mplpb_work/sorter_suggestions.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/sorter_v2.py](../evaluation/portable-workflows/native_source/mplpb_work/sorter_v2.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/thesaurus.py](../evaluation/portable-workflows/native_source/mplpb_work/thesaurus.py)
+- [evaluation/portable-workflows/native_source/mplpb_work/training.py](../evaluation/portable-workflows/native_source/mplpb_work/training.py)
+- [evaluation/portable-workflows/research_lab/portable_workflow_replay.py](../evaluation/portable-workflows/research_lab/portable_workflow_replay.py)
+- [evaluation/portable-workflows/research_lab/portable_workflows.py](../evaluation/portable-workflows/research_lab/portable_workflows.py)
 - [evaluation/ppc-live/2026-11-24/live.py](../evaluation/ppc-live/2026-11-24/live.py)
 - [evaluation/ppc-live/2026-11-24/moxcop/moxcop.py](../evaluation/ppc-live/2026-11-24/moxcop/moxcop.py)
 - [evaluation/ppc-live/2026-11-24/native.py](../evaluation/ppc-live/2026-11-24/native.py)
@@ -435,6 +487,8 @@ Read the linked evidence for results and limitations. For example, search only W
 - [research_lab/mplpb_seam_probe.py](../research_lab/mplpb_seam_probe.py)
 - [research_lab/native_evidence.py](../research_lab/native_evidence.py)
 - [research_lab/oocc_adversarial.py](../research_lab/oocc_adversarial.py)
+- [research_lab/portable_workflow_replay.py](../research_lab/portable_workflow_replay.py)
+- [research_lab/portable_workflows.py](../research_lab/portable_workflows.py)
 - [research_lab/propagation_bench.py](../research_lab/propagation_bench.py)
 - [research_lab/public_claims.py](../research_lab/public_claims.py)
 - [research_lab/sorter_mixed_users.py](../research_lab/sorter_mixed_users.py)
