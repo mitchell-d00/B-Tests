@@ -1,5 +1,7 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
+**[The Package — MPLPB / Nabu](docs/research/the-package/README.md):** native components, connections, portability and retained comparisons; [public guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/package/).
+
 **[Explore the 2024–2026 timeline](docs/portable-workflows/timeline/EXPLORE.md)** · [Interactive filters](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/) · [Portable by Design: paper, PDF and ZIP](papers/portable-by-design-2026-12-19/README.md)
 
 B-Tests is the public testbench for Mitchell D. McPhetridge’s Combined MPLPB

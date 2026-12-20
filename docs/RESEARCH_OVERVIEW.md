@@ -5,6 +5,8 @@ Last reviewed: 2026-12-06.
 [Public system description](PUBLIC_DESCRIPTION.md) distinguishes the local
 ledger, Nabu discovery hub and separately adoptable computation tools.
 
+[The Package — MPLPB / Nabu](research/the-package/README.md) connects native implementations, interfaces, portability requirements and the retained comparisons.
+
 ## Central engineering idea
 
 **Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Success remains conditional on the tested constraints; retained failures remain available for reconsideration under new ones.**
