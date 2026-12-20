@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+**[The Package — MPLPB / Nabu](../research/the-package/README.md):** architecture and evidence note with native implementation and portability charts. This guide introduces no new experimental score.
+
 **New: [Portable by Design — paper, PDF and complete artifact](../../papers/portable-by-design-2026-12-19/README.md).** Public MPLPB/Nabu, the cast, fresh-context comparative pilot and [searchable 2024–2026 timeline](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/).
 
 **[Externalizing Critical Pressure](../../papers/externalizing-critical-pressure-2026-12-14/README.md):** human external critical testing and a separate Outside worked example; generic failure classes, bounded repair and retained evidence. [PDF](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_v0.2.pdf) · [Editable text](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure.md) · [Evidence and rebuild ZIP](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_paper_and_sources.zip).
