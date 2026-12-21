@@ -1,6 +1,6 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
-**[Evidence consolidation and observed-use timeline](docs/research/evidence-consolidation/README.md):** existing results, remaining questions and public activity from 28 October–21 December 2026. No new study commissioned.
+**[Current evidence · 21 December 2026](docs/research/evidence-consolidation/README.md):** the retained claim map, activity timeline, completed [native composition round](docs/research/evidence-consolidation/NATIVE_ROUND_02.md), and [live same-chat continuity/cleanup case](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md). [Read the connected guide on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). Historical grades and the seven matched-comparison questions retain their scopes.
 
 **[The Package — MPLPB / Nabu](docs/research/the-package/README.md):** native components, connections, portability and retained comparisons; [public guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/package/).
 
