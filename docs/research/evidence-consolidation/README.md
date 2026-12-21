@@ -37,3 +37,9 @@ Next owner: Mitchell and Al, to select one unanswered claim using the existing
 record before commissioning another test. This draft does not authorize merge
 or deployment. The inventory stays in one canonical location to avoid conflicting
 copies of current conclusions.
+
+## Subsequent native round
+
+[Composed boundary round02](NATIVE_ROUND_02.md) adds source-pinned joint-condition
+qualification on already-supported runtimes and retains the workspace-pressure
+continuation episode. It does not close the broader matched comparisons.
