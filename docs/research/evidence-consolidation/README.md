@@ -43,3 +43,7 @@ copies of current conclusions.
 [Composed boundary round02](NATIVE_ROUND_02.md) adds source-pinned joint-condition
 qualification on already-supported runtimes and retains the workspace-pressure
 continuation episode. It does not close the broader matched comparisons.
+
+## Current publication and guide
+
+The subsequent native round is merged in [Combined PR307](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/307), with this research entry merged in [B-Tests PR29](https://github.com/mitchell-d00/B-Tests/pull/29) and [Cast PR12](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/pull/12). The [same-chat continuity and completed cleanup record](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md) is retained separately in Cast PR13. [Nabu's connected evidence guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/) brings these sources together. Historical grades, the fixed activity cutoff and the seven open comparison questions keep their scopes.
