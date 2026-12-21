@@ -13,9 +13,9 @@ and checkpoints are dependent; they are not 192 independent AI subjects.
 
 This adds joint artifact/source/task/credential coverage to existing native
 qualification. Strict/internal-profile source answering is unchanged; Argus
-was not varied. Protocol6006f8147135ae5fa64dee1f5a5dfe7d69168c83 and executed
-harnessd93efaf7012fbe7167a1aa69002d090e2f409130 were committed before first runs.
-A separate actual extracted-source reproduction passed64/64 on Python3.12.
+was not varied. Protocol 6006f8147135ae5fa64dee1f5a5dfe7d69168c83 and executed
+harness d93efaf7012fbe7167a1aa69002d090e2f409130 were committed before first runs.
+A separate actual extracted-source reproduction passed 64/64 on Python 3.12.
 Original first outputs, source pins, semantic verifier, setup failures,
 workspace-continuity notes and verified prior-artifact locators are retained.
 
