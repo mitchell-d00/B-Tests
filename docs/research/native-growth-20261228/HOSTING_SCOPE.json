@@ -1,0 +1,412 @@
+{
+  "schema": "hosting-scope-20261228-v1",
+  "previous_tree": "41513faab9abe45fffe89d45010df73dbf39b731",
+  "retained_external_papers": [
+    {
+      "path": "docs/papers/benjamin-gelhaus/Beyond_Guarded_Retrieval.pdf",
+      "sha256": "c42f4538f1a0c426ef0b235854340bb56ae44cf3bf16bc40b1f8bab87139a78b",
+      "author": "Benjamin Gelhaus",
+      "role": "External evaluation, separately attributed; not MPLPB implementation"
+    },
+    {
+      "path": "docs/papers/benjamin-gelhaus/Guarded_Retrieval_Paraphrase_Blindness.pdf",
+      "sha256": "8f2e1dbb68cf1b3bef84456b610b0eeb5ed7fe6f4feb54ac86fbb38d525e87cf",
+      "author": "Benjamin Gelhaus",
+      "role": "External evaluation, separately attributed; not MPLPB implementation"
+    },
+    {
+      "path": "docs/papers/benjamin-gelhaus/Prompting_Was_the_Method_Server_Engineering_Is_the_Madness.pdf",
+      "sha256": "9cb03a8f02f9a42222252710b7c5a8d2fb3834b958d4bbb177db8a3f8d56b41a",
+      "author": "Benjamin Gelhaus",
+      "role": "External evaluation, separately attributed; not MPLPB implementation"
+    }
+  ],
+  "withdrawn": [
+    {
+      "path": "docs/papers/benjamin-gelhaus/MPLPB_Oct2026_Publication_Package.zip",
+      "sha256": "f4d1c8263dbb8dcf9f7ddbc9fc85be5d005864db4c74fce1a93cda1bb4865718",
+      "bytes": 147697,
+      "reason": "External standalone source/test material outside three-paper hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "docs/papers/benjamin-gelhaus/test_questions.csv",
+      "sha256": "77e21fc704062dbbbe67d37154db813f6c6aec8f3cc8652eb91ec74317c0d335",
+      "bytes": 80301,
+      "reason": "External standalone source/test material outside three-paper hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "docs/papers/papers-and-evidence-2026-12-05.zip",
+      "sha256": "ee8b587e817e6ee41af7bf1feeb4332d72b9dbced31f4e97a30803795e066b2b",
+      "bytes": 37440927,
+      "reason": "Frozen archive contains withdrawn external source/test material; original archive not rewritten",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "docs/papers/reproduction-set-2026-12-05/evidence/b-tests-paper-sources.zip",
+      "sha256": "1a9f4051f8a00c6926a33e5a9bc4668402d62203f4b602248a4b575fa0557749",
+      "bytes": 14467459,
+      "reason": "Frozen archive contains withdrawn external source/test material; original archive not rewritten",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/Artificial_Tangibility_as_a_Low_Infrastr.txt",
+      "sha256": "dfe5e7a8c4e16b262c628777dde75301275e6d355b74ca295756fb382f19d5ff",
+      "bytes": 17767,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/Artificial_Tangibility_as_a_Low_Infrastr.txt.sha256",
+      "sha256": "bc2707b8ea3ad3a2d0350745f70dc140f817bd81b1cdd3c4c5312502f8f69f98",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/CAD_Control_Grammar_Continuity_Authority.txt",
+      "sha256": "d25dce7f65533947dc4e743f5fbb96e0ac9fad9006d3064d8bf017174ca0ecb3",
+      "bytes": 19830,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/CAD_Control_Grammar_Continuity_Authority.txt.sha256",
+      "sha256": "036b8a2cd6027e72eea4442c90ca89916216af5ec04c07be120cc87305798a1c",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/Canonical_Tokens_A_Minimal_Representatio.txt",
+      "sha256": "aa989e813e03d13ccbaf665f5c84fd0acf0a2c219d908affc7215d2083991376",
+      "bytes": 15682,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/Canonical_Tokens_A_Minimal_Representatio.txt.sha256",
+      "sha256": "e6d2020f5e47abd4ab0386044f5308b2de8d495910847054faa54036af31baec",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/Condensed_technical_paper_derived_from_t.txt",
+      "sha256": "4c6824b821560a244e91b271b5791cca7f068454135e34c844235054c03c54bd",
+      "bytes": 27391,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/Condensed_technical_paper_derived_from_t.txt.sha256",
+      "sha256": "366369b46f934e695aef304007fe7df6f08ac1600d91b92cdaddc653dcec7fde",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/From_Verbatim_Evidence_to_Independent_Un.txt",
+      "sha256": "1117f6629ba26b0083e503be893576dd37f29df102cc50c5ac77770fd2d12e3d",
+      "bytes": 23617,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/From_Verbatim_Evidence_to_Independent_Un.txt.sha256",
+      "sha256": "edbd1ec224d5c658e7118ee9e6e9412acdec97101a3701b5ddb3561288c046f3",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/No_More_First_Dates_With_AI_updated_Publ.txt",
+      "sha256": "5a639ac128a340b58aaf4a65b11614765375e0e24a493a12df7361c28bd78bd6",
+      "bytes": 16524,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/No_More_First_Dates_With_AI_updated_Publ.txt.sha256",
+      "sha256": "2201e2349b5d14dcbb8466c7a03f090eee4407a2f8e8d39eb9a7dddf8c7a9780",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/OOCC_FUNCTIONAL_LAYERS_MASTER_RESEARCH_B.txt",
+      "sha256": "b72c344a35c5cfadbce55a251527f0efa05bf5838227af1c3a7e14d1889fb8db",
+      "bytes": 20155,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/OOCC_FUNCTIONAL_LAYERS_MASTER_RESEARCH_B.txt.sha256",
+      "sha256": "7d455f10f3e7d4db4ebe930ee6a8fb5e45b9358b345b0e106029eba22a6f5880",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/OOCC_Research_Book_with_longitudinal_add.txt",
+      "sha256": "f80423d2bfc621a688b04c5352f1ac57825c57644677d66acee4cf4f782ecc52",
+      "bytes": 40220,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/OOCC_Research_Book_with_longitudinal_add.txt.sha256",
+      "sha256": "858ada7314226bee7df9d4e0d3d1009db1ca233044d29192db1ae692b310d63d",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/THE_CONTRIBUTION_IS_NOT_THE_BYLINE.txt",
+      "sha256": "94f84234dc3ccdb90190932e0560360c0c03c6d65ac8a90bad49322aaf17c61f",
+      "bytes": 28852,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/THE_CONTRIBUTION_IS_NOT_THE_BYLINE.txt.sha256",
+      "sha256": "c023b1e7a0ce0d5cab390cf6dbea455db04c734a79e4ad3e26f457a5971fbcd8",
+      "bytes": 105,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/The_Object_as_Filter_The_Object_as_Filte.txt",
+      "sha256": "f015638de135cb51372fa5bc845b5f7e033bd2a8ffdf30e0b9a409e0fa98e4d0",
+      "bytes": 17897,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/The_Object_as_Filter_The_Object_as_Filte.txt.sha256",
+      "sha256": "7ffcc9ca993eeb156963ab8ffb76384aa6322357470c28f4f554c10f03a4aebe",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/Artificial_Tangibility_as_a_Low_Infrastr.txt",
+      "sha256": "dfe5e7a8c4e16b262c628777dde75301275e6d355b74ca295756fb382f19d5ff",
+      "bytes": 17767,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/Artificial_Tangibility_as_a_Low_Infrastr.txt.sha256",
+      "sha256": "bc2707b8ea3ad3a2d0350745f70dc140f817bd81b1cdd3c4c5312502f8f69f98",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/CAD_Control_Grammar_Continuity_Authority.txt",
+      "sha256": "d25dce7f65533947dc4e743f5fbb96e0ac9fad9006d3064d8bf017174ca0ecb3",
+      "bytes": 19830,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/CAD_Control_Grammar_Continuity_Authority.txt.sha256",
+      "sha256": "036b8a2cd6027e72eea4442c90ca89916216af5ec04c07be120cc87305798a1c",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/Canonical_Tokens_A_Minimal_Representatio.txt",
+      "sha256": "aa989e813e03d13ccbaf665f5c84fd0acf0a2c219d908affc7215d2083991376",
+      "bytes": 15682,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/Canonical_Tokens_A_Minimal_Representatio.txt.sha256",
+      "sha256": "e6d2020f5e47abd4ab0386044f5308b2de8d495910847054faa54036af31baec",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/Condensed_technical_paper_derived_from_t.txt",
+      "sha256": "4c6824b821560a244e91b271b5791cca7f068454135e34c844235054c03c54bd",
+      "bytes": 27391,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/Condensed_technical_paper_derived_from_t.txt.sha256",
+      "sha256": "366369b46f934e695aef304007fe7df6f08ac1600d91b92cdaddc653dcec7fde",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/From_Verbatim_Evidence_to_Independent_Un.txt",
+      "sha256": "1117f6629ba26b0083e503be893576dd37f29df102cc50c5ac77770fd2d12e3d",
+      "bytes": 23617,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/From_Verbatim_Evidence_to_Independent_Un.txt.sha256",
+      "sha256": "edbd1ec224d5c658e7118ee9e6e9412acdec97101a3701b5ddb3561288c046f3",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/No_More_First_Dates_With_AI_updated_Publ.txt",
+      "sha256": "5a639ac128a340b58aaf4a65b11614765375e0e24a493a12df7361c28bd78bd6",
+      "bytes": 16524,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/No_More_First_Dates_With_AI_updated_Publ.txt.sha256",
+      "sha256": "2201e2349b5d14dcbb8466c7a03f090eee4407a2f8e8d39eb9a7dddf8c7a9780",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/OOCC_FUNCTIONAL_LAYERS_MASTER_RESEARCH_B.txt",
+      "sha256": "b72c344a35c5cfadbce55a251527f0efa05bf5838227af1c3a7e14d1889fb8db",
+      "bytes": 20155,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/OOCC_FUNCTIONAL_LAYERS_MASTER_RESEARCH_B.txt.sha256",
+      "sha256": "7d455f10f3e7d4db4ebe930ee6a8fb5e45b9358b345b0e106029eba22a6f5880",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/OOCC_Research_Book_with_longitudinal_add.txt",
+      "sha256": "f80423d2bfc621a688b04c5352f1ac57825c57644677d66acee4cf4f782ecc52",
+      "bytes": 40220,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/OOCC_Research_Book_with_longitudinal_add.txt.sha256",
+      "sha256": "858ada7314226bee7df9d4e0d3d1009db1ca233044d29192db1ae692b310d63d",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/THE_CONTRIBUTION_IS_NOT_THE_BYLINE.txt",
+      "sha256": "94f84234dc3ccdb90190932e0560360c0c03c6d65ac8a90bad49322aaf17c61f",
+      "bytes": 28852,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/THE_CONTRIBUTION_IS_NOT_THE_BYLINE.txt.sha256",
+      "sha256": "c023b1e7a0ce0d5cab390cf6dbea455db04c734a79e4ad3e26f457a5971fbcd8",
+      "bytes": 105,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/The_Object_as_Filter_The_Object_as_Filte.txt",
+      "sha256": "f015638de135cb51372fa5bc845b5f7e033bd2a8ffdf30e0b9a409e0fa98e4d0",
+      "bytes": 17897,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "evaluation/public-papers/The_Object_as_Filter_The_Object_as_Filte.txt.sha256",
+      "sha256": "7ffcc9ca993eeb156963ab8ffb76384aa6322357470c28f4f554c10f03a4aebe",
+      "bytes": 111,
+      "reason": "External standalone source/sidecar outside hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_paper_and_sources.zip",
+      "sha256": "bc897e2997a0a2bcb57509cccad1d3df8a130a579d1f746e799db925e6c06a0f",
+      "bytes": 3488291,
+      "reason": "Frozen archive contains withdrawn external source/test material; original archive not rewritten",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "papers/nabu-map-first-run-2026-12-09/paper-and-evidence.zip",
+      "sha256": "871eb1f70b8cf6ad8065a8e6a5707427c2c10b7fa8aa85fd04a8a9befbe9fcf5",
+      "bytes": 14475460,
+      "reason": "Frozen archive contains withdrawn external source/test material; original archive not rewritten",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "papers/nabu-map-first-run-2026-12-09/t3-status-sandbox-evidence.zip",
+      "sha256": "2d3700d8eaebfdb958da34265ee847e4202addacb40b42ed7d34b08d2b8627e9",
+      "bytes": 13724083,
+      "reason": "Frozen archive contains withdrawn external source/test material; original archive not rewritten",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    },
+    {
+      "path": "research/oocc_v1/functional_verbatim.json",
+      "sha256": "d00e211e4587be9cb7d2702434fce011608005f2eb83674a7f7df60a9bcb6807",
+      "bytes": 10723,
+      "reason": "External standalone source/test material outside three-paper hosting scope",
+      "status": "WITHDRAWN_FROM_CURRENT_TREE",
+      "prior_receipts": "Unchanged; historical manifests may require this unavailable input. Not a claim that Git history was erased."
+    }
+  ],
+  "preserved": "Mitchell code, authored evaluations, recorded results, grades, source identities, historical citations and manifests. Original withdrawals retained locally; no Git history rewrite.",
+  "limit": "Full original bundle replay is blocked where a withdrawn input is required. A historical pass is not a current complete-download verification. Historical trial excerpts and result previews are retained as evaluation evidence, not standalone external works."
+}

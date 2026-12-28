@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+**[Native growth and stress replay · 28 December 2026](../research/native-growth-20261228/README.md):** verified November 10 source pin, November 11 public-repository account, five owned MIT projects, 26 author paper editions, 5,096 completed native cases and retained compatibility failures. Hosting restrictions and original results remain explicit.
+
 **[The Package — MPLPB / Nabu](../research/the-package/README.md):** architecture and evidence note with native implementation and portability charts. This guide introduces no new experimental score.
 
 **New: [Portable by Design — paper, PDF and complete artifact](../../papers/portable-by-design-2026-12-19/README.md).** Public MPLPB/Nabu, the cast, fresh-context comparative pilot and [searchable 2024–2026 timeline](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/).
@@ -19,7 +21,7 @@
 See [comparison scope and the cross-paper audit](../COMPARISON_SCOPE.md) for the prompt arms,
 native runs, software attribution, and unrun conditions.
 
-- **[Benjamin Gelhaus’s MPLPB evaluations](benjamin-gelhaus/README.md).** Three papers, the public retest package and question CSV, and the corresponding MPLPB responses, repairs, and reruns.
+- **[Benjamin Gelhaus’s MPLPB evaluations](benjamin-gelhaus/README.md).** Three separately attributed papers and the corresponding MPLPB responses, repairs and reruns. Other external standalone materials are withdrawn under the current hosting scope.
 - **Al, Betty, and the Outside**, Mitchell D. McPhetridge, 25 November 2026. A human-directed research workflow with distinct implementation, review, and outside criticism. [PDF](archive/al-betty-and-the-outside-2026-11-25/Al_Betty_and_the_Outside.pdf).
 - **Probabilistic Polite Compliance Is Not Deterministic Enforcement**, Mitchell D. McPhetridge. [PDF](../../evaluation/ppc-live/paper/Probabilistic-Polite-Compliance.pdf) · [Live replication and evidence](../../evaluation/ppc-live/2026-11-24/README.md).
 - **The Residual of Logic**, Mitchell D. McPhetridge. [Manuscript](archive/mplpb-residual-experiment/The_Residual_of_Logic.txt).

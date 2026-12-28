@@ -1,8 +1,8 @@
-# Benjamin Gelhaus — MPLPB evaluations and retest materials
+# Benjamin Gelhaus — three external MPLPB evaluations
 
 This record credits Benjamin Gelhaus’s outside evaluations of Mitchell D.
 McPhetridge’s Combined MPLPB. It links each paper to the revision it examined,
-the materials available for retest, and the corresponding MPLPB response and
+the materials recorded for retest, and the corresponding MPLPB response and
 follow-up evidence. Scores describe the inputs and revisions named in each record.
 [Comparison scope](../../COMPARISON_SCOPE.md) ·
 [McPhetridge paper archive](../archive/README.md)
@@ -45,34 +45,11 @@ part of the record. This is a same-packet repair result for the supported
 question forms.
 [MPLPB response, exact pins, and scoring method](../archive/field-access-response/response.md)
 
-### Public retest package on file
+### Retest material: historical execution, current hosting limit
 
-- [Publication ZIP](MPLPB_Oct2026_Publication_Package.zip) is the supplied
-  public synthetic retest package, identical by SHA-256 to the previously
-  recorded MPLPB copy. All 59 entries in its internal manifest verified.
-- [Question CSV](test_questions.csv) is byte-for-byte identical to the copy
-  in the ZIP. It lists 900 positive questions across 50 synthetic records:
-  150 canonical questions and 750 paraphrases.
-- The package's `reproduce.py` generates the synthetic records and queries,
-  including 200 additional negative controls, and tallies support. It
-  imports MPLPB’s ledger writer, strict answer pipeline and reader profiles.
-  It tallies the reader’s support flags without loading the CSV files. A
-  separate scorer checked exact field values in the repair study. Native OOCC
-  and M6 execution
-  remain `NOT_RUN` in B-Tests.
-  [Driver and input verification](../../../evaluation/public-claims/2026-11-23/public-driver-verification.json)
+The historical replay verified the supplied public synthetic package (SHA-256 `f4d1c8263dbb8dcf9f7ddbc9fc85be5d005864db4c74fce1a93cda1bb4865718`) and its 59 manifest entries. Its driver uses MPLPB's own writer, strict reader and profiles. It is not execution of a separate external native controller. The recorded MPLPB results above remain executed results.
 
-Run `sha256sum -c SHA256SUMS` from this directory. Extract the verified ZIP
-into a fresh directory and point `PYTHONPATH` at a checkout of the MPLPB pin
-above. Give the driver a fresh output directory.
-
-```sh
-PYTHONPATH=/path/to/pinned-Combined-MPLPB \
-  python /path/to/extracted-public-ZIP/reproduce.py --output /path/to/new-results
-```
-
-[Archive checksums](SHA256SUMS) ·
-[Exact retained result](../../../evaluation/public-claims/2026-11-23/public-driver-results.json)
+On 28 December Mitchell limited external standalone hosting to these three papers. The ZIP and CSV copies were withdrawn, not silently replaced. [Historical driver verification](../../../evaluation/public-claims/2026-11-23/public-driver-verification.json) and [retained results](../../../evaluation/public-claims/2026-11-23/public-driver-results.json) remain. [Withdrawal paths/hashes and replay limits](../../research/native-growth-20261228/HOSTING_SCOPE.json). Acquire any required original input separately and verify its retained hash; stop if unavailable.
 
 ## Prompting Was the Method. Server Engineering Is the Madness. · 29 November 2026
 
@@ -101,3 +78,5 @@ distinctions under those conditions. Discovery from unfamiliar cues,
 general historical completeness, and reconstruction cost require their
 own measurements.
 [Response, audit, and offline reproduction](../../../evaluation/rejection-without-erasure-2026-12-02/README.md)
+
+The 14 November paper explicitly limits its executed findings to the strict interface, and section 9.3 proposes an assisted track; assisted/platform execution remains untested there. Available MPLPB connectors and observed integrated performance are distinct. The 29 November 40.17% figure is explicit sorter statement coverage on its stated private batch, not overall MPLPB answer accuracy.
