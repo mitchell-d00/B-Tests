@@ -1,5 +1,7 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
+**[Native growth and stress replay · 28 December 2026](docs/research/native-growth-20261228/README.md):** verified November 10 source pin, November 11 public-repository account, five owned MIT projects, 26 author paper editions, 5,096 completed native cases and retained compatibility failures. Hosting restrictions and original results remain explicit.
+
 **[Current evidence · 21 December 2026](docs/research/evidence-consolidation/README.md):** the retained claim map, activity timeline, completed [native composition round](docs/research/evidence-consolidation/NATIVE_ROUND_02.md), and [live same-chat continuity/cleanup case](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md). [Read the connected guide on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). Historical grades and the seven matched-comparison questions retain their scopes.
 
 **[The Package — MPLPB / Nabu](docs/research/the-package/README.md):** native components, connections, portability and retained comparisons; [public guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/package/).
@@ -12,7 +14,7 @@ runners, scoring rules, and retained results. Combined MPLPB supplies the native
 sorter, ledger, strict reader, and work gates used in the code tests.
 [Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) ·
 [Paper catalog](docs/papers/README.md) ·
-[Benjamin Gelhaus’s studies, retest packet, and MPLPB responses](docs/papers/benjamin-gelhaus/README.md)
+[Three external MPLPB evaluations and retained responses](docs/papers/benjamin-gelhaus/README.md)
 
 [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) — dated papers, public tests 001/002, repository snapshots and an offline evidence verifier.
 

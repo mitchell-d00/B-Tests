@@ -1,10 +1,12 @@
 # Public papers and current comparison
 
+**[Native growth and stress replay · 28 December 2026](../research/native-growth-20261228/README.md):** verified November 10 source pin, November 11 public-repository account, five owned MIT projects, 26 author paper editions, 5,096 completed native cases and retained compatibility failures. Hosting restrictions and original results remain explicit.
+
 **[The Package — MPLPB / Nabu](../research/the-package/README.md):** architecture and evidence note with native implementation and portability charts. This guide introduces no new experimental score.
 
 **New: [Portable by Design — paper, PDF and complete artifact](../../papers/portable-by-design-2026-12-19/README.md).** Public MPLPB/Nabu, the cast, fresh-context comparative pilot and [searchable 2024–2026 timeline](https://portable-by-design-mplpb.games-inc-5395.chatgpt.site/timeline/).
 
-**[Externalizing Critical Pressure](../../papers/externalizing-critical-pressure-2026-12-14/README.md):** human external critical testing and a separate Outside worked example; generic failure classes, bounded repair and retained evidence. [PDF](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_v0.2.pdf) · [Editable text](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure.md) · [Evidence and rebuild ZIP](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_paper_and_sources.zip).
+**[Externalizing Critical Pressure](../../papers/externalizing-critical-pressure-2026-12-14/README.md):** human external critical testing and a separate Outside worked example; generic failure classes, bounded repair and retained evidence. [PDF](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_v0.2.pdf) · [Editable text](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure.md) · [Historical bundle withdrawn; read scope](https://github.com/mitchell-d00/B-Tests/blob/main/docs/research/native-growth-20261228/HOSTING_SCOPE.md).
 
 **[Continuity from an iPad](../../papers/continuity-from-ipad-2026-12-12/README.md):** author-approved mobile-only working account, model-agnostic continuity and QA examples. [PDF](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_v1.0.pdf) · [Editable text](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad.md) · [Evidence and rebuild ZIP](../../papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_paper_and_sources.zip).
 
@@ -12,14 +14,14 @@
 
 [Research arc, 2024–2026](../research/arc-2024-2026/README.md): connected chronology, 193-entry Scholar bibliography, public tests 001/002, pinned source archives, claim audit and offline verification. [Download the same file set](../research/mcphetridge-research-arc-2024-2026.zip).
 
-**[December 5 papers with runnable evidence](reproduction-set-2026-12-05/README.md):** four supplied paper editions, two OOCC reviews, pinned source/evidence archives and a single offline verification/replay command; mirrored in Combined MPLPB. [Download the complete ZIP](papers-and-evidence-2026-12-05.zip).
+**[December 5 papers with runnable evidence](reproduction-set-2026-12-05/README.md):** four supplied paper editions, two OOCC reviews, pinned source/evidence archives and a single offline verification/replay command; mirrored in Combined MPLPB. [Historical bundle withdrawn; read scope](https://github.com/mitchell-d00/B-Tests/blob/main/docs/research/native-growth-20261228/HOSTING_SCOPE.md).
 
 [Browse the 17 papers supplied by Mitchell D. McPhetridge on December 2](archive/author-collection-2026-12-02/README.md).
 
 See [comparison scope and the cross-paper audit](../COMPARISON_SCOPE.md) for the prompt arms,
 native runs, software attribution, and unrun conditions.
 
-- **[Benjamin Gelhaus’s MPLPB evaluations](benjamin-gelhaus/README.md).** Three papers, the public retest package and question CSV, and the corresponding MPLPB responses, repairs, and reruns.
+- **[Benjamin Gelhaus’s MPLPB evaluations](benjamin-gelhaus/README.md).** Three separately attributed papers and the corresponding MPLPB responses, repairs and reruns. Other external standalone materials are withdrawn under the current hosting scope.
 - **Al, Betty, and the Outside**, Mitchell D. McPhetridge, 25 November 2026. A human-directed research workflow with distinct implementation, review, and outside criticism. [PDF](archive/al-betty-and-the-outside-2026-11-25/Al_Betty_and_the_Outside.pdf).
 - **Probabilistic Polite Compliance Is Not Deterministic Enforcement**, Mitchell D. McPhetridge. [PDF](../../evaluation/ppc-live/paper/Probabilistic-Polite-Compliance.pdf) · [Live replication and evidence](../../evaluation/ppc-live/2026-11-24/README.md).
 - **The Residual of Logic**, Mitchell D. McPhetridge. [Manuscript](archive/mplpb-residual-experiment/The_Residual_of_Logic.txt).
@@ -35,3 +37,5 @@ native runs, software attribution, and unrun conditions.
 - **A Dual-Mode Sorter for MPLPB**, Mitchell D. McPhetridge, version1.1,17 November2026: [Markdown](dual-mode-sorter/dual-mode-sorter.md), [TXT](dual-mode-sorter/dual-mode-sorter.txt), [PDF](dual-mode-sorter/dual-mode-sorter.pdf), [hashes/source pin](dual-mode-sorter/manifest.json). Supplied MD/TXT match the public repository bytes; the matching PDF was copied from the pinned public repository.
 - **MPLPB and OOCC/CAD: Comparative Experiments**, Mitchell D. McPhetridge,16 November2026: [Markdown](../paper/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.md), [TXT](../paper/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.txt), [PDF](../paper/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.pdf). The linked formats include the November 23 comparison and attribution clarification. The [supplied text variant](archive/comparative-experiments-supplied/MPLPB_AND_OOCC_CAD_COMPARATIVE_EXPERIMENTS.txt) retains the earlier OOCC repository reference. The attached response PDF matches the [original archived PDF](https://github.com/mitchell-d00/B-Tests/blob/4c530ec99896d42210079785b813810be8789de1/docs/paper/WHEN_THE_MAP_BECOMES_THE_AUTHORITY.pdf). Its excerpt-only source limitation describes what was available then.
 - **17 November acceptance/timeline update**: [comparison and source-linked matrix](../RESPONSE_TO_BEYOND_GUARDED_RETRIEVAL.md), [fresh current run](../../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md). This dated addendum uses the newly supplied full Ben paper without rewriting the historical response.
+
+Current download scope, 28 December 2026: bundles containing excluded standalone external materials were withdrawn whole. The original hashes and results remain; complete original replay is blocked where a withdrawn input is required. This notice does not regrade or rewrite a frozen source bundle.

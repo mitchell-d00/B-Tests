@@ -1,0 +1,32 @@
+# Author paper crosswalk
+
+Reviewed 28 December 2026. The 26 byte-distinct Mitchell papers in the supplied collection are linked below. Repeated uploads count once. Exact bytes are identified by SHA-256; different editions are not silently substituted. This is an identity and topical crosswalk, not a claim that every page or experiment has been independently revalidated. Existing comparative paper titles retain their historical authorship; external projects are not components of Mitchell’s implementation.
+
+| Supplied edition | Exact author file | SHA-256 |
+| --- | --- | --- |
+| Continuation_Must_Preserve_Revisability-3-.txt | [File](../../../docs/papers/archive/author-collection-2026-12-02/Continuation_Must_Preserve_Revisability_Not_Truth.txt) | `c71148cf4e859c9d1eb2d14d64d4fe24aea6dd6c22eb1f1ff6633b7fb3bac986` |
+| A_Dual_Mode_Sorter_for_MPLPB_Turning_Unf-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/A_Dual-Mode_Sorter_for_MPLPB_v1.1.pdf) | `2afa3c4e12b406a7fee27fae0f6afd688697c3247254cbc8a71e011b064c6800` |
+| Probabilistic_Prompts_and_MPLPB_Determin-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Probabilistic_Prompts_and_MPLPB_Deterministic_Contracts.pdf) | `a952209daf6645c760d242f5c1be2c25e6cf9715d1fd52eae2661d67352536b0` |
+| MPLPB_AND_OOCC_CAD_COMPARATIVE_EXPERIMEN-2-.txt | [File](../../../docs/papers/archive/author-collection-2026-12-02/MPLPB_and_OOCC_CAD_Comparative_Experiments.txt) | `35da1af4258094e26cc3c89628f4feb94c60980435038e96380d94031a82dc3d` |
+| The_Witness_Inside_the_Machine_Why_a_Run-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/The_Witness_Inside_the_Machine.pdf) | `1e05ec43dd0f56959e679fd6342249daa6e80672f453f0d95ac756645aadd937` |
+| Networked_MPLPB_Growing_a_Knowledge_Netw.txt | [File](../../../docs/papers/author-editions-2026-12-28/Networked_MPLPB_Growing_a_Knowledge_Netw.txt) | `05e0b1f90790d0d0319b0c843c09c65c8c42a7a39d711acefc037bba03e1b82e` |
+| From_Paraphrase_Refusal_to_Bounded_Field-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/From_Paraphrase_Refusal_to_Bounded_Field_Access.pdf) | `c69b9f31948b135a464731370e4694ee1a0b0eaf1ef1be1d2b42c444ef59aa12` |
+| The_Residual_of_Logic_Revisability_as_a-2-.txt | [File](../../../docs/papers/archive/mplpb-residual-experiment/The_Residual_of_Logic.txt) | `6f879254866bcb418f79f13548c85ca6d41af96dcb32ede6c97b80e3477d697d` |
+| MPLPB_Mixed_Dump_Source_Bounded_Review_P-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/MPLPB_Mixed_Dump.pdf) | `c99b93d2d4ea37364502c0cb4c010ce2f753bb24c90bf2b657adabb4cdab6998` |
+| The_Seat_Is_Not_a_Costume_Enforced_and_R.pdf | [File](../../../docs/papers/author-editions-2026-12-28/The_Seat_Is_Not_a_Costume_Enforced_and_R.pdf) | `ed597d6847651ad4b55a2eac2797926abc471cd60c16ec0a574897644f5e42ec` |
+| Executable_Gates_and_Human_Maintained_In-3-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Executable_Gates_and_Human-Maintained_Indexing.pdf) | `fd5985d463158c8ceb791d49f2c8cbceef25297aca109128373d098edce04c84` |
+| The_Dangers_of_Prompt_Level_Governance_C-1-.pdf | [File](../../../docs/papers/author-editions-2026-12-28/The_Dangers_of_Prompt_Level_Governance_C-1-.pdf) | `eca04a828f679051e2ea68c0713330209f99d88195b5b4002f072cd6a6bdde59` |
+| Rejection_Without_Erasure_Exact_Recovera-1-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Rejection_Without_Erasure_v1.1.pdf) | `63d6d95ce6237cada70e54425592edea944db192e2166c91b9a4bd146b8d93e5` |
+| Testing_OOCC_Claims_Required_Tests_and_a-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Testing_OOCC_v1.3.pdf) | `0cf1d19188ce154ef6fa1f3ca2a168452418b9a083587bb0f5dab25c642ce613` |
+| From_Workflow_Decisions_to_Git_Effects_A-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/From_Workflow_Decisions_to_Git_Effects.pdf) | `dfa3ec9598c2a8a28aa74ce8121616b15247afbdfe5052ec17a04ca7e49569c1` |
+| Probabilistic_Polite_Compliance_Is_Not_D-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Probabilistic_Polite_Compliance_Is_Not_Deterministic_Enforcement.pdf) | `5643d7b57f53e436f4ed717f9004ebb20becfcb909c5659f9279a91cfb934175` |
+| Continuous_Empirical_Development_An_Evid-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Continuous_Empirical_Development.pdf) | `bf1a86429f693474bd1d62b55d288c7ac6e5346154525f4bb130178d2ca85186` |
+| Al_Betty_and_the_Outside_A_human_directe-2-.pdf | [File](../../../docs/papers/archive/al-betty-and-the-outside-2026-11-25/Al_Betty_and_the_Outside.pdf) | `4f19aac4b1a3d01062d307bc8f93e7bf046129d73e2fbd64818c59de8606660b` |
+| Combined_MPLPB_Is_Not_Simply_a_Strict_Do-2-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Combined_MPLPB_Is_Not_Simply_a_Strict_Document_Reader.pdf) | `870b62d52764639be346240699bc5d5bf9bdd28b059172c9766e3cd16202d267` |
+| Prompt_Program_and_Proof_An_evidence_aud-1-.pdf | [File](../../../docs/papers/archive/author-collection-2026-12-02/Prompt_Program_and_Proof.pdf) | `529ad48fd87966792ce689a997a914feeba9e60ea582386ab40c8cfb46857240` |
+| Empirical_Continuation_Inspectable_state-1-.pdf | [File](../../../docs/papers/author-editions-2026-12-28/Empirical_Continuation_Inspectable_state-1-.pdf) | `2b350fb4f50668dc77512ec305818b45f9da7ef16fb4e4c37ae659b4ce0d1902` |
+| Nabu_Is_a_Map_Not_a_Courtroom_Pinned_Rou-1-.pdf | [File](../../../docs/papers/author-editions-2026-12-28/Nabu_Is_a_Map_Not_a_Courtroom_Pinned_Rou-1-.pdf) | `0e9c257d62c440d13db246081816c6d553bf4a00e5aa2ee18494d617722278a5` |
+| Continuity_from_an_iPad_Simple_Technolog-1-.pdf | [File](../../../docs/papers/author-editions-2026-12-28/Continuity_from_an_iPad_Simple_Technolog-1-.pdf) | `faa74f8e31d72433fcda3fceccbd2d7abf7b48464d202349931593f55c3fa279` |
+| Portable_Workflows_and_Accountable_Claim.pdf | [File](../../../docs/papers/author-editions-2026-12-28/Portable_Workflows_and_Accountable_Claim.pdf) | `57a35c726dff58a64ea9ae9b431d76282ba86b0e438991ba2fb5a1bef6e591af` |
+| Externalizing_Critical_Pressure_Human_Ex-2-.pdf | [File](../../../docs/papers/author-editions-2026-12-28/Externalizing_Critical_Pressure_Human_Ex-2-.pdf) | `046c9a25d382d9d0a59dc3ae986f78da00fd527b871964bc63dcda84239f161a` |
+| A_Seed_Is_a_Seed_Possibility_Evidence_an.pdf | [File](../../../docs/papers/author-editions-2026-12-28/A_Seed_Is_a_Seed_Possibility_Evidence_an.pdf) | `412127da10a6f6adf5d117ed8e7aeecc14d9d0a09d6fac06577f2c727a3eecbc` |

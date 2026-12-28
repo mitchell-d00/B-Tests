@@ -1,0 +1,18 @@
+name: Stress revisit evidence integrity
+on:
+  push:
+    paths: ['evaluation/dpercent-revisit-01/**', 'docs/research/native-growth-20261228/**', 'handoff/native-growth-20261228.zip', 'handoff/dpercent-revisit-01.zip', '.github/workflows/stress-revisit-evidence.yml']
+  pull_request:
+    paths: ['evaluation/dpercent-revisit-01/**', 'docs/research/native-growth-20261228/**', 'handoff/native-growth-20261228.zip', 'handoff/dpercent-revisit-01.zip', '.github/workflows/stress-revisit-evidence.yml']
+permissions:
+  contents: read
+jobs:
+  verify-retained-evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python docs/research/native-growth-20261228/verify_publication.py
+      - run: python evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py handoff/dpercent-revisit-01.zip
