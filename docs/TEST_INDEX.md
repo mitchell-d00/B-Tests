@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **272 Python test definitions** in **33 files**, **7505 repository files** and **61 archives** with **12441 listed member files**.
+Found **272 Python test definitions** in **33 files**, **7553 repository files** and **63 archives** with **12493 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -440,7 +440,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | Collection | Files | Case or status files | Entry points |
 | --- | ---: | ---: | --- |
 | [.](../.) | 7 | 0 | [README.md](../README.md) |
-| [.github/workflows](../.github/workflows) | 11 | 0 |  |
+| [.github/workflows](../.github/workflows) | 12 | 0 |  |
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/argus-v3-extension](../comparative-tests/argus-v3-extension) | 127 | 2 | [study/RESULTS.md](../comparative-tests/argus-v3-extension/study/RESULTS.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
@@ -452,36 +452,38 @@ Read the linked evidence for results and limitations. For example, search only W
 | [docs/full-workflows-paper](../docs/full-workflows-paper) | 8 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
 | [docs/paper](../docs/paper) | 24 | 1 |  |
-| [docs/papers](../docs/papers) | 107 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 2 more in JSON |
+| [docs/papers](../docs/papers) | 119 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 2 more in JSON |
 | [docs/portable-workflows](../docs/portable-workflows) | 43 | 3 | [timeline/README.md](../docs/portable-workflows/timeline/README.md) |
 | [docs/portable-workflows-v3](../docs/portable-workflows-v3) | 7 | 0 |  |
 | [docs/portable-workflows-v4](../docs/portable-workflows-v4) | 32 | 6 | [evidence/RESULTS.json](../docs/portable-workflows-v4/evidence/RESULTS.json) |
-| [docs/research](../docs/research) | 73 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [the-package/README.md](../docs/research/the-package/README.md) · [arc-2024-2026/validation/README.md](../docs/research/arc-2024-2026/validation/README.md) |
+| [docs/research](../docs/research) | 83 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [the-package/README.md](../docs/research/the-package/README.md) · 1 more in JSON |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
 | [evaluation/critical-bench-1](../evaluation/critical-bench-1) | 20 | 4 | [summary.json](../evaluation/critical-bench-1/summary.json) |
 | [evaluation/discovery-1](../evaluation/discovery-1) | 4 | 1 | [summary.json](../evaluation/discovery-1/summary.json) |
+| [evaluation/dpercent-revisit-01](../evaluation/dpercent-revisit-01) | 18 | 3 | [README.md](../evaluation/dpercent-revisit-01/README.md) · [REPORT.md](../evaluation/dpercent-revisit-01/REPORT.md) · [SUMMARY.json](../evaluation/dpercent-revisit-01/SUMMARY.json) |
 | [evaluation/full-workflows-2026-12-19](../evaluation/full-workflows-2026-12-19) | 2518 | 1226 | [RESULTS.md](../evaluation/full-workflows-2026-12-19/RESULTS.md) · [evidence/mechanical/summary.json](../evaluation/full-workflows-2026-12-19/evidence/mechanical/summary.json) |
 | [evaluation/full-workflows-development](../evaluation/full-workflows-development) | 1 | 0 |  |
 | [evaluation/human-export-1](../evaluation/human-export-1) | 3 | 0 | [summary.json](../evaluation/human-export-1/summary.json) |
 | [evaluation/method-distinct-development](../evaluation/method-distinct-development) | 7 | 2 |  |
 | [evaluation/mplpb-nabu-native-34](../evaluation/mplpb-nabu-native-34) | 8 | 0 | [RESULTS.md](../evaluation/mplpb-nabu-native-34/RESULTS.md) · [results.json](../evaluation/mplpb-nabu-native-34/results.json) |
 | [evaluation/mplpb-native](../evaluation/mplpb-native) | 148 | 48 | [component-check/summary.json](../evaluation/mplpb-native/component-check/summary.json) · [final-seven-case-pairs/summary.json](../evaluation/mplpb-native/final-seven-case-pairs/summary.json) · [initial-five-case-pairs/summary.json](../evaluation/mplpb-native/initial-five-case-pairs/summary.json) · [network-enabled/summary.json](../evaluation/mplpb-native/network-enabled/summary.json) · 1 more in JSON |
-| [evaluation/mplpb-updates](../evaluation/mplpb-updates) | 555 | 189 | [3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md) · [3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json) · [bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md](../evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md) · [ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md](../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md) · 25 more in JSON |
+| [evaluation/mplpb-updates](../evaluation/mplpb-updates) | 556 | 189 | [3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md) · [3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json](../evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json) · [bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md](../evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md) · [ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md](../evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md) · 25 more in JSON |
 | [evaluation/portable-workflows](../evaluation/portable-workflows) | 336 | 87 | [README.md](../evaluation/portable-workflows/README.md) |
 | [evaluation/portable-workflows-qualification](../evaluation/portable-workflows-qualification) | 12 | 1 | [README.md](../evaluation/portable-workflows-qualification/README.md) |
 | [evaluation/portable-workflows-v3-2026-12-19](../evaluation/portable-workflows-v3-2026-12-19) | 2718 | 1061 | [README.md](../evaluation/portable-workflows-v3-2026-12-19/README.md) · [RESULTS.json](../evaluation/portable-workflows-v3-2026-12-19/RESULTS.json) · [factorial-evidence/mechanical/summary.json](../evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/mechanical/summary.json) |
 | [evaluation/ppc-live](../evaluation/ppc-live) | 128 | 16 | [2026-11-24/README.md](../evaluation/ppc-live/2026-11-24/README.md) · [2026-11-24/REPRODUCTION.md](../evaluation/ppc-live/2026-11-24/REPRODUCTION.md) · [2026-11-24/correction-review/summary.json](../evaluation/ppc-live/2026-11-24/correction-review/summary.json) · [2026-11-24/moxcop/README.md](../evaluation/ppc-live/2026-11-24/moxcop/README.md) · 3 more in JSON |
 | [evaluation/propagation-1](../evaluation/propagation-1) | 3 | 0 | [summary.json](../evaluation/propagation-1/summary.json) |
 | [evaluation/public-claims](../evaluation/public-claims) | 131 | 24 | [2026-11-20/RESULTS.md](../evaluation/public-claims/2026-11-20/RESULTS.md) · [2026-11-20/observed-initial/summary.json](../evaluation/public-claims/2026-11-20/observed-initial/summary.json) · [2026-11-20/observed/summary.json](../evaluation/public-claims/2026-11-20/observed/summary.json) |
-| [evaluation/public-papers](../evaluation/public-papers) | 14 | 1 | [RESULTS.md](../evaluation/public-papers/RESULTS.md) |
+| [evaluation/public-papers](../evaluation/public-papers) | 15 | 1 | [RESULTS.md](../evaluation/public-papers/RESULTS.md) |
 | [evaluation/rejection-without-erasure-2026-12-02](../evaluation/rejection-without-erasure-2026-12-02) | 9 | 0 | [README.md](../evaluation/rejection-without-erasure-2026-12-02/README.md) |
 | [evaluation/witness-section19](../evaluation/witness-section19) | 101 | 27 | [RESULTS.md](../evaluation/witness-section19/RESULTS.md) · [live/README.md](../evaluation/witness-section19/live/README.md) · [live/REPORT.md](../evaluation/witness-section19/live/REPORT.md) · [research-archive/README.md](../evaluation/witness-section19/research-archive/README.md) · 2 more in JSON |
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
+| [handoff](../handoff) | 2 | 0 |  |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
-| [papers](../papers) | 92 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
-| [research](../research) | 27 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
+| [papers](../papers) | 94 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
+| [research](../research) | 28 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
 | [research_lab](../research_lab) | 32 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
 | [tests](../tests) | 29 | 0 |  |
@@ -498,6 +500,7 @@ Read the linked evidence for results and limitations. For example, search only W
 - [.github/workflows/paired-cad-live.yml](../.github/workflows/paired-cad-live.yml)
 - [.github/workflows/paired-mplpb.yml](../.github/workflows/paired-mplpb.yml)
 - [.github/workflows/public-claims.yml](../.github/workflows/public-claims.yml)
+- [.github/workflows/stress-revisit-evidence.yml](../.github/workflows/stress-revisit-evidence.yml)
 - [.github/workflows/test-index.yml](../.github/workflows/test-index.yml)
 - [.github/workflows/tests.yml](../.github/workflows/tests.yml)
 - [comparative-tests/argus-v3-extension/prior/run_tier.py](../comparative-tests/argus-v3-extension/prior/run_tier.py)
@@ -550,6 +553,8 @@ Read the linked evidence for results and limitations. For example, search only W
 - [docs/portable-workflows/validate_delivery.py](../docs/portable-workflows/validate_delivery.py)
 - [docs/portable-workflows/verify_package.py](../docs/portable-workflows/verify_package.py)
 - [docs/research/arc-2024-2026/verify.py](../docs/research/arc-2024-2026/verify.py)
+- [docs/research/native-growth-20261228/verify_publication.py](../docs/research/native-growth-20261228/verify_publication.py)
+- [evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py](../evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py)
 - [evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_backend.py](../evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_backend.py)
 - [evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_export.py](../evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_export.py)
 - [evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_matrix.py](../evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_matrix.py)

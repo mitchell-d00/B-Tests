@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7505,
-    "collections": 47,
+    "files": 7553,
+    "collections": 49,
     "test_source_files": 33,
     "python_test_definitions": 272,
-    "archives": 61,
-    "archive_member_files": 12441
+    "archives": 63,
+    "archive_member_files": 12493
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -33,7 +33,7 @@
     },
     {
       "path": ".github/workflows",
-      "files": 11,
+      "files": 12,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -124,7 +124,7 @@
     },
     {
       "path": "docs/papers",
-      "files": 107,
+      "files": 119,
       "entry_points": [
         "docs/papers/README.md",
         "docs/papers/archive/README.md",
@@ -159,10 +159,11 @@
     },
     {
       "path": "docs/research",
-      "files": 73,
+      "files": 83,
       "entry_points": [
         "docs/research/arc-2024-2026/README.md",
         "docs/research/evidence-consolidation/README.md",
+        "docs/research/native-growth-20261228/README.md",
         "docs/research/the-package/README.md",
         "docs/research/arc-2024-2026/validation/README.md"
       ],
@@ -199,6 +200,16 @@
         "evaluation/discovery-1/summary.json"
       ],
       "records_with_case_or_status": 1
+    },
+    {
+      "path": "evaluation/dpercent-revisit-01",
+      "files": 18,
+      "entry_points": [
+        "evaluation/dpercent-revisit-01/README.md",
+        "evaluation/dpercent-revisit-01/REPORT.md",
+        "evaluation/dpercent-revisit-01/SUMMARY.json"
+      ],
+      "records_with_case_or_status": 3
     },
     {
       "path": "evaluation/full-workflows-2026-12-19",
@@ -252,7 +263,7 @@
     },
     {
       "path": "evaluation/mplpb-updates",
-      "files": 555,
+      "files": 556,
       "entry_points": [
         "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md",
         "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json",
@@ -346,7 +357,7 @@
     },
     {
       "path": "evaluation/public-papers",
-      "files": 14,
+      "files": 15,
       "entry_points": [
         "evaluation/public-papers/RESULTS.md"
       ],
@@ -388,6 +399,12 @@
       "records_with_case_or_status": 1
     },
     {
+      "path": "handoff",
+      "files": 2,
+      "entry_points": [],
+      "records_with_case_or_status": 0
+    },
+    {
       "path": "oocc_lab",
       "files": 1,
       "entry_points": [],
@@ -395,7 +412,7 @@
     },
     {
       "path": "papers",
-      "files": 92,
+      "files": 94,
       "entry_points": [
         "papers/README.md",
         "papers/a-seed-is-a-seed-2026-12-16-v2/README.md",
@@ -410,7 +427,7 @@
     },
     {
       "path": "research",
-      "files": 27,
+      "files": 28,
       "entry_points": [
         "research/operational-cases/single-m-2026-12-03-13/README.md"
       ],
@@ -1774,6 +1791,7 @@
     ".github/workflows/paired-cad-live.yml",
     ".github/workflows/paired-mplpb.yml",
     ".github/workflows/public-claims.yml",
+    ".github/workflows/stress-revisit-evidence.yml",
     ".github/workflows/test-index.yml",
     ".github/workflows/tests.yml",
     "comparative-tests/argus-v3-extension/prior/run_tier.py",
@@ -1826,6 +1844,8 @@
     "docs/portable-workflows/validate_delivery.py",
     "docs/portable-workflows/verify_package.py",
     "docs/research/arc-2024-2026/verify.py",
+    "docs/research/native-growth-20261228/verify_publication.py",
+    "evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py",
     "evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_backend.py",
     "evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_export.py",
     "evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_matrix.py",
