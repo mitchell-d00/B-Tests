@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7582,
-    "collections": 50,
+    "files": 7610,
+    "collections": 51,
     "test_source_files": 35,
     "python_test_definitions": 287,
-    "archives": 64,
-    "archive_member_files": 12571
+    "archives": 65,
+    "archive_member_files": 12597
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -50,6 +50,14 @@
       "files": 127,
       "entry_points": [
         "comparative-tests/argus-v3-extension/study/RESULTS.md"
+      ],
+      "records_with_case_or_status": 2
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1",
+      "files": 12,
+      "entry_points": [
+        "comparative-tests/criticism-probe-v1/README.md"
       ],
       "records_with_case_or_status": 2
     },
@@ -132,7 +140,7 @@
     },
     {
       "path": "docs/papers",
-      "files": 127,
+      "files": 139,
       "entry_points": [
         "docs/papers/README.md",
         "docs/papers/archive/README.md",
@@ -140,9 +148,10 @@
         "docs/papers/reproduction-set-2026-12-05/README.md",
         "docs/papers/archive/author-collection-2026-12-02/README.md",
         "docs/papers/archive/dangers-of-memory-2026-12-29/README.md",
+        "docs/papers/archive/dangers-of-memory-v2-2026-12-29/README.md",
         "docs/papers/reproduction-set-2026-12-05/validation/README.md"
       ],
-      "records_with_case_or_status": 4
+      "records_with_case_or_status": 5
     },
     {
       "path": "docs/portable-workflows",
@@ -409,7 +418,7 @@
     },
     {
       "path": "handoff",
-      "files": 3,
+      "files": 7,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -1898,6 +1907,8 @@
     "comparative-tests/argus-v3-extension/runtime/mplpb_work/thesaurus.py",
     "comparative-tests/argus-v3-extension/runtime/mplpb_work/training.py",
     "comparative-tests/argus-v3-extension/study/replay.py",
+    "comparative-tests/criticism-probe-v1/probe.py",
+    "comparative-tests/criticism-probe-v1/selfcheck.py",
     "comparative-tests/dispatch-enforcement/run_controls.py",
     "comparative-tests/executable-gates/probes/git_probe.sh",
     "comparative-tests/executable-gates/verify.py",
@@ -1915,6 +1926,7 @@
     "docs/full-workflows-paper/build_package.py",
     "docs/paper/build.py",
     "docs/papers/archive/dangers-of-memory-2026-12-29/build.sh",
+    "docs/papers/archive/dangers-of-memory-v2-2026-12-29/build.sh",
     "docs/papers/reproduction-set-2026-12-05/verify.py",
     "docs/portable-workflows-v3/build.py",
     "docs/portable-workflows-v3/build_package.py",

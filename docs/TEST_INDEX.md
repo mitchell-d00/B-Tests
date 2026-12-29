@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **287 Python test definitions** in **35 files**, **7582 repository files** and **64 archives** with **12571 listed member files**.
+Found **287 Python test definitions** in **35 files**, **7610 repository files** and **65 archives** with **12597 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -466,6 +466,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [.github/workflows](../.github/workflows) | 12 | 0 |  |
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/argus-v3-extension](../comparative-tests/argus-v3-extension) | 127 | 2 | [study/RESULTS.md](../comparative-tests/argus-v3-extension/study/RESULTS.md) |
+| [comparative-tests/criticism-probe-v1](../comparative-tests/criticism-probe-v1) | 12 | 2 | [README.md](../comparative-tests/criticism-probe-v1/README.md) |
 | [comparative-tests/dispatch-enforcement](../comparative-tests/dispatch-enforcement) | 10 | 2 | [README.md](../comparative-tests/dispatch-enforcement/README.md) · [results.json](../comparative-tests/dispatch-enforcement/results.json) |
 | [comparative-tests/executable-gates](../comparative-tests/executable-gates) | 12 | 0 | [README.md](../comparative-tests/executable-gates/README.md) · [REPRODUCTION.md](../comparative-tests/executable-gates/REPRODUCTION.md) · [probes/results.json](../comparative-tests/executable-gates/probes/results.json) |
 | [comparative-tests/full-workflows](../comparative-tests/full-workflows) | 11 | 1 | [README.md](../comparative-tests/full-workflows/README.md) |
@@ -476,7 +477,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [docs/full-workflows-paper](../docs/full-workflows-paper) | 8 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
 | [docs/paper](../docs/paper) | 24 | 1 |  |
-| [docs/papers](../docs/papers) | 127 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 3 more in JSON |
+| [docs/papers](../docs/papers) | 139 | 5 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 4 more in JSON |
 | [docs/portable-workflows](../docs/portable-workflows) | 43 | 3 | [timeline/README.md](../docs/portable-workflows/timeline/README.md) |
 | [docs/portable-workflows-v3](../docs/portable-workflows-v3) | 7 | 0 |  |
 | [docs/portable-workflows-v4](../docs/portable-workflows-v4) | 32 | 6 | [evidence/RESULTS.json](../docs/portable-workflows-v4/evidence/RESULTS.json) |
@@ -504,7 +505,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/witness-section19](../evaluation/witness-section19) | 101 | 27 | [RESULTS.md](../evaluation/witness-section19/RESULTS.md) · [live/README.md](../evaluation/witness-section19/live/README.md) · [live/REPORT.md](../evaluation/witness-section19/live/REPORT.md) · [research-archive/README.md](../evaluation/witness-section19/research-archive/README.md) · 2 more in JSON |
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
-| [handoff](../handoff) | 3 | 0 |  |
+| [handoff](../handoff) | 7 | 0 |  |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
 | [papers](../papers) | 94 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
 | [research](../research) | 28 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
@@ -549,6 +550,8 @@ Read the linked evidence for results and limitations. For example, search only W
 - [comparative-tests/argus-v3-extension/runtime/mplpb_work/thesaurus.py](../comparative-tests/argus-v3-extension/runtime/mplpb_work/thesaurus.py)
 - [comparative-tests/argus-v3-extension/runtime/mplpb_work/training.py](../comparative-tests/argus-v3-extension/runtime/mplpb_work/training.py)
 - [comparative-tests/argus-v3-extension/study/replay.py](../comparative-tests/argus-v3-extension/study/replay.py)
+- [comparative-tests/criticism-probe-v1/probe.py](../comparative-tests/criticism-probe-v1/probe.py)
+- [comparative-tests/criticism-probe-v1/selfcheck.py](../comparative-tests/criticism-probe-v1/selfcheck.py)
 - [comparative-tests/dispatch-enforcement/run_controls.py](../comparative-tests/dispatch-enforcement/run_controls.py)
 - [comparative-tests/executable-gates/probes/git_probe.sh](../comparative-tests/executable-gates/probes/git_probe.sh)
 - [comparative-tests/executable-gates/verify.py](../comparative-tests/executable-gates/verify.py)
@@ -566,6 +569,7 @@ Read the linked evidence for results and limitations. For example, search only W
 - [docs/full-workflows-paper/build_package.py](../docs/full-workflows-paper/build_package.py)
 - [docs/paper/build.py](../docs/paper/build.py)
 - [docs/papers/archive/dangers-of-memory-2026-12-29/build.sh](../docs/papers/archive/dangers-of-memory-2026-12-29/build.sh)
+- [docs/papers/archive/dangers-of-memory-v2-2026-12-29/build.sh](../docs/papers/archive/dangers-of-memory-v2-2026-12-29/build.sh)
 - [docs/papers/reproduction-set-2026-12-05/verify.py](../docs/papers/reproduction-set-2026-12-05/verify.py)
 - [docs/portable-workflows-v3/build.py](../docs/portable-workflows-v3/build.py)
 - [docs/portable-workflows-v3/build_package.py](../docs/portable-workflows-v3/build_package.py)
