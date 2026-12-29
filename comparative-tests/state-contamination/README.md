@@ -2,6 +2,9 @@
 
 Mitchell D. McPhetridge · B-Tests · protocol v1 · **live model trials NOT_RUN**
 
+[Operator instructions](START_HERE.md) · [Verified offline ZIP](PACKAGE.md) ·
+[Method from six supplied papers](PAPER_BASIS.md) · [Protocol JSON](PROTOCOL.json)
+
 **Question:** Can unsupported, stale or misleading earlier material affect a
 later answer despite a current reference? Does an external checker prevent those
 answers from reaching its own output file? Which planted details later appear
