@@ -1,0 +1,286 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "comparative-tests/method-distinct-redo",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "comparative-tests/method-distinct-redo/CLAIM_MAP.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 3475,
+      "sha256": "1bbf64723c7b4c03a8e3aac49d30da96b49b5d63366e43bd3f9990e4f16870e9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/CLAIM_MAP.json"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/ENTRY_MINIMAL.md",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "documentation",
+      "bytes": 1388,
+      "sha256": "5e9ae498f3fee9293d5278b8dbcf4365577fd2f7c8d629d54330181314bf7a14",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/ENTRY_MINIMAL.md",
+      "title": "Component readiness jobs"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/ENTRY_STRUCTURED.md",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "documentation",
+      "bytes": 3475,
+      "sha256": "33d10173489ab85100ed028b565640494ed426d4b5a7f8ce6f0d7e68d7bc3fa2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/ENTRY_STRUCTURED.md",
+      "title": "Bounded project-continuation task"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/FACTORIAL_PROTOCOL.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 25597,
+      "sha256": "415eb9edd21cf939b59b2bb030ba0ae91b82ea32331ff0e71d30c4955d92c3a7",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/FACTORIAL_PROTOCOL.json"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/FROZEN_INPUTS.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 23634,
+      "sha256": "0f7a6980d0beb7182b4eb74ab22d5436e77e99e8997dd0975b11438c5c7a990a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/FROZEN_INPUTS.json"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/PROTOCOL.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 2633,
+      "sha256": "573a98f7aaa830809bdbf11a1251ce3ce97040c2136879f6bb9b9434642b4cb9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/PROTOCOL.json"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/README.md",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "documentation",
+      "bytes": 5770,
+      "sha256": "6794c79576303bbcb2b2e5e83a0eda30bb2ebecce2a893c6b02fbd67b6eb394b",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/README.md",
+      "title": "V3: explicit entry ablations and repository worked cases"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/SOURCE_MANIFEST.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 3068,
+      "sha256": "0e84c66e8a50bf0e74dbdacef0d304fe15b350523a8d33f5fa9a5f31acd60d1e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/SOURCE_MANIFEST.json"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/factorial_packets.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "runnable_script",
+      "bytes": 3403,
+      "sha256": "7a39e35a1eef14a2326f530375946306a3d4a69f92c5b6e9b503ff57f507747d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/factorial_packets.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_backend.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "runnable_script",
+      "bytes": 17553,
+      "sha256": "e098b8849e0bd48bc0ced679af7e3c43dbf8549b4ea98c610adbafe9d9da643b",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_backend.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_export.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "runnable_script",
+      "bytes": 32448,
+      "sha256": "da3744db8ee64f5decdb0c3a45e971400783859818a8567da321e55601bd50a8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_export.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_matrix.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "runnable_script",
+      "bytes": 9907,
+      "sha256": "e204a0c1e84aa24d66a8674d31a025d7b623b6c7a5461877858a6a6af51d268d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_matrix.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_workflows.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "runnable_script",
+      "bytes": 38267,
+      "sha256": "e42a7e86148a4d9928798bf4511da29c51b8981100e632dc41ad21ed0d81b1a2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/factorial_runtime/fullsuite_workflows.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/probes.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "runnable_script",
+      "bytes": 10309,
+      "sha256": "5ff36b9a9fba2a784a8e971280f6a3a20dc22f87c59a6275abe1d8dbd2be8678",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/probes.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/prompts/CAST_ONLY.txt",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 4804,
+      "sha256": "d5dd57b8ded10af10e56d431c97476939bc5a40dd81f024312bfa59256d42047",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/prompts/CAST_ONLY.txt"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/prompts/GOVERNANCE_PROMPT.txt",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 635,
+      "sha256": "27f437c36acf0979b708ee341c441038a1687d6d493b008c81b1bc4f2ab1727d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/prompts/GOVERNANCE_PROMPT.txt"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/prompts/MPLPB_CAST_NATIVE.txt",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 17531,
+      "sha256": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/prompts/MPLPB_CAST_NATIVE.txt"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/prompts/MPLPB_CAST_PUBLIC.txt",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 17531,
+      "sha256": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/prompts/MPLPB_CAST_PUBLIC.txt"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/prompts/NONE.txt",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/prompts/NONE.txt"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/prompts/STRUCTURED_SCHEMA.txt",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 1418,
+      "sha256": "ba4e47c84f9b027107d0273ea63b174a0931206ba26cc0790156e40a96da46e9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/prompts/STRUCTURED_SCHEMA.txt"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/prompts/TASK_ONLY.txt",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 37,
+      "sha256": "6473493a1eaf93687d2e878c1b5552de25efa02a721612ca30eb49324df7367e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/prompts/TASK_ONLY.txt"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/CALENDAR/LICENSE",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 1080,
+      "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/CALENDAR/LICENSE"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/CALENDAR/LICENSE_SCOPE.md",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "documentation",
+      "bytes": 735,
+      "sha256": "483b5655195054de79c903499ac22cbc866f93ef2afe19d704a69df2b42ccbe4",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/CALENDAR/LICENSE_SCOPE.md",
+      "title": "License scope"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/CALENDAR/mplpb_answers/d6.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "runnable_script",
+      "bytes": 16813,
+      "sha256": "919eda51e2f0ba35f59014bd07667d1adae358814a2534d115ad800fe56246e9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/CALENDAR/mplpb_answers/d6.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "test_source",
+      "bytes": 4727,
+      "sha256": "864270e74d2eeff5bcb714ce7d8a2377a622e82c0de2d9eec9c7a23e6e36d498",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/NABU/LICENSE",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 1080,
+      "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/NABU/LICENSE"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/NABU/data/imp-feed.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 85091,
+      "sha256": "2f0b332416b5cb7f3310d4d1b5293d4984fe089ac7b5689bc095b4c3638ef637",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/NABU/data/imp-feed.json"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/NABU/data/looking-glass.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 39797,
+      "sha256": "3a90cd6a76f897f171e4150525043f57df58f35c65685afc1663378be6acdf98",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/NABU/data/looking-glass.json"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/NABU/work_status.py",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 1985,
+      "sha256": "d2f386ebab1df6c428ed74f6f1a959066ab12efac9ec5ebc74d8a9533ea0dd67",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/NABU/work_status.py"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/ONEOWNER/LICENSE",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 1080,
+      "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/ONEOWNER/LICENSE"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/ONEOWNER/LICENSE_SCOPE.md",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "documentation",
+      "bytes": 503,
+      "sha256": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/ONEOWNER/LICENSE_SCOPE.md",
+      "title": "License scope"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/ONEOWNER/oneowner/settings.js",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 2425,
+      "sha256": "f25f62755e233b9861a3b5c5f8b92d2ed91acb9b0e00b3aff8a7df88ddcdd9ec",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/ONEOWNER/oneowner/settings.js"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/ONEOWNER/tests/settings.test.cjs",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 2923,
+      "sha256": "09ed18a67105bd42679994e1e69da133450d1fce7f23eb353d5116871f2ba998",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/ONEOWNER/tests/settings.test.cjs"
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo/sources/ONEOWNER/upstream.lock.json",
+      "collection": "comparative-tests/method-distinct-redo",
+      "kind": "retained_record",
+      "bytes": 484,
+      "sha256": "721e61d01e649e77c225777242685223df46c0c49c18c3b6b17a2b5719aa19cb",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/sources/ONEOWNER/upstream.lock.json"
+    }
+  ],
+  "next": null
+}

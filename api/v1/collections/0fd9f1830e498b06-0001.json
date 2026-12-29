@@ -1,0 +1,114 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "gate-js",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "gate-js/README.md",
+      "collection": "gate-js",
+      "kind": "documentation",
+      "bytes": 8933,
+      "sha256": "c3a711c69670d51935411ec31cdd4402876e11eca701dcf6d434e5492c064cc7",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/README.md",
+      "title": "JavaScript gate API"
+    },
+    {
+      "path": "gate-js/check-parity.sh",
+      "collection": "gate-js",
+      "kind": "runnable_script",
+      "bytes": 1616,
+      "sha256": "af7164bdc7b531376819125db6dc03a10bdb08834599e56826a73e8bcae0054d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/check-parity.sh"
+    },
+    {
+      "path": "gate-js/cli.mjs",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 979,
+      "sha256": "2caf12bde80339aa1f7676c60c3fe617483dd3dcf2a16ac9f619fea03fb8bf92",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/cli.mjs"
+    },
+    {
+      "path": "gate-js/index.mjs",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 4534,
+      "sha256": "5e71d0b7fc3f64294b726e8108a08d9ff0e79552a8975ee379aaa2546e988291",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/index.mjs"
+    },
+    {
+      "path": "gate-js/index.test.mjs",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 4954,
+      "sha256": "40b4c1463ac498d01a45ec0dc87943d22637a0d1bbd5ad5c24975bb08001d23e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/index.test.mjs"
+    },
+    {
+      "path": "gate-js/role-canary-plan.json",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 1042,
+      "sha256": "9ede299bb890ee608d00e375cc4ed91cb6344e559cff7f93ca5e4fbb0c52383e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/role-canary-plan.json"
+    },
+    {
+      "path": "gate-js/role-canary-plan.sha256",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 88,
+      "sha256": "3b590837ab9e6f2b794c6dc35345d9617e73bb178c3af3144654fdd802e13594",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/role-canary-plan.sha256"
+    },
+    {
+      "path": "gate-js/role-canary-results.json",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 4491,
+      "sha256": "f10a90744c6be48e7aec65d9e24441203983c87157336303d3c7140cc46ea75d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/role-canary-results.json"
+    },
+    {
+      "path": "gate-js/role-canary.mjs",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 8093,
+      "sha256": "f2965e457641cee7e506b579db2f3c2c01e206e7952d006656b510e455091d0f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/role-canary.mjs"
+    },
+    {
+      "path": "gate-js/roles.mjs",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 4089,
+      "sha256": "cd0b6bcfa3ea489d8eb5d72e2f99ed3913358405b7356b8b83a6139307fbf987",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/roles.mjs"
+    },
+    {
+      "path": "gate-js/roles.test.mjs",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 2906,
+      "sha256": "8e8e1bb27a934a43aaf6b6cdc6ca1a80d710e1ad2796efbf6ee92016cf269c92",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/roles.test.mjs"
+    },
+    {
+      "path": "gate-js/round-7.json",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 377,
+      "sha256": "2180c6e3c9d96a0f6e31402b06c22b3f0eabd877797f326386639954809af9f7",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/round-7.json"
+    },
+    {
+      "path": "gate-js/tool.json",
+      "collection": "gate-js",
+      "kind": "supporting_file",
+      "bytes": 2078,
+      "sha256": "23a5fb7f590d47502fae91cfa96d2e3ce02b2ef28e861d87d794862ade99f134",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/tool.json"
+    }
+  ],
+  "next": null
+}

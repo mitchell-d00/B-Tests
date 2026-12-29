@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7610,
-    "collections": 51,
-    "test_source_files": 35,
-    "python_test_definitions": 287,
-    "archives": 65,
-    "archive_member_files": 12597
+    "files": 7812,
+    "collections": 52,
+    "test_source_files": 37,
+    "python_test_definitions": 303,
+    "archives": 66,
+    "archive_member_files": 12797
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -25,7 +25,7 @@
   "collections": [
     {
       "path": ".",
-      "files": 7,
+      "files": 8,
       "entry_points": [
         "README.md"
       ],
@@ -114,7 +114,7 @@
     },
     {
       "path": "docs",
-      "files": 27,
+      "files": 28,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -390,6 +390,14 @@
       "records_with_case_or_status": 0
     },
     {
+      "path": "evaluation/reported-certificate-v3",
+      "files": 192,
+      "entry_points": [
+        "evaluation/reported-certificate-v3/README.md"
+      ],
+      "records_with_case_or_status": 46
+    },
+    {
       "path": "evaluation/witness-section19",
       "files": 101,
       "entry_points": [
@@ -418,7 +426,7 @@
     },
     {
       "path": "handoff",
-      "files": 7,
+      "files": 9,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -445,7 +453,7 @@
     },
     {
       "path": "research",
-      "files": 28,
+      "files": 29,
       "entry_points": [
         "research/operational-cases/single-m-2026-12-03-13/README.md"
       ],
@@ -453,7 +461,7 @@
     },
     {
       "path": "research_lab",
-      "files": 32,
+      "files": 33,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -467,13 +475,13 @@
     },
     {
       "path": "tests",
-      "files": 30,
+      "files": 32,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
     {
       "path": "tools",
-      "files": 6,
+      "files": 8,
       "entry_points": [],
       "records_with_case_or_status": 0
     }
@@ -726,6 +734,33 @@
         {
           "name": "TestStats.test_mcnemar",
           "line": 228
+        }
+      ]
+    },
+    {
+      "path": "tests/test_api_index.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "ApiIndexTests.test_every_indexed_source_has_correct_hash_and_url",
+          "line": 38
+        },
+        {
+          "name": "ApiIndexTests.test_status_and_commands_are_metadata_only",
+          "line": 51
+        },
+        {
+          "name": "ApiIndexTests.test_missing_or_traversing_recipe_links_are_rejected",
+          "line": 58
+        },
+        {
+          "name": "ApiIndexTests.test_generation_does_not_index_its_own_outputs",
+          "line": 64
+        },
+        {
+          "name": "ApiIndexTests.test_search_limits_and_collection_filter",
+          "line": 69
         }
       ]
     },
@@ -1639,6 +1674,57 @@
       ]
     },
     {
+      "path": "tests/test_reported_certificate_v3.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "ReportedCertificateV3Tests.test_frozen_failure_and_both_representation_controls",
+          "line": 20
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_additive_polarity_and_unknown_fields_rejected_for_every_case",
+          "line": 26
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_original_fields_cannot_change_during_migration",
+          "line": 39
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_legacy_boolean_integer_alias_is_not_accepted",
+          "line": 51
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_source_and_witness_checks_survive",
+          "line": 56
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_changed_original_source_is_rejected",
+          "line": 72
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_general_report_shells_accept_both_literal_polarities",
+          "line": 81
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_outer_denial_and_conditions_are_not_silently_generalized",
+          "line": 113
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_structurally_incomplete_inputs_fail_closed",
+          "line": 120
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_wrong_source_polarity_is_not_rescued_by_agreeing_key_flag",
+          "line": 124
+        },
+        {
+          "name": "ReportedCertificateV3Tests.test_additive_field_cannot_bypass_validation_through_expected_key",
+          "line": 130
+        }
+      ]
+    },
+    {
       "path": "tests/test_runner_subprocess.py",
       "collection": "tests",
       "role": "test_source",
@@ -2034,6 +2120,8 @@
     "evaluation/public-claims/2026-11-20/producer-initial.py",
     "evaluation/public-claims/2026-11-20/producer.py",
     "evaluation/public-papers/run.py",
+    "evaluation/reported-certificate-v3/frozen/verify_bounded_repair.py",
+    "evaluation/reported-certificate-v3/frozen/verify_bounded_reported_content.py",
     "evaluation/witness-section19/live/check_tools.py",
     "evaluation/witness-section19/live/effects.py",
     "evaluation/witness-section19/live/handoff.py",
@@ -2072,12 +2160,15 @@
     "research_lab/portable_workflows.py",
     "research_lab/propagation_bench.py",
     "research_lab/public_claims.py",
+    "research_lab/reported_certificate_v3.py",
     "research_lab/sorter_mixed_users.py",
     "research_lab/sorter_random_batches.py",
     "research_lab/v3_results.py",
     "research_lab/witness_section19.py",
     "side_by_side/github_models_adapter.py",
     "side_by_side/run.py",
+    "tools/btests_api.py",
+    "tools/build_api_index.py",
     "tools/build_critical_paper.py",
     "tools/build_test_index.py",
     "tools/kill_harness.py",

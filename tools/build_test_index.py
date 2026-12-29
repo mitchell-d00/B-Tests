@@ -21,7 +21,8 @@ CASE_COLLECTIONS = {"assignments", "cases", "checks", "comparisons", "questions"
 STATUS_FIELDS = ("status", "execution_status", "native_oocc_status", "run_status", "review_status", "passed")
 FIND_ENTRYPOINTS = {"readme.md", "results.md", "report.md", "reproduction.md",
                     "summary.json", "results.json", "findings-index.json", "start.md"}
-EXCLUDED = {MARKDOWN, DATA, INVENTORY}
+EXCLUDED = {MARKDOWN, DATA, INVENTORY, ".well-known/b-tests.json",
+            "api/v1/index.json", "api/v1/collections.json", "api/v1/artifacts.jsonl"}
 PREPARED_CATALOGUES = {"research/oocc_claim_tests_v1.json"}
 
 
@@ -165,7 +166,7 @@ def file_record(root, name):
 def catalog(root):
     files = []
     for name in repository_paths(root):
-        if name in EXCLUDED:
+        if name in EXCLUDED or name.startswith("api/v1/"):
             continue
         path = root / name
         if not path.is_file():

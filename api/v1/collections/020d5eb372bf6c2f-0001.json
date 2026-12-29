@@ -1,0 +1,33 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "evaluation/agent-pilot-1",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "evaluation/agent-pilot-1/records.json",
+      "collection": "evaluation/agent-pilot-1",
+      "kind": "retained_record",
+      "bytes": 424076,
+      "sha256": "4fbbf912ed91417c0644d71325142901c25d39f23a628699fb3fa13cc61031af",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/agent-pilot-1/records.json"
+    },
+    {
+      "path": "evaluation/agent-pilot-1/sha256.json",
+      "collection": "evaluation/agent-pilot-1",
+      "kind": "retained_record",
+      "bytes": 175,
+      "sha256": "d6a305f039537490e7fb87159d842c839a8d29a8c859f4c34163b0e74328ed4a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/agent-pilot-1/sha256.json"
+    },
+    {
+      "path": "evaluation/agent-pilot-1/summary.json",
+      "collection": "evaluation/agent-pilot-1",
+      "kind": "retained_record",
+      "bytes": 3662,
+      "sha256": "1f1d10fc112228e2be10b3de0c993f99437c8d5a80917c391466582c9f3a0e50",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/agent-pilot-1/summary.json"
+    }
+  ],
+  "next": null
+}

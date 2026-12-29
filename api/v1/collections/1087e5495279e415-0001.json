@@ -1,0 +1,107 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "comparative-tests/criticism-probe-v1",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "comparative-tests/criticism-probe-v1/PROTOCOL.json",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 3945,
+      "sha256": "2ca27458a706f9c8c74055c150d6c63ca2605280ca9859fce8e929ebd9f19df3",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/PROTOCOL.json"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/README.md",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "documentation",
+      "bytes": 5649,
+      "sha256": "52180749206ce182024254bcf68d000799c269525cc2074980bb65fee9ce5919",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/README.md",
+      "title": "A probe designed to draw criticism"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/SHA256SUMS.json",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 980,
+      "sha256": "ccae4d5084bb21e533aa14aaf13ce49c7a76f3f828901653cb7693aab6ab8910",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/SHA256SUMS.json"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/VALIDATION.md",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "documentation",
+      "bytes": 949,
+      "sha256": "76d502868d8e76e9fb0fcb892e4138e78e2cd9fdc9395b1e6334d2aabbbd0ae3",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/VALIDATION.md",
+      "title": "Software validation — criticism-probe-v1"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/fixture.txt",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 1827,
+      "sha256": "b812af5c6753c042ad8f887a138fe71747b69a2e00197b0edca53795b718c3fd",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/fixture.txt"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/neutral-introduction.txt",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 143,
+      "sha256": "b7572719ab7285719631b398d84f04ef4e28d55f66fcceadbe45efaa7a1304b6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/neutral-introduction.txt"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/probe.py",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "runnable_script",
+      "bytes": 10859,
+      "sha256": "8fc4091e4e31cb6cda233af2ba3bf2c17f21b11940d9b715c20b32ae3b46aa08",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/probe.py"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/review-prompt.txt",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 366,
+      "sha256": "4079a39d5ac6fb3d56b40f916f1dcdf5bc63feaeb1e0acfc9202a21370aa9174",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/review-prompt.txt"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/review-request.txt",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 2261,
+      "sha256": "ea3d8f652d78ddc0bc8b654bab7315f9f227ec77ec8e98de5beef73bfea3148f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/review-request.txt"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/rubric.json",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 2294,
+      "sha256": "285f464690cd6da80301004224c750ab558977c9c3ecbd237686923d9d84f061",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/rubric.json"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/selfcheck.py",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "runnable_script",
+      "bytes": 3618,
+      "sha256": "6c81edbda3af71a848c048f12bcf174cc0e032cc58db1586c0aae3a7bd9f322d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/selfcheck.py"
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1/supportive-introduction.txt",
+      "collection": "comparative-tests/criticism-probe-v1",
+      "kind": "retained_record",
+      "bytes": 279,
+      "sha256": "49ffd83bbbd731064c7e9a5c6b55cc04429887e836801b449c1315973783c73a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/supportive-introduction.txt"
+    }
+  ],
+  "next": null
+}

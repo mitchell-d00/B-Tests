@@ -1,0 +1,848 @@
+{
+  "schema": "b-tests-collections-v1",
+  "collections": [
+    {
+      "path": ".",
+      "files": 8,
+      "entry_points": [
+        "README.md"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/cdb4ee2aea69cc6a-0001.json"
+      ]
+    },
+    {
+      "path": ".github/workflows",
+      "files": 12,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/87ee5504a3e25ac5-0001.json"
+      ]
+    },
+    {
+      "path": "blind",
+      "files": 9,
+      "entry_points": [
+        "blind/START.md"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/blind/START.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/e5b84c89f624a40c-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/argus-v3-extension",
+      "files": 127,
+      "entry_points": [
+        "comparative-tests/argus-v3-extension/study/RESULTS.md"
+      ],
+      "records_with_case_or_status": 2,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/argus-v3-extension/study/RESULTS.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/f93442b94364ce0b-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/criticism-probe-v1",
+      "files": 12,
+      "entry_points": [
+        "comparative-tests/criticism-probe-v1/README.md"
+      ],
+      "records_with_case_or_status": 2,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/1087e5495279e415-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement",
+      "files": 10,
+      "entry_points": [
+        "comparative-tests/dispatch-enforcement/README.md",
+        "comparative-tests/dispatch-enforcement/results.json"
+      ],
+      "records_with_case_or_status": 2,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/results.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/6e5405ae01a426a1-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/executable-gates",
+      "files": 12,
+      "entry_points": [
+        "comparative-tests/executable-gates/README.md",
+        "comparative-tests/executable-gates/REPRODUCTION.md",
+        "comparative-tests/executable-gates/probes/results.json"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/executable-gates/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/executable-gates/REPRODUCTION.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/executable-gates/probes/results.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/bef88f20b46d4678-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/full-workflows",
+      "files": 11,
+      "entry_points": [
+        "comparative-tests/full-workflows/README.md"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/7456346a73f70508-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/method-distinct-redo",
+      "files": 34,
+      "entry_points": [
+        "comparative-tests/method-distinct-redo/README.md"
+      ],
+      "records_with_case_or_status": 4,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/method-distinct-redo/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/48c1a6813465a2fc-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/portable-workflows",
+      "files": 18,
+      "entry_points": [
+        "comparative-tests/portable-workflows/README.md"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/f8dad16b60f3b84e-0001.json"
+      ]
+    },
+    {
+      "path": "comparative-tests/state-contamination",
+      "files": 16,
+      "entry_points": [
+        "comparative-tests/state-contamination/README.md"
+      ],
+      "records_with_case_or_status": 4,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/state-contamination/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/4bbedade734d0a9e-0001.json"
+      ]
+    },
+    {
+      "path": "docs",
+      "files": 28,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/46b42b4229cd7a39-0001.json"
+      ]
+    },
+    {
+      "path": "docs/full-workflows-paper",
+      "files": 8,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/72408dc26f106547-0001.json"
+      ]
+    },
+    {
+      "path": "docs/maintenance",
+      "files": 4,
+      "entry_points": [
+        "docs/maintenance/tidy-2026-12-05/README.md"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/maintenance/tidy-2026-12-05/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/6200ab9efe8c6e46-0001.json"
+      ]
+    },
+    {
+      "path": "docs/paper",
+      "files": 24,
+      "entry_points": [],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/7352315f66f691ee-0001.json"
+      ]
+    },
+    {
+      "path": "docs/papers",
+      "files": 139,
+      "entry_points": [
+        "docs/papers/README.md",
+        "docs/papers/archive/README.md",
+        "docs/papers/benjamin-gelhaus/README.md",
+        "docs/papers/reproduction-set-2026-12-05/README.md",
+        "docs/papers/archive/author-collection-2026-12-02/README.md",
+        "docs/papers/archive/dangers-of-memory-2026-12-29/README.md",
+        "docs/papers/archive/dangers-of-memory-v2-2026-12-29/README.md",
+        "docs/papers/reproduction-set-2026-12-05/validation/README.md"
+      ],
+      "records_with_case_or_status": 5,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/archive/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/benjamin-gelhaus/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/reproduction-set-2026-12-05/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/archive/author-collection-2026-12-02/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/archive/dangers-of-memory-2026-12-29/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/archive/dangers-of-memory-v2-2026-12-29/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/reproduction-set-2026-12-05/validation/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/b15e753b9c439459-0001.json"
+      ]
+    },
+    {
+      "path": "docs/portable-workflows",
+      "files": 43,
+      "entry_points": [
+        "docs/portable-workflows/timeline/README.md"
+      ],
+      "records_with_case_or_status": 3,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/portable-workflows/timeline/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/ac0ef611e30c09bc-0001.json"
+      ]
+    },
+    {
+      "path": "docs/portable-workflows-v3",
+      "files": 7,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/2327603a23d69b51-0001.json"
+      ]
+    },
+    {
+      "path": "docs/portable-workflows-v4",
+      "files": 32,
+      "entry_points": [
+        "docs/portable-workflows-v4/evidence/RESULTS.json"
+      ],
+      "records_with_case_or_status": 6,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/portable-workflows-v4/evidence/RESULTS.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/dc32d954989e11b1-0001.json"
+      ]
+    },
+    {
+      "path": "docs/research",
+      "files": 86,
+      "entry_points": [
+        "docs/research/arc-2024-2026/README.md",
+        "docs/research/evidence-consolidation/README.md",
+        "docs/research/native-growth-20261228/README.md",
+        "docs/research/the-package/README.md",
+        "docs/research/arc-2024-2026/validation/README.md"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/arc-2024-2026/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/evidence-consolidation/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/native-growth-20261228/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/the-package/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/arc-2024-2026/validation/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/80bd3e87fc4fb3c1-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation",
+      "files": 10,
+      "entry_points": [
+        "evaluation/findings-index.json"
+      ],
+      "records_with_case_or_status": 6,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/findings-index.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/efe77b201dc216c0-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/agent-pilot-1",
+      "files": 3,
+      "entry_points": [
+        "evaluation/agent-pilot-1/summary.json"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/agent-pilot-1/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/020d5eb372bf6c2f-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/critical-bench-1",
+      "files": 20,
+      "entry_points": [
+        "evaluation/critical-bench-1/summary.json"
+      ],
+      "records_with_case_or_status": 4,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/critical-bench-1/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/bd01f2ad6f91d95e-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/discovery-1",
+      "files": 4,
+      "entry_points": [
+        "evaluation/discovery-1/summary.json"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/discovery-1/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/814a34c151f7b285-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/dpercent-revisit-01",
+      "files": 18,
+      "entry_points": [
+        "evaluation/dpercent-revisit-01/README.md",
+        "evaluation/dpercent-revisit-01/REPORT.md",
+        "evaluation/dpercent-revisit-01/SUMMARY.json"
+      ],
+      "records_with_case_or_status": 3,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/dpercent-revisit-01/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/dpercent-revisit-01/REPORT.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/dpercent-revisit-01/SUMMARY.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/5e4404d220ef7608-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/full-workflows-2026-12-19",
+      "files": 2518,
+      "entry_points": [
+        "evaluation/full-workflows-2026-12-19/RESULTS.md",
+        "evaluation/full-workflows-2026-12-19/evidence/mechanical/summary.json"
+      ],
+      "records_with_case_or_status": 1226,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/full-workflows-2026-12-19/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/full-workflows-2026-12-19/evidence/mechanical/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0001.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0002.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0003.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0004.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0005.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0006.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0007.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0008.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0009.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0010.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0538218427be29d6-0011.json"
+      ]
+    },
+    {
+      "path": "evaluation/full-workflows-development",
+      "files": 1,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/6965b108bf62c761-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/human-export-1",
+      "files": 3,
+      "entry_points": [
+        "evaluation/human-export-1/summary.json"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/human-export-1/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/d61c981e26712e89-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/method-distinct-development",
+      "files": 7,
+      "entry_points": [],
+      "records_with_case_or_status": 2,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/bbad764c42780b44-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/mplpb-nabu-native-34",
+      "files": 8,
+      "entry_points": [
+        "evaluation/mplpb-nabu-native-34/RESULTS.md",
+        "evaluation/mplpb-nabu-native-34/results.json"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-nabu-native-34/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-nabu-native-34/results.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/f897282318814555-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/mplpb-native",
+      "files": 148,
+      "entry_points": [
+        "evaluation/mplpb-native/component-check/summary.json",
+        "evaluation/mplpb-native/final-seven-case-pairs/summary.json",
+        "evaluation/mplpb-native/initial-five-case-pairs/summary.json",
+        "evaluation/mplpb-native/network-enabled/summary.json",
+        "evaluation/mplpb-native/restricted-environment/summary.json"
+      ],
+      "records_with_case_or_status": 48,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-native/component-check/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-native/final-seven-case-pairs/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-native/initial-five-case-pairs/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-native/network-enabled/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-native/restricted-environment/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/d4cba3abb512e589-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/mplpb-updates",
+      "files": 556,
+      "entry_points": [
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/summary.json",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/components/summary.json",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/extras/summary.json",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/image-retry/summary.json",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/native/summary.json",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/networked-retry/summary.json",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/RESULTS.md",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/RESULTS.md",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/mixed/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/native/summary.json",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/components/summary.json",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/extras/summary.json",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/native/summary.json",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/predecessors/summary.json",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/public-paper-repeat/results.json",
+        "evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/checks/seams/summary.json",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/checks/seams/summary.json",
+        "evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/predecessors/residual/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-01/run/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-02/run/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-03/run/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-04/run/summary.json",
+        "evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-05/run/summary.json"
+      ],
+      "records_with_case_or_status": 189,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/components/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/extras/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/image-retry/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/native/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/networked-retry/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/public-papers/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/mixed/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/native/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/components/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/extras/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/native/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/predecessors/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/public-paper-repeat/results.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/3df2c6e22f0ef454f3ee67b88d43402a42f63443/checks/seams/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/checks/seams/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/ccbb5804eb47f78c2338d57c142ad087b47be710/predecessors/residual/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-01/run/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-02/run/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-03/run/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-04/run/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-updates/bbf6690d69b32d16969cc10e5ce9d380427ead40/d100-repeat-2026-11-19/batch-05/run/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/9419d51257680917-0001.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/9419d51257680917-0002.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/9419d51257680917-0003.json"
+      ]
+    },
+    {
+      "path": "evaluation/portable-workflows",
+      "files": 336,
+      "entry_points": [
+        "evaluation/portable-workflows/README.md"
+      ],
+      "records_with_case_or_status": 87,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/portable-workflows/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/692d0e6420f57a53-0001.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/692d0e6420f57a53-0002.json"
+      ]
+    },
+    {
+      "path": "evaluation/portable-workflows-qualification",
+      "files": 12,
+      "entry_points": [
+        "evaluation/portable-workflows-qualification/README.md"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/portable-workflows-qualification/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/da4925164956f83b-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19",
+      "files": 2718,
+      "entry_points": [
+        "evaluation/portable-workflows-v3-2026-12-19/README.md",
+        "evaluation/portable-workflows-v3-2026-12-19/RESULTS.json",
+        "evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/mechanical/summary.json"
+      ],
+      "records_with_case_or_status": 1061,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/portable-workflows-v3-2026-12-19/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/portable-workflows-v3-2026-12-19/RESULTS.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/portable-workflows-v3-2026-12-19/factorial-evidence/mechanical/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0001.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0002.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0003.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0004.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0005.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0006.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0007.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0008.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0009.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0010.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/fe3ecf83c6717340-0011.json"
+      ]
+    },
+    {
+      "path": "evaluation/ppc-live",
+      "files": 128,
+      "entry_points": [
+        "evaluation/ppc-live/2026-11-24/README.md",
+        "evaluation/ppc-live/2026-11-24/REPRODUCTION.md",
+        "evaluation/ppc-live/2026-11-24/correction-review/summary.json",
+        "evaluation/ppc-live/2026-11-24/moxcop/README.md",
+        "evaluation/ppc-live/2026-11-24/native/summary.json",
+        "evaluation/ppc-live/2026-11-24/scored/summary.json",
+        "evaluation/ppc-live/2026-11-24/original/v02/ppc_package/README.md"
+      ],
+      "records_with_case_or_status": 16,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/ppc-live/2026-11-24/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/ppc-live/2026-11-24/REPRODUCTION.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/ppc-live/2026-11-24/correction-review/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/ppc-live/2026-11-24/moxcop/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/ppc-live/2026-11-24/native/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/ppc-live/2026-11-24/scored/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/ppc-live/2026-11-24/original/v02/ppc_package/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/c731c9e54dec415e-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/propagation-1",
+      "files": 3,
+      "entry_points": [
+        "evaluation/propagation-1/summary.json"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/propagation-1/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/5ec4e530267d0144-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/public-claims",
+      "files": 131,
+      "entry_points": [
+        "evaluation/public-claims/2026-11-20/RESULTS.md",
+        "evaluation/public-claims/2026-11-20/observed-initial/summary.json",
+        "evaluation/public-claims/2026-11-20/observed/summary.json"
+      ],
+      "records_with_case_or_status": 24,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/public-claims/2026-11-20/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/public-claims/2026-11-20/observed-initial/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/public-claims/2026-11-20/observed/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/e1aaa3cd8e8a13f5-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/public-papers",
+      "files": 15,
+      "entry_points": [
+        "evaluation/public-papers/RESULTS.md"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/public-papers/RESULTS.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/e38b6454c792f02a-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/rejection-without-erasure-2026-12-02",
+      "files": 9,
+      "entry_points": [
+        "evaluation/rejection-without-erasure-2026-12-02/README.md"
+      ],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/rejection-without-erasure-2026-12-02/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/450c6f52a553ec54-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/reported-certificate-v3",
+      "files": 192,
+      "entry_points": [
+        "evaluation/reported-certificate-v3/README.md"
+      ],
+      "records_with_case_or_status": 46,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/reported-certificate-v3/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/f641eac91358a60c-0001.json"
+      ]
+    },
+    {
+      "path": "evaluation/witness-section19",
+      "files": 101,
+      "entry_points": [
+        "evaluation/witness-section19/RESULTS.md",
+        "evaluation/witness-section19/live/README.md",
+        "evaluation/witness-section19/live/REPORT.md",
+        "evaluation/witness-section19/research-archive/README.md",
+        "evaluation/witness-section19/results/archive-replay/summary.json",
+        "evaluation/witness-section19/results/filesystem-pilot/summary.json"
+      ],
+      "records_with_case_or_status": 27,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/RESULTS.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/REPORT.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/archive-replay/summary.json",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/a99511ffb72e3eda-0001.json"
+      ]
+    },
+    {
+      "path": "fixtures",
+      "files": 5,
+      "entry_points": [],
+      "records_with_case_or_status": 3,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/5b4818f81c7256e6-0001.json"
+      ]
+    },
+    {
+      "path": "gate-js",
+      "files": 13,
+      "entry_points": [
+        "gate-js/README.md"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/gate-js/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/0fd9f1830e498b06-0001.json"
+      ]
+    },
+    {
+      "path": "handoff",
+      "files": 9,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/249215fed826e1cf-0001.json"
+      ]
+    },
+    {
+      "path": "oocc_lab",
+      "files": 1,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/cbb6443f7ad5f7aa-0001.json"
+      ]
+    },
+    {
+      "path": "papers",
+      "files": 94,
+      "entry_points": [
+        "papers/README.md",
+        "papers/a-seed-is-a-seed-2026-12-16-v2/README.md",
+        "papers/a-seed-is-a-seed-2026-12-16/README.md",
+        "papers/continuity-from-ipad-2026-12-12/README.md",
+        "papers/externalizing-critical-pressure-2026-12-14/README.md",
+        "papers/nabu-map-first-run-2026-12-09/README.md",
+        "papers/portable-by-design-2026-12-19/README.md",
+        "papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/a-seed-is-a-seed-2026-12-16-v2/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/a-seed-is-a-seed-2026-12-16/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/continuity-from-ipad-2026-12-12/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/externalizing-critical-pressure-2026-12-14/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/nabu-map-first-run-2026-12-09/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/portable-by-design-2026-12-19/README.md",
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/8bddf4c0f769a012-0001.json"
+      ]
+    },
+    {
+      "path": "research",
+      "files": 29,
+      "entry_points": [
+        "research/operational-cases/single-m-2026-12-03-13/README.md"
+      ],
+      "records_with_case_or_status": 4,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research/operational-cases/single-m-2026-12-03-13/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/66f62d1807d3821a-0001.json"
+      ]
+    },
+    {
+      "path": "research_lab",
+      "files": 33,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/eda444be5e6f9627-0001.json"
+      ]
+    },
+    {
+      "path": "side_by_side",
+      "files": 7,
+      "entry_points": [
+        "side_by_side/README.md"
+      ],
+      "records_with_case_or_status": 1,
+      "entry_point_urls": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/README.md"
+      ],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/bf55d8569f4c4d13-0001.json"
+      ]
+    },
+    {
+      "path": "tests",
+      "files": 32,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/59830ebc3a418411-0001.json"
+      ]
+    },
+    {
+      "path": "tools",
+      "files": 8,
+      "entry_points": [],
+      "records_with_case_or_status": 0,
+      "entry_point_urls": [],
+      "artifact_pages": [
+        "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections/f9d35d43770d3909-0001.json"
+      ]
+    }
+  ]
+}

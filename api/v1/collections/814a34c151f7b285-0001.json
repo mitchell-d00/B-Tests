@@ -1,0 +1,41 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "evaluation/discovery-1",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "evaluation/discovery-1/access.jsonl",
+      "collection": "evaluation/discovery-1",
+      "kind": "retained_record",
+      "bytes": 172097,
+      "sha256": "30ecf38b4805dac729a26c12e330e9278e713402b9b5f3e7cf8e24c54fd0274a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/discovery-1/access.jsonl"
+    },
+    {
+      "path": "evaluation/discovery-1/records.json",
+      "collection": "evaluation/discovery-1",
+      "kind": "retained_record",
+      "bytes": 240267,
+      "sha256": "ff3ad0639633b9a5386aa76c07a3d64261b50b372f17cdf60db4a82cde46b0dc",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/discovery-1/records.json"
+    },
+    {
+      "path": "evaluation/discovery-1/sha256.json",
+      "collection": "evaluation/discovery-1",
+      "kind": "retained_record",
+      "bytes": 261,
+      "sha256": "10d75bea3369639a156ca5747b14892815a58e2f03637abb5a1c8870efc150d9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/discovery-1/sha256.json"
+    },
+    {
+      "path": "evaluation/discovery-1/summary.json",
+      "collection": "evaluation/discovery-1",
+      "kind": "retained_record",
+      "bytes": 846,
+      "sha256": "b25d0595b596491565b57f70f723937bd0601a89b15b10359563d4789c6dd991",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/discovery-1/summary.json"
+    }
+  ],
+  "next": null
+}

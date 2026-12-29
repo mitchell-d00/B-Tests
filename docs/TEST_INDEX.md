@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **287 Python test definitions** in **35 files**, **7610 repository files** and **65 archives** with **12597 listed member files**.
+Found **303 Python test definitions** in **37 files**, **7812 repository files** and **66 archives** with **12797 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -25,6 +25,7 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | [evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py](../evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py) | 5 |
 | [evaluation/witness-section19/research-archive/tests/test_separation.py](../evaluation/witness-section19/research-archive/tests/test_separation.py) | 16 |
 | [evaluation/witness-section19/research-archive/tests/test_wie.py](../evaluation/witness-section19/research-archive/tests/test_wie.py) | 26 |
+| [tests/test_api_index.py](../tests/test_api_index.py) | 5 |
 | [tests/test_blind_handoff.py](../tests/test_blind_handoff.py) | 6 |
 | [tests/test_cad_reference.py](../tests/test_cad_reference.py) | 38 |
 | [tests/test_comparison_scope.py](../tests/test_comparison_scope.py) | 3 |
@@ -48,6 +49,7 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | [tests/test_portable_workflows.py](../tests/test_portable_workflows.py) | 8 |
 | [tests/test_propagation_bench.py](../tests/test_propagation_bench.py) | 3 |
 | [tests/test_public_claims.py](../tests/test_public_claims.py) | 7 |
+| [tests/test_reported_certificate_v3.py](../tests/test_reported_certificate_v3.py) | 11 |
 | [tests/test_runner_subprocess.py](../tests/test_runner_subprocess.py) | 4 |
 | [tests/test_score_scaling.py](../tests/test_score_scaling.py) | 10 |
 | [tests/test_sorter_random_batches.py](../tests/test_sorter_random_batches.py) | 2 |
@@ -127,6 +129,14 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [TestImport.test_missing_requires_flag](../evaluation/witness-section19/research-archive/tests/test_wie.py#L210)
 - [TestStats.test_wilson](../evaluation/witness-section19/research-archive/tests/test_wie.py#L222)
 - [TestStats.test_mcnemar](../evaluation/witness-section19/research-archive/tests/test_wie.py#L228)
+
+**[tests/test_api_index.py](../tests/test_api_index.py)**
+
+- [ApiIndexTests.test_every_indexed_source_has_correct_hash_and_url](../tests/test_api_index.py#L38)
+- [ApiIndexTests.test_status_and_commands_are_metadata_only](../tests/test_api_index.py#L51)
+- [ApiIndexTests.test_missing_or_traversing_recipe_links_are_rejected](../tests/test_api_index.py#L58)
+- [ApiIndexTests.test_generation_does_not_index_its_own_outputs](../tests/test_api_index.py#L64)
+- [ApiIndexTests.test_search_limits_and_collection_filter](../tests/test_api_index.py#L69)
 
 **[tests/test_blind_handoff.py](../tests/test_blind_handoff.py)**
 
@@ -384,6 +394,20 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [PublicClaimTests.test_quotes_cannot_substitute_for_correct_values_or_source_binding](../tests/test_public_claims.py#L54)
 - [PublicClaimTests.test_unrequested_claims_do_not_receive_a_perfect_contract_score](../tests/test_public_claims.py#L73)
 
+**[tests/test_reported_certificate_v3.py](../tests/test_reported_certificate_v3.py)**
+
+- [ReportedCertificateV3Tests.test_frozen_failure_and_both_representation_controls](../tests/test_reported_certificate_v3.py#L20)
+- [ReportedCertificateV3Tests.test_additive_polarity_and_unknown_fields_rejected_for_every_case](../tests/test_reported_certificate_v3.py#L26)
+- [ReportedCertificateV3Tests.test_original_fields_cannot_change_during_migration](../tests/test_reported_certificate_v3.py#L39)
+- [ReportedCertificateV3Tests.test_legacy_boolean_integer_alias_is_not_accepted](../tests/test_reported_certificate_v3.py#L51)
+- [ReportedCertificateV3Tests.test_source_and_witness_checks_survive](../tests/test_reported_certificate_v3.py#L56)
+- [ReportedCertificateV3Tests.test_changed_original_source_is_rejected](../tests/test_reported_certificate_v3.py#L72)
+- [ReportedCertificateV3Tests.test_general_report_shells_accept_both_literal_polarities](../tests/test_reported_certificate_v3.py#L81)
+- [ReportedCertificateV3Tests.test_outer_denial_and_conditions_are_not_silently_generalized](../tests/test_reported_certificate_v3.py#L113)
+- [ReportedCertificateV3Tests.test_structurally_incomplete_inputs_fail_closed](../tests/test_reported_certificate_v3.py#L120)
+- [ReportedCertificateV3Tests.test_wrong_source_polarity_is_not_rescued_by_agreeing_key_flag](../tests/test_reported_certificate_v3.py#L124)
+- [ReportedCertificateV3Tests.test_additive_field_cannot_bypass_validation_through_expected_key](../tests/test_reported_certificate_v3.py#L130)
+
 **[tests/test_runner_subprocess.py](../tests/test_runner_subprocess.py)**
 
 - [TestSubprocessBoundary.test_readonly_contract_mock_pass_not_native](../tests/test_runner_subprocess.py#L15)
@@ -462,7 +486,7 @@ Read the linked evidence for results and limitations. For example, search only W
 
 | Collection | Files | Case or status files | Entry points |
 | --- | ---: | ---: | --- |
-| [.](../.) | 7 | 0 | [README.md](../README.md) |
+| [.](../.) | 8 | 0 | [README.md](../README.md) |
 | [.github/workflows](../.github/workflows) | 12 | 0 |  |
 | [blind](../blind) | 9 | 0 | [START.md](../blind/START.md) |
 | [comparative-tests/argus-v3-extension](../comparative-tests/argus-v3-extension) | 127 | 2 | [study/RESULTS.md](../comparative-tests/argus-v3-extension/study/RESULTS.md) |
@@ -473,7 +497,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [comparative-tests/method-distinct-redo](../comparative-tests/method-distinct-redo) | 34 | 4 | [README.md](../comparative-tests/method-distinct-redo/README.md) |
 | [comparative-tests/portable-workflows](../comparative-tests/portable-workflows) | 18 | 1 | [README.md](../comparative-tests/portable-workflows/README.md) |
 | [comparative-tests/state-contamination](../comparative-tests/state-contamination) | 16 | 4 | [README.md](../comparative-tests/state-contamination/README.md) |
-| [docs](../docs) | 27 | 0 |  |
+| [docs](../docs) | 28 | 0 |  |
 | [docs/full-workflows-paper](../docs/full-workflows-paper) | 8 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
 | [docs/paper](../docs/paper) | 24 | 1 |  |
@@ -502,17 +526,18 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/public-claims](../evaluation/public-claims) | 131 | 24 | [2026-11-20/RESULTS.md](../evaluation/public-claims/2026-11-20/RESULTS.md) · [2026-11-20/observed-initial/summary.json](../evaluation/public-claims/2026-11-20/observed-initial/summary.json) · [2026-11-20/observed/summary.json](../evaluation/public-claims/2026-11-20/observed/summary.json) |
 | [evaluation/public-papers](../evaluation/public-papers) | 15 | 1 | [RESULTS.md](../evaluation/public-papers/RESULTS.md) |
 | [evaluation/rejection-without-erasure-2026-12-02](../evaluation/rejection-without-erasure-2026-12-02) | 9 | 0 | [README.md](../evaluation/rejection-without-erasure-2026-12-02/README.md) |
+| [evaluation/reported-certificate-v3](../evaluation/reported-certificate-v3) | 192 | 46 | [README.md](../evaluation/reported-certificate-v3/README.md) |
 | [evaluation/witness-section19](../evaluation/witness-section19) | 101 | 27 | [RESULTS.md](../evaluation/witness-section19/RESULTS.md) · [live/README.md](../evaluation/witness-section19/live/README.md) · [live/REPORT.md](../evaluation/witness-section19/live/REPORT.md) · [research-archive/README.md](../evaluation/witness-section19/research-archive/README.md) · 2 more in JSON |
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
-| [handoff](../handoff) | 7 | 0 |  |
+| [handoff](../handoff) | 9 | 0 |  |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
 | [papers](../papers) | 94 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
-| [research](../research) | 28 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
-| [research_lab](../research_lab) | 32 | 0 |  |
+| [research](../research) | 29 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
+| [research_lab](../research_lab) | 33 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
-| [tests](../tests) | 30 | 0 |  |
-| [tools](../tools) | 6 | 0 |  |
+| [tests](../tests) | 32 | 0 |  |
+| [tools](../tools) | 8 | 0 |  |
 
 ## Runnable scripts and workflow entry points
 
@@ -677,6 +702,8 @@ Read the linked evidence for results and limitations. For example, search only W
 - [evaluation/public-claims/2026-11-20/producer-initial.py](../evaluation/public-claims/2026-11-20/producer-initial.py)
 - [evaluation/public-claims/2026-11-20/producer.py](../evaluation/public-claims/2026-11-20/producer.py)
 - [evaluation/public-papers/run.py](../evaluation/public-papers/run.py)
+- [evaluation/reported-certificate-v3/frozen/verify_bounded_repair.py](../evaluation/reported-certificate-v3/frozen/verify_bounded_repair.py)
+- [evaluation/reported-certificate-v3/frozen/verify_bounded_reported_content.py](../evaluation/reported-certificate-v3/frozen/verify_bounded_reported_content.py)
 - [evaluation/witness-section19/live/check_tools.py](../evaluation/witness-section19/live/check_tools.py)
 - [evaluation/witness-section19/live/effects.py](../evaluation/witness-section19/live/effects.py)
 - [evaluation/witness-section19/live/handoff.py](../evaluation/witness-section19/live/handoff.py)
@@ -715,12 +742,15 @@ Read the linked evidence for results and limitations. For example, search only W
 - [research_lab/portable_workflows.py](../research_lab/portable_workflows.py)
 - [research_lab/propagation_bench.py](../research_lab/propagation_bench.py)
 - [research_lab/public_claims.py](../research_lab/public_claims.py)
+- [research_lab/reported_certificate_v3.py](../research_lab/reported_certificate_v3.py)
 - [research_lab/sorter_mixed_users.py](../research_lab/sorter_mixed_users.py)
 - [research_lab/sorter_random_batches.py](../research_lab/sorter_random_batches.py)
 - [research_lab/v3_results.py](../research_lab/v3_results.py)
 - [research_lab/witness_section19.py](../research_lab/witness_section19.py)
 - [side_by_side/github_models_adapter.py](../side_by_side/github_models_adapter.py)
 - [side_by_side/run.py](../side_by_side/run.py)
+- [tools/btests_api.py](../tools/btests_api.py)
+- [tools/build_api_index.py](../tools/build_api_index.py)
 - [tools/build_critical_paper.py](../tools/build_critical_paper.py)
 - [tools/build_test_index.py](../tools/build_test_index.py)
 - [tools/kill_harness.py](../tools/kill_harness.py)

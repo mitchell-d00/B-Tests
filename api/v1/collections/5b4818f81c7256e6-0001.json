@@ -1,0 +1,49 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "fixtures",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "fixtures/author_falsifiers.json",
+      "collection": "fixtures",
+      "kind": "fixture",
+      "bytes": 33121,
+      "sha256": "c99cc9b0b71b83b886b78c15f4b60fabc317f44a9fd4cc03adf2087074cc00a2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/fixtures/author_falsifiers.json"
+    },
+    {
+      "path": "fixtures/kill_conditions.json",
+      "collection": "fixtures",
+      "kind": "fixture",
+      "bytes": 47893,
+      "sha256": "2b6da88d2b2d0e3449845868a36d004eca7a09a23036df5ad91dff510672537f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/fixtures/kill_conditions.json"
+    },
+    {
+      "path": "fixtures/reciprocal_development_manifest.json",
+      "collection": "fixtures",
+      "kind": "fixture",
+      "bytes": 21537,
+      "sha256": "968449bf0d3853907bfc2eab3228fa275f206e4c4b86f3db55dcf999fe39b5b8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/fixtures/reciprocal_development_manifest.json"
+    },
+    {
+      "path": "fixtures/sorter_mixed_users.json",
+      "collection": "fixtures",
+      "kind": "fixture",
+      "bytes": 5260,
+      "sha256": "ceb385d105140094bd4ebbda95b0323bd970954dfe4f64e6ef74be16a6d6b772",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/fixtures/sorter_mixed_users.json"
+    },
+    {
+      "path": "fixtures/sorter_web_topics.json",
+      "collection": "fixtures",
+      "kind": "fixture",
+      "bytes": 119067,
+      "sha256": "f872e60ab3832aaaf729e9cce9703de6b2ac0188cf0fc1e1bdaa1a3f21db5d99",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/fixtures/sorter_web_topics.json"
+    }
+  ],
+  "next": null
+}

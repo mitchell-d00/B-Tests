@@ -1,0 +1,76 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": ".",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": ".gitattributes",
+      "collection": ".",
+      "kind": "supporting_file",
+      "bytes": 219,
+      "sha256": "ce09550654f22d230ad5ed20707dc7271a9ad7e91e43ac984ee738c709b073ad",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/.gitattributes"
+    },
+    {
+      "path": ".gitignore",
+      "collection": ".",
+      "kind": "supporting_file",
+      "bytes": 73,
+      "sha256": "751ad0503bca94fde410890707031a3e0ff82603c6cac1ae9b953f97ccae0816",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/.gitignore"
+    },
+    {
+      "path": "LICENSE",
+      "collection": ".",
+      "kind": "supporting_file",
+      "bytes": 1080,
+      "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/LICENSE"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "collection": ".",
+      "kind": "documentation",
+      "bytes": 503,
+      "sha256": "3c3d8828dc78085c5ce07babaa68539bc4b3663a5cd167c90e5ed5066c60c886",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/LICENSE_SCOPE.md",
+      "title": "License scope"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "collection": ".",
+      "kind": "documentation",
+      "bytes": 19620,
+      "sha256": "5edb903cf5675c9ec7906d82a526944e6633339aef99f7d490b1f8888ed6dad6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/PROTOCOL.md",
+      "title": "B-Tests: Falsification Protocol for OOCC, CAD, and Functional Layers"
+    },
+    {
+      "path": "README.md",
+      "collection": ".",
+      "kind": "documentation",
+      "bytes": 69785,
+      "sha256": "cce72527aa702c36cb7372012afbaf124fe853c28ecf2b41b088d79eda0049c4",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/README.md",
+      "title": "B-Tests — Reproducible tests for Combined MPLPB"
+    },
+    {
+      "path": "llms.txt",
+      "collection": ".",
+      "kind": "supporting_file",
+      "bytes": 871,
+      "sha256": "700ea1b9126c22cdf7e1be1b76e4b3f0a8bb08466aa4ec9aa07a2e9a3682e12a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/llms.txt"
+    },
+    {
+      "path": "make_cases.py",
+      "collection": ".",
+      "kind": "runnable_script",
+      "bytes": 18173,
+      "sha256": "2266e9db24ce188955a07484b75217569a8ea026f80fe49cc5f857377a9bdc20",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/make_cases.py"
+    }
+  ],
+  "next": null
+}

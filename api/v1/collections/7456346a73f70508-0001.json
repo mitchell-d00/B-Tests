@@ -1,0 +1,99 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "comparative-tests/full-workflows",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "comparative-tests/full-workflows/ENTRY.md",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "documentation",
+      "bytes": 3475,
+      "sha256": "33d10173489ab85100ed028b565640494ed426d4b5a7f8ce6f0d7e68d7bc3fa2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/ENTRY.md",
+      "title": "Bounded project-continuation task"
+    },
+    {
+      "path": "comparative-tests/full-workflows/FROZEN_INPUTS.json",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 2049,
+      "sha256": "b3ec7cf0c298e46ccaeb8ff26e076c2ef668c8bfe30d56b74bbf0436f83c4fec",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/FROZEN_INPUTS.json"
+    },
+    {
+      "path": "comparative-tests/full-workflows/PROMPT_SOURCES.json",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 954,
+      "sha256": "696dd32aedfcff9b4a2034f5462e4453e512d2ea673c7488bda71c3fc109c510",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/PROMPT_SOURCES.json"
+    },
+    {
+      "path": "comparative-tests/full-workflows/PROTOCOL.json",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 33625,
+      "sha256": "c017fb88f6e5749ef625fb3e99b61d284f56d14e95db51380612c3d8a8b14174",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/PROTOCOL.json"
+    },
+    {
+      "path": "comparative-tests/full-workflows/README.md",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "documentation",
+      "bytes": 6230,
+      "sha256": "e4b91d75257090ee8ea4d78ad7147bb456f9eb97776b3825024f3c2c98356db9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/README.md",
+      "title": "Full comparative workflow suite · held branch"
+    },
+    {
+      "path": "comparative-tests/full-workflows/packets.py",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "runnable_script",
+      "bytes": 3581,
+      "sha256": "3227de397cdca783155fea3c5950a5be6b7593bec9c2368cd101ea10266d4d7d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/packets.py"
+    },
+    {
+      "path": "comparative-tests/full-workflows/prompts/CAST.txt",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 4804,
+      "sha256": "d5dd57b8ded10af10e56d431c97476939bc5a40dd81f024312bfa59256d42047",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/prompts/CAST.txt"
+    },
+    {
+      "path": "comparative-tests/full-workflows/prompts/NATIVE_MPLPB_CAST.txt",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 17531,
+      "sha256": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/prompts/NATIVE_MPLPB_CAST.txt"
+    },
+    {
+      "path": "comparative-tests/full-workflows/prompts/PUBLIC_MPLPB_CAST.txt",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 17531,
+      "sha256": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/prompts/PUBLIC_MPLPB_CAST.txt"
+    },
+    {
+      "path": "comparative-tests/full-workflows/prompts/PUBLISHED_PROMPT.txt",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 21038,
+      "sha256": "95658d6e997b8d36af446d9bf86024fd16937b7885daf31808c23dba27a11af8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/prompts/PUBLISHED_PROMPT.txt"
+    },
+    {
+      "path": "comparative-tests/full-workflows/prompts/STANDARD.txt",
+      "collection": "comparative-tests/full-workflows",
+      "kind": "retained_record",
+      "bytes": 635,
+      "sha256": "27f437c36acf0979b708ee341c441038a1687d6d493b008c81b1bc4f2ab1727d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/full-workflows/prompts/STANDARD.txt"
+    }
+  ],
+  "next": null
+}

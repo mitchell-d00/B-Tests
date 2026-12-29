@@ -1,0 +1,33 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "evaluation/propagation-1",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "evaluation/propagation-1/records.json",
+      "collection": "evaluation/propagation-1",
+      "kind": "retained_record",
+      "bytes": 1116289,
+      "sha256": "7760d6848f666090c6a64acba3f6995f396fe0cd62776631ee84e5632746deb2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/propagation-1/records.json"
+    },
+    {
+      "path": "evaluation/propagation-1/sha256.json",
+      "collection": "evaluation/propagation-1",
+      "kind": "retained_record",
+      "bytes": 175,
+      "sha256": "993a0016c3bcae8ed2eda41d79b2920bafec9b5e4d968d0e8de72ec40bc9e73a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/propagation-1/sha256.json"
+    },
+    {
+      "path": "evaluation/propagation-1/summary.json",
+      "collection": "evaluation/propagation-1",
+      "kind": "retained_record",
+      "bytes": 1200,
+      "sha256": "a2911f5148b5f03bbb2fd0848b29664d7d739df7452eb2ed824a949c9f33fe31",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/propagation-1/summary.json"
+    }
+  ],
+  "next": null
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "tools",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "tools/btests_api.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 2380,
+      "sha256": "b378ce18f4b154aa08fdfaaf8740a9f61db057e9a7ca9ad1aa5fe7b7cb6fb093",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/btests_api.py"
+    },
+    {
+      "path": "tools/build_api_index.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 6406,
+      "sha256": "f0314777de721233eba84ee01ddb58068bd1824f3d1fbd078e3acf3b07af4e83",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/build_api_index.py"
+    },
+    {
+      "path": "tools/build_critical_paper.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 5405,
+      "sha256": "d4f9bf0acda725b14d7d3b67a29304d0e94bd60c5fbbe166af557be1734a546f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/build_critical_paper.py"
+    },
+    {
+      "path": "tools/build_test_index.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 15687,
+      "sha256": "47e6113de3de35aa781843d3fa05dc54a58da7eef9bda777ee1566706188a37c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/build_test_index.py"
+    },
+    {
+      "path": "tools/kill_harness.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 10311,
+      "sha256": "3ab70d120d3bcab2ecd55a8e02fd14c172a208a8dea61c4cd8eb3ef0aa0bc17f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/kill_harness.py"
+    },
+    {
+      "path": "tools/revisability_probe.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 2325,
+      "sha256": "518936adf330839d4cd36aa8690482918b29422b68aec6ad3c1c2381bd9a8c7c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/revisability_probe.py"
+    },
+    {
+      "path": "tools/score_scaling.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 4957,
+      "sha256": "fb11a75b12d356a6dd62cee1983a7c548fc61a994e0dd1ec9daaf9dcef06e481",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/score_scaling.py"
+    },
+    {
+      "path": "tools/verify_oocc_claim_roadmap.py",
+      "collection": "tools",
+      "kind": "runnable_script",
+      "bytes": 2820,
+      "sha256": "307cc3a0ccb0b72cbe13a5d674e0942bca55adfae8336d1546e1d3bb2051327c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/tools/verify_oocc_claim_roadmap.py"
+    }
+  ],
+  "next": null
+}

@@ -1,0 +1,21 @@
+test_additive_field_cannot_bypass_validation_through_expected_key (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_additive_field_cannot_bypass_validation_through_expected_key) ... ok
+test_additive_polarity_and_unknown_fields_rejected_for_every_case (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_additive_polarity_and_unknown_fields_rejected_for_every_case) ... ok
+test_changed_original_source_is_rejected (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_changed_original_source_is_rejected) ... ok
+test_frozen_failure_and_both_representation_controls (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_frozen_failure_and_both_representation_controls) ... ok
+test_general_report_shells_accept_both_literal_polarities (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_general_report_shells_accept_both_literal_polarities) ... ok
+test_legacy_boolean_integer_alias_is_not_accepted (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_legacy_boolean_integer_alias_is_not_accepted) ... ok
+test_original_fields_cannot_change_during_migration (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_original_fields_cannot_change_during_migration) ... ok
+test_outer_denial_and_conditions_are_not_silently_generalized (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_outer_denial_and_conditions_are_not_silently_generalized) ... ok
+test_source_and_witness_checks_survive (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_source_and_witness_checks_survive) ... ok
+test_structurally_incomplete_inputs_fail_closed (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_structurally_incomplete_inputs_fail_closed) ... ok
+test_wrong_source_polarity_is_not_rescued_by_agreeing_key_flag (tests.test_reported_certificate_v3.ReportedCertificateV3Tests.test_wrong_source_polarity_is_not_rescued_by_agreeing_key_flag) ... ok
+test_every_indexed_source_has_correct_hash_and_url (tests.test_api_index.ApiIndexTests.test_every_indexed_source_has_correct_hash_and_url) ... ok
+test_generation_does_not_index_its_own_outputs (tests.test_api_index.ApiIndexTests.test_generation_does_not_index_its_own_outputs) ... ok
+test_missing_or_traversing_recipe_links_are_rejected (tests.test_api_index.ApiIndexTests.test_missing_or_traversing_recipe_links_are_rejected) ... ok
+test_search_limits_and_collection_filter (tests.test_api_index.ApiIndexTests.test_search_limits_and_collection_filter) ... ok
+test_status_and_commands_are_metadata_only (tests.test_api_index.ApiIndexTests.test_status_and_commands_are_metadata_only) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.806s
+
+OK

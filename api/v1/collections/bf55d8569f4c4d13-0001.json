@@ -1,0 +1,66 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "side_by_side",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "side_by_side/README.md",
+      "collection": "side_by_side",
+      "kind": "documentation",
+      "bytes": 4645,
+      "sha256": "211d093ce203a234428dd02e5c2a433f6bb4cd49a04702847eec93aefec41fd6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/README.md",
+      "title": "Side-by-side: published CAD instruction method vs pinned MPLPB strict reader"
+    },
+    {
+      "path": "side_by_side/__init__.py",
+      "collection": "side_by_side",
+      "kind": "supporting_file",
+      "bytes": 49,
+      "sha256": "5870205c9b0f74c7e5432c7801c571cd664d3344d3a56db846368cd805deb137",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/__init__.py"
+    },
+    {
+      "path": "side_by_side/ben_cad_rules.txt",
+      "collection": "side_by_side",
+      "kind": "supporting_file",
+      "bytes": 2014,
+      "sha256": "5580f40c2bcbdcf47626cdad4abf382a531927afd5673555f968428ca10715a3",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/ben_cad_rules.txt"
+    },
+    {
+      "path": "side_by_side/cases.json",
+      "collection": "side_by_side",
+      "kind": "supporting_file",
+      "bytes": 6353,
+      "sha256": "fa69ec17250922cf713363ae641c5ea87f7c4b9f4e06aaaafffcf44c2f110286",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/cases.json"
+    },
+    {
+      "path": "side_by_side/github_models_adapter.py",
+      "collection": "side_by_side",
+      "kind": "runnable_script",
+      "bytes": 4409,
+      "sha256": "74d78d2be53689844a5d83476fe5c2c78100a3fe0c92898837bf2921dcc338a6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/github_models_adapter.py"
+    },
+    {
+      "path": "side_by_side/run.py",
+      "collection": "side_by_side",
+      "kind": "runnable_script",
+      "bytes": 13399,
+      "sha256": "a77a39ba5c4efdd703293a41bdd54990fb3ddcb91194898e8185156a8dce393d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/run.py"
+    },
+    {
+      "path": "side_by_side/strong_baseline_rules.txt",
+      "collection": "side_by_side",
+      "kind": "supporting_file",
+      "bytes": 1132,
+      "sha256": "8116b46220ad041d09022aafea6abc129bbdb5a151b7689b7266ea6df2a66473",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/side_by_side/strong_baseline_rules.txt"
+    }
+  ],
+  "next": null
+}
