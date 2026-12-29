@@ -101,6 +101,8 @@ Additional supplied search views show the following short query forms:
 | `mplpb` | Overview identifies the project and its author; PhilArchive and GitHub results appear; a spelling suggestion is also visible |
 | `mitchell d chess` | Overview describes the browser game; GitHub Pages and repository results appear |
 | `mitchell constraints` | Overview includes an author paper alongside other meanings; the query remains ambiguous |
+| `explaine mplpb` | Direct address-bar entry contains no author name; the resulting Overview supplies the expansion and author, with PhilArchive results visible |
+| `mplpb ?` | Overview supplies the author and a source-bounded architecture description; a spelling suggestion and public source results are visible |
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -119,9 +121,34 @@ Source badges and opaque redirect citations provide leads, not a completed
 claim-by-claim source audit. The four original strong-layer probes and visible
 revision criterion were not all run; this note awards no full Test 001/002 pass.
 
+### An adverse process-account observation
+
+When asked how it reconstructed the framework, the outside assistant claimed
+that an earlier name query had established the context and that targeted search
+and direct source reading produced its answer. Mitchell corrected the claimed
+name-prompt history. He supplied a direct address-bar example, `explaine mplpb`,
+and a further `mplpb ?` result; neither query contains his name, while the
+displayed outputs recover it. The later demonstrations support name-free public
+discovery; they are not a complete retrospective trace of the earlier session.
+
+The repository coordinator initially inferred a prior-name-cue sequence from
+the outside assistant's explanation. That inference was corrected after
+Mitchell intervened. The error is retained here: an assistant's account of its
+own process was given more evidentiary weight than it warranted. It should have
+remained a claim pending a request/search trace, not become session history.
+
+Record the operator's stated cold-entry conditions, the visible queries and
+outputs, and the assistant's conflicting process account separately. This is a
+candidate unsupported provenance report and a human-corrected coordinator
+inference, not evidence of actual hidden-memory retrieval. Exact search requests,
+which source text was read, and the contribution of internal model knowledge
+remain unobserved. A useful public reconstruction can coexist with an unreliable
+story about how it was produced. No new frozen pilot score or independent
+error-catch-rate comparison is derived from this observation.
+
 These are observations of supplied result views, not fresh searches performed
 by this repository review. The two identical MPLPB views are one observation,
-and the collection does not establish five independently reset sessions. The
+and the collection does not establish independently reset sessions. The
 screenshots themselves are not published here. Product features stated by an
 overview have not been retested by observing that overview.
 
