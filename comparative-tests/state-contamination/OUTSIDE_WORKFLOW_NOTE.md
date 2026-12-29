@@ -91,6 +91,11 @@ than requiring him to retell the whole project history. Outside can recover a
 partial account through search, examine it and return a proposal. The operator
 can then take that proposal to the repository's pinned evidence and executable
 checks. Public artifacts carry the state across the visible session boundary.
+The supplied examples reach specific papers, software, poems and some technical
+details. This gives a newcomer entry points into the work itself, from which
+they can recover structure and begin continuation without the author's private
+chat history. Full task completion and corpus-wide coverage remain separate
+measurements; no indexing-latency claim is made from these views.
 
 Additional supplied search views show the following short query forms:
 
@@ -103,8 +108,10 @@ Additional supplied search views show the following short query forms:
 | `mitchell constraints` | Overview includes an author paper alongside other meanings; the query remains ambiguous |
 | `explaine mplpb` | Direct address-bar entry contains no author name; the resulting Overview supplies the expansion and author, with PhilArchive results visible |
 | `mplpb ?` | Overview supplies the author and a source-bounded architecture description; a spelling suggestion and public source results are visible |
-| `rem evo` | The first visible organic result is Mitchell's REM-Evo paper, while the displayed AI Overview selects unrelated meanings rather than reconstructing that framework |
+| `rem evo` | Mitchell's paper is the top visible organic result; a later supplied view also places his REM-Evo framework first in the AI Overview |
 | `smile on rabbit poem` | The Overview identifies *Smile On Rabbit — A Poem in Code Syntax* and attributes it to Mitchell; a Medium image result is visible |
+| `mitchell d mcphetridge.` | Medium is the first visible result; the Overview identifies Mitchell, with Academia.edu and Scholar profile results also visible |
+| `mitchell 🐰 poetry` | Overview includes Mitchell among multiple possible matches and attributes a code-syntax poem to him |
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -164,17 +171,23 @@ and the collection does not establish independently reset sessions. The
 screenshots themselves are not published here. Product features stated by an
 overview have not been retested by observing that overview.
 
-The `rem evo` example is retained as a contrast: ordinary indexing surfaces the
-paper, but the displayed synthesis does not reconstruct it. The short query is
-ambiguous, so this observation is not by itself a factual-error verdict on the
-other meanings or a stable failure of the corpus. It shows why recovery in search
-results and reconstruction by an AI Overview need separate observations. No
-positive-only selection of screenshots is used to claim general reliability.
+The earlier `rem evo` capture shows the paper as the first organic result and
+other meanings in the displayed Overview. A later supplied capture explicitly
+shows Mitchell's framework **first in the Overview as well**. Recovery is shown
+in that later view. The earlier view must not be scored as a general REM-Evo
+reconstruction failure. Whether the views reflect expansion, regeneration or
+another UI state is not established; they are not counted as independent trials.
+Both views remain described so a partial capture is not mistaken for the whole
+result. Multiple meanings in an ambiguous query do not erase the recovered
+author/framework or by themselves establish a factual error.
 
 The poem query adds a distinctive-title route without the author's name in the
-query. Full-name, project-name, title-based and broad-topic queries should remain
-separate conditions if compared later. Mitchell proposes adding a full-name
-query; its result is not inferred from the title query or counted before capture.
+query. The later full-name query supplies its own captured result. Full-name,
+project-name, title-based and broad-topic queries remain separate conditions.
+The emoji/poetry Overview also includes Mitchell, while using the title
+*Smile on Bunny*; title identity or variation relative to *Smile On Rabbit* has
+not been source-checked here. The research, software and poetry observations
+show public entry points, not a measured success rate across all public work.
 
 This illustrates public discovery and reconstruction, with ambiguity retained.
 It supplies no controlled recovery-accuracy, effort or memory comparison. A
