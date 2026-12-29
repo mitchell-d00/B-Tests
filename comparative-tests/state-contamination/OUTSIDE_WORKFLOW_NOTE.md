@@ -11,13 +11,30 @@ useful. Explicit sources and selected messages carry the work between them.
 
 ## What is reported and what this repository verifies
 
-Mitchell reports starting a Google search/chat session with a query that did not
-name him, withholding his identity until later. The outside assistant then
+Mitchell reports starting an earlier Google search/chat session with a query that
+did not name him, withholding his identity as operator until later. The outside assistant then
 described discovering his public work through search and using subsequently
 supplied material. This account is **operator-reported exploratory evidence**.
 The initial provider request, complete search results, exact model version,
 memory settings and hidden context were not captured or verified by this study.
 The assistant's retrospective description does not establish those properties.
+
+A subsequent supplied example visibly shows a Google results page in Incognito,
+a **Sign in** button, the short query **“rate mitchell d ai”**, and an AI Overview.
+Mitchell describes his entry procedure as **Incognito, minimal prompts, cold**:
+public discovery begins without his supplying an extensive project briefing.
+This is a concrete observation of the visible entry conditions, not a capture
+of the entire provider session. The displayed example names the subject being
+searched; it does not identify the operator as that person. It is a separate
+example, not proof of the earlier session's starting query. An AI Overview on
+a search results page is also distinct from a later multi-turn AI chat.
+
+For future runs, record the exact query, Incognito indicator, displayed sign-in
+state, search/AI surface and sequence of later prompts. Incognito and a short
+query support the description of a browser entry with little supplied context;
+they do not establish the absence of provider-side context or personalization.
+Do not infer that the whole subsequent exchange remained unprimed after sources
+and corrections were introduced.
 
 The repository side is inspectable: the proposed single-chat checker was
 developed into this [open protocol](README.md), frozen at B-Tests
@@ -58,8 +75,9 @@ a concrete example of external suggestions being narrowed before entering a
 test protocol. Search visibility and outside interpretation are useful feedback,
 separate from code behavior or scientific validation.
 
-Delaying identity removes an explicit initial identity cue from the reported
-user prompt. It does not demonstrate elimination of identity bias, sycophancy or
+Delaying self-identification withholds an explicit cue about the operator's
+identity. Searching for an author still supplies that author's name as a subject
+cue. Neither procedure demonstrates elimination of identity bias, sycophancy or
 prior model associations. A fresh or apparently stateless UI is not evidence of
 zero hidden context. Separate providers and visible chat windows do not prove
 causal independence; the shared public sources, relayed material and directing
