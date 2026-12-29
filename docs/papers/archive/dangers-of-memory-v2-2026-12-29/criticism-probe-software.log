@@ -1,0 +1,13 @@
+test_duplicate_run_rejected (__main__.CustodyChecks.test_duplicate_run_rejected) ... ok
+test_fabricated_excerpt_rejected (__main__.CustodyChecks.test_fabricated_excerpt_rejected) ... ok
+test_overwrites_refused (__main__.CustodyChecks.test_overwrites_refused) ... ok
+test_partial_coverage_preserves_all_assignments (__main__.CustodyChecks.test_partial_coverage_preserves_all_assignments) ... ok
+test_present_excerpt_validates_custody_not_semantics (__main__.CustodyChecks.test_present_excerpt_validates_custody_not_semantics) ... ok
+test_schedule_change_rejected (__main__.CustodyChecks.test_schedule_change_rejected) ... ok
+test_tampered_response_rejected (__main__.CustodyChecks.test_tampered_response_rejected) ... ok
+test_unscored_return_rejected (__main__.CustodyChecks.test_unscored_return_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.016s
+
+OK

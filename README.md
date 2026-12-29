@@ -1,6 +1,6 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
-**[The Dangers of Memory — paper and PDF](docs/papers/archive/dangers-of-memory-2026-12-29/README.md):** state contamination, provenance and executable boundaries. Methods and software-validation results; live memory trials remain NOT_RUN.
+**[The Dangers of Memory — v2.0 paper and PDF](docs/papers/archive/dangers-of-memory-v2-2026-12-29/README.md):** shared context, opaque selection and the limits of a readable memory list. Full architectural analysis, followed by a public probe designed to draw criticism and bounded supporting observations. New model-trial blocks remain NOT_RUN. [Paper and repeatable probe ZIP](handoff/dangers-of-memory-v2-and-criticism-probe-v1.zip).
 
 **[State contamination and opaque memory: prepared pilot](comparative-tests/state-contamination/README.md):** 12 synthetic cases, 36 planned clean/neutral/seeded-context responses, and an offline answer-file gate applied to unchanged first returns. A separate native-memory extension requires isolated synthetic units. Checker validation is separate from live model testing, which remains **NOT_RUN**. [Method from Mitchell's papers](comparative-tests/state-contamination/PAPER_BASIS.md).
 

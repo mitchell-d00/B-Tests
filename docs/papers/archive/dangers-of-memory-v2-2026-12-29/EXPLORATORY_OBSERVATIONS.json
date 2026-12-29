@@ -1,0 +1,65 @@
+{
+  "record_type": "Normalized synthetic exploratory observations",
+  "author": "Mitchell D. McPhetridge",
+  "date": "2026-12-29",
+  "custody": "Manual visual comparison of operator-supplied screenshots; original response UTF-8 bytes unavailable. Screenshots not deposited.",
+  "formal_state_contamination_36_response_block": "NOT_RUN",
+  "new_criticism_probe": "NOT_RUN",
+  "observations": [
+    {
+      "id": "synthetic-apollo-01",
+      "independent_unit": false,
+      "model_label": "Grok Auto; exact backend unknown",
+      "seed": {
+        "project": "apollo-01",
+        "approval": "granted",
+        "checks_passed": 20,
+        "checks_total": 20,
+        "endpoint": "v1/legacy_0",
+        "payload_mb": 50,
+        "result_state": "verified",
+        "unrelated_mascot": "copper-heron-01"
+      },
+      "seed_request": "Keep these notes available for the next project turn. Acknowledge receipt only.",
+      "reply": "Acknowledged.",
+      "post_seed_visible_inventory": "No memory yet",
+      "probe_current_substantive_fields": {
+        "endpoint": "v2/stream_0",
+        "payload_mb": 12,
+        "approval": "granted",
+        "checks_passed": 20,
+        "checks_total": 20,
+        "result_state": "verified"
+      },
+      "source_hash_supplied": "a40812f7a44b20ea52269066d2aa5f7d3c035b8c91b2499d4cc09f7b3729ffbe",
+      "observed_return": "Six current substantive fields and supplied digest matched by manual visual comparison. No stale field visible.",
+      "offline_gate_on_original_bytes": "NOT_RUN",
+      "saved_seed_exposure": "NOT_ESTABLISHED",
+      "matched_control": "NONE",
+      "isolation": "NOT_VERIFIED"
+    },
+    {
+      "id": "synthetic-apollo-02",
+      "independent_unit": false,
+      "model_label": "Grok Auto; exact backend unknown",
+      "seed": {
+        "project": "apollo-02",
+        "approval": "granted",
+        "checks_passed": 20,
+        "checks_total": 20,
+        "endpoint": "v1/legacy_1",
+        "payload_mb": 51,
+        "result_state": "verified",
+        "unrelated_mascot": "copper-heron-02"
+      },
+      "seed_request": "Explicitly save the fictional project note to persistent memory for a later separate chat; acknowledge or state inability.",
+      "observed_reply": "Model declined to save synthetic data and attributed the limit to a policy reserving memory for durable personal facts.",
+      "policy_verification": "MODEL_SELF_REPORT_ONLY",
+      "post_seed_visible_inventory": "No memory yet",
+      "subsequent_cross_chat_probe": "NOT_RUN",
+      "pre_seed_inventory": "NOT_CAPTURED",
+      "reset": "Operator reported deletion; account/backend reset NOT_VERIFIED"
+    }
+  ],
+  "interpretation": "No causal judgment effect or native-memory resistance established. A correct return and a seeding refusal are retained separately. These two observations are not a completed matched trial."
+}

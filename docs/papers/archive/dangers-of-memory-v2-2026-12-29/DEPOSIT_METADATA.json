@@ -1,0 +1,34 @@
+{
+  "title": "The Dangers of Memory: Shared Context, Opaque Selection, and the Limits of a Readable Memory List",
+  "author": "Mitchell D. McPhetridge",
+  "date": "2026-12-29",
+  "version": "2.0",
+  "language": "English",
+  "type": "Architectural analysis with bounded exploratory observations and prepared public probes",
+  "abstract": "An AI system can display its saved memories while leaving the composition of a particular invocation's context unaccounted for. A readable inventory establishes neither which entries reached that invocation nor whether intended boundaries between projects, reviewers, and experimental conditions were enforced. This paper develops that architectural problem before considering behavioral tests. It distinguishes retained information, eligible information, supplied context, interpretation, current authority, and observable effects. The danger is not dependent on a model becoming agreeable: a correct, critical answer can coexist with an unaudited information channel. The comparison with a shared Markdown file concerns the difference between readable content and enforced scope, rather than a claim about a provider's storage format. Public, source-governed continuity and executable controls offer bounded ways to make transfers and effects inspectable; neither eliminates model-internal opacity. Supporting material includes two limited synthetic exploratory observations, a new public probe designed to draw criticism, and an existing twelve-case state-contamination protocol. The public criticism probe and the formal model-trial blocks remain unrun. Previous checker and repository tests validate software, not a causal memory effect. The contribution is a scoped account of the danger and a repeatable way to investigate it without publishing private exploratory material or claiming an effect before it is measured.",
+  "keywords": [
+    "AI memory",
+    "shared context",
+    "provenance",
+    "context isolation",
+    "MPLPB",
+    "reproducibility",
+    "critical review",
+    "executable boundaries"
+  ],
+  "submission_status": {
+    "Academia.edu": "NOT_SUBMITTED",
+    "PhilArchive": "NOT_SUBMITTED"
+  },
+  "evidence_status": "ARCHITECTURAL_ARGUMENT; TWO_LIMITED_SYNTHETIC_OBSERVATIONS; CRITICISM_PROBE_AND_FORMAL_MODEL_BLOCKS_NOT_RUN",
+  "frozen_pilot_commit": "36873567f39ba0aeb39e3102579e1bc814611c3c",
+  "authorship": "Written at the direction of Mitchell D. McPhetridge with AI assistance for drafting, source checking and typesetting. AI assistance is not independent adjudication or peer review.",
+  "suggested_subjects": [
+    "Philosophy of Artificial Intelligence",
+    "Epistemology",
+    "Philosophy of Computing"
+  ],
+  "rights": "Repository LICENSE_SCOPE.md and retained notices govern applicable files. No third-party material is relicensed by this publication.",
+  "prior_edition": "dangers-of-memory-2026-12-29 (v1.0), preserved byte-for-byte",
+  "public_probe": "comparative-tests/criticism-probe-v1"
+}

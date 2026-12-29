@@ -30,6 +30,10 @@ jobs:
           python-version: '3.11'
       - name: Unit and negative-control checks
         run: python -m unittest discover -s tests -v
+      - name: Verify public criticism probe and its custody controls
+        run: |
+          python comparative-tests/criticism-probe-v1/probe.py verify
+          python comparative-tests/criticism-probe-v1/selfcheck.py
       - name: Replay retained model records without new inference
         run: |
           python -m research_lab.critical_bench replay

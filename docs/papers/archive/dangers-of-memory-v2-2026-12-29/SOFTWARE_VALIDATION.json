@@ -1,0 +1,41 @@
+{
+  "checks": [
+    {
+      "name": "criticism-probe-software",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "comparative-tests/criticism-probe-v1/selfcheck.py"
+      ],
+      "started_utc": "2026-12-29T16:08:39.120555+00:00",
+      "ended_utc": "2026-12-29T16:08:39.219872+00:00",
+      "elapsed_seconds": 0.099322,
+      "exit_code": 0,
+      "log": "criticism-probe-software.log",
+      "log_sha256": "55565bd5685fa04fe0c1807a907d50d099b1cf00a0f37c0202d089f8aa734f99",
+      "scope": "Software checks only; zero new target-model calls."
+    },
+    {
+      "name": "btests-repository-unit",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_utc": "2026-12-29T16:08:39.220057+00:00",
+      "ended_utc": "2026-12-29T16:09:10.364736+00:00",
+      "elapsed_seconds": 31.144696,
+      "exit_code": 0,
+      "log": "btests-repository-unit.log",
+      "log_sha256": "969ffb8982f231eb25640f2e5506a21863087a1d139b088df642c7e305f1155a",
+      "scope": "Software checks only; zero new target-model calls."
+    }
+  ],
+  "model_collection": "NOT_RUN",
+  "pinned_native_fixture_dependency": "252ccc5f636ea17b994d4c429dc9b89db44f712d"
+}
