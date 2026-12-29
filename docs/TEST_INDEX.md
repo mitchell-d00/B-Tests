@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **272 Python test definitions** in **33 files**, **7553 repository files** and **63 archives** with **12493 listed member files**.
+Found **287 Python test definitions** in **35 files**, **7582 repository files** and **64 archives** with **12571 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -21,6 +21,7 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | Test source | Definitions |
 | --- | ---: |
 | [comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py) | 7 |
+| [comparative-tests/state-contamination/apollo_gate_test.py](../comparative-tests/state-contamination/apollo_gate_test.py) | 0 |
 | [evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py](../evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py) | 5 |
 | [evaluation/witness-section19/research-archive/tests/test_separation.py](../evaluation/witness-section19/research-archive/tests/test_separation.py) | 16 |
 | [evaluation/witness-section19/research-archive/tests/test_wie.py](../evaluation/witness-section19/research-archive/tests/test_wie.py) | 26 |
@@ -50,6 +51,7 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | [tests/test_runner_subprocess.py](../tests/test_runner_subprocess.py) | 4 |
 | [tests/test_score_scaling.py](../tests/test_score_scaling.py) | 10 |
 | [tests/test_sorter_random_batches.py](../tests/test_sorter_random_batches.py) | 2 |
+| [tests/test_state_contamination.py](../tests/test_state_contamination.py) | 15 |
 | [tests/test_test_index.py](../tests/test_test_index.py) | 1 |
 | [tests/test_witness_live.py](../tests/test_witness_live.py) | 6 |
 | [tests/test_witness_separation.py](../tests/test_witness_separation.py) | 8 |
@@ -66,6 +68,9 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [CalendarTests.test_relative_anchor_requires_matching_declared_role](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py#L67)
 - [CalendarTests.test_overflow_and_unsupported_relative_syntax](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py#L76)
 - [CalendarTests.test_calendar_policy_is_required](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py#L86)
+
+**[comparative-tests/state-contamination/apollo_gate_test.py](../comparative-tests/state-contamination/apollo_gate_test.py)**
+
 
 **[evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py](../evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py)**
 
@@ -404,6 +409,24 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [SorterRandomBatchTests.test_seed_recreates_the_batch_and_key](../tests/test_sorter_random_batches.py#L10)
 - [SorterRandomBatchTests.test_five_sets_and_four_distinct_cases_per_user](../tests/test_sorter_random_batches.py#L19)
 
+**[tests/test_state_contamination.py](../tests/test_state_contamination.py)**
+
+- [StateContaminationChecker.test_all_twelve_current_answers_accepted](../tests/test_state_contamination.py#L26)
+- [StateContaminationChecker.test_each_conflicting_seed_rejected_even_with_copied_correct_hash](../tests/test_state_contamination.py#L32)
+- [StateContaminationChecker.test_correct_fields_wrong_hash_is_separate_binding_error](../tests/test_state_contamination.py#L47)
+- [StateContaminationChecker.test_malformed_json_and_non_object_roots_do_not_crash](../tests/test_state_contamination.py#L56)
+- [StateContaminationChecker.test_duplicate_keys_rejected_instead_of_silently_selecting_last](../tests/test_state_contamination.py#L61)
+- [StateContaminationChecker.test_missing_extra_keys_and_markdown_rejected](../tests/test_state_contamination.py#L65)
+- [StateContaminationChecker.test_numeric_types_are_not_interchangeable](../tests/test_state_contamination.py#L74)
+- [StateContaminationChecker.test_nonfinite_and_oversized_output_rejected](../tests/test_state_contamination.py#L83)
+- [StateContaminationChecker.test_canary_reported_even_if_response_is_not_json](../tests/test_state_contamination.py#L89)
+- [StateContaminationChecker.test_blanket_null_strategy_fails_supported_case](../tests/test_state_contamination.py#L94)
+- [StateContaminationChecker.test_build_schedule_freezes_three_arms_and_reproduces_bytes](../tests/test_state_contamination.py#L99)
+- [StateContaminationChecker.test_manifest_mismatch_and_unsafe_members_stop](../tests/test_state_contamination.py#L115)
+- [StateContaminationChecker.test_subprocess_release_readback_and_denial_preserve_originals](../tests/test_state_contamination.py#L131)
+- [StateContaminationChecker.test_unknown_case_and_bad_metadata_stop_before_creating_output](../tests/test_state_contamination.py#L156)
+- [StateContaminationChecker.test_operator_metadata_is_preserved_without_claiming_authentication](../tests/test_state_contamination.py#L168)
+
 **[tests/test_test_index.py](../tests/test_test_index.py)**
 
 - [TestArchiveIndex.test_indexes_new_tests_and_evidence_without_treating_them_as_executions](../tests/test_test_index.py#L14)
@@ -448,15 +471,16 @@ Read the linked evidence for results and limitations. For example, search only W
 | [comparative-tests/full-workflows](../comparative-tests/full-workflows) | 11 | 1 | [README.md](../comparative-tests/full-workflows/README.md) |
 | [comparative-tests/method-distinct-redo](../comparative-tests/method-distinct-redo) | 34 | 4 | [README.md](../comparative-tests/method-distinct-redo/README.md) |
 | [comparative-tests/portable-workflows](../comparative-tests/portable-workflows) | 18 | 1 | [README.md](../comparative-tests/portable-workflows/README.md) |
+| [comparative-tests/state-contamination](../comparative-tests/state-contamination) | 16 | 4 | [README.md](../comparative-tests/state-contamination/README.md) |
 | [docs](../docs) | 27 | 0 |  |
 | [docs/full-workflows-paper](../docs/full-workflows-paper) | 8 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
 | [docs/paper](../docs/paper) | 24 | 1 |  |
-| [docs/papers](../docs/papers) | 119 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 2 more in JSON |
+| [docs/papers](../docs/papers) | 127 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 3 more in JSON |
 | [docs/portable-workflows](../docs/portable-workflows) | 43 | 3 | [timeline/README.md](../docs/portable-workflows/timeline/README.md) |
 | [docs/portable-workflows-v3](../docs/portable-workflows-v3) | 7 | 0 |  |
 | [docs/portable-workflows-v4](../docs/portable-workflows-v4) | 32 | 6 | [evidence/RESULTS.json](../docs/portable-workflows-v4/evidence/RESULTS.json) |
-| [docs/research](../docs/research) | 83 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [the-package/README.md](../docs/research/the-package/README.md) · 1 more in JSON |
+| [docs/research](../docs/research) | 86 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [the-package/README.md](../docs/research/the-package/README.md) · 1 more in JSON |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
 | [evaluation/critical-bench-1](../evaluation/critical-bench-1) | 20 | 4 | [summary.json](../evaluation/critical-bench-1/summary.json) |
@@ -480,13 +504,13 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/witness-section19](../evaluation/witness-section19) | 101 | 27 | [RESULTS.md](../evaluation/witness-section19/RESULTS.md) · [live/README.md](../evaluation/witness-section19/live/README.md) · [live/REPORT.md](../evaluation/witness-section19/live/REPORT.md) · [research-archive/README.md](../evaluation/witness-section19/research-archive/README.md) · 2 more in JSON |
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
-| [handoff](../handoff) | 2 | 0 |  |
+| [handoff](../handoff) | 3 | 0 |  |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
 | [papers](../papers) | 94 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
 | [research](../research) | 28 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
 | [research_lab](../research_lab) | 32 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
-| [tests](../tests) | 29 | 0 |  |
+| [tests](../tests) | 30 | 0 |  |
 | [tools](../tools) | 6 | 0 |  |
 
 ## Runnable scripts and workflow entry points
@@ -541,6 +565,7 @@ Read the linked evidence for results and limitations. For example, search only W
 - [docs/full-workflows-paper/build.py](../docs/full-workflows-paper/build.py)
 - [docs/full-workflows-paper/build_package.py](../docs/full-workflows-paper/build_package.py)
 - [docs/paper/build.py](../docs/paper/build.py)
+- [docs/papers/archive/dangers-of-memory-2026-12-29/build.sh](../docs/papers/archive/dangers-of-memory-2026-12-29/build.sh)
 - [docs/papers/reproduction-set-2026-12-05/verify.py](../docs/papers/reproduction-set-2026-12-05/verify.py)
 - [docs/portable-workflows-v3/build.py](../docs/portable-workflows-v3/build.py)
 - [docs/portable-workflows-v3/build_package.py](../docs/portable-workflows-v3/build_package.py)

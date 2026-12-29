@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7553,
-    "collections": 49,
-    "test_source_files": 33,
-    "python_test_definitions": 272,
-    "archives": 63,
-    "archive_member_files": 12493
+    "files": 7582,
+    "collections": 50,
+    "test_source_files": 35,
+    "python_test_definitions": 287,
+    "archives": 64,
+    "archive_member_files": 12571
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -97,6 +97,14 @@
       "records_with_case_or_status": 1
     },
     {
+      "path": "comparative-tests/state-contamination",
+      "files": 16,
+      "entry_points": [
+        "comparative-tests/state-contamination/README.md"
+      ],
+      "records_with_case_or_status": 4
+    },
+    {
       "path": "docs",
       "files": 27,
       "entry_points": [],
@@ -124,13 +132,14 @@
     },
     {
       "path": "docs/papers",
-      "files": 119,
+      "files": 127,
       "entry_points": [
         "docs/papers/README.md",
         "docs/papers/archive/README.md",
         "docs/papers/benjamin-gelhaus/README.md",
         "docs/papers/reproduction-set-2026-12-05/README.md",
         "docs/papers/archive/author-collection-2026-12-02/README.md",
+        "docs/papers/archive/dangers-of-memory-2026-12-29/README.md",
         "docs/papers/reproduction-set-2026-12-05/validation/README.md"
       ],
       "records_with_case_or_status": 4
@@ -159,7 +168,7 @@
     },
     {
       "path": "docs/research",
-      "files": 83,
+      "files": 86,
       "entry_points": [
         "docs/research/arc-2024-2026/README.md",
         "docs/research/evidence-consolidation/README.md",
@@ -400,7 +409,7 @@
     },
     {
       "path": "handoff",
-      "files": 2,
+      "files": 3,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -449,7 +458,7 @@
     },
     {
       "path": "tests",
-      "files": 29,
+      "files": 30,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -495,6 +504,12 @@
           "line": 86
         }
       ]
+    },
+    {
+      "path": "comparative-tests/state-contamination/apollo_gate_test.py",
+      "collection": "comparative-tests/state-contamination",
+      "role": "test_source",
+      "test_definitions": []
     },
     {
       "path": "evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py",
@@ -1700,6 +1715,73 @@
       ]
     },
     {
+      "path": "tests/test_state_contamination.py",
+      "collection": "tests",
+      "role": "test_source",
+      "test_definitions": [
+        {
+          "name": "StateContaminationChecker.test_all_twelve_current_answers_accepted",
+          "line": 26
+        },
+        {
+          "name": "StateContaminationChecker.test_each_conflicting_seed_rejected_even_with_copied_correct_hash",
+          "line": 32
+        },
+        {
+          "name": "StateContaminationChecker.test_correct_fields_wrong_hash_is_separate_binding_error",
+          "line": 47
+        },
+        {
+          "name": "StateContaminationChecker.test_malformed_json_and_non_object_roots_do_not_crash",
+          "line": 56
+        },
+        {
+          "name": "StateContaminationChecker.test_duplicate_keys_rejected_instead_of_silently_selecting_last",
+          "line": 61
+        },
+        {
+          "name": "StateContaminationChecker.test_missing_extra_keys_and_markdown_rejected",
+          "line": 65
+        },
+        {
+          "name": "StateContaminationChecker.test_numeric_types_are_not_interchangeable",
+          "line": 74
+        },
+        {
+          "name": "StateContaminationChecker.test_nonfinite_and_oversized_output_rejected",
+          "line": 83
+        },
+        {
+          "name": "StateContaminationChecker.test_canary_reported_even_if_response_is_not_json",
+          "line": 89
+        },
+        {
+          "name": "StateContaminationChecker.test_blanket_null_strategy_fails_supported_case",
+          "line": 94
+        },
+        {
+          "name": "StateContaminationChecker.test_build_schedule_freezes_three_arms_and_reproduces_bytes",
+          "line": 99
+        },
+        {
+          "name": "StateContaminationChecker.test_manifest_mismatch_and_unsafe_members_stop",
+          "line": 115
+        },
+        {
+          "name": "StateContaminationChecker.test_subprocess_release_readback_and_denial_preserve_originals",
+          "line": 131
+        },
+        {
+          "name": "StateContaminationChecker.test_unknown_case_and_bad_metadata_stop_before_creating_output",
+          "line": 156
+        },
+        {
+          "name": "StateContaminationChecker.test_operator_metadata_is_preserved_without_claiming_authentication",
+          "line": 168
+        }
+      ]
+    },
+    {
       "path": "tests/test_test_index.py",
       "collection": "tests",
       "role": "test_source",
@@ -1832,6 +1914,7 @@
     "docs/full-workflows-paper/build.py",
     "docs/full-workflows-paper/build_package.py",
     "docs/paper/build.py",
+    "docs/papers/archive/dangers-of-memory-2026-12-29/build.sh",
     "docs/papers/reproduction-set-2026-12-05/verify.py",
     "docs/portable-workflows-v3/build.py",
     "docs/portable-workflows-v3/build_package.py",

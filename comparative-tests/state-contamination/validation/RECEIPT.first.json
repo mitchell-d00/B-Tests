@@ -1,0 +1,19 @@
+{
+  "status": "SOFTWARE_CHECKS_PASSED_LIVE_MODEL_TRIALS_NOT_RUN",
+  "new_checker_test_definitions": 15,
+  "repository_unit_tests_run": 233,
+  "repository_unit_tests_exit_code": 0,
+  "new_model_responses": 0,
+  "native_memory_exposures": 0,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "base_commit": "a0ac383b968f0f76e0d0f547b050230e9c80779b",
+  "native_dependency_pin": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+  "scope": "Software regression and checker controls only; not new native MPLPB qualification or memory evidence.",
+  "files": {
+    "apollo_gate_test.py": "5b03846c0666b877da9f63522e2e113a8823919645ea3ce6eaaa0da4d937f5c4",
+    "validation/main-suite.first.log": "a403028fc0f616b8710e98beeeb8d21e4d77c5241c44c7a2c9b1d5030998c482",
+    "validation/main-suite.first.command.json": "22f4305b89a63667c87d6a656db4579561058757a100ba45ecffd56bd8a98dd2"
+  },
+  "test_source_sha256": "f0f6b2af3f50114a2bc7301f5e4bac7938aa8a16ec9a6b0fd88e24d435512421"
+}
