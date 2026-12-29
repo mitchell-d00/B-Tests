@@ -49,7 +49,7 @@ Today's supplied examples align with the protocols as follows:
 | Recovery / weak layer | The supplied views show identity/project discovery from short queries, including ambiguous matches. These are author-supplied observations, not independent stranger-run replications. |
 | Mechanics / strong layer | Some overview text describes source checks. The prescribed separation, precedence, artifact-header and mode probes were not fully captured or scored here. No strong-layer pass is assigned. |
 | Traceability | Source labels and result links are visible. This review has not performed claim-by-claim clickthrough verification of the displayed overviews. |
-| Longitudinal / visible revision | The screenshots do not show recovery and adjudication of a revision chain. No longitudinal pass is assigned. |
+| Longitudinal / visible revision | A later supplied `mcphetridge timeline of discovery` response reconstructs a 2024–2026 narrative and discusses pruning. Selected source/date checks are recorded below; the complete revision chain and all claims have not been adjudicated. No full longitudinal pass is assigned. |
 
 The new state-contamination pilot asks a **different question**: whether earlier
 misleading content affects a later answer and whether a bounded checker contains
@@ -127,6 +127,7 @@ Additional supplied search views show the following short query forms:
 | `smile on rabbit poem` | The Overview identifies *Smile On Rabbit — A Poem in Code Syntax* and attributes it to Mitchell; a Medium image result is visible |
 | `mitchell d mcphetridge.` | Medium is the first visible result; the Overview identifies Mitchell, with Academia.edu and Scholar profile results also visible |
 | `mitchell 🐰 poetry` | Overview includes Mitchell among multiple possible matches and attributes a code-syntax poem to him |
+| `mcphetridge timeline of discovery` | Overview supplies a multi-year research narrative, including revisions and the move toward constrained software; public timeline/paper results are visible |
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -141,6 +142,27 @@ A posthoc content check against the supplied book confirms that
 Local Web metadata example, chapter 5 section 5, printed page 50 / PDF page 55.
 This supports that specific part of the reconstruction. It does not establish
 which source Google actually retrieved, or constitute a full mechanics grade.
+
+### A longitudinal sample and selected date checks
+
+The supplied timeline response connects 2024 exploratory work, 2025 public
+linking/semantic experiments and 2026 pruning, public protocols and software.
+It is a candidate longitudinal reconstruction, not merely an identity match.
+The following posthoc checks compare selected assertions with the **already
+retained dated timeline**; they are not fresh web searches or a full grade:
+
+| Assertion / issue | Retained comparison |
+| --- | --- |
+| Cross-platform linking on 27 May 2025 | Matches the visible Medium date retained for the central index, [S04](../../docs/research/arc-2024-2026/SOURCES.md#s04). |
+| *The McPhetridge Experiment* on 2 December 2025 | Matches its retained archive-upload date, [S07](../../docs/research/arc-2024-2026/SOURCES.md#s07); this does not identify every earlier draft date. |
+| Late-2024 origin narrative highlighting 12 December | [S02](../../docs/research/arc-2024-2026/SOURCES.md#s02) already records an October 13, 2024 public post. The response should not make December the earliest supported public point. The December-specific assertion was not separately verified. |
+| DRE placed in mid-to-late 2025 | [S12](../../docs/research/arc-2024-2026/SOURCES.md#s12) locates an archive upload on 16 May 2026. The precise 2025 placement remains unconfirmed by this retained record; a later archive date does not disprove an earlier origin. |
+| CED said to be published on PhilArchive on 30 November 2026 | [S30](../../docs/research/arc-2024-2026/SOURCES.md#s30) records November 30 as a **printed paper date**, not a verified upload timestamp. The date role must remain explicit. |
+
+The broad arc and some dates are recoverable while specific temporal and
+causal claims still require checking. Preserve both findings. No new numerical
+replication of the dynamical-system work, exhaustive chronology audit or
+independent confirmation of every recovered claim is implied.
 
 Adverse wording remains visible in this account: the response generalized to
 “any” equipped AI reliably reconstructing the “exact project state,” which the
