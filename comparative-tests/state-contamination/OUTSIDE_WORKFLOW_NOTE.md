@@ -129,6 +129,7 @@ Additional supplied search views show the following short query forms:
 | `mitchell 🐰 poetry` | Overview includes Mitchell among multiple possible matches and attributes a code-syntax poem to him |
 | `mcphetridge timeline of discovery` | Overview supplies a multi-year research narrative, including revisions and the move toward constrained software; public timeline/paper results are visible |
 | `list mitchell d00 repos and uses do his catalog nabu` | Overview recovers Nabu as a modular catalog/user guide and connects named repositories to their stated uses |
+| `mitchell in a box mplpb` | Overview recovers an earlier thought-experiment title and proposes a connection to public MPLPB and OneOwner |
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -159,6 +160,7 @@ retained dated timeline**; they are not fresh web searches or a full grade:
 | Late-2024 origin narrative highlighting 12 December | [S02](../../docs/research/arc-2024-2026/SOURCES.md#s02) already records an October 13, 2024 public post. The response should not make December the earliest supported public point. The December-specific assertion was not separately verified. |
 | DRE placed in mid-to-late 2025 | [S12](../../docs/research/arc-2024-2026/SOURCES.md#s12) locates an archive upload on 16 May 2026. The precise 2025 placement remains unconfirmed by this retained record; a later archive date does not disprove an earlier origin. |
 | CED said to be published on PhilArchive on 30 November 2026 | [S30](../../docs/research/arc-2024-2026/SOURCES.md#s30) records November 30 as a **printed paper date**, not a verified upload timestamp. The date role must remain explicit. |
+| A later Box/MPLPB answer says MPLPB was formalized in May 2026 | [S08](../../docs/research/arc-2024-2026/SOURCES.md#s08) records the named MPLPB paper's archive upload on 2 January 2026, while [S17](../../docs/research/arc-2024-2026/SOURCES.md#s17) records the public GitHub corpus's creation on 22 May. Those are distinct events, not one established origin date. |
 
 The broad arc and some dates are recoverable while specific temporal and
 causal claims still require checking. Preserve both findings. No new numerical
@@ -185,6 +187,14 @@ These source and metadata matches do not test every listed product feature,
 every catalog entry or interoperability across all repositories. The recovered
 map is an entry point for further inspection and continuation, not a blanket
 qualification of the complete package.
+
+The later `mitchell in a box mplpb` example adds title-variant and cross-period
+recovery: the supplied answer describes *Mitchell in the Box* and connects it to
+MPLPB and OneOwner. The proposed conceptual relationship and April 2025 date
+remain attributed to that answer, not independently adjudicated here. Recovering
+an older hypothesis does not establish its physical correctness or current
+status. The public record's value includes the ability to recover an earlier
+version and check it against later scope, revisions and implementations.
 
 Adverse wording remains visible in this account: the response generalized to
 “any” equipped AI reliably reconstructing the “exact project state,” which the
