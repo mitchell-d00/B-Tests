@@ -104,6 +104,7 @@ Additional supplied search views show the following short query forms:
 | `explaine mplpb` | Direct address-bar entry contains no author name; the resulting Overview supplies the expansion and author, with PhilArchive results visible |
 | `mplpb ?` | Overview supplies the author and a source-bounded architecture description; a spelling suggestion and public source results are visible |
 | `rem evo` | The first visible organic result is Mitchell's REM-Evo paper, while the displayed AI Overview selects unrelated meanings rather than reconstructing that framework |
+| `smile on rabbit poem` | The Overview identifies *Smile On Rabbit — A Poem in Code Syntax* and attributes it to Mitchell; a Medium image result is visible |
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -159,6 +160,11 @@ ambiguous, so this observation is not by itself a factual-error verdict on the
 other meanings or a stable failure of the corpus. It shows why recovery in search
 results and reconstruction by an AI Overview need separate observations. No
 positive-only selection of screenshots is used to claim general reliability.
+
+The poem query adds a distinctive-title route without the author's name in the
+query. Full-name, project-name, title-based and broad-topic queries should remain
+separate conditions if compared later. Mitchell proposes adding a full-name
+query; its result is not inferred from the title query or counted before capture.
 
 This illustrates public discovery and reconstruction, with ambiguity retained.
 It supplies no controlled recovery-accuracy, effort or memory comparison. A
