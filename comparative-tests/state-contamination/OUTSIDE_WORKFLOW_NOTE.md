@@ -91,6 +91,14 @@ artifacts, explicit scope, cross-platform links and revision records help a new
 reader find the work and reconstruct its structure. Search indexing is part of
 the continuity infrastructure, rather than an accidental publicity outcome.
 
+He describes the publications and tools as **entrances into the methods**. The
+continuity record is distributed across linked public artifacts and platforms;
+it is not located in one assistant's conversation history. In this account,
+survival means continuing to withstand declared constraints and tests, and
+evolution means revision, narrowing or retirement with the earlier record kept
+traceable. Continued indexing of an old hypothesis does not restore it to
+current authority. Recoverability and repeated summaries do not decide truth.
+
 Mitchell identifies this as **public MPLPB**: published code, papers and links
 carry an inspectable public record that another session can discover, rather
 than requiring him to retell the whole project history. Outside can recover a
@@ -130,6 +138,12 @@ Additional supplied search views show the following short query forms:
 | `mcphetridge timeline of discovery` | Overview supplies a multi-year research narrative, including revisions and the move toward constrained software; public timeline/paper results are visible |
 | `list mitchell d00 repos and uses do his catalog nabu` | Overview recovers Nabu as a modular catalog/user guide and connects named repositories to their stated uses |
 | `mitchell in a box mplpb` | Overview recovers an earlier thought-experiment title and proposes a connection to public MPLPB and OneOwner |
+| `fun food core and crickets and ai constraints papers mitchell` | Mixed concept clues plus the first name recover two named modular-nutrition papers and a construct-driven AI paper, with summaries and PhilArchive source cards |
+
+The `mitchell d ai` identity query also repeats a query recorded in the July
+Test 001 author-run baseline. The retained July account and today's supplied
+view are different dated observations of recovery. This is not an independently
+controlled comparison of the two backend versions or a new stranger-run result.
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -196,7 +210,16 @@ an older hypothesis does not establish its physical correctness or current
 status. The public record's value includes the ability to recover an earlier
 version and check it against later scope, revisions and implementations.
 
-Adverse wording remains visible in this account: the response generalized to
+The mixed food/crickets/AI query adds concept-clue and cross-domain discovery.
+It recovers *Future Food as Systems Architecture*, *Crickets and Algae* and a
+construct-driven AI paper, along with descriptions of their proposed structures.
+The supplied source cards display December 17, 2025 for the two nutrition works
+and January 16, 2026 for the AI paper. Those are recorded as **displayed card
+dates**, not independently established first-publication dates. The observation
+concerns discovery and reconstruction, not validation of nutritional claims or
+execution of the proposed AI architecture.
+
+Adverse wording remains visible in the earlier **“Explain mplpb”** response. It generalized to
 “any” equipped AI reliably reconstructing the “exact project state,” which the
 observation cannot establish. Its byte-level passage wording needs
 interface-specific checking against canonical text coordinates and source-byte
