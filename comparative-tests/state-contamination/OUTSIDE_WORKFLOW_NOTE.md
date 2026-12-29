@@ -1,0 +1,77 @@
+# Fresh Outside discovery and human-directed cross-platform relay
+
+Mitchell D. McPhetridge · 29 December 2026 · exploratory workflow observation
+
+Mitchell uses a fresh external search/chat session as Outside: first to see how
+public sources lead a reader to his work, then to challenge interpretations and
+suggest test ideas. He manually brings useful proposals into the continuing
+repository session and takes corrections back to Outside. The external session
+does not need the repository session's entire conversation for that relay to be
+useful. Explicit sources and selected messages carry the work between them.
+
+## What is reported and what this repository verifies
+
+Mitchell reports starting a Google search/chat session with a query that did not
+name him, withholding his identity until later. The outside assistant then
+described discovering his public work through search and using subsequently
+supplied material. This account is **operator-reported exploratory evidence**.
+The initial provider request, complete search results, exact model version,
+memory settings and hidden context were not captured or verified by this study.
+The assistant's retrospective description does not establish those properties.
+
+The repository side is inspectable: the proposed single-chat checker was
+developed into this [open protocol](README.md), frozen at B-Tests
+`36873567f39ba0aeb39e3102579e1bc814611c3c`, and packaged as the
+[verified operator ZIP](PACKAGE.md). The continuing repository assistant
+performed the implementation and software checks for this round. No separate
+Betty implementation session or independent Al review was run here merely
+because those role labels appeared in an outside summary. Mitchell directed the
+relay and the scope.
+
+## The working loop
+
+1. **Public discovery:** begin without supplying the author's identity or the
+   repository narrative; observe which sources a search assistant actually
+   returns. For a reproducible future discovery test, preserve the initial query,
+   timestamps, result URLs and first answer before revealing the identity.
+2. **Outside challenge and proposal:** use that session to examine claims and
+   propose an experiment. Once more material is supplied, it is a conditioned
+   conversation; “fresh at entry” does not mean unconditioned throughout.
+3. **Operator-selected transfer:** Mitchell relays selected text or images to
+   the repository session. That selection is part of the method and a source of
+   possible framing influence, not an invisible or neutral transport.
+4. **Repository constraints:** separate the questions, freeze cases and scoring,
+   implement the checker, retain first outputs and inspect the actual file effect.
+   A promising suggestion becomes a testable artifact, not an accepted result.
+5. **Return and correction:** send a summary back for further challenge. In this
+   round the repository assistant corrected the outside summary's “12 classes”
+   to **12 cases across six classes**, and kept exploratory identity discovery
+   separate from an I2/I3 result. These corrections describe the relay; they do
+   not independently validate either participant.
+
+## What this observation supports
+
+The method demonstrates a practical division of work: public-source discovery,
+private brainstorming, explicit human relay, repository implementation and
+checkable returns can occur across separate visible sessions. It also supplies
+a concrete example of external suggestions being narrowed before entering a
+test protocol. Search visibility and outside interpretation are useful feedback,
+separate from code behavior or scientific validation.
+
+Delaying identity removes an explicit initial identity cue from the reported
+user prompt. It does not demonstrate elimination of identity bias, sycophancy or
+prior model associations. A fresh or apparently stateless UI is not evidence of
+zero hidden context. Separate providers and visible chat windows do not prove
+causal independence; the shared public sources, relayed material and directing
+operator remain dependencies. A manual relay is not a verified physical air gap.
+
+This observation is **not** a blinded study, a native-memory trial, an I0–I5
+comparison or evidence of a model's motive. It measures no relative error-catch
+rate for separate role turns and ordinary continuation. The
+[prepared pilot](PROTOCOL.json) still has zero collected target responses and
+zero native-memory exposures. The outside discussion is not added to its sample.
+
+Only the authorized method summary is recorded here. Private conversation
+transcripts, supplied screenshots, account memory and unrelated claims about
+other people's implementations are not included. The original frozen component
+ZIP is unchanged; this note is a subsequent observational addendum.
