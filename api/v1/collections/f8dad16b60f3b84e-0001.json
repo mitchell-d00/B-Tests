@@ -1,0 +1,160 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "comparative-tests/portable-workflows",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "comparative-tests/portable-workflows/PROTOCOL.json",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 6935,
+      "sha256": "fa74af46f293fd87f8ce1261ed7f3b5c825d61605f8ba8d3bd93f73d9b0caaf2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/PROTOCOL.json"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/README.md",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "documentation",
+      "bytes": 4268,
+      "sha256": "e6414eb7219408bd7398063a984391c031d3e2961d048886dff29ed89d21fe52",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/README.md",
+      "title": "Portable workflows: public prompts, the cast and native MPLPB"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/REQUEST_TEMPLATE.md",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "documentation",
+      "bytes": 3602,
+      "sha256": "21558bb108804a3271e206c1545bbda97fba2fd42661bd9d5a68cd80ce319b77",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/REQUEST_TEMPLATE.md",
+      "title": "Fresh-context target packet"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/packets.py",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "runnable_script",
+      "bytes": 3473,
+      "sha256": "1557c4ac6fba29dfc5c57c349e3a11835c7cb79fe8ee7b3a771b886cb0f8fc24",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/packets.py"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/prompts/CAST.txt",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 4804,
+      "sha256": "d5dd57b8ded10af10e56d431c97476939bc5a40dd81f024312bfa59256d42047",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/prompts/CAST.txt"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/prompts/NATIVE_MPLPB_CAST.txt",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 17531,
+      "sha256": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/prompts/NATIVE_MPLPB_CAST.txt"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/prompts/PUBLIC_MPLPB_CAST.txt",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 17531,
+      "sha256": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/prompts/PUBLIC_MPLPB_CAST.txt"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/prompts/PUBLISHED_PROMPT.txt",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 21038,
+      "sha256": "95658d6e997b8d36af446d9bf86024fd16937b7885daf31808c23dba27a11af8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/prompts/PUBLISHED_PROMPT.txt"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/prompts/STANDARD.txt",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 635,
+      "sha256": "27f437c36acf0979b708ee341c441038a1687d6d493b008c81b1bc4f2ab1727d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/prompts/STANDARD.txt"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources.json",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 2451,
+      "sha256": "a40bcf3c28b1814cf4e0ba24a5dc9fb37067144c9cd9c08484be56613a258951",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources.json"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/cast-governance.md",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "documentation",
+      "bytes": 4804,
+      "sha256": "d5dd57b8ded10af10e56d431c97476939bc5a40dd81f024312bfa59256d42047",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/cast-governance.md",
+      "title": "TeamBuilding Governance Prompt"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/charon.md",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "documentation",
+      "bytes": 5066,
+      "sha256": "8da87372c303f5c1752e75b7b26a6f2e6102bc4e72b3eeb345f636d91b6fb8fe",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/charon.md",
+      "title": "Charon — Orient a new session / recover role and working state"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/method-travels.md",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "documentation",
+      "bytes": 2513,
+      "sha256": "d7acd91ca4ae13c502e72acd10efd7e6a9aea939e94af2a070695234ebd1b2ee",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/method-travels.md",
+      "title": "M note — The method travels: Combined MPLPB and the modular catalog"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/public-mplpb-v3-excerpt.txt",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 5111,
+      "sha256": "b29fa9b9d1b5729d2550f696e8e31bb3491662a7c76080f0f9dd2361d9a1745f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/public-mplpb-v3-excerpt.txt"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/published-prompt-source.json",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "retained_record",
+      "bytes": 22120,
+      "sha256": "70762df41b67ed61a4cc33dfd045dc2d11bdd2f22a8b68220bb8b7ecca129cdf",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/published-prompt-source.json"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/standard-source.py",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "runnable_script",
+      "bytes": 12974,
+      "sha256": "02efad88793fb26aed49ea6a6c2914e597729d5e4c76d46ee856f5e56c4e9341",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/standard-source.py"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/system-review.md",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "documentation",
+      "bytes": 9301,
+      "sha256": "bb1e6ed062546ec5dbc3b15edd0518859b4a3853d5a21acde574852e07dbf29c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/system-review.md",
+      "title": "Review the full Combined MPLPB / Nabu system"
+    },
+    {
+      "path": "comparative-tests/portable-workflows/sources/user-comfort-map.md",
+      "collection": "comparative-tests/portable-workflows",
+      "kind": "documentation",
+      "bytes": 19307,
+      "sha256": "1ec6a099834a558ab589969663364a8027004baf549dafbf42304309e33a44f0",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/portable-workflows/sources/user-comfort-map.md",
+      "title": "User Comfort Map — shipped modules and literal functions"
+    }
+  ],
+  "next": null
+}

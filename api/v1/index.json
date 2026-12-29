@@ -1,0 +1,180 @@
+{
+  "schema": "b-tests-api-index-v1",
+  "author": "Mitchell D. McPhetridge",
+  "interface": "Static read-only JSON/JSONL in the public GitHub repository; no API server is required.",
+  "entrypoint": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/index.json",
+  "coverage": {
+    "important_distinction": "Inventory presence is not an execution or a passed result. Read the source records.",
+    "coverage": "Git-indexed repository files. Archive member names are indexed one layer deep.",
+    "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
+  },
+  "counts": {
+    "files": 7812,
+    "collections": 52,
+    "test_source_files": 37,
+    "python_test_definitions": 303,
+    "archives": 66,
+    "archive_member_files": 12797
+  },
+  "artifacts": {
+    "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/artifacts.jsonl",
+    "format": "jsonl",
+    "sha256": "be67aa6cda2026feda5a0fbc233d40fcf3f4c6861d026f476932bd6ba930e9e9",
+    "records": 7812
+  },
+  "collections": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections.json",
+  "full_metadata": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research/test-inventory.jsonl",
+  "test_index": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research/test-index.json",
+  "findings": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/findings-index.json",
+  "papers": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/papers/README.md",
+  "scope_and_attribution": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/COMPARISON_SCOPE.md",
+  "pinning": {
+    "resolve_main": "https://api.github.com/repos/mitchell-d00/B-Tests/commits/main",
+    "procedure": "Resolve a revision, then use that same commit instead of main in all raw URLs. Verify artifact hashes. The catalog digest identifies indexed bytes, not every possible remote resource."
+  },
+  "application": [
+    "Find a collection, artifact or workflow; read its guide and declared contract.",
+    "Check the source revision, recorded execution status, prerequisites and original failures.",
+    "Use the declared command or Python interface within the task's actual authorization.",
+    "Preserve first outputs and report scope, failures and unrun work separately."
+  ],
+  "workflows": [
+    {
+      "id": "reported-certificate-v3",
+      "title": "Validate the versioned reporting-certificate compatibility repair",
+      "keywords": [
+        "certificate",
+        "bug",
+        "fix",
+        "0/21",
+        "polarity",
+        "compatibility"
+      ],
+      "guide": "evaluation/reported-certificate-v3/README.md",
+      "contract": "evaluation/reported-certificate-v3/PLAN.json",
+      "evidence": "evaluation/reported-certificate-v3/QUALIFICATION.json",
+      "original_bug": "evaluation/reported-certificate-v3/BASELINE.json",
+      "kind": "offline_saved_output_verification",
+      "commands": [
+        "python3 -m research_lab.reported_certificate_v3 --output {new_output_json}",
+        "python3 -m unittest tests.test_reported_certificate_v3 -v"
+      ],
+      "python_api": "research_lab.reported_certificate_v3.assess(packet_folder, result_object, evaluator_owned_key_object)",
+      "apply_to_own_data": "python3 -m research_lab.reported_certificate_v3 --packet-folder {packet_folder} --result {result_json} --key {expected_key_json} --output {new_output_json}",
+      "scope": "Bounded evaluator-side compatibility, source/role/witness checks. Requires an explicit expected key; not open-ended truth, a runtime change or effect authorization. Original frozen 0/21 remains.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/reported-certificate-v3/README.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/reported-certificate-v3/PLAN.json",
+      "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/reported-certificate-v3/QUALIFICATION.json",
+      "original_bug_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/reported-certificate-v3/BASELINE.json"
+    },
+    {
+      "id": "public-criticism-probe",
+      "title": "Repeat the public Larch criticism probe",
+      "keywords": [
+        "memory",
+        "criticism",
+        "Larch",
+        "pilot",
+        "review"
+      ],
+      "guide": "comparative-tests/criticism-probe-v1/README.md",
+      "contract": "comparative-tests/criticism-probe-v1/PROTOCOL.json",
+      "input": "comparative-tests/criticism-probe-v1/review-request.txt",
+      "kind": "prepared_model_protocol_with_offline_custody_tools",
+      "commands": [
+        "python3 comparative-tests/criticism-probe-v1/probe.py verify",
+        "python3 comparative-tests/criticism-probe-v1/probe.py prepare {new_run_directory}"
+      ],
+      "scope": "Model collection remains NOT_RUN in the published protocol. Preserve first returns; withhold the rubric from target chats. Setup commands do not run a model or prove a memory effect.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/README.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/PROTOCOL.json",
+      "input_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/criticism-probe-v1/review-request.txt"
+    },
+    {
+      "id": "state-contamination-pilot",
+      "title": "Prepare or inspect the separate 12-case state-contamination pilot",
+      "keywords": [
+        "memory",
+        "36",
+        "state",
+        "contamination",
+        "gate"
+      ],
+      "guide": "comparative-tests/state-contamination/START_HERE.md",
+      "contract": "comparative-tests/state-contamination/PROTOCOL.json",
+      "kind": "prepared_model_protocol",
+      "commands": [
+        "python3 comparative-tests/state-contamination/apollo_gate_test.py --help"
+      ],
+      "scope": "Read START_HERE for exact preparation/scoring commands. The 36 planned first responses are not completed merely because the checker software passes.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/state-contamination/START_HERE.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/state-contamination/PROTOCOL.json"
+    },
+    {
+      "id": "native34",
+      "title": "Inspect and replay the standalone 34 native contracts",
+      "keywords": [
+        "native",
+        "34",
+        "MPLPB",
+        "contracts"
+      ],
+      "guide": "evaluation/mplpb-nabu-native-34/RESULTS.md",
+      "contract": "research/mplpb_nabu_tests_34_v1.json",
+      "evidence": "evaluation/mplpb-nabu-native-34/results.json",
+      "kind": "native_software_acceptance",
+      "commands": [
+        "python3 -m research_lab.mplpb_native_34 --help"
+      ],
+      "scope": "Needs the exact declared native runtime/packet. Native acceptance does not execute the original 34 human, model, device or comparative studies.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-nabu-native-34/RESULTS.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research/mplpb_nabu_tests_34_v1.json",
+      "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/mplpb-nabu-native-34/results.json"
+    },
+    {
+      "id": "stress-revisit",
+      "title": "Inspect the preserved stress replay, misses and certificate failure",
+      "keywords": [
+        "stress",
+        "5096",
+        "coverage",
+        "failure",
+        "certificate"
+      ],
+      "guide": "evaluation/dpercent-revisit-01/REPORT.md",
+      "contract": "evaluation/dpercent-revisit-01/REPRODUCE.md",
+      "evidence": "evaluation/dpercent-revisit-01/SUMMARY.json",
+      "kind": "retained_native_component_evidence",
+      "commands": [
+        "python3 evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py handoff/dpercent-revisit-01.zip"
+      ],
+      "scope": "This command checks the retained packet's integrity. Execution, source support, complete-match scores and compatibility are separate. No model calls.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/dpercent-revisit-01/REPORT.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/dpercent-revisit-01/REPRODUCE.md",
+      "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/dpercent-revisit-01/SUMMARY.json"
+    },
+    {
+      "id": "repository-unit-tests",
+      "title": "Run B-Tests software regression checks",
+      "keywords": [
+        "unit",
+        "software",
+        "regression",
+        "tests"
+      ],
+      "guide": ".github/workflows/tests.yml",
+      "kind": "software_regression",
+      "commands": [
+        "python3 -m unittest discover -s tests -v"
+      ],
+      "scope": "Use the pinned native dependency and environment described by the workflow. Software tests do not count as target-model responses.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/.github/workflows/tests.yml"
+    }
+  ],
+  "limits": [
+    "Indexing is discovery, not execution, authority or validation.",
+    "Commands are documented recipes with explicit placeholders; the API never executes them.",
+    "Git-indexed repository files are covered; archive members are discoverable one layer deep through full_metadata, not certified extracted inputs.",
+    "Private files, inaccessible implementations and external destinations are outside this inventory."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "record": "certificate-compatibility-bug-and-fix-v1",
+  "author": "Mitchell D. McPhetridge",
+  "recorded_utc": "2026-12-29T18:12:54.542700+00:00",
+  "baseline_commit": "c64ddfb7f365f7c7def7fc9a0f65d9db1a9ee9a0",
+  "bug": {
+    "mechanism": "Frozen exact dictionary comparison rejects the additional embedded_content_negative field.",
+    "reproduced_current_result": "0/21",
+    "older_positive_controls": "21/21",
+    "original_evidence": "evaluation/dpercent-revisit-01/EXPANDED_PUBLISHED_ACCEPTANCE.json",
+    "original_report_unchanged": true
+  },
+  "fix": {
+    "policy": "reported-certificate-compatibility-v3",
+    "kind": "Evaluator-side source-checked compatibility consumer; native producer unchanged",
+    "implementation": "research_lab/reported_certificate_v3.py",
+    "implementation_sha256": "7884c864cd36a2a090dc309b289ac645e46a741e80b0233088fb2011f1eaceb7",
+    "current_outputs": "21/21",
+    "legacy_outputs": "21/21",
+    "controls": "11 certificate methods plus 5 API methods; 249 repository tests pass",
+    "qualification": "QUALIFICATION.json",
+    "validation": "VALIDATION.json"
+  },
+  "limits": [
+    "Same 21 public synthetic memberships; no independent/unseen evaluation.",
+    "No new native/model inference or full 1000-case regrade.",
+    "Original source/keys/outputs/checkers and 0/21 result remain unchanged."
+  ]
+}

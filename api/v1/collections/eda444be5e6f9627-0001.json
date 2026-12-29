@@ -1,0 +1,273 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "research_lab",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "research_lab/__init__.py",
+      "collection": "research_lab",
+      "kind": "supporting_file",
+      "bytes": 85,
+      "sha256": "08bb15e96c6a119d1afd8d8018ff79bf16d0a10db982223b4ab4cd12fc5346d9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/__init__.py"
+    },
+    {
+      "path": "research_lab/agent_entry.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 2203,
+      "sha256": "f6f68c09c6285bee7967266f11d5a139ae4ecc2e8e8c4f5512941f38fca3812c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/agent_entry.py"
+    },
+    {
+      "path": "research_lab/agent_replay.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 2827,
+      "sha256": "e22fc0f203e1ff5a46bf4210d68ee7e732e04bff05e1f1f4bdf342fc8b61e56a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/agent_replay.py"
+    },
+    {
+      "path": "research_lab/archive_monitor.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 2285,
+      "sha256": "022d76b9f66bb31c52e4823b13466edcb6473cfaac170de6f5612d1a110d6a57",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/archive_monitor.py"
+    },
+    {
+      "path": "research_lab/blind_handoff.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 25122,
+      "sha256": "b858badf2513ddd4f007247d65c4338188e0284e44258384014e3888e82f50b8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/blind_handoff.py"
+    },
+    {
+      "path": "research_lab/common.py",
+      "collection": "research_lab",
+      "kind": "supporting_file",
+      "bytes": 2524,
+      "sha256": "33e26b4b86665e4f4d93cb3e244628cd2dd862cff4a924b39ea35a3ede7547ea",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/common.py"
+    },
+    {
+      "path": "research_lab/critical_bench.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 17687,
+      "sha256": "0a4d876969f9c16e9cdf0233b9bb9d1645de492dbe0bb306c731bd40ba681ac7",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/critical_bench.py"
+    },
+    {
+      "path": "research_lab/discovery_bench.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 12341,
+      "sha256": "d6037aa5c7545e620ab9392f80f334d92e7858a0972a5af9a9b754bbfbd479b9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/discovery_bench.py"
+    },
+    {
+      "path": "research_lab/freeze.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 6252,
+      "sha256": "471e661c2d2198af743c157fdfe6a91701adf365534805601530c1ebb0a265f8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/freeze.py"
+    },
+    {
+      "path": "research_lab/fullsuite_backend.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 17553,
+      "sha256": "e098b8849e0bd48bc0ced679af7e3c43dbf8549b4ea98c610adbafe9d9da643b",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/fullsuite_backend.py"
+    },
+    {
+      "path": "research_lab/fullsuite_export.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 32448,
+      "sha256": "da3744db8ee64f5decdb0c3a45e971400783859818a8567da321e55601bd50a8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/fullsuite_export.py"
+    },
+    {
+      "path": "research_lab/fullsuite_matrix.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 9614,
+      "sha256": "bedd513a2f239596a780e9002d981d3fdca23a529a0648238f6f9c2d41c13366",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/fullsuite_matrix.py"
+    },
+    {
+      "path": "research_lab/fullsuite_workflows.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 38304,
+      "sha256": "6be1cdc00c29a9c3e3474a2de04507c6de5bcbdb8c4b7262397163ae78840258",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/fullsuite_workflows.py"
+    },
+    {
+      "path": "research_lab/human_export_bench.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 7078,
+      "sha256": "c0cb0e7c395d39d5d1bbb04a1fa86b12580eeb23f6e81ff330427a2d96280fb5",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/human_export_bench.py"
+    },
+    {
+      "path": "research_lab/live.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 12974,
+      "sha256": "02efad88793fb26aed49ea6a6c2914e597729d5e4c76d46ee856f5e56c4e9341",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/live.py"
+    },
+    {
+      "path": "research_lab/method_distinct.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 17229,
+      "sha256": "9c7a23db39f2bc4307ca4bf9d5c51b3bf0d006209e3eb5185d6bbb90016ff241",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/method_distinct.py"
+    },
+    {
+      "path": "research_lab/method_distinct_export.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 8075,
+      "sha256": "51803bf502d587951dff1a80dc8a4194fcd2b461cb8351237bf1dfd90f870a3e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/method_distinct_export.py"
+    },
+    {
+      "path": "research_lab/mplpb_native_34.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 6863,
+      "sha256": "326dd178f8fd3f6d34fb040a383f3b90f787fb8c0bbdec96fe4a3def2f3cafcb",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/mplpb_native_34.py"
+    },
+    {
+      "path": "research_lab/mplpb_native_34_verify.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 2948,
+      "sha256": "e882d4783eb5ec35951890d9e3105b1ba2861a814dd56eeaed13bb1fa5f538ef",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/mplpb_native_34_verify.py"
+    },
+    {
+      "path": "research_lab/mplpb_native_suite.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 5153,
+      "sha256": "10112565a1cf68d6bd046dc204b4ddad0dcc3a7d4a524a8dc9a080a5712bf953",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/mplpb_native_suite.py"
+    },
+    {
+      "path": "research_lab/mplpb_parts_suite.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 2429,
+      "sha256": "77f721119706c9332af29e14c2f194077a6e711797f8fbea392a28f8df1ed410",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/mplpb_parts_suite.py"
+    },
+    {
+      "path": "research_lab/mplpb_seam_probe.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 9891,
+      "sha256": "403202c02a498258315ee60dcc92a810abd753309bb14f325d602a1985b845e7",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/mplpb_seam_probe.py"
+    },
+    {
+      "path": "research_lab/native_evidence.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 2697,
+      "sha256": "3803cc069f9d4d49050f564e45697b91c2f02770a102fe8a048a9e4c317ec63f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/native_evidence.py"
+    },
+    {
+      "path": "research_lab/oocc_adversarial.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 11542,
+      "sha256": "6fcbffd1ffaa0aefcefef71a106b82f3914c70b2c23bbdcbdc60fb45bef0bdbe",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/oocc_adversarial.py"
+    },
+    {
+      "path": "research_lab/portable_workflow_replay.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 20787,
+      "sha256": "6b66a04f1755cd97a1594b5293b8d7072ce756e1068162209f0c5012e1c5a50a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/portable_workflow_replay.py"
+    },
+    {
+      "path": "research_lab/portable_workflows.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 29367,
+      "sha256": "ee6c2df2b81a7491f976bbc4fba08fbc4442e43cd0642c5b24f7e1696619f3c5",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/portable_workflows.py"
+    },
+    {
+      "path": "research_lab/propagation_bench.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 9556,
+      "sha256": "9b7b451349e92fe4c4af8c6432157de404fc44093eb4e60cab9526b33aa1a8aa",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/propagation_bench.py"
+    },
+    {
+      "path": "research_lab/public_claims.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 20616,
+      "sha256": "b627f8e440ff66fdfeded3a236c01ba3afb0f544929881be8a8ca817778a8986",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/public_claims.py"
+    },
+    {
+      "path": "research_lab/reported_certificate_v3.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 9165,
+      "sha256": "7884c864cd36a2a090dc309b289ac645e46a741e80b0233088fb2011f1eaceb7",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/reported_certificate_v3.py"
+    },
+    {
+      "path": "research_lab/sorter_mixed_users.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 17059,
+      "sha256": "bf781fd0595a4a870077ed57a3adca05e775f7ab6b8bec718ea671f549b5e031",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/sorter_mixed_users.py"
+    },
+    {
+      "path": "research_lab/sorter_random_batches.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 15524,
+      "sha256": "11970b45cbb79e592d2131475cb0541750d024ee79f1ac5e4339487d636726ed",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/sorter_random_batches.py"
+    },
+    {
+      "path": "research_lab/v3_results.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 6700,
+      "sha256": "671bb89304e25e677dd74ec94434d9566268fa54828fcadba51df5c8dd3a99f1",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/v3_results.py"
+    },
+    {
+      "path": "research_lab/witness_section19.py",
+      "collection": "research_lab",
+      "kind": "runnable_script",
+      "bytes": 8998,
+      "sha256": "9781e67c0caafa741307fe7c2983dc1dd91f6852f554faf31ae20ef8fbab6bb0",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research_lab/witness_section19.py"
+    }
+  ],
+  "next": null
+}

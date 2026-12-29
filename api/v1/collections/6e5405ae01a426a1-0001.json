@@ -1,0 +1,90 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "comparative-tests/dispatch-enforcement",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "comparative-tests/dispatch-enforcement/README.md",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "documentation",
+      "bytes": 5896,
+      "sha256": "24a976cb6c8692a9f2bcae4d8faf3d780856f3741a461e167c44343dc8c46325",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/README.md",
+      "title": "MPLPB dispatch enforcement controls"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/SHA256SUMS",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "retained_record",
+      "bytes": 584,
+      "sha256": "33d8ed4ea9c9073ca4cb7de4340bd33cff25ad8136bf42b5b09b170d8d55de50",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/SHA256SUMS"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/existing-defensive-tests.log",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "retained_record",
+      "bytes": 9077,
+      "sha256": "ca5d03a2d287151b4551eb1ef446c62ddf496bc1ef5759154f4e10f928aaff67",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/existing-defensive-tests.log"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/loopback-http.log",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "retained_record",
+      "bytes": 690,
+      "sha256": "51e1dcc06015319a2d3a4442ea32c447cc17d222cb830f90854d74a155f4b345",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/loopback-http.log"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/mplpb-mediation-controls.zip",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "archive",
+      "bytes": 10628,
+      "sha256": "f28b13a98be248d9413267dc148b9216c394b7c8d6607bf2e589755683330a98",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/mplpb-mediation-controls.zip"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/mplpb-mediation-controls.zip.sha256",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "retained_record",
+      "bytes": 95,
+      "sha256": "09aa8edc5b8774f0029e21465d566986f6d23320d12b484c233122ca33274542",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/mplpb-mediation-controls.zip.sha256"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/preliminary-results.json",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "retained_record",
+      "bytes": 7053,
+      "sha256": "d7d6cdc23c53e9e775182bb9d53c59fb118a340c9cd6b674553ce79a65f308ba",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/preliminary-results.json"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/results.json",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "retained_record",
+      "bytes": 8070,
+      "sha256": "1c3b1cd448466490689a77fdffaf4ff20bb05fd490ace6f095a6171a5a3fc409",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/results.json"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/run.stdout",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "retained_record",
+      "bytes": 22,
+      "sha256": "eb9dacb6eb3464d1ad15ccba2b6c336560bbbf97dc11968018dd7fe09541aa2b",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/run.stdout"
+    },
+    {
+      "path": "comparative-tests/dispatch-enforcement/run_controls.py",
+      "collection": "comparative-tests/dispatch-enforcement",
+      "kind": "runnable_script",
+      "bytes": 10108,
+      "sha256": "b4452b62bf3ce6d83b841b7b4d588cc0d208e1f5cc99c2460653109e275258fa",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/comparative-tests/dispatch-enforcement/run_controls.py"
+    }
+  ],
+  "next": null
+}

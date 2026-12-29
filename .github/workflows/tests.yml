@@ -34,6 +34,12 @@ jobs:
         run: |
           python comparative-tests/criticism-probe-v1/probe.py verify
           python comparative-tests/criticism-probe-v1/selfcheck.py
+      - name: Verify certificate compatibility without rewriting the frozen failure
+        run: python -m research_lab.reported_certificate_v3 --output "$RUNNER_TEMP/certificate-v3.json"
+      - name: Verify API discovery and archive indexes are current
+        run: |
+          python -m tools.build_test_index --check
+          python -m tools.build_api_index --check
       - name: Replay retained model records without new inference
         run: |
           python -m research_lab.critical_bench replay

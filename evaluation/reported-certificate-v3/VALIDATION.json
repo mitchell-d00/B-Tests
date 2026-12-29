@@ -1,0 +1,41 @@
+{
+  "checks": [
+    {
+      "name": "focused-controls",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "tests.test_reported_certificate_v3",
+        "tests.test_api_index",
+        "-v"
+      ],
+      "started_utc": "2026-12-29T18:11:50.238763+00:00",
+      "elapsed_seconds": 0.893913,
+      "exit_code": 0,
+      "log": "focused-controls.log",
+      "scope": "Software tests only; zero new native/model inference calls."
+    },
+    {
+      "name": "repository-regression",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_utc": "2026-12-29T18:11:51.132771+00:00",
+      "elapsed_seconds": 31.792556,
+      "exit_code": 0,
+      "log": "repository-regression.log",
+      "scope": "Software tests only; zero new native/model inference calls."
+    }
+  ],
+  "native_fixture_dependency": "252ccc5f636ea17b994d4c429dc9b89db44f712d",
+  "new_model_trials": 0,
+  "new_native_executions": 0,
+  "implementation_sha256": "7884c864cd36a2a090dc309b289ac645e46a741e80b0233088fb2011f1eaceb7"
+}

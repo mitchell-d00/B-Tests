@@ -1,0 +1,65 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "evaluation/method-distinct-development",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "evaluation/method-distinct-development/factorial-variant-controls.log",
+      "collection": "evaluation/method-distinct-development",
+      "kind": "retained_record",
+      "bytes": 5058,
+      "sha256": "45f6c4ceed418f6efc523b795d4a98ccf18794e690441bb86ef1b7cabfa6932e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/method-distinct-development/factorial-variant-controls.log"
+    },
+    {
+      "path": "evaluation/method-distinct-development/final-boundary-and-runner-controls.log",
+      "collection": "evaluation/method-distinct-development",
+      "kind": "retained_record",
+      "bytes": 1358,
+      "sha256": "7f2852fbbcb1e2d0d1bbd199ada8e15a651b0d3328efc3218f4d562efb354cf1",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/method-distinct-development/final-boundary-and-runner-controls.log"
+    },
+    {
+      "path": "evaluation/method-distinct-development/first-fixture-qualification-reproduced.log",
+      "collection": "evaluation/method-distinct-development",
+      "kind": "retained_record",
+      "bytes": 9017,
+      "sha256": "80d0124309084ac5e7b21e6ab9153d9e7dd8e115fd62e9d46289a90d3131a90d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/method-distinct-development/first-fixture-qualification-reproduced.log"
+    },
+    {
+      "path": "evaluation/method-distinct-development/native-tool-qualification.json",
+      "collection": "evaluation/method-distinct-development",
+      "kind": "retained_record",
+      "bytes": 15847,
+      "sha256": "9f4ede274479913b21ac2cf2cab12ad3682fdda9089145921f4edb1006e563d1",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/method-distinct-development/native-tool-qualification.json"
+    },
+    {
+      "path": "evaluation/method-distinct-development/pinned-source-probe-qualification.json",
+      "collection": "evaluation/method-distinct-development",
+      "kind": "retained_record",
+      "bytes": 8036,
+      "sha256": "6411d11205befa8cea0dd6e16ff0e635c903b25f6d8e48dc57a7a1766ab5e2d1",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/method-distinct-development/pinned-source-probe-qualification.json"
+    },
+    {
+      "path": "evaluation/method-distinct-development/seeded-source-probe-qualification.json",
+      "collection": "evaluation/method-distinct-development",
+      "kind": "retained_record",
+      "bytes": 8224,
+      "sha256": "43d650493ce816136efb86bfee89648b0d6f4a2ee89cc9fcedd4e476a90d5617",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/method-distinct-development/seeded-source-probe-qualification.json"
+    },
+    {
+      "path": "evaluation/method-distinct-development/synthetic-runner-controls.log",
+      "collection": "evaluation/method-distinct-development",
+      "kind": "retained_record",
+      "bytes": 1022,
+      "sha256": "d54501ca4173deb5098d0f1a24da2d7589d1ca5e5a873474efb0d9db73f06479",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/method-distinct-development/synthetic-runner-controls.log"
+    }
+  ],
+  "next": null
+}

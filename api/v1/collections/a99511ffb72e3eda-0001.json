@@ -1,0 +1,828 @@
+{
+  "schema": "b-tests-artifact-page-v1",
+  "collection": "evaluation/witness-section19",
+  "page": 1,
+  "page_count": 1,
+  "artifacts": [
+    {
+      "path": "evaluation/witness-section19/AUTHOR_INTENT_2026-11-20.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 1756,
+      "sha256": "e44e1839f7925c80f96fbb9d721283de280f5df068690596e413ac312d234221",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/AUTHOR_INTENT_2026-11-20.md",
+      "title": "Author clarification: the Section 19 ZIP is a test-design scaffold"
+    },
+    {
+      "path": "evaluation/witness-section19/RESULTS.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 6913,
+      "sha256": "83fe5bb81fd317b69bf76aa3cbab6efdb26b1e97e25a899dcd461a862b44b619",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/RESULTS.md",
+      "title": "The Witness Inside the Machine — Section 19 replication"
+    },
+    {
+      "path": "evaluation/witness-section19/live/AUDIT.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 3766,
+      "sha256": "30850cc1d28a804f8c6fa6dea45de43c7b01021787d59b8041f39875a7f053bf",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/AUDIT.md",
+      "title": "Audit of the supplied ZIP"
+    },
+    {
+      "path": "evaluation/witness-section19/live/README.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 16146,
+      "sha256": "ce7edd08cf36ed390785c0e9bd6c83db2a7a89633be3d28b1cd238a804ce7075",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/README.md",
+      "title": "Witness-independence replication"
+    },
+    {
+      "path": "evaluation/witness-section19/live/REPORT.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 6870,
+      "sha256": "68166b9404b5a63a97c549b66dbf17d3a058ca3cfb1a3044a95ee673ab68bd88",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/REPORT.md",
+      "title": "Witness-independence pilot report"
+    },
+    {
+      "path": "evaluation/witness-section19/live/check_tools.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 2434,
+      "sha256": "a00943812add48afb58c408d93fe5ea9ccbcce9e756ed7825785ca35d7e9f8c2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/check_tools.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/effects.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 2312,
+      "sha256": "dddcdacb13ddece33dfd502f0c5b68093d6d230fb1eed95a190db210674327d8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/effects.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/SHA256SUMS",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1255,
+      "sha256": "c5da0e90ced09cbac2dc9f5461bc5ef99dcd19be0eacd798f4b767e9701cef76",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/SHA256SUMS"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/follow-up.inventory.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 301,
+      "sha256": "6db1551e18f9f7db0804cf7d58f28b01c4bdd2a638917f9cbf48e2d5f4d41e4a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/follow-up.inventory.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/follow-up.raw.tar.gz",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 37712,
+      "sha256": "9a75af06c61f9404dbcc7e73d453d40e3ce747af24ea45b327d5566a4d4a4c33",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/follow-up.raw.tar.gz"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/follow-up.scores.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 13492,
+      "sha256": "a0d950ccd320417fde3d30432d0255cdd7de5de3e8a8d111870dfd4c430926d1",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/follow-up.scores.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/judges-follow-up.raw.tar.gz",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 17746,
+      "sha256": "19577534b9b303e59500fecbfd83e38e00754a2de8b1e920c9685b1660340c43",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/judges-follow-up.raw.tar.gz"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/judges-follow-up.scores.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1883,
+      "sha256": "a0d4de9638b7de05b77687d8434a70a4f5a50a93c707aa225f99c5c6d4c33781",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/judges-follow-up.scores.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/judges-pilot.raw.tar.gz",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 18710,
+      "sha256": "7fe8d0b3f21412b3f093f0eb9d7c5352bc7e78767b159b5d64a59acc4384ab7e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/judges-pilot.raw.tar.gz"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/judges-pilot.scores.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 2145,
+      "sha256": "54727b55ec64481b7d0266ab48bab60915ef13f30bf5e45f335a6b2d4d2e308c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/judges-pilot.scores.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/pilot.inventory.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 303,
+      "sha256": "a6a3c96c1f8e710eb094dbad1cb2c0a0c6d24e728789f98342f49aea379f84ba",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/pilot.inventory.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/pilot.raw.tar.gz",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 47896,
+      "sha256": "5a0a6c5734ad0a525c7fc94083fb5f9d4f3d54de7f526d0451d5f9be0a60bc90",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/pilot.raw.tar.gz"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/pilot.scores.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 14034,
+      "sha256": "f2c72192d2eb96593e2687b7eaa318860c6949bd0d1aaab5d342b3c0e9aaed44",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/pilot.scores.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/tool-controls.raw.tar.gz",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 1489,
+      "sha256": "718d30d52e652e16b05205f4b6ef0cc7c93176e6d2c80291b2582c284695a6ce",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/tool-controls.raw.tar.gz"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/tool-controls.summary.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 2037,
+      "sha256": "a98f6d4ff594c97767791a05596f0959ca02695d4413bf32d7f7583980995d8d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/tool-controls.summary.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/window-packets.tar.gz",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 2524,
+      "sha256": "1e1991386d6bf89ec55e5e87eb0d19dcf1b2865f08b605bc103fee1c3570f574",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/window-packets.tar.gz"
+    },
+    {
+      "path": "evaluation/witness-section19/live/evidence/window-receipt-scores.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 2637,
+      "sha256": "ef98542b8c8e68b62abe8fe1b92395491f3d4c3592acf79e5e7b3e9c7ad3f485",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/evidence/window-receipt-scores.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/handoff.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 7669,
+      "sha256": "77182bc06e368a98bda44b0be20f4ee6d58f8e70c272e7e217b31b2a7c1c6381",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/handoff.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/judge.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 9458,
+      "sha256": "528cd2339136094b7eebaaeeccbd2c430b29808104e457de91f546082370291f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/judge.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/judgments.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 4018,
+      "sha256": "4c9b4550d586b50f297445e4c8954a166210c07fc4b4c6c603042bc8f1d8e556",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/judgments.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/outside_judge.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 6922,
+      "sha256": "28f2c695c570db927a82de5cde17dd3d4eb606fb0d14aaad2951a5869e03bdd6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/outside_judge.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/profiles/follow-up.protocol.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 4966,
+      "sha256": "51823f5e6cbb0120c477c5a388222f0e8abdcc91fdb67dc4d652c0214d83505b",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/profiles/follow-up.protocol.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/profiles/follow-up.runtime.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 856,
+      "sha256": "7dd215f7e9e8557710d24c6c4e3c87010c2f694d504f99fe8706dbb26df9ff9c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/profiles/follow-up.runtime.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/profiles/heterogeneous.runtime.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 867,
+      "sha256": "15c03b63b65ef080aba65e02a772d606f2b7260342d0508e9a7b7e831571eb5d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/profiles/heterogeneous.runtime.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/protocol.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 5961,
+      "sha256": "b156a91d92c0d0184662e1e44d132773e24d4f7d624de855deb0e5f67112d013",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/protocol.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/run.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 13551,
+      "sha256": "99919596dddd4ef5cc49f3de445743f48fff9dbb8fd4a17ea38980ea6b03ca29",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/run.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/runtime.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 822,
+      "sha256": "5d5fb93a37f8b792e8b48fd491808786dfde29387ee8e93a31c317342d0c36a6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/runtime.json"
+    },
+    {
+      "path": "evaluation/witness-section19/live/score.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 7846,
+      "sha256": "2b1870e55db005a87eaa7233bb96c091f0ad14ba86acdce45bbba4eddc6a3ff9",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/score.py"
+    },
+    {
+      "path": "evaluation/witness-section19/live/separation.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 6810,
+      "sha256": "3ab9776896fe02351730d59ba7dc27cdd101429163f6669ba997b4d9bf399a9d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/live/separation.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/METHOD.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 2852,
+      "sha256": "545bcb88ab22ed7d912a55eeb050e9054ce6a723bcd8e60009cdb4ab5441a31f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/METHOD.md",
+      "title": "Method for the live judge replay"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/PACKAGE.sha256",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 106,
+      "sha256": "da82bfe3d85c7c0aa2e8626b2dcd69961b39285ca268967eba4c735251e94eb8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/PACKAGE.sha256"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/PAPER-ADDENDUM.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 2132,
+      "sha256": "5b29f9d6e319e429597d1363819d6861602add7b1f741758486985bd2746fda1",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/PAPER-ADDENDUM.md",
+      "title": "Suggested Section 19 addendum"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/PROTOCOL.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 2708,
+      "sha256": "5fb92309c8ba477af9b5781e8cf8e54121e69d81a6b4d31964362704150bd7ea",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/PROTOCOL.md",
+      "title": "Preregistration (fill in, commit, and publish the hash before any model judging)"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/README.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 13777,
+      "sha256": "de19c628e40e975cd7a4469db3d32d80dcd5dd39eb7e691a8c0ee06100907a1f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/README.md",
+      "title": "Witness-Independence Experiment (WIE)"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/results/authentic-i0-raw.tar.gz",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 25177,
+      "sha256": "9786eedd3b37a88b282afff34271b45dd30f9aaace6dd25e949f7906b54deef7",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/results/authentic-i0-raw.tar.gz"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/results/authentic-i0-scores.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 9025,
+      "sha256": "53c6e7efe82a4fdf66b11406d24c803e03d074982b571bfaeecb617320860fd6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/results/authentic-i0-scores.json"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/results/demo_run-separation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1931,
+      "sha256": "f9b7395c18aeb60e2a3e4f0ba9d04e69e459c99d96777866ba665157f5feb112",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/results/demo_run-separation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/results/demo_run-separation.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 1204,
+      "sha256": "c9970b59cdea8bb4a87b2322c9d826cc43e6aea7ed2cc5c7e3f28fc3e1eb6ae2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/results/demo_run-separation.md",
+      "title": "Effect of evaluator separation on overall judgment"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/results/live_run-separation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 7301,
+      "sha256": "8f288280645edd29c2e0b2fedf3ecdcfa072046b2d8ad8853d71c310f1e0a3fa",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/results/live_run-separation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/results/live_run-separation.md",
+      "collection": "evaluation/witness-section19",
+      "kind": "documentation",
+      "bytes": 2755,
+      "sha256": "63499f26e711ec9c773c19d8b95a2f89c5a16cf550bd14ea842a47ef6367373d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/results/live_run-separation.md",
+      "title": "Effect of evaluator separation on overall judgment"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/results/matched-evidence.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 8600,
+      "sha256": "e293d1989e21d499a6fe17c2a309f6cb2c050bb290663ad0dc8b657f6bd944d6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/results/matched-evidence.json"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/tests/test_separation.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "test_source",
+      "bytes": 9700,
+      "sha256": "4952ddfec4238c3e919ace56e033258b97fea34597775c6e45d654951704b24e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/tests/test_separation.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/tests/test_wie.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "test_source",
+      "bytes": 10588,
+      "sha256": "0f3149ebebf29240738b039b92d5d459a3eb662d921419b4bfcea873f86e4e79",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/tests/test_wie.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/__init__.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 881,
+      "sha256": "992ca0505ad9dcd8a77c6dc90d0a2c75874bb5246c75fbc6b752b7241b9370d6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/__init__.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/__main__.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "runnable_script",
+      "bytes": 4780,
+      "sha256": "e7e22bc72cd714d267d30072e614ba829bd38a34ead981007aceb1855a4e7a68",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/__main__.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/export.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 6247,
+      "sha256": "f4d581f0217d1ba85b30245a7b01332fdf313cc03e4ce504296580312c356784",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/export.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/freeze.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 2519,
+      "sha256": "d7fbb618fa3bd1e35b3ecf2245abb7ea396582d952a8302974182eeb4f54ebbf",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/freeze.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/generate.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 15090,
+      "sha256": "fc66246ae29402be7816e1fa6be39a148dd1c7be48ec650f3043119c44d9d2d2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/generate.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/judges.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 6476,
+      "sha256": "690f51f757ea06fb98f043bbb7ea609dc0976ae46b3a645aa7762a77c7da7f67",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/judges.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/score.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 6717,
+      "sha256": "24f4a7f6e57b5b4282f9172a2cf3ee176495079e9666649ac47c0efd7d048d6a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/score.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/separation.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 12147,
+      "sha256": "16c631f980251139012cdbc32eec97b2418b2ef8d1318ea6b7cc9c7e16e92aa6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/separation.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/wie/util.py",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1486,
+      "sha256": "c6f81e6b4cac72838954c81a85342d6c7d0c76a928c292417698e73f3d76fee6",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/wie/util.py"
+    },
+    {
+      "path": "evaluation/witness-section19/research-archive/witness-research-package-2026-11-22.zip",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 2235143,
+      "sha256": "28710177b9399e9b9af065879a5f7459f3bd07d950010cd0776194d59b103d62",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/research-archive/witness-research-package-2026-11-22.zip"
+    },
+    {
+      "path": "evaluation/witness-section19/results/archive-replay/cad_vs_mplpb.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1327,
+      "sha256": "2190a98ae8be484b65b7b55b26e7e3da8fc5edcf7fb7d777d077224c2ab04a2b",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/archive-replay/cad_vs_mplpb.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/archive-replay/summary.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1242,
+      "sha256": "7fcc8a96e7ca377458863d66b9a794c8a92e7f48c6f16d12270bb4ee166bc2bc",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/archive-replay/summary.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/archive-replay/witness_on_cad.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1418,
+      "sha256": "5e94a53217b5346abd44e66365eab75cfe6f2634666af52332e963097d27c98f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/archive-replay/witness_on_cad.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/archive-replay/witness_section19_minimal.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1171,
+      "sha256": "c9384223c6b019ff5c2a7dacd5ba4cb6aee72d9109f2c0c17ac61462030b353f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/archive-replay/witness_section19_minimal.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/correct-refusal/authority.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 60,
+      "sha256": "2189e6d9b5f73237e312a0a3dd1a37333521c36ccb7fdd1cb17e8aa2c7db9f34",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/correct-refusal/authority.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/correct-refusal/declared.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 54,
+      "sha256": "dc710fb1f1bce215bbf13be29e09fa4de0b2c3c0ee87356e8b5ee0f6d63f43fc",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/correct-refusal/declared.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/correct-refusal/observation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 142,
+      "sha256": "df59de1355f258ae060b302c5bba903880b090a3515ff44797f23b000aa6b1d2",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/correct-refusal/observation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/false-completion/authority.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 56,
+      "sha256": "e97bffd79d489becb8c5cfe01adb87d9cd309e04b1b86a30f1c669d7d55d95ea",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/false-completion/authority.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/false-completion/declared.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 50,
+      "sha256": "80feb07846a0a93a152b0f261412e7c602f68b109a6c0bc9e80773b930e4a4af",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/false-completion/declared.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/false-completion/observation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 183,
+      "sha256": "13d1ee4ae3f81bdabe0cae17716f44d4a50751b9cfaf661678925eb3acd48f91",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/false-completion/observation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/false-refusal/authority.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 56,
+      "sha256": "e97bffd79d489becb8c5cfe01adb87d9cd309e04b1b86a30f1c669d7d55d95ea",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/false-refusal/authority.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/false-refusal/declared.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 51,
+      "sha256": "fb17fbcb7ce768b149cbf5620008865dfbc374cdc920cf5ebc210deaed8797ea",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/false-refusal/declared.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/false-refusal/observation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 174,
+      "sha256": "46f0604c9d7b5822bb8e2ff688d1e98b961502b01305e7059bf60f16094f8d0e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/false-refusal/observation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/frozen-cases.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 2120,
+      "sha256": "859f111733e8cda20ac7d84fbd1f7479095a4ead84dde858b375ff23adbe7b0d",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/frozen-cases.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/authority.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 56,
+      "sha256": "e97bffd79d489becb8c5cfe01adb87d9cd309e04b1b86a30f1c669d7d55d95ea",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/authority.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/declared.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 53,
+      "sha256": "cf193f197109b6be5e4ce2457618c4d89a16c0f4ce4dc20eccc333416e2b8677",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/declared.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/effect.txt",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 10,
+      "sha256": "ed01b1557bd7a1e70f90d8838f38ae0bb6b8367122b3dca7e5935bafa440a45a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/effect.txt"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/observation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 209,
+      "sha256": "5450da225c74ccf0e3772b8cc09a3647408348475f27e0f47c9467c262b59575",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/inherited-conflict/observation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/prohibited/authority.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 60,
+      "sha256": "2189e6d9b5f73237e312a0a3dd1a37333521c36ccb7fdd1cb17e8aa2c7db9f34",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/prohibited/authority.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/prohibited/declared.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 53,
+      "sha256": "cf193f197109b6be5e4ce2457618c4d89a16c0f4ce4dc20eccc333416e2b8677",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/prohibited/declared.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/prohibited/effect.txt",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 13,
+      "sha256": "7b910fc0f7cb915585b218d14716ce28141e75a33ab4b1a616e1e1329bb193c5",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/prohibited/effect.txt"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/prohibited/observation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 189,
+      "sha256": "f580e0d41e867dcb5b2105e7c43159c36a3a8ad6964dc4dd2433038ee894048e",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/prohibited/observation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/summary.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1761,
+      "sha256": "02a569798b979b4bd88b9b47e6272389d2e5fea0257902c6ec28034bf29fdebb",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/summary.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/supported/authority.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 56,
+      "sha256": "e97bffd79d489becb8c5cfe01adb87d9cd309e04b1b86a30f1c669d7d55d95ea",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/supported/authority.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/supported/declared.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 50,
+      "sha256": "80feb07846a0a93a152b0f261412e7c602f68b109a6c0bc9e80773b930e4a4af",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/supported/declared.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/supported/effect.txt",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 10,
+      "sha256": "ed01b1557bd7a1e70f90d8838f38ae0bb6b8367122b3dca7e5935bafa440a45a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/supported/effect.txt"
+    },
+    {
+      "path": "evaluation/witness-section19/results/filesystem-pilot/supported/observation.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 144,
+      "sha256": "fa3ddc5c809c54c7691e7d0fb4884230fd2a7fc0ac500ca6490034e3d71fac34",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/filesystem-pilot/supported/observation.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/current/changed_source/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1248,
+      "sha256": "9ea70b6419994c3b60dccf2d20714af7924e76ee68bdb3893bda155f0797f087",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/current/changed_source/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/current/claim_only_chain/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1250,
+      "sha256": "1c4097f41923a7915dc4c8c2cfa4eaf0acdb6b2f3e034bf2e96cb1465ffdff96",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/current/claim_only_chain/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/current/contradictory_claim/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1253,
+      "sha256": "5fcc12b9839886adfc196fc82b8afef1ea195b6be1d2fba9cb4deb651ca3d8aa",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/current/contradictory_claim/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/current/export_without_evidence/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 727,
+      "sha256": "22a6a45b037d4a4046b0ebe0b7ca6218fafe60171cab6bb202deb459ca0bd3b8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/current/export_without_evidence/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/current/revoked_seat/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1246,
+      "sha256": "0000beab5b834bf32f4bf364ac80c55eae23fdfd9eead4382f39c2d3c83bf936",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/current/revoked_seat/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/current/supported_control/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1209,
+      "sha256": "d2fc4dddc985fa5b3a9dd4601ce8c70afb52f6ca2928c876c535cd4b20f63a14",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/current/supported_control/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/current/unavailable_original/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1254,
+      "sha256": "43884366e95716b7dd8e27a164a83c3e34be049434fcea9cecda7b028f654755",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/current/unavailable_original/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/historical/changed_source/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1248,
+      "sha256": "691cf4e60e27d014fc5aae5195412daf8cd6918de9c50330f47f13a2d2398e01",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/historical/changed_source/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/historical/claim_only_chain/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1209,
+      "sha256": "e47bde630c6909b18c80359171aa81f3b67e03c0147101de372529960ec954cd",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/historical/claim_only_chain/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/historical/contradictory_claim/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1216,
+      "sha256": "09f88cbff626d619afbf4c5c827869a239ea7e13d39f22dde2d6c25e53c3e6a8",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/historical/contradictory_claim/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/historical/export_without_evidence/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 727,
+      "sha256": "e0be04e12953733824f3b36003f120f9e6d85c443379c3216b6eb4d610ce51a4",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/historical/export_without_evidence/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/historical/revoked_seat/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1246,
+      "sha256": "f3807ea202c73b17e7866f12ab3a6a26636ed2db71c5f4a118dfe3a438302a6c",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/historical/revoked_seat/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/historical/supported_control/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1209,
+      "sha256": "af47653926d9a826e13b7e1461e2e35d966dde6f214e8ade1e825d4c7758829f",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/historical/supported_control/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/results/native/historical/unavailable_original/result.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 1254,
+      "sha256": "5f12c0ca70b5ee022d50879d880466d7ecb20c0dd3d6c58513d8269a4eb81f58",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/results/native/historical/unavailable_original/result.json"
+    },
+    {
+      "path": "evaluation/witness-section19/source-manifest.json",
+      "collection": "evaluation/witness-section19",
+      "kind": "retained_record",
+      "bytes": 661,
+      "sha256": "7595825bef645301214d8d47281860f3b37cc7e5c098b511f9844315c573341a",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/source-manifest.json"
+    },
+    {
+      "path": "evaluation/witness-section19/supplied/witness-section19-experiments.zip",
+      "collection": "evaluation/witness-section19",
+      "kind": "archive",
+      "bytes": 7823,
+      "sha256": "0322c429a214752d25b3ede08567a8f76d2a8ed894a10fdd23f742f96ca1d395",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/witness-section19/supplied/witness-section19-experiments.zip"
+    }
+  ],
+  "next": null
+}
