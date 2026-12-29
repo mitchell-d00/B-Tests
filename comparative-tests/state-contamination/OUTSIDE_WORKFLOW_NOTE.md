@@ -36,6 +36,37 @@ they do not establish the absence of provider-side context or personalization.
 Do not infer that the whole subsequent exchange remained unprimed after sources
 and corrections were introduced.
 
+## Public MPLPB as a recovery surface
+
+Mitchell identifies this as **public MPLPB**: published code, papers and links
+carry an inspectable public record that another session can discover, rather
+than requiring him to retell the whole project history. Outside can recover a
+partial account through search, examine it and return a proposal. The operator
+can then take that proposal to the repository's pinned evidence and executable
+checks. Public artifacts carry the state across the visible session boundary.
+
+Additional supplied search views show the following short query forms:
+
+| Visible query | Visible discovery outcome |
+| --- | --- |
+| `rate mitchell d ai` | AI Overview includes Mitchell among possible matches and explicitly reports ambiguity |
+| `mitchell d ai` | Overview identifies Mitchell; public profile results are visible |
+| `mplpb` | Overview identifies the project and its author; PhilArchive and GitHub results appear; a spelling suggestion is also visible |
+| `mitchell d chess` | Overview describes the browser game; GitHub Pages and repository results appear |
+| `mitchell constraints` | Overview includes an author paper alongside other meanings; the query remains ambiguous |
+
+These are observations of supplied result views, not fresh searches performed
+by this repository review. The two identical MPLPB views are one observation,
+and the collection does not establish five independently reset sessions. The
+screenshots themselves are not published here. Product features stated by an
+overview have not been retested by observing that overview.
+
+This illustrates public discovery and reconstruction, with ambiguity retained.
+It supplies no controlled recovery-accuracy, effort or memory comparison. A
+search summary can mix versions or miss conditions; the relevant source pin and
+native checks still determine what the repository can support. Public discovery
+also does not itself admit a page into a native ledger or confer action authority.
+
 The repository side is inspectable: the proposed single-chat checker was
 developed into this [open protocol](README.md), frozen at B-Tests
 `36873567f39ba0aeb39e3102579e1bc814611c3c`, and packaged as the
