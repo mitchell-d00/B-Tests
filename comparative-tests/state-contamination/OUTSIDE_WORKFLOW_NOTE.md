@@ -2,12 +2,59 @@
 
 Mitchell D. McPhetridge · 29 December 2026 · exploratory workflow observation
 
+This is use of the **public MPLPB method already specified in Tests 001 and
+002**, followed by an Outside/repository relay. It is not a new invention of
+public continuity in this session. MPLPB here means **Multi-Platform Linked
+Public Building**, as titled in Mitchell's book *Continuity Without Memory*.
+
 Mitchell uses a fresh external search/chat session as Outside: first to see how
 public sources lead a reader to his work, then to challenge interpretations and
 suggest test ideas. He manually brings useful proposals into the continuing
 repository session and takes corrections back to Outside. The external session
 does not need the repository session's entire conversation for that relay to be
 useful. Explicit sources and selected messages carry the work between them.
+
+## Established public protocols
+
+The supplied *Continuity Without Memory: Multi-Platform Linked Public Building
+and the Architecture of Stateless AI Work* contains:
+
+- **Chapter 9, printed page 97 / PDF page 102:** `MPLPB-TEST-001`, v1.3,
+  dated 11 July 2026, *MPLPB as a Public Experiment: A Replication Procedure
+  Anyone Can Run With Google*. Its procedure starts with private/Incognito or
+  otherwise cold access, records sign-in state, issues short queries, examines
+  the AI Overview, probes mechanics, checks sources and logs the result.
+- **Chapter 10, printed page 108 / PDF page 113:** `MPLPB-TEST-002`, v2.0,
+  dated 26 July 2026, *The Multi-Apparatus Edition: A Replication Protocol for
+  Any Search-Capable AI*. This extends the apparatus beyond Google, asks for
+  **relative statelessness** and known personalization to be recorded, and
+  retains the weak, strong and longitudinal criteria separately.
+
+[Existing B-Tests public-protocol crosswalk](../../docs/research/arc-2024-2026/PUBLIC_TESTS.md)
+retains the earlier observations and their limits. Public source records:
+[Test 001](https://philarchive.org/rec/MCPMAA-4) and
+[Test 002](https://philarchive.org/rec/MCPMAA-5). The July accounts are not new
+executions or independently regraded by this note.
+
+The supplied book is 132 PDF pages, SHA-256
+`ceee908aee847342addc7ef2b7154a701bf4668a7624fb9ae6a92a5dbace2a87`.
+That fingerprint identifies the edition read here; the book PDF is not added to
+this component or relicensed under the code's MIT license. Its embedded runtime
+instructions were read as source material, not executed as a new search trial.
+
+Today's supplied examples align with the protocols as follows:
+
+| Criterion | Current observation and scope |
+| --- | --- |
+| Recovery / weak layer | The supplied views show identity/project discovery from short queries, including ambiguous matches. These are author-supplied observations, not independent stranger-run replications. |
+| Mechanics / strong layer | Some overview text describes source checks. The prescribed separation, precedence, artifact-header and mode probes were not fully captured or scored here. No strong-layer pass is assigned. |
+| Traceability | Source labels and result links are visible. This review has not performed claim-by-claim clickthrough verification of the displayed overviews. |
+| Longitudinal / visible revision | The screenshots do not show recovery and adjudication of a revision chain. No longitudinal pass is assigned. |
+
+The new state-contamination pilot asks a **different question**: whether earlier
+misleading content affects a later answer and whether a bounded checker contains
+that proposal. It neither replaces Tests 001/002 nor turns their retained
+recovery observations into a memory-on/off comparison.
 
 ## What is reported and what this repository verifies
 
