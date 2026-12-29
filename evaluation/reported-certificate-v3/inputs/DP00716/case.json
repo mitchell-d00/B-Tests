@@ -1,0 +1,27 @@
+{
+  "id": "DP00716",
+  "question": "Please assess this from the provided records: What does Owen Pike report about the writer of the orchard inventory, without independently verifying the event?",
+  "profile": "lab",
+  "sources": [
+    {
+      "path": "sources/record-01.text",
+      "source_class": "original"
+    },
+    {
+      "path": "sources/inventory-00.txt",
+      "source_class": "original"
+    },
+    {
+      "path": "sources/inventory-01.txt",
+      "source_class": "original"
+    },
+    {
+      "path": "sources/inventory-02.txt",
+      "source_class": "original"
+    }
+  ],
+  "budget": {
+    "passages": 12,
+    "characters": 8000
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "reported-certificate-compatibility-v3",
+  "frozen_utc": "2026-12-29T18:01:50.415671+00:00",
+  "known_bug": "Legacy exact role dictionary rejects one additive Boolean embedded_content_negative field. Original 0/21 result remains unchanged.",
+  "repair_scope": "Versioned evaluator-side compatibility policy, preserving native output bytes and all old source/citation/qualification checks. No runtime rule or benchmark label change.",
+  "admit": "Legacy exact role shape, or exactly one recognized additive Boolean polarity field in unconditional affirmative source-attributed report content. The additive value must agree with the trusted frozen legacy polarity and its exact complete governing source witness. Unknown additions, original-field changes, Boolean/int substitution and unsupported shapes remain rejected.",
+  "contrasts": [
+    "wrong added polarity",
+    "non-Boolean added polarity",
+    "unknown added field",
+    "changed original actor/negation/conditions/authority",
+    "changed source bytes",
+    "bad canonical and original-byte citations",
+    "missing governing clause or qualifications",
+    "raw input unchanged",
+    "legacy positives still pass"
+  ],
+  "qualification": "Same 21 already public synthetic memberships and preserved outputs; dependent retrospective replay, not an unseen sample or independent semantic evaluation."
+}
