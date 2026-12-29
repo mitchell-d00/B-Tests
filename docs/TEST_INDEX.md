@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **287 Python test definitions** in **35 files**, **7569 repository files** and **64 archives** with **12571 listed member files**.
+Found **287 Python test definitions** in **35 files**, **7570 repository files** and **64 archives** with **12571 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -471,7 +471,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [comparative-tests/full-workflows](../comparative-tests/full-workflows) | 11 | 1 | [README.md](../comparative-tests/full-workflows/README.md) |
 | [comparative-tests/method-distinct-redo](../comparative-tests/method-distinct-redo) | 34 | 4 | [README.md](../comparative-tests/method-distinct-redo/README.md) |
 | [comparative-tests/portable-workflows](../comparative-tests/portable-workflows) | 18 | 1 | [README.md](../comparative-tests/portable-workflows/README.md) |
-| [comparative-tests/state-contamination](../comparative-tests/state-contamination) | 14 | 3 | [README.md](../comparative-tests/state-contamination/README.md) |
+| [comparative-tests/state-contamination](../comparative-tests/state-contamination) | 15 | 4 | [README.md](../comparative-tests/state-contamination/README.md) |
 | [docs](../docs) | 27 | 0 |  |
 | [docs/full-workflows-paper](../docs/full-workflows-paper) | 8 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |

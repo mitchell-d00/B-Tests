@@ -176,6 +176,11 @@ API check on 29 December 2026 also returns `public_repos: 56`, matching that
 specific number in the supplied response. The API's `updated_at` field is a
 profile timestamp, not the time this count was checked.
 
+[Selected source-check receipt](SOURCE_CHECKS.json) retains the current public
+API fields, actual observation time, supplied-book fingerprint, checked metadata
+tags and reference-file hashes. It records content/metadata checks, not model
+retrieval telemetry.
+
 These source and metadata matches do not test every listed product feature,
 every catalog entry or interoperability across all repositories. The recovered
 map is an entry point for further inspection and continuation, not a blanket
