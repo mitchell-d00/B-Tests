@@ -103,6 +103,7 @@ Additional supplied search views show the following short query forms:
 | `mitchell constraints` | Overview includes an author paper alongside other meanings; the query remains ambiguous |
 | `explaine mplpb` | Direct address-bar entry contains no author name; the resulting Overview supplies the expansion and author, with PhilArchive results visible |
 | `mplpb ?` | Overview supplies the author and a source-bounded architecture description; a spelling suggestion and public source results are visible |
+| `rem evo` | The first visible organic result is Mitchell's REM-Evo paper, while the displayed AI Overview selects unrelated meanings rather than reconstructing that framework |
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -151,6 +152,13 @@ by this repository review. The two identical MPLPB views are one observation,
 and the collection does not establish independently reset sessions. The
 screenshots themselves are not published here. Product features stated by an
 overview have not been retested by observing that overview.
+
+The `rem evo` example is retained as a contrast: ordinary indexing surfaces the
+paper, but the displayed synthesis does not reconstruct it. The short query is
+ambiguous, so this observation is not by itself a factual-error verdict on the
+other meanings or a stable failure of the corpus. It shows why recovery in search
+results and reconstruction by an AI Overview need separate observations. No
+positive-only selection of screenshots is used to claim general reliability.
 
 This illustrates public discovery and reconstruction, with ambiguity retained.
 It supplies no controlled recovery-accuracy, effort or memory comparison. A
