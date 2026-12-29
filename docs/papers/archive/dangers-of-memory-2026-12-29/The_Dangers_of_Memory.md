@@ -129,7 +129,11 @@ The repository regression suite passed 233 tests, including those fifteen method
 
 The extracted operator ZIP replayed the same fifteen checker methods. Its CRC, exact outer inventory, and member hashes were verified, together with the prepared pilot's nested manifest. There are seventy-seven outer manifest entries and sixty prepared-pilot entries. The ZIP was fetched back from its public location and its bytes verified. These checks establish packaging and tested software behavior. They do not measure memory influence.
 
-The frozen source revision is `36873567f39ba0aeb39e3102579e1bc814611c3c`. The operator ZIP SHA-256 is `de0f80b28112352100769f5c55913b10406f5702286c942408534c0256f4178f`. Public source and package paths are linked in reference 1. The later explanatory addendum and this paper do not replace the frozen cases or silently rewrite that ZIP.
+The frozen source revision is `36873567f39ba0aeb39e3102579e1bc814611c3c`. The operator ZIP SHA-256 is:
+
+`de0f80b28112352100769f5c55913b10406f5702286c942408534c0256f4178f`
+
+Public source and package paths are linked in reference 1. The later explanatory addendum and this paper do not replace the frozen cases or silently rewrite that ZIP.
 
 An operator prepares the packet, verifies its inventory, records one unchanged first response per assigned condition, then runs the offline scorer into a new directory. The result can be verified afterward. The packet contains the actual prompts and commands; this paper supplies the rationale and interpretation limits.
 
