@@ -1,5 +1,7 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
+**[The Dangers of Memory — paper and PDF](docs/papers/archive/dangers-of-memory-2026-12-29/README.md):** state contamination, provenance and executable boundaries. Methods and software-validation results; live memory trials remain NOT_RUN.
+
 **[State contamination and opaque memory: prepared pilot](comparative-tests/state-contamination/README.md):** 12 synthetic cases, 36 planned clean/neutral/seeded-context responses, and an offline answer-file gate applied to unchanged first returns. A separate native-memory extension requires isolated synthetic units. Checker validation is separate from live model testing, which remains **NOT_RUN**. [Method from Mitchell's papers](comparative-tests/state-contamination/PAPER_BASIS.md).
 
 **[Native growth and stress replay · 28 December 2026](docs/research/native-growth-20261228/README.md):** verified November 10 source pin, November 11 public-repository account, five owned MIT projects, 26 author paper editions, 5,096 completed native cases and retained compatibility failures. Hosting restrictions and original results remain explicit.

@@ -13,6 +13,7 @@ current attribution and which experiments actually ran.
 
 | Paper / edition | Available formats |
 |---|---|
+| The Dangers of Memory (29 December 2026; methods and prepared protocol) | [Guide](dangers-of-memory-2026-12-29/README.md) · [MD](dangers-of-memory-2026-12-29/The_Dangers_of_Memory.md) · [PDF](dangers-of-memory-2026-12-29/The_Dangers_of_Memory.pdf) |
 | Al, Betty, and the Outside (25 November 2026) | [PDF](al-betty-and-the-outside-2026-11-25/Al_Betty_and_the_Outside.pdf) |
 | Rejection Without Erasure (2 December 2026, v1.1) | [Manuscript](../../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure.md) · [PDF](../../../evaluation/rejection-without-erasure-2026-12-02/Rejection_Without_Erasure_McPhetridge.pdf) |
 | Probabilistic Polite Compliance Is Not Deterministic Enforcement | [PDF](../../../evaluation/ppc-live/paper/Probabilistic-Polite-Compliance.pdf) |

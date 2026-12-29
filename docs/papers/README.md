@@ -1,5 +1,7 @@
 # Public papers and current comparison
 
+**[The Dangers of Memory](archive/dangers-of-memory-2026-12-29/README.md)** — Mitchell D. McPhetridge, 29 December 2026. Methods paper, validated answer-file checker and prepared 12-case pilot; live model and native-memory trials NOT_RUN. [PDF](archive/dangers-of-memory-2026-12-29/The_Dangers_of_Memory.pdf).
+
 **[Native growth and stress replay · 28 December 2026](../research/native-growth-20261228/README.md):** verified November 10 source pin, November 11 public-repository account, five owned MIT projects, 26 author paper editions, 5,096 completed native cases and retained compatibility failures. Hosting restrictions and original results remain explicit.
 
 **[The Package — MPLPB / Nabu](../research/the-package/README.md):** architecture and evidence note with native implementation and portability charts. This guide introduces no new experimental score.

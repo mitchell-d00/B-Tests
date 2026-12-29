@@ -253,3 +253,7 @@ has its own retained conditions and denominators. The
 [continuity evidence crosswalk](../../docs/research/evidence-consolidation/README.md)
 keeps same-chat recovery observations separate from matched causal comparisons.
 This protocol closes none of those open questions without actual target runs.
+
+## Pre-trial interpretation clarification
+
+[Schema-valid semantic pairs, invalid-response coverage and evidence visibility](INTERPRETATION_ADDENDUM.md) clarify the analysis before any live trials. Frozen cases, checker and ZIP are unchanged.

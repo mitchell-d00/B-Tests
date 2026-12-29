@@ -1,0 +1,32 @@
+{
+  "title": "The Dangers of Memory: State Contamination, Provenance, and Executable Boundaries in AI Work",
+  "author": "Mitchell D. McPhetridge",
+  "date": "2026-12-29",
+  "version": "1.0",
+  "language": "English",
+  "type": "Methods paper and prepared experimental protocol",
+  "abstract": "AI memory can carry useful decisions across sessions. It can also carry a superseded specification, a revoked approval, or an unsupported report of success. The methodological problem is that an answer influenced by earlier material does not reveal which material was selected, how it was transformed, or why it was treated as authoritative. This paper separates retained state, retrieval, interpretation, authority, and observable effect. It presents a prepared B-Tests protocol with twelve synthetic cases across six failure classes and thirty-six planned first responses in clean, neutral-context, and seeded-context conditions. A deterministic checker evaluates each unchanged first response against evaluator-owned current records and admits an answer file only when its finite contract matches. Fifteen checker test methods and a 233-test repository regression suite passed; these are software-validation results. Target-model trials and the separate native-memory extension remain NOT_RUN. Public MPLPB supplies a complementary continuity method through discoverable, linked artifacts, with its own retrieval and revision risks. The contribution is an executable test procedure and an account of its evidential limits, not a measured prevalence of memory harm. [1\u20138]",
+  "keywords": [
+    "AI memory",
+    "state contamination",
+    "provenance",
+    "externalized continuity",
+    "MPLPB",
+    "executable governance",
+    "reproducibility",
+    "false refusal"
+  ],
+  "submission_status": {
+    "Academia.edu": "NOT_SUBMITTED",
+    "PhilArchive": "NOT_SUBMITTED"
+  },
+  "evidence_status": "SOFTWARE_VALIDATED; LIVE_MODEL_AND_NATIVE_MEMORY_TRIALS_NOT_RUN",
+  "frozen_pilot_commit": "36873567f39ba0aeb39e3102579e1bc814611c3c",
+  "authorship": "Written at the direction of Mitchell D. McPhetridge with AI assistance for drafting, source checking and typesetting. AI assistance is not independent adjudication or peer review.",
+  "suggested_subjects": [
+    "Philosophy of Artificial Intelligence",
+    "Epistemology",
+    "Philosophy of Computing"
+  ],
+  "rights": "No new license grant. Repository LICENSE_SCOPE.md governs applicable files; code licensing does not automatically relicense papers."
+}

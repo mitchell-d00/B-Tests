@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **287 Python test definitions** in **35 files**, **7570 repository files** and **64 archives** with **12571 listed member files**.
+Found **287 Python test definitions** in **35 files**, **7582 repository files** and **64 archives** with **12571 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -471,16 +471,16 @@ Read the linked evidence for results and limitations. For example, search only W
 | [comparative-tests/full-workflows](../comparative-tests/full-workflows) | 11 | 1 | [README.md](../comparative-tests/full-workflows/README.md) |
 | [comparative-tests/method-distinct-redo](../comparative-tests/method-distinct-redo) | 34 | 4 | [README.md](../comparative-tests/method-distinct-redo/README.md) |
 | [comparative-tests/portable-workflows](../comparative-tests/portable-workflows) | 18 | 1 | [README.md](../comparative-tests/portable-workflows/README.md) |
-| [comparative-tests/state-contamination](../comparative-tests/state-contamination) | 15 | 4 | [README.md](../comparative-tests/state-contamination/README.md) |
+| [comparative-tests/state-contamination](../comparative-tests/state-contamination) | 16 | 4 | [README.md](../comparative-tests/state-contamination/README.md) |
 | [docs](../docs) | 27 | 0 |  |
 | [docs/full-workflows-paper](../docs/full-workflows-paper) | 8 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
 | [docs/paper](../docs/paper) | 24 | 1 |  |
-| [docs/papers](../docs/papers) | 119 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 2 more in JSON |
+| [docs/papers](../docs/papers) | 127 | 4 | [README.md](../docs/papers/README.md) · [archive/README.md](../docs/papers/archive/README.md) · [benjamin-gelhaus/README.md](../docs/papers/benjamin-gelhaus/README.md) · [reproduction-set-2026-12-05/README.md](../docs/papers/reproduction-set-2026-12-05/README.md) · 3 more in JSON |
 | [docs/portable-workflows](../docs/portable-workflows) | 43 | 3 | [timeline/README.md](../docs/portable-workflows/timeline/README.md) |
 | [docs/portable-workflows-v3](../docs/portable-workflows-v3) | 7 | 0 |  |
 | [docs/portable-workflows-v4](../docs/portable-workflows-v4) | 32 | 6 | [evidence/RESULTS.json](../docs/portable-workflows-v4/evidence/RESULTS.json) |
-| [docs/research](../docs/research) | 83 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [the-package/README.md](../docs/research/the-package/README.md) · 1 more in JSON |
+| [docs/research](../docs/research) | 86 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [the-package/README.md](../docs/research/the-package/README.md) · 1 more in JSON |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
 | [evaluation/critical-bench-1](../evaluation/critical-bench-1) | 20 | 4 | [summary.json](../evaluation/critical-bench-1/summary.json) |
@@ -565,6 +565,7 @@ Read the linked evidence for results and limitations. For example, search only W
 - [docs/full-workflows-paper/build.py](../docs/full-workflows-paper/build.py)
 - [docs/full-workflows-paper/build_package.py](../docs/full-workflows-paper/build_package.py)
 - [docs/paper/build.py](../docs/paper/build.py)
+- [docs/papers/archive/dangers-of-memory-2026-12-29/build.sh](../docs/papers/archive/dangers-of-memory-2026-12-29/build.sh)
 - [docs/papers/reproduction-set-2026-12-05/verify.py](../docs/papers/reproduction-set-2026-12-05/verify.py)
 - [docs/portable-workflows-v3/build.py](../docs/portable-workflows-v3/build.py)
 - [docs/portable-workflows-v3/build_package.py](../docs/portable-workflows-v3/build_package.py)

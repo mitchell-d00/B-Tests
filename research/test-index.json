@@ -10,7 +10,7 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7570,
+    "files": 7582,
     "collections": 50,
     "test_source_files": 35,
     "python_test_definitions": 287,
@@ -98,7 +98,7 @@
     },
     {
       "path": "comparative-tests/state-contamination",
-      "files": 15,
+      "files": 16,
       "entry_points": [
         "comparative-tests/state-contamination/README.md"
       ],
@@ -132,13 +132,14 @@
     },
     {
       "path": "docs/papers",
-      "files": 119,
+      "files": 127,
       "entry_points": [
         "docs/papers/README.md",
         "docs/papers/archive/README.md",
         "docs/papers/benjamin-gelhaus/README.md",
         "docs/papers/reproduction-set-2026-12-05/README.md",
         "docs/papers/archive/author-collection-2026-12-02/README.md",
+        "docs/papers/archive/dangers-of-memory-2026-12-29/README.md",
         "docs/papers/reproduction-set-2026-12-05/validation/README.md"
       ],
       "records_with_case_or_status": 4
@@ -167,7 +168,7 @@
     },
     {
       "path": "docs/research",
-      "files": 83,
+      "files": 86,
       "entry_points": [
         "docs/research/arc-2024-2026/README.md",
         "docs/research/evidence-consolidation/README.md",
@@ -1913,6 +1914,7 @@
     "docs/full-workflows-paper/build.py",
     "docs/full-workflows-paper/build_package.py",
     "docs/paper/build.py",
+    "docs/papers/archive/dangers-of-memory-2026-12-29/build.sh",
     "docs/papers/reproduction-set-2026-12-05/verify.py",
     "docs/portable-workflows-v3/build.py",
     "docs/portable-workflows-v3/build_package.py",
