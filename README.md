@@ -1,5 +1,7 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
+**[State contamination and opaque memory: prepared pilot](comparative-tests/state-contamination/README.md):** 12 synthetic cases, 36 planned clean/neutral/seeded-context responses, and an offline answer-file gate applied to unchanged first returns. A separate native-memory extension requires isolated synthetic units. Checker validation is separate from live model testing, which remains **NOT_RUN**. [Method from Mitchell's papers](comparative-tests/state-contamination/PAPER_BASIS.md).
+
 **[Native growth and stress replay · 28 December 2026](docs/research/native-growth-20261228/README.md):** verified November 10 source pin, November 11 public-repository account, five owned MIT projects, 26 author paper editions, 5,096 completed native cases and retained compatibility failures. Hosting restrictions and original results remain explicit.
 
 **[Current evidence · 21 December 2026](docs/research/evidence-consolidation/README.md):** the retained claim map, activity timeline, completed [native composition round](docs/research/evidence-consolidation/NATIVE_ROUND_02.md), and [live same-chat continuity/cleanup case](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md). [Read the connected guide on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). Historical grades and the seven matched-comparison questions retain their scopes.

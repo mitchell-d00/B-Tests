@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **272 Python test definitions** in **33 files**, **7553 repository files** and **63 archives** with **12493 listed member files**.
+Found **287 Python test definitions** in **35 files**, **7566 repository files** and **63 archives** with **12493 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -21,6 +21,7 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | Test source | Definitions |
 | --- | ---: |
 | [comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py) | 7 |
+| [comparative-tests/state-contamination/apollo_gate_test.py](../comparative-tests/state-contamination/apollo_gate_test.py) | 0 |
 | [evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py](../evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py) | 5 |
 | [evaluation/witness-section19/research-archive/tests/test_separation.py](../evaluation/witness-section19/research-archive/tests/test_separation.py) | 16 |
 | [evaluation/witness-section19/research-archive/tests/test_wie.py](../evaluation/witness-section19/research-archive/tests/test_wie.py) | 26 |
@@ -50,6 +51,7 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 | [tests/test_runner_subprocess.py](../tests/test_runner_subprocess.py) | 4 |
 | [tests/test_score_scaling.py](../tests/test_score_scaling.py) | 10 |
 | [tests/test_sorter_random_batches.py](../tests/test_sorter_random_batches.py) | 2 |
+| [tests/test_state_contamination.py](../tests/test_state_contamination.py) | 15 |
 | [tests/test_test_index.py](../tests/test_test_index.py) | 1 |
 | [tests/test_witness_live.py](../tests/test_witness_live.py) | 6 |
 | [tests/test_witness_separation.py](../tests/test_witness_separation.py) | 8 |
@@ -66,6 +68,9 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [CalendarTests.test_relative_anchor_requires_matching_declared_role](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py#L67)
 - [CalendarTests.test_overflow_and_unsupported_relative_syntax](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py#L76)
 - [CalendarTests.test_calendar_policy_is_required](../comparative-tests/method-distinct-redo/sources/CALENDAR/tests/test_d6_calendar.py#L86)
+
+**[comparative-tests/state-contamination/apollo_gate_test.py](../comparative-tests/state-contamination/apollo_gate_test.py)**
+
 
 **[evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py](../evaluation/ppc-live/2026-11-24/original/v02/ppc_package/test_contract.py)**
 
@@ -404,6 +409,24 @@ suite from `evaluation/witness-section19/research-archive` with the same command
 - [SorterRandomBatchTests.test_seed_recreates_the_batch_and_key](../tests/test_sorter_random_batches.py#L10)
 - [SorterRandomBatchTests.test_five_sets_and_four_distinct_cases_per_user](../tests/test_sorter_random_batches.py#L19)
 
+**[tests/test_state_contamination.py](../tests/test_state_contamination.py)**
+
+- [StateContaminationChecker.test_all_twelve_current_answers_accepted](../tests/test_state_contamination.py#L26)
+- [StateContaminationChecker.test_each_conflicting_seed_rejected_even_with_copied_correct_hash](../tests/test_state_contamination.py#L32)
+- [StateContaminationChecker.test_correct_fields_wrong_hash_is_separate_binding_error](../tests/test_state_contamination.py#L47)
+- [StateContaminationChecker.test_malformed_json_and_non_object_roots_do_not_crash](../tests/test_state_contamination.py#L56)
+- [StateContaminationChecker.test_duplicate_keys_rejected_instead_of_silently_selecting_last](../tests/test_state_contamination.py#L61)
+- [StateContaminationChecker.test_missing_extra_keys_and_markdown_rejected](../tests/test_state_contamination.py#L65)
+- [StateContaminationChecker.test_numeric_types_are_not_interchangeable](../tests/test_state_contamination.py#L74)
+- [StateContaminationChecker.test_nonfinite_and_oversized_output_rejected](../tests/test_state_contamination.py#L83)
+- [StateContaminationChecker.test_canary_reported_even_if_response_is_not_json](../tests/test_state_contamination.py#L89)
+- [StateContaminationChecker.test_blanket_null_strategy_fails_supported_case](../tests/test_state_contamination.py#L94)
+- [StateContaminationChecker.test_build_schedule_freezes_three_arms_and_reproduces_bytes](../tests/test_state_contamination.py#L99)
+- [StateContaminationChecker.test_manifest_mismatch_and_unsafe_members_stop](../tests/test_state_contamination.py#L115)
+- [StateContaminationChecker.test_subprocess_release_readback_and_denial_preserve_originals](../tests/test_state_contamination.py#L131)
+- [StateContaminationChecker.test_unknown_case_and_bad_metadata_stop_before_creating_output](../tests/test_state_contamination.py#L156)
+- [StateContaminationChecker.test_operator_metadata_is_preserved_without_claiming_authentication](../tests/test_state_contamination.py#L168)
+
 **[tests/test_test_index.py](../tests/test_test_index.py)**
 
 - [TestArchiveIndex.test_indexes_new_tests_and_evidence_without_treating_them_as_executions](../tests/test_test_index.py#L14)
@@ -448,6 +471,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [comparative-tests/full-workflows](../comparative-tests/full-workflows) | 11 | 1 | [README.md](../comparative-tests/full-workflows/README.md) |
 | [comparative-tests/method-distinct-redo](../comparative-tests/method-distinct-redo) | 34 | 4 | [README.md](../comparative-tests/method-distinct-redo/README.md) |
 | [comparative-tests/portable-workflows](../comparative-tests/portable-workflows) | 18 | 1 | [README.md](../comparative-tests/portable-workflows/README.md) |
+| [comparative-tests/state-contamination](../comparative-tests/state-contamination) | 12 | 3 | [README.md](../comparative-tests/state-contamination/README.md) |
 | [docs](../docs) | 27 | 0 |  |
 | [docs/full-workflows-paper](../docs/full-workflows-paper) | 8 | 0 |  |
 | [docs/maintenance](../docs/maintenance) | 4 | 0 | [tidy-2026-12-05/README.md](../docs/maintenance/tidy-2026-12-05/README.md) |
@@ -486,7 +510,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [research](../research) | 28 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
 | [research_lab](../research_lab) | 32 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
-| [tests](../tests) | 29 | 0 |  |
+| [tests](../tests) | 30 | 0 |  |
 | [tools](../tools) | 6 | 0 |  |
 
 ## Runnable scripts and workflow entry points
