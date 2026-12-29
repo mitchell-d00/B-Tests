@@ -85,6 +85,12 @@ and corrections were introduced.
 
 ## Public MPLPB as a recovery surface
 
+**Indexing is an architectural purpose of public MPLPB.** Mitchell describes the
+published material as built with indexing in mind: recognizable names, complete
+artifacts, explicit scope, cross-platform links and revision records help a new
+reader find the work and reconstruct its structure. Search indexing is part of
+the continuity infrastructure, rather than an accidental publicity outcome.
+
 Mitchell identifies this as **public MPLPB**: published code, papers and links
 carry an inspectable public record that another session can discover, rather
 than requiring him to retell the whole project history. Outside can recover a
@@ -96,6 +102,15 @@ details. This gives a newcomer entry points into the work itself, from which
 they can recover structure and begin continuation without the author's private
 chat history. Full task completion and corpus-wide coverage remain separate
 measurements; no indexing-latency claim is made from these views.
+
+Mitchell reports using this procedure for **any of his published work from
+2024 through 29 December 2026**, not only the current software. That is the
+author-reported breadth and longitudinal use claim. Today's captured examples
+retain their narrower individual scopes; no exhaustive corpus denominator or
+all-items reconstruction score has been measured here. The
+[existing dated research timeline](../../docs/research/arc-2024-2026/TIMELINE.md)
+and [Tests 001/002 crosswalk](../../docs/research/arc-2024-2026/PUBLIC_TESTS.md)
+are the earlier public record for the method and its development.
 
 Additional supplied search views show the following short query forms:
 
