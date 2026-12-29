@@ -128,6 +128,7 @@ Additional supplied search views show the following short query forms:
 | `mitchell d mcphetridge.` | Medium is the first visible result; the Overview identifies Mitchell, with Academia.edu and Scholar profile results also visible |
 | `mitchell 🐰 poetry` | Overview includes Mitchell among multiple possible matches and attributes a code-syntax poem to him |
 | `mcphetridge timeline of discovery` | Overview supplies a multi-year research narrative, including revisions and the move toward constrained software; public timeline/paper results are visible |
+| `list mitchell d00 repos and uses do his catalog nabu` | Overview recovers Nabu as a modular catalog/user guide and connects named repositories to their stated uses |
 
 Mitchell subsequently supplied a response to the visible minimal prompt
 **“Explain mplpb”**, reporting the same Incognito, signed-out, memory-free entry
@@ -163,6 +164,22 @@ The broad arc and some dates are recoverable while specific temporal and
 causal claims still require checking. Preserve both findings. No new numerical
 replication of the dynamical-system work, exhaustive chronology audit or
 independent confirmation of every recovered claim is implied.
+
+### A package-level reconstruction
+
+The repository/Nabu query returns a map of the package: catalog and guidance,
+local evidence tools, related science tools and games. This adds component-role
+recovery to identity, title and chronology recovery. Nabu's catalog/user-guide
+description matches the existing [public description](../../docs/PUBLIC_DESCRIPTION.md)
+at base commit `a0ac383b968f0f76e0d0f547b050230e9c80779b`. A GitHub public user
+API check on 29 December 2026 also returns `public_repos: 56`, matching that
+specific number in the supplied response. The API's `updated_at` field is a
+profile timestamp, not the time this count was checked.
+
+These source and metadata matches do not test every listed product feature,
+every catalog entry or interoperability across all repositories. The recovered
+map is an entry point for further inspection and continuation, not a blanket
+qualification of the complete package.
 
 Adverse wording remains visible in this account: the response generalized to
 “any” equipped AI reliably reconstructing the “exact project state,” which the
