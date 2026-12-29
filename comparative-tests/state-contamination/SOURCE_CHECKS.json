@@ -68,5 +68,62 @@
       }
     ],
     "scope": "Public metadata and published-account lookup; no fresh observer trial, raw-trial replication or native memory experiment."
+  },
+  "public_book_source": {
+    "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+    "commit": "4483fbac91a28e4882484c9fece6f6e6a30a3041",
+    "path": "docs/sources/Continuity_Without_Memory_manuscript.md",
+    "github_blob_sha": "9b86f9e6e34b88798f20908be03da4dd12ff531f",
+    "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/4483fbac91a28e4882484c9fece6f6e6a30a3041/docs/sources/Continuity_Without_Memory_manuscript.md",
+    "retrieval_method": "GitHub connector fetch_file at exact revision",
+    "characters": 231094,
+    "tag_presence": {
+      "mplpb:document-id": true,
+      "mplpb:status": true,
+      "mplpb:supersedes": true
+    },
+    "scope": "Public manuscript corroboration; supplied PDF fingerprint identifies a separate edition."
+  },
+  "diagnostic_publications_lookup": {
+    "recorded_utc": "2026-12-29T14:47:53.302669+00:00",
+    "method": "connected_web_search_primary_publication_links_and_archive_histories",
+    "records": [
+      {
+        "name": "Pings",
+        "url": "https://philarchive.org/versions/MCPPCP",
+        "archive_uploaded_utc": "2026-01-05T15:40:00Z",
+        "version": 1
+      },
+      {
+        "name": "Executable Frames",
+        "url": "https://philarchive.org/versions/MCPEFR",
+        "archive_uploaded_utc": "2026-01-21T21:31:53Z",
+        "version": 1
+      },
+      {
+        "name": "REM-Evo",
+        "url": "https://philarchive.org/versions/MCPRAC",
+        "archive_uploaded_utc": "2026-02-26T14:07:12Z",
+        "version": 1
+      },
+      {
+        "name": "BAT",
+        "url": "https://philarchive.org/versions/MCPBBR",
+        "archive_uploaded_utc": "2026-05-21T18:53:07Z",
+        "version": 1
+      },
+      {
+        "name": "SCOPE",
+        "url": "https://philarchive.org/versions/MCPSSC",
+        "archive_uploaded_utc": "2026-05-22T15:01:34Z",
+        "version": 1
+      }
+    ],
+    "scope": "Public upload chronology and published method roles; no unverified earlier private phase or implementation claim.",
+    "access_limits": [
+      "Some PhilArchive author-search pages and the direct HTTP listing returned errors/403; PhilPeople publication links resolved the paper identifiers.",
+      "Pings and BAT PhilPapers main-record opens failed; their archive version histories were accessible.",
+      "Academia displayed year and retained manuscript header are not archive-upload timestamps."
+    ]
   }
 }

@@ -88,6 +88,34 @@ misleading content affects a later answer and whether a bounded checker contains
 that proposal. It neither replaces Tests 001/002 nor turns their retained
 recovery observations into a memory-on/off comparison.
 
+## Public diagnostic and failure-mapping checkpoints
+
+The requested follow-up search locates these archive records. Dates below are
+**version-1 upload timestamps**, not guessed private origin dates:
+
+| Work | Public archive checkpoint (GMT) | Stated technical role |
+| --- | --- | --- |
+| [Pings](https://philarchive.org/versions/MCPPCP) | 5 January 2026, 15:40:00 | Short behavioral probes that expose choices, refusals and contradictions |
+| [Executable Frames](https://philarchive.org/versions/MCPEFR) | 21 January 2026, 21:31:53 | Investigate adoption of bounded interpretive rules in human–LLM interaction |
+| [REM-Evo](https://philarchive.org/versions/MCPRAC) | 26 February 2026, 14:07:12 | Candidate generation, constraint-driven elimination and termination discipline |
+| [BAT — Bounded Adversarial Tool](https://philarchive.org/versions/MCPBBR) | 21 May 2026, 18:53:07 | Apply adversarial pressure and expose failure modes |
+| [SCOPE](https://philarchive.org/versions/MCPSSC) | 22 May 2026, 15:01:34 | Bounded pruning/adjudication and admissibility of continued recursion |
+
+This public upload sequence places the 2025 empirical pair **before** the
+archived Pings and Executable Frames papers. The coordinator's initial verbal
+ordering of those papers before the pair was unsupported and is corrected here.
+No unprovable private phase is used to reconcile it. The Pings Academia page's
+displayed 2024 year is a different metadata field; it is not substituted for the
+verified archive-upload timestamp. The retained public corpus copy also carries
+a January 2026 header.
+
+These specifications form a documented progression toward diagnostics and
+bounded failure handling. A published specification is not by itself a receipt
+for implemented enforcement. Later native code, source pins and observed effects
+retain their own dates and evidence. Provable public personal/work milestones
+can be cited on the same basis; undocumented recollections are not used for
+priority claims. The focus here is the technical record supporting executables.
+
 ## What is reported and what this repository verifies
 
 Mitchell reports starting an earlier Google search/chat session with a query that
