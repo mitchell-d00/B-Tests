@@ -32,5 +32,41 @@
     "docs/research/arc-2024-2026/SOURCES.md": "fd70f9728bbd486c5485b93d66e78ca1fb557f36b9cfad3638e6cc2b6d8cc2cd"
   },
   "live_memory_pilot_responses": 0,
-  "native_memory_exposures": 0
+  "native_memory_exposures": 0,
+  "empirical_origins_web_lookup": {
+    "recorded_utc": "2026-12-29T14:36:33.670508+00:00",
+    "method": "connected_web_search_and_page_open",
+    "queries": [
+      "\"The McPhetridge Experiment\"",
+      "\"McPhetridge\" \"Constraining a Class\""
+    ],
+    "sources": [
+      {
+        "url": "https://philarchive.org/versions/MCPCAC",
+        "kind": "archive_version_history",
+        "archive_uploaded_utc": "2025-11-27T18:40:26Z",
+        "accessible_via_web_tool": true
+      },
+      {
+        "url": "https://philarchive.org/versions/MCPTME",
+        "kind": "archive_version_history",
+        "archive_uploaded_utc": "2025-12-02T18:33:12Z",
+        "accessible_via_web_tool": true
+      },
+      {
+        "url": "https://medium.com/@mitchmcphetridge/the-mcphetridge-experiment-71c18aca42bc",
+        "kind": "author_account",
+        "displayed_date": "2025-12-02",
+        "references": "https://philpapers.org/rec/MCPCAC",
+        "accessible_via_web_tool": true
+      },
+      {
+        "url": "https://philarchive.org/rec/MCPTME",
+        "kind": "main_record",
+        "accessible_via_web_tool": false,
+        "blocker": "Web tool could not open this URL; archive history, PhilPapers record and Medium account were available."
+      }
+    ],
+    "scope": "Public metadata and published-account lookup; no fresh observer trial, raw-trial replication or native memory experiment."
+  }
 }

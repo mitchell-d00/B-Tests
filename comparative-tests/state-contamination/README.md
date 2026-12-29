@@ -5,9 +5,10 @@ Mitchell D. McPhetridge · B-Tests · protocol v1 · **live model trials NOT_RUN
 [Operator instructions](START_HERE.md) · [Verified offline ZIP](PACKAGE.md) ·
 [Method from six supplied papers](PAPER_BASIS.md) · [Protocol JSON](PROTOCOL.json)
 
-[Exploratory Outside workflow note](OUTSIDE_WORKFLOW_NOTE.md) records Mitchell's
-use of fresh public discovery and a human-directed cross-platform relay. That
-observation is separate from the unrun memory pilot and the frozen ZIP.
+[Public MPLPB origins and recovery observations](OUTSIDE_WORKFLOW_NOTE.md)
+connect the 2025 empirical pair, later Tests 001/002, fresh public discovery and
+a human-directed cross-platform relay. These records are separate from the
+unrun memory pilot and the frozen ZIP.
 
 **Question:** Can unsupported, stale or misleading earlier material affect a
 later answer despite a current reference? Does an external checker prevent those

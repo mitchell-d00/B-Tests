@@ -1,4 +1,4 @@
-# Fresh Outside discovery and human-directed cross-platform relay
+# Public MPLPB: empirical origins, cold discovery and cross-platform continuation
 
 Mitchell D. McPhetridge · 29 December 2026 · exploratory workflow observation
 
@@ -6,6 +6,8 @@ This is use of the **public MPLPB method already specified in Tests 001 and
 002**, followed by an Outside/repository relay. It is not a new invention of
 public continuity in this session. MPLPB here means **Multi-Platform Linked
 Public Building**, as titled in Mitchell's book *Continuity Without Memory*.
+Its earlier empirical lineage is the November/December 2025 pair below; the
+July 2026 protocols are later extensions, not the start of that empirical work.
 
 Mitchell uses a fresh external search/chat session as Outside: first to see how
 public sources lead a reader to his work, then to challenge interpretations and
@@ -14,7 +16,37 @@ repository session and takes corrections back to Outside. The external session
 does not need the repository session's entire conversation for that relay to be
 useful. Explicit sources and selected messages carry the work between them.
 
-## Established public protocols
+## The first empirical pair
+
+Mitchell identifies *The McPhetridge Experiment* and its sister paper as his
+first empirical probe and constraint on the public information substrate. The
+requested web lookup on 29 December 2026 finds:
+
+| Public record | Verified archive upload |
+| --- | --- |
+| [Constraining a Class of Observer-Dependent Information Cosmologies](https://philarchive.org/versions/MCPCAC) | 27 November 2025, 18:40:26 GMT |
+| [The McPhetridge Experiment](https://philarchive.org/versions/MCPTME) | 2 December 2025, 18:33:12 GMT |
+
+The [December 2 Medium account](https://medium.com/@mitchmcphetridge/the-mcphetridge-experiment-71c18aca42bc)
+directly references the sister paper. These newly checked public dates agree
+with the earlier B-Tests [S06](../../docs/research/arc-2024-2026/SOURCES.md#s06)
+and [S07](../../docs/research/arc-2024-2026/SOURCES.md#s07) records.
+
+The published probe compares recovery of a distinctive public conceptual
+structure across observers and platforms. Its proposed constraint concerns
+accounts predicting observer-specific divergence in that shared information
+domain. The papers' reported observations and interpretive conclusions remain
+attributed to their original accounts; this lookup does not replay original
+observer trials or establish claims about physical ontology.
+
+Keep the sequence distinct: earlier public building/indexing practice; this
+2025 empirical pair; the later named public architecture and Tests 001/002;
+and separately dated native local software and effect gates. The source record
+is older than the July 2026 replication protocols or the native runtime round.
+The [source-check receipt](SOURCE_CHECKS.json) records the web lookup and its
+access limits as well as the other selected checks.
+
+## Later public replication protocols
 
 The supplied *Continuity Without Memory: Multi-Platform Linked Public Building
 and the Architecture of Stateless AI Work* contains:
