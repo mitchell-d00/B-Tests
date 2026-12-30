@@ -1,0 +1,57 @@
+{
+  "schema": "search-led-public-identity-verification-v1",
+  "status": "MATCH",
+  "supplied_replay_reports": 2,
+  "supplied_api_status_reports": 1,
+  "reported_digest_entries_matched": 6,
+  "unique_published_artifacts": 5,
+  "initial_prompts_without_direct_urls": 3,
+  "source_ancestry": "VERIFIED",
+  "api_status_inventory": "MATCH_AT_REPORTED_REVISION",
+  "checks": [
+    {
+      "run": "run-01",
+      "published_path": "evaluation/reported-certificate-v3/QUALIFICATION.json",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "sha256": "b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd",
+      "matches": true
+    },
+    {
+      "run": "run-01",
+      "published_path": "evaluation/reported-certificate-v3/SOURCE_MANIFEST.json",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "sha256": "56b516e32b46804693f0dbb829c6da6b4a183a71a2d88feb492caff8d274c7b1",
+      "matches": true
+    },
+    {
+      "run": "run-01",
+      "published_path": "evaluation/reported-certificate-v3/BASELINE.json",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "sha256": "736584bf82bb9f03c230e2851870535d0c4bbd14f961953aedcdc2fd54ee7f98",
+      "matches": true
+    },
+    {
+      "run": "run-01",
+      "published_path": "research_lab/reported_certificate_v3.py",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "sha256": "7884c864cd36a2a090dc309b289ac645e46a741e80b0233088fb2011f1eaceb7",
+      "matches": true
+    },
+    {
+      "run": "run-02",
+      "published_path": "evaluation/reported-certificate-v3/QUALIFICATION.json",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "sha256": "b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd",
+      "matches": true
+    },
+    {
+      "run": "run-02",
+      "published_path": "handoff/reported-certificate-v3-repair.zip",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "sha256": "83a5a0bda57c1fefc8ce9eb7ee425fbd160106f20cc1ab54981d6a8dc518589a",
+      "matches": true
+    }
+  ],
+  "programmatic_api_receipt_artifacts_matched": 8,
+  "scope": "Published artifact identity and reported API counts only. Original remote run logs are not deposited or directly inspected; no new native/model trial or route comparison."
+}

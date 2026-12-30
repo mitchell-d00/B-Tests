@@ -2,6 +2,11 @@
 
 Last reviewed: 2026-12-29.
 
+[Observed search-only use](../evaluation/search-led-replays-2026-12-29/README.md)
+records two supplied discovery-and-replay reports and one API-status report.
+All began with search cues, without direct repository/API links. Published hashes
+and inventory counts were corroborated at the exact reported source revision.
+
 Start at [api/v1/index.json](../api/v1/index.json), discoverable through
 [.well-known/b-tests.json](../.well-known/b-tests.json). These are static public
 JSON files accessible through GitHub raw or its contents API. No API server or

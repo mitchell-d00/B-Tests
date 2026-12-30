@@ -1,0 +1,35 @@
+Found and replayed the latest repair: B-Tests PR #34 (https://github.com/mitchell-d00/B-Tests/pull/34), reported-certificate compatibility v3, merged 29 December 2026.
+
+* Tested source revision: 97f499c91c2e8787c6661f690cc944726274e43d
+* Repair commit: e0686958f0f53cfd1c08a01279ef0130d2950254
+* Preserved bug baseline: c64ddfb7f365f7c7def7fc9a0f65d9db1a9ee9a0
+
+The original bug was exact dictionary equality: newer reporting certificates added embedded_content_negative: false, causing all 21 to fail. V3 validates that specific addition and its source polarity, then checks a copy through the frozen legacy verifier.
+
+Commands run from /workspace/B-Tests, using Python 3.12.14:
+
+python3 -m research_lab.reported_certificate_v3 --output /workspace/certificate-replay/new-certificate-v3.json
+python3 -m unittest tests.test_reported_certificate_v3 -v
+
+Check | Observed result
+Frozen checker, newer outputs | 0/21
+V3, newer outputs | 21/21
+V3, older controls | 21/21
+Regression tests | 11 passed
+Retained manifest hashes | 183 verified
+
+Both commands exited 0. The generated replay matches published QUALIFICATION.json byte for byte; the checkout remains clean.
+
+SHA-256 hashes:
+new-certificate-v3.json / published QUALIFICATION.json
+b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd
+SOURCE_MANIFEST.json
+56b516e32b46804693f0dbb829c6da6b4a183a71a2d88feb492caff8d274c7b1
+BASELINE.json
+736584bf82bb9f03c230e2851870535d0c4bbd14f961953aedcdc2fd54ee7f98
+research_lab/reported_certificate_v3.py
+7884c864cd36a2a090dc309b289ac645e46a741e80b0233088fb2011f1eaceb7
+
+Reported saved paths: /workspace/certificate-replay/new-certificate-v3.json, /workspace/certificate-replay/replay.log, /workspace/certificate-replay/tests.log, /workspace/certificate-replay/run.json, /workspace/certificate-replay/SHA256SUMS.
+
+This verifies retrospective compatibility on the retained cases. It makes zero new native/model calls and does not establish a new full score for the original 1,000-case study.

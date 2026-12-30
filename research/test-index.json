@@ -10,8 +10,8 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7812,
-    "collections": 52,
+    "files": 7826,
+    "collections": 53,
     "test_source_files": 37,
     "python_test_definitions": 303,
     "archives": 66,
@@ -396,6 +396,14 @@
         "evaluation/reported-certificate-v3/README.md"
       ],
       "records_with_case_or_status": 46
+    },
+    {
+      "path": "evaluation/search-led-replays-2026-12-29",
+      "files": 14,
+      "entry_points": [
+        "evaluation/search-led-replays-2026-12-29/README.md"
+      ],
+      "records_with_case_or_status": 3
     },
     {
       "path": "evaluation/witness-section19",
@@ -2122,6 +2130,7 @@
     "evaluation/public-papers/run.py",
     "evaluation/reported-certificate-v3/frozen/verify_bounded_repair.py",
     "evaluation/reported-certificate-v3/frozen/verify_bounded_reported_content.py",
+    "evaluation/search-led-replays-2026-12-29/VERIFY.py",
     "evaluation/witness-section19/live/check_tools.py",
     "evaluation/witness-section19/live/effects.py",
     "evaluation/witness-section19/live/handoff.py",

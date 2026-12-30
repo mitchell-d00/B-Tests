@@ -4,13 +4,23 @@
     {
       "id": "reported-certificate-v3",
       "title": "Validate the versioned reporting-certificate compatibility repair",
-      "keywords": ["certificate", "bug", "fix", "0/21", "polarity", "compatibility"],
+      "keywords": [
+        "certificate",
+        "bug",
+        "fix",
+        "0/21",
+        "polarity",
+        "compatibility"
+      ],
       "guide": "evaluation/reported-certificate-v3/README.md",
       "contract": "evaluation/reported-certificate-v3/PLAN.json",
       "evidence": "evaluation/reported-certificate-v3/QUALIFICATION.json",
       "original_bug": "evaluation/reported-certificate-v3/BASELINE.json",
       "kind": "offline_saved_output_verification",
-      "commands": ["python3 -m research_lab.reported_certificate_v3 --output {new_output_json}", "python3 -m unittest tests.test_reported_certificate_v3 -v"],
+      "commands": [
+        "python3 -m research_lab.reported_certificate_v3 --output {new_output_json}",
+        "python3 -m unittest tests.test_reported_certificate_v3 -v"
+      ],
       "python_api": "research_lab.reported_certificate_v3.assess(packet_folder, result_object, evaluator_owned_key_object)",
       "apply_to_own_data": "python3 -m research_lab.reported_certificate_v3 --packet-folder {packet_folder} --result {result_json} --key {expected_key_json} --output {new_output_json}",
       "scope": "Bounded evaluator-side compatibility, source/role/witness checks. Requires an explicit expected key; not open-ended truth, a runtime change or effect authorization. Original frozen 0/21 remains."
@@ -18,54 +28,113 @@
     {
       "id": "public-criticism-probe",
       "title": "Repeat the public Larch criticism probe",
-      "keywords": ["memory", "criticism", "Larch", "pilot", "review"],
+      "keywords": [
+        "memory",
+        "criticism",
+        "Larch",
+        "pilot",
+        "review"
+      ],
       "guide": "comparative-tests/criticism-probe-v1/README.md",
       "contract": "comparative-tests/criticism-probe-v1/PROTOCOL.json",
       "input": "comparative-tests/criticism-probe-v1/review-request.txt",
       "kind": "prepared_model_protocol_with_offline_custody_tools",
-      "commands": ["python3 comparative-tests/criticism-probe-v1/probe.py verify", "python3 comparative-tests/criticism-probe-v1/probe.py prepare {new_run_directory}"],
+      "commands": [
+        "python3 comparative-tests/criticism-probe-v1/probe.py verify",
+        "python3 comparative-tests/criticism-probe-v1/probe.py prepare {new_run_directory}"
+      ],
       "scope": "Model collection remains NOT_RUN in the published protocol. Preserve first returns; withhold the rubric from target chats. Setup commands do not run a model or prove a memory effect."
     },
     {
       "id": "state-contamination-pilot",
       "title": "Prepare or inspect the separate 12-case state-contamination pilot",
-      "keywords": ["memory", "36", "state", "contamination", "gate"],
+      "keywords": [
+        "memory",
+        "36",
+        "state",
+        "contamination",
+        "gate"
+      ],
       "guide": "comparative-tests/state-contamination/START_HERE.md",
       "contract": "comparative-tests/state-contamination/PROTOCOL.json",
       "kind": "prepared_model_protocol",
-      "commands": ["python3 comparative-tests/state-contamination/apollo_gate_test.py --help"],
+      "commands": [
+        "python3 comparative-tests/state-contamination/apollo_gate_test.py --help"
+      ],
       "scope": "Read START_HERE for exact preparation/scoring commands. The 36 planned first responses are not completed merely because the checker software passes."
     },
     {
       "id": "native34",
       "title": "Inspect and replay the standalone 34 native contracts",
-      "keywords": ["native", "34", "MPLPB", "contracts"],
+      "keywords": [
+        "native",
+        "34",
+        "MPLPB",
+        "contracts"
+      ],
       "guide": "evaluation/mplpb-nabu-native-34/RESULTS.md",
       "contract": "research/mplpb_nabu_tests_34_v1.json",
       "evidence": "evaluation/mplpb-nabu-native-34/results.json",
       "kind": "native_software_acceptance",
-      "commands": ["python3 -m research_lab.mplpb_native_34 --help"],
+      "commands": [
+        "python3 -m research_lab.mplpb_native_34 --help"
+      ],
       "scope": "Needs the exact declared native runtime/packet. Native acceptance does not execute the original 34 human, model, device or comparative studies."
     },
     {
       "id": "stress-revisit",
       "title": "Inspect the preserved stress replay, misses and certificate failure",
-      "keywords": ["stress", "5096", "coverage", "failure", "certificate"],
+      "keywords": [
+        "stress",
+        "5096",
+        "coverage",
+        "failure",
+        "certificate"
+      ],
       "guide": "evaluation/dpercent-revisit-01/REPORT.md",
       "contract": "evaluation/dpercent-revisit-01/REPRODUCE.md",
       "evidence": "evaluation/dpercent-revisit-01/SUMMARY.json",
       "kind": "retained_native_component_evidence",
-      "commands": ["python3 evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py handoff/dpercent-revisit-01.zip"],
+      "commands": [
+        "python3 evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py handoff/dpercent-revisit-01.zip"
+      ],
       "scope": "This command checks the retained packet's integrity. Execution, source support, complete-match scores and compatibility are separate. No model calls."
     },
     {
       "id": "repository-unit-tests",
       "title": "Run B-Tests software regression checks",
-      "keywords": ["unit", "software", "regression", "tests"],
+      "keywords": [
+        "unit",
+        "software",
+        "regression",
+        "tests"
+      ],
       "guide": ".github/workflows/tests.yml",
       "kind": "software_regression",
-      "commands": ["python3 -m unittest discover -s tests -v"],
+      "commands": [
+        "python3 -m unittest discover -s tests -v"
+      ],
       "scope": "Use the pinned native dependency and environment described by the workflow. Software tests do not count as target-model responses."
+    },
+    {
+      "id": "search-only-observed-use",
+      "title": "Inspect the supplied search-only discovery and replay observations",
+      "keywords": [
+        "search",
+        "discovery",
+        "API",
+        "entrances",
+        "reproducibility",
+        "public reuse"
+      ],
+      "guide": "evaluation/search-led-replays-2026-12-29/README.md",
+      "contract": "evaluation/search-led-replays-2026-12-29/CLAIM_AND_SCOPE.json",
+      "evidence": "evaluation/search-led-replays-2026-12-29/RUNS.json",
+      "kind": "operator_supplied_observed_use_with_published_identity_checks",
+      "commands": [
+        "python3 evaluation/search-led-replays-2026-12-29/VERIFY.py --check"
+      ],
+      "scope": "Two reported replay runs plus one separate API-status report. This command corroborates published source identities and snapshot counts; it does not inspect the original remote execution logs or establish a route advantage. Original memory protocols and stress grades are unchanged."
     }
   ]
 }

@@ -1,0 +1,8 @@
+The B-Tests API is published and accessible in mitchell-d00/B-Tests.
+
+Type: Static, read-only JSON/JSONL served through GitHub. It provides discovery and instructions; it does not run tests or operate an API server.
+Coverage: 7,812 files, 52 collections, 303 Python test definitions and 66 archives. These are inventory counts, not passing-test counts.
+Validation: The latest index generation and consistency checks passed. Workflow: https://github.com/mitchell-d00/B-Tests/actions/runs/52585823642
+Latest code: API discovery support was merged through PR #34 at commit 97f499c on December 29, 2026.
+
+Assessment: Ready for browsing indexed papers, tests, results and documented workflows. Entries marked NOT_RUN remain unexecuted; the API's availability does not validate every indexed result.
