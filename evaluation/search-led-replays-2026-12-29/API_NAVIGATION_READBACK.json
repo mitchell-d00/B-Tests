@@ -1,0 +1,54 @@
+{
+  "checked_utc": "2026-12-29T18:28:16.260415+00:00",
+  "rows": [
+    {
+      "path": ".well-known/b-tests.json",
+      "bytes": 263,
+      "sha256": "6d1861928beff30a82414f0c31c9a7e4d1001f9de982284d7af92549e0796b66",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    },
+    {
+      "path": "api/v1/index.json",
+      "bytes": 9859,
+      "sha256": "9b72391314ed37f44d68c90e770b02b8b81fb75665c2194cf2f6f9d945b75049",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    },
+    {
+      "path": "api/v1/collections.json",
+      "bytes": 42116,
+      "sha256": "b81f61e00530dcb9d9bf47a662580aebb5744a391d3d834e33694080bf3c0561",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    },
+    {
+      "path": "docs/API_INDEX.md",
+      "bytes": 2120,
+      "sha256": "aac8d4c41791e40308014000a74e6631451de370e7dd81d6ea56e11fae034e27",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    },
+    {
+      "path": "evaluation/reported-certificate-v3/BUG_AND_FIX.json",
+      "bytes": 1355,
+      "sha256": "fc0f28aacf3e248bd201b89ba60d36e8cb3647f85c095d51108e20699119d5d0",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    },
+    {
+      "path": "evaluation/reported-certificate-v3/QUALIFICATION.json",
+      "bytes": 13244,
+      "sha256": "b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    },
+    {
+      "path": "handoff/reported-certificate-v3-repair.zip",
+      "bytes": 1026186,
+      "sha256": "83a5a0bda57c1fefc8ce9eb7ee425fbd160106f20cc1ab54981d6a8dc518589a",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    },
+    {
+      "path": "evaluation/dpercent-revisit-01/EXPANDED_PUBLISHED_ACCEPTANCE.json",
+      "bytes": 6312,
+      "sha256": "d64f399d79e31402f6ddb2ea0db63811a6989074bb7220d09e63f095232d2ace",
+      "status": "LIVE_ON_MAIN_BYTE_IDENTICAL"
+    }
+  ],
+  "cold_API_navigation": "PASS: index -> recipe -> qualification and collection -> artifact page -> bug/fix record"
+}

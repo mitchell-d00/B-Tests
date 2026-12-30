@@ -1,6 +1,9 @@
 # Search-only discovery and reuse — observed runs
 
-**Mitchell D. McPhetridge · 29 December 2026**
+**Mitchell D. McPhetridge · Observations: 29 December 2026 (operator local date)**
+
+The observation date follows the screenshots. UTC preparation and Git/GitHub
+publication timestamps remain separate; the operator timezone was not established.
 
 Three operator-supplied AI task reports document use of the public B-Tests
 entrances. Every initial prompt supplied only a search cue: no direct repository
@@ -51,7 +54,7 @@ not a direct forensic audit of those remote processes. Raw screenshots, unrelate
 sidebar activity and private chats are not deposited. The text files normalize
 formatting and local-path presentation; they are not provider-native exports.
 
-The separately executed API navigation check already verifies index → recipe →
+The separately executed [API navigation check](API_NAVIGATION_READBACK.json) verifies index → recipe →
 qualification and collection → artifact page → bug/fix record. The supplied
 reports do not identify every navigation step, so no causal claim about the
 index's contribution is made. A different search cue is not a controlled
@@ -62,6 +65,10 @@ independent population or a speed comparison.
 ```bash
 python3 evaluation/search-led-replays-2026-12-29/VERIFY.py --check
 ```
+
+The navigation receipt was captured during the earlier post-merge API check;
+it is a separate programmatic observation, not a fourth AI run. Its eight
+artifact hashes also match the tested source revision.
 
 This needs Git objects for the three pinned revisions. In a shallow clone, fetch
 the exact tested merge and its short history first, or use a normal full clone.

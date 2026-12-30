@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **303 Python test definitions** in **37 files**, **7825 repository files** and **66 archives** with **12797 listed member files**.
+Found **303 Python test definitions** in **37 files**, **7826 repository files** and **66 archives** with **12797 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -527,7 +527,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/public-papers](../evaluation/public-papers) | 15 | 1 | [RESULTS.md](../evaluation/public-papers/RESULTS.md) |
 | [evaluation/rejection-without-erasure-2026-12-02](../evaluation/rejection-without-erasure-2026-12-02) | 9 | 0 | [README.md](../evaluation/rejection-without-erasure-2026-12-02/README.md) |
 | [evaluation/reported-certificate-v3](../evaluation/reported-certificate-v3) | 192 | 46 | [README.md](../evaluation/reported-certificate-v3/README.md) |
-| [evaluation/search-led-replays-2026-12-29](../evaluation/search-led-replays-2026-12-29) | 13 | 2 | [README.md](../evaluation/search-led-replays-2026-12-29/README.md) |
+| [evaluation/search-led-replays-2026-12-29](../evaluation/search-led-replays-2026-12-29) | 14 | 3 | [README.md](../evaluation/search-led-replays-2026-12-29/README.md) |
 | [evaluation/witness-section19](../evaluation/witness-section19) | 101 | 27 | [RESULTS.md](../evaluation/witness-section19/RESULTS.md) · [live/README.md](../evaluation/witness-section19/live/README.md) · [live/REPORT.md](../evaluation/witness-section19/live/REPORT.md) · [research-archive/README.md](../evaluation/witness-section19/research-archive/README.md) · 2 more in JSON |
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |

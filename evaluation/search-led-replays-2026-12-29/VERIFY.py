@@ -44,11 +44,17 @@ def verify():
                     raise ValueError("reported API inventory mismatch")
     if (replay_reports, status_reports, len(rows), len(identities)) != (2, 1, 6, 5):
         raise ValueError("retained observation population changed")
+    navigation = json.loads((HERE / "API_NAVIGATION_READBACK.json").read_text())
+    source = record["runs"][0]["source_commit"]
+    for item in navigation["rows"]:
+        if hashlib.sha256(blob(source, item["path"])).hexdigest() != item["sha256"]:
+            raise ValueError("programmatic navigation receipt artifact mismatch")
     return {"schema": "search-led-public-identity-verification-v1", "status": "MATCH",
             "supplied_replay_reports": replay_reports, "supplied_api_status_reports": status_reports,
             "reported_digest_entries_matched": len(rows), "unique_published_artifacts": len(identities),
             "initial_prompts_without_direct_urls": len(record["runs"]), "source_ancestry": "VERIFIED",
             "api_status_inventory": "MATCH_AT_REPORTED_REVISION", "checks": rows,
+            "programmatic_api_receipt_artifacts_matched": len(navigation["rows"]),
             "scope": "Published artifact identity and reported API counts only. Original remote run logs "
                      "are not deposited or directly inspected; no new native/model trial or route comparison."}
 
