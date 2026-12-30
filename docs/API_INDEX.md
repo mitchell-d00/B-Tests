@@ -1,11 +1,17 @@
 # B-Tests API discovery and application index
 
-Last reviewed: 2026-12-29.
+Last reviewed: 2026-12-30.
 
 [Observed search-only use](../evaluation/search-led-replays-2026-12-29/README.md)
 records two supplied discovery-and-replay reports and one API-status report.
 All began with search cues, without direct repository/API links. Published hashes
 and inventory counts were corroborated at the exact reported source revision.
+
+[From First Perspective to Pinned Enactment](research/principles-to-enactment/README.md)
+links the six-step dependency account to its source editions, code, qualifications
+and retained failures. The `principles-to-enactment` workflow exposes its closed
+HTML ledger, machine ledger and commit index. This is a source guide, not a new
+native qualification or model study.
 
 Start at [api/v1/index.json](../api/v1/index.json), discoverable through
 [.well-known/b-tests.json](../.well-known/b-tests.json). These are static public

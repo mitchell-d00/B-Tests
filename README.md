@@ -1,5 +1,7 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
+**[From First Perspective to Pinned Enactment](docs/research/principles-to-enactment/README.md):** six sourced steps from generation and criticism to public MPLPB, bounded deterministic gates and reusable public records. Linear in dependency, cumulative in capability. [Closed HTML ledger](docs/research/principles-to-enactment/index.html) · [Source commits](docs/research/principles-to-enactment/COMMITS.json).
+
 **[AI API index](api/v1/index.json)** · [Discovery and application guide](docs/API_INDEX.md) · [Certificate compatibility bug and v3 repair](evaluation/reported-certificate-v3/README.md). Find papers, tests, original failures, fixes and scoped run instructions through one machine-readable entrance.
 
 **[Search-only discovery and reuse](evaluation/search-led-replays-2026-12-29/README.md):** two supplied AI discovery/replay reports and a separate API-status report, all starting without direct links. Matching published identities corroborate the reported reuse; source pins, prompts, results and custody limits are retained.

@@ -135,6 +135,33 @@
         "python3 evaluation/search-led-replays-2026-12-29/VERIFY.py --check"
       ],
       "scope": "Two reported replay runs plus one separate API-status report. This command corroborates published source identities and snapshot counts; it does not inspect the original remote execution logs or establish a route advantage. Original memory protocols and stress grades are unchanged."
+    },
+    {
+      "id": "principles-to-enactment",
+      "title": "Follow the six-step dependency from perspective and principles to pinned enactment",
+      "keywords": [
+        "principles",
+        "perspective",
+        "method",
+        "lineage",
+        "Fractal Flux",
+        "Critical Methodology",
+        "System A",
+        "System B",
+        "pruning",
+        "MPLPB",
+        "gates",
+        "Nabu"
+      ],
+      "guide": "docs/research/principles-to-enactment/README.md",
+      "contract": "docs/research/principles-to-enactment/account.json",
+      "evidence": "docs/research/principles-to-enactment/ledger.json",
+      "input": "docs/research/principles-to-enactment/index.html",
+      "kind": "author_dependency_account_with_retained_public_sources",
+      "commands": [
+        "python3 -B docs/research/principles-to-enactment/VERIFY.py"
+      ],
+      "scope": "Offline document/source identity and dependency checks only. Six steps, separate branches, exact source and tested-runtime pin roles. Unpinned editions and NOT_RUN gaps remain labeled. No new model call, native qualification or universal historical/physical claim."
     }
   ]
 }

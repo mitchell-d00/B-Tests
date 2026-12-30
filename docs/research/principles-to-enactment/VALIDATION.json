@@ -1,0 +1,29 @@
+{
+  "schema": "principles-to-enactment-validation-v1",
+  "scope": "Document and retained-source identity only; no new model or native qualification runs.",
+  "pdf": {
+    "pages": 16,
+    "renderer": "ReportLab",
+    "reading_edition": true,
+    "full_source_snapshots": "index.html and ledger.json"
+  },
+  "construction_events": [
+    {
+      "stage": "optional_pdf_export",
+      "outcome": "Initial Chromium attempts failed to create a headless profile or stalled; the task-owned process was stopped. No source, gate, contract or study grade changed. The retained PDF was generated with ReportLab."
+    }
+  ],
+  "checks": {
+    "closed_html_embedded_ledger": "MATCH: identical to ledger.json, no external active dependency",
+    "generated_documents": "MATCH: build.py --check",
+    "source_hashes": "MATCH: 22 retained snapshots, including 19 commit-pinned artifacts",
+    "api_index_regression_tests": "6 passed",
+    "public_link_http_head_checks": {
+      "reachable_200": 32,
+      "access_limited_403": 7,
+      "interpretation": "Access limits retained; no missing full-text edition reconstructed"
+    },
+    "pdf_visual_review": "Cover and page count checked; 16-page reading edition with source links and pins",
+    "extracted_zip": "PASS: standalone extraction verified offline; altered source rejected in a disposable copy."
+  }
+}

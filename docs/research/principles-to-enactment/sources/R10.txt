@@ -1,0 +1,283 @@
+Category: Specification / Architecture
+Subcategory: Knowledge Infrastructure / Constraint Rule
+Document ID: MPLPB-SEP-007
+Last Updated: 2026-07-10 v1
+Owner: Mitchell D. McPhetridge
+Summary: This paper extends the MPLPB "separate but allowed to chat" rule with a
+third, missing part: a domain-precedence rule. Two MPLPBs are permitted to
+interact, but on any given question the MPLPB whose declared scope owns that
+question overrides any out-of-scope MPLPB that also has something to say. A
+gardening MPLPB is overridden by a physics MPLPB on a physics question, and the
+reverse on a gardening question. Each MPLPB is a spoke; a routing hub — a
+"spinner" — sends each query to the spoke whose scope anchors it. Precedence is
+what makes "allowed to chat" safe rather than a slow slide into false merger.
+When to use this document:
+- Designing a multi-MPLPB program where instances cross-reference each other and
+  you need a rule for what happens when their answers conflict
+- Deciding which of several bounded knowledge domains has authority over a query
+- Onboarding a stateless AI session that must route a question to the correct
+  MPLPB rather than blending several
+Scope / Exclusions:
+- This is a routing and precedence rule between MPLPB instances. It does not
+  govern behavior inside a single MPLPB (see Externalized Continuity, mode
+  control) and it is not a truth-adjudication mechanism (see MPLPB v3, Question
+  A/B/C separation): precedence decides which spoke answers, not whether the
+  answer is correct.
+Related documents:
+- MPLPB v3 — Multi-Platform Linked Public Building for Stateless AI Continuity
+  (parent framework; separation, complete artifacts, falsifier discipline)
+- Separation with Permitted Interaction in MPLPB (the two-part rule this paper
+  extends to three parts)
+- Spinning v2 (the hub-and-graph reasoning loop the spinner metaphor comes from)
+- Externalized Continuity at Scale (hard_reality_mode — the priority-override
+  pattern this rule generalizes from safety-vs-narrative to domain-vs-domain)
+Back to: Main Index > Specification / Architecture Sub-Index
+
+---
+
+# Separate, Allowed to Chat, and Overridden by Scope
+
+## A Domain-Precedence Rule for Multi-MPLPB Programs
+
+Mitchell D. McPhetridge
+Independent Researcher
+July 2026 (v1)
+
+---
+
+## Abstract
+
+The prior rule for Multi-Platform Linked Public Building held that every MPLPB
+must be separate but allowed to chat: bounded by explicit scope, yet permitted
+to reference other instances through typed cross-links. That rule prevents two
+failure modes — monolithic collapse and total isolation — but it leaves a third
+case unspecified: what happens when two permitted-to-chat MPLPBs both have
+something to say about the same question, and they disagree.
+
+This paper adds the missing part. On any given question, the MPLPB whose
+declared scope owns that question overrides any out-of-scope MPLPB that also
+speaks to it. A gardening MPLPB does not get a vote on a physics question that a
+physics MPLPB is in scope to answer, and a physics MPLPB does not get one on a
+gardening question. Each MPLPB is a spoke. A routing hub — a spinner — sends
+each query to the spoke whose scope anchors it, and that spoke's answer takes
+precedence. Chatting without precedence is not cross-pollination; it is the slow
+version of the false-merger failure mode the separation rule already warns
+against. Precedence is what makes permitted interaction safe.
+
+---
+
+## 1. The Gap in the Two-Part Rule
+
+The separation paper states the rule as two clauses:
+
+- **Separate:** each MPLPB is bounded by explicit scope, with its own Main Index,
+  terminology, and pruning criteria. It does not absorb material whose primary
+  purpose lies outside its declared domain.
+- **Allowed to chat:** instances may reference one another through controlled,
+  typed links, when the reference serves the receiving instance's constraints.
+
+Both clauses govern *structure* — what an MPLPB contains, and how it links out.
+Neither governs *conflict*. As long as two instances never disagree, two clauses
+are enough. But the moment a question sits near the boundary between two
+domains, both instances may answer, and the two answers may not agree. The
+two-part rule is silent on which one wins.
+
+Left unspecified, this silence resolves itself badly. Whichever instance was
+consulted first, or linked most promiscuously, or happened to phrase its answer
+most confidently, effectively wins by accident. That is exactly the
+false-merger failure mode from the separation paper (§4): documents
+cross-referenced so loosely that separation becomes nominal rather than
+operational. Two MPLPBs that always defer to whoever spoke last are not
+separate; they are one blurred instance wearing two names.
+
+---
+
+## 2. The Third Clause: Domain Precedence
+
+The rule, completed:
+
+**Every MPLPB must be separate, allowed to chat, and overridden within its own
+domain by the MPLPB that owns that domain.**
+
+Stated operationally: for any query Q, the MPLPB whose declared scope names Q as
+in-scope holds precedence over any other MPLPB that references, touches, or
+comments on Q from outside its own scope. The in-scope instance answers; the
+out-of-scope instance may contribute context through a typed link, but does not
+override the in-scope answer and is not permitted to substitute its own.
+
+- On a **physics** question, the physics MPLPB overrides the gardening MPLPB.
+- On a **gardening** question, the gardening MPLPB overrides the physics MPLPB.
+- Neither is "more authoritative" in general. Authority is **local to the
+  question**, decided by declared scope, not by size, age, confidence, or link
+  count.
+
+This is deliberately the same shape as the priority-override rule already
+established elsewhere in the corpus. In Externalized Continuity, hard_reality_mode
+overrides every other mode once safety-relevant content is detected — authority
+is assigned by a declared rule, not by whichever behavior was running when the
+conflict arose. Domain precedence generalizes that pattern from
+safety-vs-narrative to domain-vs-domain: the winner is fixed in advance by
+scope, so the system is never in the position of guessing which instance to
+believe after the fact.
+
+---
+
+## 3. Spokes and the Spinner
+
+The image that makes this concrete: each MPLPB is a **spoke**, and the router
+that sends a question to the right spoke is the **spinner** — the hub.
+
+A query enters at the hub. The hub does not answer from a blended pool of every
+MPLPB it can reach. It identifies which spoke's declared scope anchors the
+query, routes the query to that spoke, and returns that spoke's answer.
+Other spokes remain connected — they can still be reached by a typed link if the
+answering spoke needs context from them — but they do not get to answer over the
+top of the in-scope spoke.
+
+This is the MPLPB-level view of the same loop the Spinning paper specifies at
+the document level. There, a hub model takes a query, finds the nearest graph
+nodes by semantic anchor, and reasons over the retrieved material rather than
+from parametric memory. Here, the hub takes a query, finds the spoke whose scope
+anchors it, and answers from that spoke rather than from a merged blur of all of
+them. Same discipline, one level up: route to the owner, do not answer from the
+undifferentiated whole.
+
+The spinner is not a new piece of infrastructure. It is the Main Index of a
+multi-MPLPB program doing its declared routing job (MPLPB v3, §5) — with one
+added rule: when two spokes both reach for the same query, scope decides, and
+the out-of-scope spoke yields.
+
+---
+
+## 4. The Cross-Domain Case
+
+The hard case is a query that genuinely belongs to two domains at once — "how
+does soil temperature affect seed germination" is both a physics question and a
+gardening question, and neither spoke can claim clean ownership.
+
+The rule for this case is deliberately conservative: **the hub does not guess.**
+When no single spoke's declared scope cleanly owns the query, the hub does not
+silently pick one, and it does not blend the two into a merged answer. It
+declares the query out of scope for a clean override and asks the user to
+narrow it — "do you want the physics of heat transfer in soil, or the gardening
+guidance on when to sow?" — routing to whichever spoke the clarified query then
+names.
+
+This mirrors the routing rule already in the corpus: if uncertain where a
+request belongs, show the index and ask the user to clarify, rather than forcing
+a resolution (Externalized Continuity, §3.4). Asking is cheaper than an
+undetected wrong override. A hub that guesses on cross-domain questions will,
+over enough queries, reintroduce exactly the scope-bleed the separation rule
+exists to prevent — one spoke slowly accumulating authority over territory it
+was never scoped to own.
+
+The trade-off is explicit and accepted: this default prefers a clarifying
+question over a confident-but-possibly-wrong answer. A program that finds itself
+asking too often has learned something real — its scope declarations are drawn
+in the wrong place, and the fix is to redraw them, not to loosen precedence.
+
+---
+
+## 5. Failure Modes
+
+The two-part rule's failure modes still apply. Precedence adds three of its own.
+
+- **Override inversion.** An out-of-scope spoke answers over an in-scope one —
+  the gardening MPLPB fields a physics question the physics MPLPB was scoped to
+  own. Detected by checking, for a sample of answered queries, whether the
+  answering spoke's declared scope actually names the query. If not, precedence
+  was inverted.
+- **Silent cross-domain guess.** The hub resolves a genuinely two-domain query
+  by quietly picking a spoke instead of asking. Detected by logging which
+  queries were routed without a clarifying step and checking whether any of them
+  straddled two declared scopes. A straddling query that was answered without a
+  clarification is a silent guess.
+- **Precedence capture.** One spoke's scope declaration is written so broadly
+  that it claims precedence over questions that belong to others — the physics
+  MPLPB declares "all natural phenomena" and thereby swallows gardening. Detected
+  by the ordinary diagnostic pruning pass: if one instance wins precedence on
+  queries a reader would intuitively assign elsewhere, its scope is drawn too
+  wide and must be narrowed.
+
+Each of these is detectable by the same mechanism the rest of the corpus already
+uses — a periodic pass that checks whether the surviving, operating structure
+still matches the declared scopes — not by new tooling.
+
+---
+
+## 6. Falsifier
+
+Stated explicitly, per the standard the corpus sets for itself:
+
+**If a multi-MPLPB program applies this precedence rule and nevertheless
+produces cross-domain drift — one spoke accumulating authority over another's
+declared territory — under normal routing and reconstruction, then precedence as
+stated is insufficient.** The failure would show up concretely: over a logged
+run of queries, the answering spoke's declared scope fails to name the query it
+answered at a rate above chance, and the misrouted queries cluster into one
+spoke rather than scattering. That clustering is the signature of capture, and
+it would mean the rule needs tightening — either stricter scope declarations, a
+stricter cross-domain ask-threshold, or an explicit precedence table between
+named spokes rather than reliance on scope-matching alone.
+
+This test has not yet been run across a live multi-MPLPB program. It is logged
+here as the required first step before any stronger claim about precedence is
+made, following the same discipline MPLPB v3 applies to its own open tests
+(Step 7): an open test named honestly, not assumed to pass.
+
+---
+
+## 7. Relation to the Broader Program
+
+- **Separation with Permitted Interaction** gives the two-part rule (separate,
+  allowed to chat). This paper adds the third part (overridden by scope) that the
+  two-part rule needs the moment two instances disagree.
+- **MPLPB v3** supplies the complete-artifact discipline, the scope-declaration
+  requirement, and the diagnostic-pruning pass that this rule's failure modes are
+  detected by. Precedence adds nothing v3 does not already require of a
+  well-formed MPLPB — it only states what to do when two well-formed MPLPBs meet.
+- **Externalized Continuity** supplies the priority-override pattern
+  (hard_reality_mode) that domain precedence generalizes. The safety override and
+  the domain override are the same mechanism at different scopes: authority
+  assigned by declared rule, resolved before the conflict, not after.
+- **Spinning** supplies the hub-and-spoke reasoning loop. The spinner routing a
+  query to a spoke is the same move as Spinning's hub anchoring a query to the
+  nearest graph nodes — one level up, at the MPLPB granularity rather than the
+  document granularity.
+
+None of these requires the others to be individually useful. Together they
+describe one system: bounded public knowledge domains (MPLPB), permitted to
+interact but not to merge (separation), routed by scope with a fixed precedence
+rule (this paper), over a disciplined reasoning loop (Spinning, Externalized
+Continuity).
+
+---
+
+## 8. Conclusion
+
+The two-part rule kept MPLPBs separate and let them talk. It did not say what
+happens when they talk past each other. This paper closes that gap with one
+sentence: on any question, the spoke whose declared scope owns the question
+wins, and the out-of-scope spoke yields.
+
+That is a small addition, but it is the one that makes permitted interaction
+safe rather than corrosive. Without it, "allowed to chat" decays into the
+false-merger failure mode on a long enough timeline. With it, a program of many
+MPLPBs behaves like a spinner of many spokes: every question finds the one spoke
+built to answer it, the others stay in their lanes, and the boundary between
+domains is enforced by a declared rule rather than by whoever happened to speak
+first.
+
+---
+
+## Philosophical Note
+
+A specialist does not become less of a specialist by sharing a building with
+other specialists. What keeps a shared building from collapsing into a single
+confused voice is not silence between its occupants — it is a clear rule about
+who answers which question. Separation keeps the domains distinct. Permitted
+chat keeps them connected. Precedence keeps them honest: on your question, you
+lead; on mine, I do; and when it is truly both of ours, we stop and ask rather
+than pretend one of us already knew.
+
+— MDM

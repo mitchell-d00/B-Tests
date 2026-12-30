@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **303 Python test definitions** in **37 files**, **7826 repository files** and **66 archives** with **12797 listed member files**.
+Found **303 Python test definitions** in **37 files**, **7862 repository files** and **67 archives** with **12832 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -505,7 +505,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [docs/portable-workflows](../docs/portable-workflows) | 43 | 3 | [timeline/README.md](../docs/portable-workflows/timeline/README.md) |
 | [docs/portable-workflows-v3](../docs/portable-workflows-v3) | 7 | 0 |  |
 | [docs/portable-workflows-v4](../docs/portable-workflows-v4) | 32 | 6 | [evidence/RESULTS.json](../docs/portable-workflows-v4/evidence/RESULTS.json) |
-| [docs/research](../docs/research) | 86 | 0 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [the-package/README.md](../docs/research/the-package/README.md) · 1 more in JSON |
+| [docs/research](../docs/research) | 121 | 2 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [principles-to-enactment/README.md](../docs/research/principles-to-enactment/README.md) · 2 more in JSON |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
 | [evaluation/critical-bench-1](../evaluation/critical-bench-1) | 20 | 4 | [summary.json](../evaluation/critical-bench-1/summary.json) |
@@ -531,7 +531,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/witness-section19](../evaluation/witness-section19) | 101 | 27 | [RESULTS.md](../evaluation/witness-section19/RESULTS.md) · [live/README.md](../evaluation/witness-section19/live/README.md) · [live/REPORT.md](../evaluation/witness-section19/live/REPORT.md) · [research-archive/README.md](../evaluation/witness-section19/research-archive/README.md) · 2 more in JSON |
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
-| [handoff](../handoff) | 9 | 0 |  |
+| [handoff](../handoff) | 10 | 0 |  |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
 | [papers](../papers) | 94 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
 | [research](../research) | 29 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
@@ -609,6 +609,9 @@ Read the linked evidence for results and limitations. For example, search only W
 - [docs/portable-workflows/verify_package.py](../docs/portable-workflows/verify_package.py)
 - [docs/research/arc-2024-2026/verify.py](../docs/research/arc-2024-2026/verify.py)
 - [docs/research/native-growth-20261228/verify_publication.py](../docs/research/native-growth-20261228/verify_publication.py)
+- [docs/research/principles-to-enactment/VERIFY.py](../docs/research/principles-to-enactment/VERIFY.py)
+- [docs/research/principles-to-enactment/build.py](../docs/research/principles-to-enactment/build.py)
+- [docs/research/principles-to-enactment/build_pdf.py](../docs/research/principles-to-enactment/build_pdf.py)
 - [evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py](../evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py)
 - [evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_backend.py](../evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_backend.py)
 - [evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_export.py](../evaluation/full-workflows-2026-12-19/evidence/runtime/harness/fullsuite_export.py)

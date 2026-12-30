@@ -1,0 +1,299 @@
+RRU-C Runtime Specification
+
+(Recursion of Representation Under Constraint — Executable Form\Frame)
+Mitchell D McPhetridge 
+
+This specification defines when an RRU-C application is valid, running, or terminated.
+
+If these conditions are not satisfied, the invocation is non-operational and must be discarded.
+———
+Abstract
+
+Models are structured compressions produced by systems operating under constraints. When representation becomes recursive—models evaluating and revising models—two divergent dynamics appear: (i) narrative inflation, where coherence increases while discriminative bite collapses into self-sealing interpretation, and (ii) invariant convergence, where enforceable constraints prune alternatives and stable structures emerge. This paper proposes Recursion of Representation Under Constraint (RRU-C) as a minimal, cross-domain unit of epistemic analysis: stability, persistence, and apparent objectivity arise when recursive modeling survives independently specifiable, non-bypassable constraint pressure. The core loop is Generate → Constrain → Prune → Recurse, formalized via survivorship sets over candidate representations and a regime-relative notion of deductive collapse: a conclusion becomes "forced" when all surviving candidates imply it, and must lose that status when constraints are relaxed (reversibility). To prevent universal capture, the framework requires explicit falsifiers, named dominant constraints, scope tags, and kill conditions, and it rejects constraint retrofitting, auxiliary inflation, authority dependency, and replacement drift as termination events. The paper further hardens the thesis by extending constraint governance upstream to generation itself, bounding representational entropy growth and closing the loophole of cosmetic downstream pruning. Finally, it specifies a non-applicability boundary: in analytic, one-shot constraint regimes (e.g., closed-form convex solutions), RRU-C adds no explanatory lift and must be treated as decorative.  
+
+⸻
+
+0. Preconditions (Admissibility)
+
+An RRU-C invocation is admissible only if:
+	1.	Host Field Declared
+	•	Domain is explicitly named.
+	•	Cash-out primitives are identified.
+	•	If no host-field mapping exists → tag as non-operational.
+	2.	Constraint Set Declared
+	•	C = {C₁ … Cₙ} explicitly listed.
+	•	Each constraint independently specifiable.
+	•	Dominance ordering stated if non-flat.
+	3.	Generator Declared
+	•	G rules defined.
+	•	Must satisfy GCC1–GCC5 (constraint-admissible generation).
+
+Failure of any precondition → TERMINATE (invalid invocation).
+
+⸻
+
+1. Required Outputs (Non-Negotiable)
+
+An operational RRU-C application MUST output:
+	1.	Dominant Constraint(s)
+	•	Which Cᵢ currently governs under pressure?
+	•	Why (based on declared ordering)?
+	2.	Coupling Structure
+	•	How representations, constraints, and evaluation interact.
+	•	Minimal structural description (no narrative gloss).
+	3.	First Failure Mode
+	•	Earliest structural break under stress.
+	•	Named and specific.
+	4.	Explicit Falsifier
+	•	Concrete observable or formal condition that would invalidate the claim.
+	•	Must not require author interpretation.
+
+If any of the four outputs are missing → INVALID.
+
+⸻
+
+2. Forbidden Moves (Immediate Kill Conditions)
+
+The following moves terminate runtime instantly:
+	1.	Narrative Immunity
+	•	Reclassifying failure as "deeper complexity."
+	2.	Constraint Retrofitting
+	•	Altering C after survivorship is observed.
+	3.	Auxiliary Inflation
+	•	Adding structure solely to preserve a preferred outcome.
+	4.	Authority Dependency
+	•	"It works if interpreted correctly."
+	5.	Replacement Drift
+	•	RRU-C answering host-field questions without re-entry into host primitives.
+
+Any occurrence → TERMINATE (FM1–FM7 class).
+
+⸻
+
+3. Recursion Loop (Executable Core)
+
+At each iteration t:
+	1.	Generate candidates:
+B' = G_C(Bₜ)
+	2.	Apply constraints:
+Bₜ₊₁ = S(C)(B')
+	3.	Evaluate contraction:
+	•	Measure representational entropy proxy H(Bₜ).
+	•	Must show:
+H(Bₜ₊₁) ≤ H(Bₜ)
+under stable C
+(outside bounded exploration phases).
+
+If entropy expands under stable C → generator inflation → TERMINATE.
+
+⸻
+
+4. Stabilization Criterion
+
+An invariant exists only if:
+
+∃T such that
+S(C)(G_C(Bₜ)) = S(C)(G_C(Bₜ₊₁))
+for all t > T
+
+AND
+
+Removing dominant constraint C* breaks stabilization (reversibility).
+
+If invariance persists after constraint removal → aesthetic closure → INVALID.
+
+⸻
+
+5. Cross-Observer Test (Public Load)
+
+To claim regime-relative invariance:
+	1.	Independent operators apply same wrapper.
+	2.	Dominant constraints + falsifiers must converge.
+	3.	Hypothesis space must not expand under paraphrase or adversarial reframing.
+
+Observer divergence beyond threshold → no invariance claim allowed.
+
+⸻
+
+6. Decommission & Versioning Rule
+
+Every RRU-C construct must:
+	•	Be removable without collapsing unrelated constraint structures.
+	•	Have a version tag.
+	•	Be prunable if it fails load tests.
+
+No shrine behavior permitted.
+
+⸻
+
+7. Regrowth Test (Optional Hardening)
+
+Minimal seed set = {constraints, dominance order, falsifier grammar}.
+
+If independent reconstruction from seed fails to converge on same constraint geometry → seed invalid.
+
+⸻
+
+8. Straight-Line Boundary (Non-Applicability Clause)
+
+RRU-C is unnecessary when:
+	•	Solution is analytic/closed-form.
+	•	Constraint projection is one-shot.
+	•	No generator entropy expansion exists.
+	•	No meta-layer revision occurs.
+
+If invoked in such domains → decorative → TERMINATE.
+
+⸻
+
+9. Valid Runtime Declaration
+
+An RRU-C application is valid only if:
+	•	Preconditions satisfied.
+	•	Required outputs produced.
+	•	No forbidden moves triggered.
+	•	Contraction or bounded entropy demonstrated.
+	•	Falsifier named.
+	•	Reversibility test passes.
+
+Otherwise, it is narrative.
+
+⸻
+
+One-Sentence Core
+
+Stable invariants arise only when constraint-governed generation and projection reduce representational possibility space under recursion, with explicit falsifiers and kill conditions.
+
+⸻
+Appendix X — RRU-C Runtime Invocation (Worked Example): MPLPB
+
+Purpose. This appendix supplies a single operational invocation of RRU-C (Recursion of Representation Under Constraint) in a specific host field, satisfying the Runtime Specification's admissibility + required-output conditions, without altering the core thesis of the main paper.
+
+X.0 Host Field Declaration (Admissibility)
+
+Host field: Public semantic stabilization via multi-platform linked publication (MPLPB): externalized recursion into a publicly accessible semantic environment where retrieval + translation + drift impose constraint pressure.  
+
+Cash-out primitives (host-field terms):
+	1.	Artifacts: posts/papers/threads/notes/code/abstracts published publicly.
+	2.	Graph structure: cross-links among artifacts (a navigable citation graph).
+	3.	Retrieval: human search + platform search + model-mediated retrieval/summarization returning artifacts to agents.
+	4.	Translation: survival across format changes (essay ↔ thread ↔ math ↔ spec).
+	5.	Drift: time-indexed mismatch between earlier artifacts and current claims.
+	6.	Observer outputs: independent summaries/mappings produced by different readers/systems.
+	7.	Convergence metrics: inter-rater agreement on constraints/operators/failure modes.
+	8.	Revision trace: public edit/version behavior (supersession tags, changelogs).
+
+If a claim in this appendix cannot be stated in these primitives, it is tagged non-operational.
+
+⸻
+
+X.1 Constraint Set Declaration (C) + Independence
+
+Let C = {C1…C5} be the constraint set governing MPLPB:
+	•	C1 Consistency constraint: contradictions across linked artifacts fracture the field and destabilize retrieval.  
+	•	C2 Cross-platform translation constraint: ideas must survive representation changes (format shifts); weak ideas die when moved.  
+	•	C3 Retrieval constraint: the field returns what it contains; flooding/noise degrades reliability and amplifies error.  
+	•	C4 Time-drift constraint: earlier artifacts become liabilities unless updated/superseded; the field evolves.  
+	•	C5 Interpretive elasticity constraint: if terms stretch to fit anything, discriminative bite collapses (universal capture risk).  
+
+Independence condition. Each Ci is independently specifiable because it can be stated without reference to which artifacts survive, and it can eliminate candidates pre-commitment (e.g., contradictions, translation failures, drift failures). This matches the independence discipline in the main RRU-C paper.
+
+Dominance ordering (when in conflict). In MPLPB, dominance is context-dependent, but the default priority is:
+
+C5 (anti-elasticity) ≻ C1 (consistency) ≻ C2 (translation) ≻ C3 (retrieval quality) ≻ C4 (drift/time).
+
+Rationale: if elasticity isn't controlled, the system becomes self-sealing regardless of surface consistency or retrieval. (This is MPLPB's "semantic attractor paradox.")
+
+⸻
+
+X.2 Generator Declaration (G) + Constraint-Admissible Generation
+
+Generator G (artifact production + linking):
+
+At each iteration t, the system generates candidate updates and new artifacts:
+	•	G1 Publish: produce a new artifact (paper/post/thread/spec) expressing a claim or operator.
+	•	G2 Link: bind the artifact into the graph via citations/links to prior artifacts.
+	•	G3 Translate: restate the same claim in a different format (prose ↔ math ↔ code/spec) to test survival under C2.
+	•	G4 Revision: issue a public update or supersession tag when C1/C4 is violated.
+	•	G5 Negative control runs: apply the same linking/retrieval procedure to unrelated corpora (to test if stability is mere saturation).
+
+Generator admissibility (GCC-aligned):
+	•	G is constraint-shaped, not just post-filtered: translation tests (C2), anti-elasticity tagging (C5), and revision triggers (C1/C4) are part of generation, not optional commentary.
+
+⸻
+
+X.3 Coupling Structure (Required Output)
+
+MPLPB's core coupling:
+
+Increasing coherence makes belief easier; easier belief reduces falsification pressure; reduced falsification makes the field self-sealing.
+
+This is the semantic attractor paradox: stabilization can produce epistemic rigor or narrative immunity depending on whether falsifiers remain active constraints.
+
+Coupling schematic (host-field form):
+
+Artifacts → Links → Retrieval returns structure → perceived coherence ↑ → falsifier pressure ↓ (unless enforced) → self-sealing risk ↑
+
+⸻
+
+X.4 First Failure Mode (Required Output)
+
+FM2 Semantic self-sealing is the earliest structural break: critique is interpreted as misunderstanding and the graph becomes immune to loss.
+
+Close seconds (often downstream):
+	•	FM1 Universal capture (everything translated into the framework)
+	•	FM3 Authority drift (author becomes final interpreter)  
+
+⸻
+
+X.5 Explicit Falsifiers (Required Output)
+
+MPLPB supplies multiple falsifier classes in host-field terms:
+
+Falsifier A — Inter-rater convergence failure
+Independent observers/systems do not converge on the same dominant constraints, operator mappings, and failure modes when using only the public artifacts. High divergence ⇒ "field" is interpretive, not stable.  
+
+Falsifier B — Negative control parity
+If similarly cross-linked unrelated corpora (or random anchors) produce comparable "invariance," then stability is explained by saturation/indexing, not constraint-stable recursion.  
+
+Falsifier C — No predictive advantage
+Applying MPLPB yields no measurable improvement in forecasting, bottleneck detection, or surprise reduction versus baseline methods.  
+
+Falsifier D — Time drift fragmentation
+Retrieval outputs fragment rapidly over time (unpredictably) despite active revision protocols; the supposed attractor does not stabilize.  
+
+These falsifiers satisfy the runtime requirement: observable without author interpretation, stated in host-field primitives.
+
+⸻
+
+X.6 Forbidden Moves (Kill Conditions)
+
+The invocation terminates if any of the following occur (runtime-aligned):
+	•	Narrative immunity: failures reframed as "deeper complexity."
+	•	Constraint retrofitting: changing Ci post hoc to protect preferred outcomes.
+	•	Auxiliary inflation: adding structure solely to preserve coherence.
+	•	Authority dependency: "it works if interpreted correctly."
+	•	Replacement drift: MPLPB/RRU-C vocabulary answers host-field questions without re-entry into the primitives.
+
+⸻
+
+X.7 Runtime Loop (Executable Core Form)
+
+Let Bt be the current set of active artifacts/claims.
+	1.	Generate: B' = G_C(B_t) via publish/link/translate/revise/negative-controls.
+	2.	Constrain: B_{t+1} = S(C)(B') where contradictions, translation failures, drift failures, and elasticity violations are pruned or tagged for revision.
+	3.	Contraction check: under stable C, hypothesis space must not expand via interpretive elasticity; if it does → terminate as inflation.
+
+⸻
+
+X.8 Stabilization + Reversibility
+
+Stabilization criterion: independent observers repeatedly recover the same constraint geometry (dominant constraints + coupling + falsifiers) from the public artifact graph, and paraphrase/adversarial reframing does not expand hypothesis space.
+
+Reversibility check: if key constraints are removed (especially C5 anti-elasticity + explicit falsifier commitment), the "invariance" should degrade into coherence-only narrative inflation (self-sealing). If invariance persists with constraints removed, it was aesthetic closure, not constraint pruning.
+
+⸻
+
+X.9 Decommission & Versioning
+
+Artifacts must be supersedable, version-tagged, and publicly revisable; decommissioning must not collapse unrelated constraints (no shrine behavior). This matches MPLPB's emphasis on revision trace and guardrails as active constraints.
