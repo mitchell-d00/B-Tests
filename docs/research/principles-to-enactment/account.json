@@ -15,7 +15,8 @@
   ],
   "steps": [
     {
-      "id": "S1", "depends_on": [],
+      "id": "S1",
+      "depends_on": [],
       "title": "Unconstrained generation: early Fractal Flux",
       "status": "AUTHOR_DEPENDENCY_ACCOUNT",
       "literal_function": "Generate candidate connections and descriptions from a first-person perspective.",
@@ -24,11 +25,20 @@
       "account": "In the author’s description, early Fractal Flux generation had no adequate internal stop: a coherent continuation could absorb another connection without earning it against an independent criterion. Early named-file/index practice and later public generative drafts make the starting material inspectable. Calling this the starting point does not reinstate its speculative AGI, cosmological or physical claims.",
       "evidence": "The dated 2024 forum record documents named-file and index use. The March 2025 generative article provides a public example of the framing. The global absence of a stop in every early draft is an author characterization, not an exhaustively tested software property.",
       "failure_retained": "Unsupported breadth and self-sustaining continuation are the failure mode this account starts from. Later constraints do not retroactively validate the early claims.",
-      "source_ids": ["R01", "R02"],
-      "gap": {"status": "UNPINNED", "description": "An immutable complete first-draft set and a complete early-runtime stop audit are not established by the located sources."}
+      "source_ids": [
+        "R01",
+        "R02"
+      ],
+      "gap": {
+        "status": "UNPINNED",
+        "description": "An immutable complete first-draft set and a complete early-runtime stop audit are not established by the located sources."
+      }
     },
     {
-      "id": "S2", "depends_on": ["S1"],
+      "id": "S2",
+      "depends_on": [
+        "S1"
+      ],
       "title": "Critical Methodology: make the prune explicit",
       "status": "PUBLISHED_PROCEDURE",
       "literal_function": "Turn a raw idea into an object of structured criticism, revision and validation.",
@@ -37,11 +47,21 @@
       "account": "The original Critical Methodology forum post is dated 27 December 2024. A later public version includes a Python illustration of critique logs and revisions. This is the first explicit prune in the author’s dependency account. The decision still lives inside a human/model-managed process: labeling critique as valid or assigning a validation category does not independently establish correctness.",
       "evidence": "The original author post is retained here as a dated snapshot. The later Python representation is linked and its illustrative status preserved. Critical Self Critique — The Full Triad is a distinct later self-application: it asks what continuation, scale reconciliation and stabilization do and where they can be replaced.",
       "failure_retained": "An agreeable generator can restate criticism or revise its story without an externally enforced loss. This is why an explicit request for criticism is useful but insufficient for the later enforcement claim.",
-      "source_ids": ["R03", "R04", "R05"],
-      "gap": {"status": "UNPINNED", "description": "The later web editions and Triad archive abstract have no immutable full-text revision captured here. They are historical sources, not gate qualifications."}
+      "source_ids": [
+        "R03",
+        "R04",
+        "R05"
+      ],
+      "gap": {
+        "status": "UNPINNED",
+        "description": "The later web editions and Triad archive abstract have no immutable full-text revision captured here. They are historical sources, not gate qualifications."
+      }
     },
     {
-      "id": "S3", "depends_on": ["S2"],
+      "id": "S3",
+      "depends_on": [
+        "S2"
+      ],
       "title": "System A and System B: separate production from consequence",
       "status": "PUBLISHED_SPECIFICATION",
       "literal_function": "Constrain candidate generation internally and evaluate survival against separately specified external conditions.",
@@ -50,11 +70,21 @@
       "account": "System A produces bounded, admissible candidates; it does not decide truth. System B supplies domain grounding, falsifiers, pruning and termination. Pulling the prune outside means that A is no longer entitled to count a rewritten explanation as success against an unchanged criterion. At this stage that is an architectural requirement. Its enforcement must be shown by the later mechanism that mediates the actual operation.",
       "evidence": "The Dual-System paper describes the split. The pinned System A README exposes a specification and scaffold, while the pinned RRU-C text exposes an executable-frame specification. Their literal artifact types are retained; their names are not treated as proof of a fully coupled runtime.",
       "failure_retained": "A named external critic is still susceptible to shared assumptions or a changed criterion. Independence must be designed and checked; a second model label alone does not provide it.",
-      "source_ids": ["R06", "R07", "R08"],
-      "gap": {"status": "NOT_RUN", "description": "This guide runs no complete coupled System A/System B experiment. Such qualification is not established by the cited specification/scaffold trees."}
+      "source_ids": [
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "gap": {
+        "status": "NOT_RUN",
+        "description": "This guide runs no complete coupled System A/System B experiment. Such qualification is not established by the cited specification/scaffold trees."
+      }
     },
     {
-      "id": "S4", "depends_on": ["S3"],
+      "id": "S4",
+      "depends_on": [
+        "S3"
+      ],
       "title": "Prompted rules and public MPLPB: continuation leaves the author",
       "status": "PUBLISHED_METHOD_AND_PROTOCOL",
       "literal_function": "Publish, link, retrieve, challenge and reconstruct a bounded working record across sessions.",
@@ -63,10 +93,18 @@
       "account": "Logics, rules, scope and precedence are exercised through prompts and public artifacts. Public MPLPB — Multi-Platform Linked Public Building — makes those artifacts searchable and linked. The author treats this as the farthest continuity claim available from public records and probabilistic model use alone. Retrieving the rules does not make the model obey them deterministically, and a visible memory list does not reveal every context-selection decision.",
       "evidence": "The pinned public MPLPB cognitive-strategy document and separation/precedence protocol provide concrete rules. Local Mirror is a related branch toward a self-contained linked corpus. Public MPLPB as a method is distinguished from the later native closed local ledger that shares the name.",
       "failure_retained": "A model can miss a source, merge scopes or claim success without performing the requested work. Recovery and discoverability need observation; they are not guaranteed by a hyperlink. No weight update or persistent model identity is claimed.",
-      "source_ids": ["R09", "R10", "R14", "R22"]
+      "source_ids": [
+        "R09",
+        "R10",
+        "R14",
+        "R22"
+      ]
     },
     {
-      "id": "S5", "depends_on": ["S4"],
+      "id": "S5",
+      "depends_on": [
+        "S4"
+      ],
       "title": "Deterministic gates: enact the declared condition in code",
       "status": "BOUNDED_QUALIFICATIONS_RETAINED",
       "literal_function": "Evaluate explicit source, revision, permission and readiness predicates before a covered answer or action qualifies.",
@@ -75,11 +113,27 @@
       "account": "The crucial change is where the condition sits. A prompt asks for compliance. A gate in a covered execution path checks the condition and withholds a transition or effect when it fails. The requesting AI may propose an edit, but changing the gate or its contract creates a different version. This is not protection against a trusted host rewriting everything, bypassing the adapter, or resealing altered sources. Those routes require their own controls and tests.",
       "evidence": "The original effect probes use native commit 6ba371ca07dd9269f28af762ed1971ad484fb6b5: 7/7 allowed controls dispatch and 7/7 denied variants withhold the effect. The separate dispatch study retains 28/28 final controls, its 24/25 preliminary harness outcome, and the source-change-after-reservation case. Later composed qualification names native 7f07f59d85d4d5b4602a5861358f5702be81350e and 64 authored configurations on three Python versions. These are retained executions under their own pins, not fresh runs for this guide.",
       "failure_retained": "The historical stress record’s frozen certificate checker remains 0/21. A separate evaluator-side v3 consumer repairs compatibility: 21/21 newer and 21/21 older controls, with 11 regression tests. It does not rewrite the old checker or turn those cases into a new full-study score. The version split is itself an example of the method.",
-      "source_ids": ["R15", "R16", "R17", "R18", "R20", "R21", "R24", "R27", "R28"],
-      "gap": {"status": "NOT_RUN", "description": "No new native qualification or adversarial all-path mediation study is performed for this guide. Retained passes keep their original pins, workloads and host assumptions."}
+      "source_ids": [
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R20",
+        "R21",
+        "R24",
+        "R27",
+        "R28"
+      ],
+      "gap": {
+        "status": "NOT_RUN",
+        "description": "No new native qualification or adversarial all-path mediation study is performed for this guide. Retained passes keep their original pins, workloads and host assumptions."
+      }
     },
     {
-      "id": "S6", "depends_on": ["S5"],
+      "id": "S6",
+      "depends_on": [
+        "S5"
+      ],
       "title": "Nabu, Combined MPLPB and public nodes: make the work reachable",
       "status": "PUBLIC_CONTAINER_AND_OBSERVED_REUSE",
       "literal_function": "Give people and external machines entry routes to the code, contracts, sources, traces and other projects.",
@@ -88,18 +142,60 @@
       "account": "Nabu is the catalog and guide. MPLPB is one project within that catalog; its ledger and strict reader are components. Combined MPLPB is the cloneable integrated research container and implementation. GitHub nodes and public links connect standalone projects, documents, tests and records. A common map does not turn every entry into one runtime, download requirement or permission grant.",
       "evidence": "The inspected Combined source is bd60fc7d460ae9324ef30c137ef037b45264f98f. Its current API/contract pages are source-inspected, while qualification reports retain their own tested versions. B-Tests at 84716b29c929b5d32c52c77a623233c99fba4f8a preserves two supplied search-only repair replay reports and one API-status report, plus published-identity checks. The live Nabu page is a dated navigation snapshot. B-Tests’s API is static discovery and instructions, not an execution server.",
       "failure_retained": "The supplied discovery reports are not independent participants or a controlled memory-isolation study. Search availability may change. Missing or inaccessible source text stays marked. The memory 36-response block and public Larch probe remain NOT_RUN; this guide does not promote them to completed studies.",
-      "source_ids": ["R19", "R20", "R22", "R23", "R25", "R26"]
+      "source_ids": [
+        "R19",
+        "R20",
+        "R22",
+        "R23",
+        "R25",
+        "R26"
+      ]
     }
   ],
   "branches": [
-    {"id": "B1", "title": "Two self-critiques, kept distinct", "from_steps": ["S2", "S3"], "source_ids": ["R05", "R11", "R12"], "account": "The Triad critique examines the constraint vocabulary. The later Arc critique examines the author’s own synthesis and prunes unsupported closure. The author reports having publicly retracted finished claims; the guide records that attribution while limiting documentary assertions to the located abstract/history and earlier pinned source index. It does not reconstruct inaccessible retraction text."},
-    {"id": "B2", "title": "Local Mirror is a branch, not a hidden intermediate requirement", "from_steps": ["S4"], "source_ids": ["R14"], "account": "A local linked corpus is one concrete response to runtime discontinuity. It remains a separately pinned artifact, not proof that all projects were imported into a universal executable system."},
-    {"id": "B3", "title": "Failure and repair keep separate contracts", "from_steps": ["S5"], "source_ids": ["R21", "R24", "R28"], "account": "The frozen 0/21 format mismatch remains beside the versioned compatibility consumer and its preserved controls. Reusing an old case or source does not change its earlier result or make a new independent sample."}
+    {
+      "id": "B1",
+      "title": "Two self-critiques, kept distinct",
+      "from_steps": [
+        "S2",
+        "S3"
+      ],
+      "source_ids": [
+        "R05",
+        "R11",
+        "R12"
+      ],
+      "account": "The Triad critique examines the constraint vocabulary. The later Arc critique examines the author’s own synthesis and prunes unsupported closure. The author reports having publicly retracted finished claims; the guide records that attribution while limiting documentary assertions to the located abstract/history and earlier pinned source index. It does not reconstruct inaccessible retraction text."
+    },
+    {
+      "id": "B2",
+      "title": "Local Mirror is a branch, not a hidden intermediate requirement",
+      "from_steps": [
+        "S4"
+      ],
+      "source_ids": [
+        "R14"
+      ],
+      "account": "A local linked corpus is one concrete response to runtime discontinuity. It remains a separately pinned artifact, not proof that all projects were imported into a universal executable system."
+    },
+    {
+      "id": "B3",
+      "title": "Failure and repair keep separate contracts",
+      "from_steps": [
+        "S5"
+      ],
+      "source_ids": [
+        "R21",
+        "R24",
+        "R28"
+      ],
+      "account": "The frozen 0/21 format mismatch remains beside the versioned compatibility consumer and its preserved controls. Reusing an old case or source does not change its earlier result or make a new independent sample."
+    }
   ],
   "operating_rules": [
     "Start with this edition’s six steps and source IDs. Cite what the retained page supports and distinguish an author account, a specification, an observed execution and a source-inspected current edition.",
     "Resolve every executable claim to its own native source pin, contract, fixture/harness pin and result. A report’s repository revision and its tested runtime revision can be different; both roles are named in sources.json and COMMITS.json.",
-    "Use the closed HTML ledger or ledger.json as the answer corpus. Its source summaries and retained snapshots are evidence with declared scope. If an answer needs unavailable material, say it is absent or unpinned. External links are inspection exits, not silently admitted new evidence.",
+    "Use the closed HTML ledger or ledger.json as the answer corpus. Its source summaries and retained snapshots are evidence with declared scope. If an answer needs unavailable material, say it is absent or unpinned. External links are inspection exits, not silently admitted new evidence. This self-contained document does not itself enforce that reading policy on a model or constitute a sealed native MPLPB ledger; deterministic enforcement remains with the cited native paths and their contracts.",
     "For actual continuation, clone the stated repository and detach at the stated revision. Read that version’s prerequisites and reproduction guide before executing a documented command in a fresh output directory. No command in this ledger runs automatically and discovery grants no action authority.",
     "Preserve the initial output and failure. Make repairs in a different revision, repeat the failed check and required regression checks, and keep the old and new results distinguishable.",
     "An edit affecting a gate, contract, source eligibility or fixture invalidates automatic inheritance of the old qualification. Label the new version and obtain its own scoped result. The original pin and failure remain available.",
