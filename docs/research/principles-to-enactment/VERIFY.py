@@ -31,6 +31,9 @@ def main():
     for branch in ledger['branches']:
         assert set(branch['source_ids'])<=set(sources)
         assert set(branch['from_steps'])<=seen
+    assert [layer['id'] for layer in ledger['safeguards']]==['L1','L2','L3']
+    for layer in ledger['safeguards']:
+        assert set(layer['source_ids'])<=set(sources)
     pinned=0;snapshots=0
     for source in sources.values():
         if 'commit' in source:

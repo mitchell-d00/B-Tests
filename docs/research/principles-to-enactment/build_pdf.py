@@ -59,6 +59,14 @@ def main():
         p(branch['title'],'Heading2');p(branch['account']);refs(branch['source_ids'])
     p('Dates and claim roles','Heading2')
     for text in a['date_notes']:p(text)
+    story.append(PageBreak());p('Three responsibilities around a covered change','Heading1')
+    p(a['safeguard_scope'])
+    for layer in a['safeguards']:
+        p(layer['id']+' — '+layer['title'],'Heading2');p(layer['literal_function'])
+        p('Authority: '+layer['authority']);p(layer['account'])
+        for key in ['versions','failure_retained']:
+            if key in layer:p(layer[key])
+        refs(layer['source_ids'])
     story.append(PageBreak());p('Use it without the author present','Heading1')
     for i,text in enumerate(a['operating_rules'],1):p(str(i)+'. '+text)
     p('Offline packet check: python3 -B VERIFY.py. This checks document/source identity and dependency structure; it runs no model or native qualification.')

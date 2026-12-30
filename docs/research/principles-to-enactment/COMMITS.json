@@ -80,10 +80,41 @@
       "source_ids": [
         "R19",
         "R20",
-        "R27"
+        "R27",
+        "R32",
+        "R33"
       ],
       "role": "Retained source edition; see each source for qualification scope.",
       "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tree/bd60fc7d460ae9324ef30c137ef037b45264f98f"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a",
+      "source_ids": [
+        "R29",
+        "R30",
+        "R31"
+      ],
+      "role": "Retained source edition; see each source for qualification scope.",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tree/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "0aba797739ec4787cd677397036bc1d27581c529",
+      "source_ids": [
+        "R34"
+      ],
+      "role": "Retained source edition; see each source for qualification scope.",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tree/0aba797739ec4787cd677397036bc1d27581c529"
+    },
+    {
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "bf28d1dd68e4ce85bb92f768b13ad011b1715855",
+      "source_ids": [
+        "R35"
+      ],
+      "role": "Retained source edition; see each source for qualification scope.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/tree/bf28d1dd68e4ce85bb92f768b13ad011b1715855"
     }
   ],
   "tested_runtime_editions": [
@@ -111,6 +142,32 @@
         "R21",
         "R28"
       ]
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a",
+      "contract_sources": [
+        "R29"
+      ],
+      "implementation_sources": [
+        "R30",
+        "R31"
+      ],
+      "result_sources": [
+        "R32"
+      ],
+      "scope": "Original lab and competing-writer follow-up; in-memory reservation."
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "0aba797739ec4787cd677397036bc1d27581c529",
+      "implementation_sources": [
+        "R34"
+      ],
+      "result_sources": [
+        "R33"
+      ],
+      "scope": "Separate lab reservation/restart candidate; not production dispatch."
     }
   ]
 }

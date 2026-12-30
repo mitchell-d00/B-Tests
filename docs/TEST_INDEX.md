@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **303 Python test definitions** in **37 files**, **7862 repository files** and **67 archives** with **12832 listed member files**.
+Found **303 Python test definitions** in **37 files**, **7869 repository files** and **67 archives** with **12839 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -505,7 +505,7 @@ Read the linked evidence for results and limitations. For example, search only W
 | [docs/portable-workflows](../docs/portable-workflows) | 43 | 3 | [timeline/README.md](../docs/portable-workflows/timeline/README.md) |
 | [docs/portable-workflows-v3](../docs/portable-workflows-v3) | 7 | 0 |  |
 | [docs/portable-workflows-v4](../docs/portable-workflows-v4) | 32 | 6 | [evidence/RESULTS.json](../docs/portable-workflows-v4/evidence/RESULTS.json) |
-| [docs/research](../docs/research) | 121 | 2 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [principles-to-enactment/README.md](../docs/research/principles-to-enactment/README.md) · 2 more in JSON |
+| [docs/research](../docs/research) | 128 | 2 | [arc-2024-2026/README.md](../docs/research/arc-2024-2026/README.md) · [evidence-consolidation/README.md](../docs/research/evidence-consolidation/README.md) · [native-growth-20261228/README.md](../docs/research/native-growth-20261228/README.md) · [principles-to-enactment/README.md](../docs/research/principles-to-enactment/README.md) · 2 more in JSON |
 | [evaluation](../evaluation) | 10 | 6 | [findings-index.json](../evaluation/findings-index.json) |
 | [evaluation/agent-pilot-1](../evaluation/agent-pilot-1) | 3 | 1 | [summary.json](../evaluation/agent-pilot-1/summary.json) |
 | [evaluation/critical-bench-1](../evaluation/critical-bench-1) | 20 | 4 | [summary.json](../evaluation/critical-bench-1/summary.json) |

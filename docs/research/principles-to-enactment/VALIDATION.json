@@ -2,7 +2,7 @@
   "schema": "principles-to-enactment-validation-v1",
   "scope": "Document and retained-source identity only; no new model or native qualification runs.",
   "pdf": {
-    "pages": 16,
+    "pages": 20,
     "renderer": "ReportLab",
     "reading_edition": true,
     "full_source_snapshots": "index.html and ledger.json"
@@ -16,14 +16,14 @@
   "checks": {
     "closed_html_embedded_ledger": "MATCH: identical to ledger.json, no external active dependency",
     "generated_documents": "MATCH: build.py --check",
-    "source_hashes": "MATCH: 22 retained snapshots, including 19 commit-pinned artifacts",
+    "source_hashes": "MATCH: 29 retained snapshots, including 26 commit-pinned artifacts",
     "api_index_regression_tests": "6 passed",
     "public_link_http_head_checks": {
-      "reachable_200": 32,
-      "access_limited_403": 7,
+      "reachable_200": 39,
+      "access_limited_403": 8,
       "interpretation": "Access limits retained; no missing full-text edition reconstructed"
     },
-    "pdf_visual_review": "Cover and page count checked; 16-page reading edition with source links and pins",
+    "pdf_visual_review": "Cover, gate section and final source page inspected; added three-layer section checked by PDF readback. 20-page final reading edition.",
     "extracted_zip": "PASS: standalone extraction verified offline; altered source rejected in a disposable copy."
   }
 }

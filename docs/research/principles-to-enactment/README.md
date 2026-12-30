@@ -123,11 +123,11 @@ Status: `BOUNDED_QUALIFICATIONS_RETAINED`. Depends on: S4.
 
 The crucial change is where the condition sits. A prompt asks for compliance. A gate in a covered execution path checks the condition and withholds a transition or effect when it fails. The requesting AI may propose an edit, but changing the gate or its contract creates a different version. This is not protection against a trusted host rewriting everything, bypassing the adapter, or resealing altered sources. Those routes require their own controls and tests.
 
-**Public evidence:** The original effect probes use native commit 6ba371ca07dd9269f28af762ed1971ad484fb6b5: 7/7 allowed controls dispatch and 7/7 denied variants withhold the effect. The separate dispatch study retains 28/28 final controls, its 24/25 preliminary harness outcome, and the source-change-after-reservation case. Later composed qualification names native 7f07f59d85d4d5b4602a5861358f5702be81350e and 64 authored configurations on three Python versions. These are retained executions under their own pins, not fresh runs for this guide.
+**Public evidence:** The original effect probes use native commit 6ba371ca07dd9269f28af762ed1971ad484fb6b5: 7/7 allowed controls dispatch and 7/7 denied variants withhold the effect. The separate dispatch study retains 28/28 final controls, its 24/25 preliminary harness outcome, and the source-change-after-reservation case. Later composed qualification names native 7f07f59d85d4d5b4602a5861358f5702be81350e and 64 authored configurations on three Python versions. These are retained executions under their own pins, not fresh runs for this guide. A separate bounded GitEffect laboratory controller connects admitted workflow decisions to a disposable Git ref update; its original, competing-writer and restart results have distinct source pins (R29–R34).
 
 **Failure kept beside this step:** The historical stress record’s frozen certificate checker remains 0/21. A separate evaluator-side v3 consumer repairs compatibility: 21/21 newer and 21/21 older controls, with 11 regression tests. It does not rewrite the old checker or turn those cases into a new full-study score. The version split is itself an example of the method.
 
-[R15: Executable gates — original reproduction record](#source-r15) · [R16: Gate implementation at the original tested runtime](#source-r16) · [R17: Dispatch enforcement — controls and retained preliminary miss](#source-r17) · [R18: Later composed native boundary qualification](#source-r18) · [R20: Specialist work API — contract and trust boundary at inspected source](#source-r20) · [R21: Retained bug and versioned certificate repair](#source-r21) · [R24: Historical stress failure and coverage record](#source-r24) · [R27: Later provenance-gate contract at inspected source](#source-r27) · [R28: Retained certificate repair qualification](#source-r28)
+[R15: Executable gates — original reproduction record](#source-r15) · [R16: Gate implementation at the original tested runtime](#source-r16) · [R17: Dispatch enforcement — controls and retained preliminary miss](#source-r17) · [R18: Later composed native boundary qualification](#source-r18) · [R20: Specialist work API — contract and trust boundary at inspected source](#source-r20) · [R21: Retained bug and versioned certificate repair](#source-r21) · [R24: Historical stress failure and coverage record](#source-r24) · [R27: Later provenance-gate contract at inspected source](#source-r27) · [R28: Retained certificate repair qualification](#source-r28) · [R29: GitEffect lab — frozen admission and effect policy](#source-r29) · [R30: GitEffect lab — controller implementation](#source-r30) · [R31: GitEffect lab — actual CAS and independent readback](#source-r31) · [R32: GitEffect lab — original and competing-writer results](#source-r32) · [R33: GitEffect lab — separate restart and reservation qualification](#source-r33) · [R34: GitEffect restart candidate — reservation implementation](#source-r34)
 
 **NOT_RUN:** No new native qualification or adversarial all-path mediation study is performed for this guide. Retained passes keep their original pins, workloads and host assumptions.
 
@@ -168,6 +168,44 @@ A local linked corpus is one concrete response to runtime discontinuity. It rema
 The frozen 0/21 format mismatch remains beside the versioned compatibility consumer and its preserved controls. Reusing an old case or source does not change its earlier result or make a new independent sample.
 
 [R21: Retained bug and versioned certificate repair](#source-r21) · [R24: Historical stress failure and coverage record](#source-r24) · [R28: Retained certificate repair qualification](#source-r28)
+
+## Three responsibilities around a covered change
+
+These are three distinct responsibilities around a covered workflow, not three additional historical steps. Outside observation supplies criticism; checks qualify a version; GitEffect can mediate the selected Git effect. The retained GitEffect prototype is not selected by the public API or production release workflows. Direct Git, shell, hooks, hosted GitHub writes and other authorized writers remain outside it. This guide’s publication does not claim that its own push or merge, or every historical write, was routed through GitEffect. A full production three-layer composition is NOT_RUN in this account.
+
+### L1: Outside observation
+
+**Surface disagreement, missing evidence or a claim that escaped earlier scrutiny.**
+
+Authority: `ADVISORY_ONLY`.
+
+Outside models and reviewers can challenge a proposed change. Their observations do not issue a write capability or replace the maintainer’s authorization. Multiple model reports are not automatically independent evidence. The controller’s published schema treats advice as informational rather than a current applied report.
+
+[R35: Al, Betty and the Outside — human-directed roles](#source-r35) · [R29: GitEffect lab — frozen admission and effect policy](#source-r29)
+
+### L2: Deterministic predicates and regression
+
+**Check an admitted candidate against the unchanged contract and preservation requirements.**
+
+Authority: `QUALIFICATION_WITHIN_DECLARED_COVERAGE`.
+
+An authorized change must still satisfy its pinned checks to qualify. Preserve the first failure, repair separately, repeat the target check and run required regression checks. A passing result concerns that version and coverage; it does not authorize a write or guarantee that the specification catches every defect.
+
+[R15: Executable gates — original reproduction record](#source-r15) · [R17: Dispatch enforcement — controls and retained preliminary miss](#source-r17) · [R18: Later composed native boundary qualification](#source-r18) · [R21: Retained bug and versioned certificate repair](#source-r21)
+
+### L3: GitEffect: bounded Git admission and effect
+
+**Turn a selected, authorized workflow decision into a controlled local Git ref update and read back the result.**
+
+Authority: `BOUNDED_LAB_EXECUTOR`.
+
+The laboratory controller independently consumes trusted host state, rechecks the proposal, reserves the action/revision and invokes a fixed writer. Git’s expected-old-value compare-and-swap determines whether the ref update can occur. The harness separately reads the ref and marker instead of treating an allow verdict as proof of effect. If another writer has already advanced the ref, the stale controlled attempt fails and leaves the competing commit and marker intact; it does not roll the ref back to its earlier value. A content defect that satisfies a flawed contract can still pass: this is an additional deterministic admission boundary, not a correctness oracle.
+
+The original controller and competing-writer fixture are pinned at 32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a and have in-memory reservation. The separate restart/store candidate is pinned at 0aba797739ec4787cd677397036bc1d27581c529. Its six scenarios across 11 workers retain interruption as indeterminate and qualify only the tested local restart/contention conditions.
+
+The baseline restart could attempt an unretained duplicate again, although Git blocked a duplicate effect. The separate store candidate withheld tested duplicates before dispatch. Failed CAS and interrupted states remain visible. These results are not merged into one timeless guarantee.
+
+[R29: GitEffect lab — frozen admission and effect policy](#source-r29) · [R30: GitEffect lab — controller implementation](#source-r30) · [R31: GitEffect lab — actual CAS and independent readback](#source-r31) · [R32: GitEffect lab — original and competing-writer results](#source-r32) · [R33: GitEffect lab — separate restart and reservation qualification](#source-r33) · [R34: GitEffect restart candidate — reservation implementation](#source-r34)
 
 ## Use it without the author present
 
@@ -614,8 +652,117 @@ Pinned source: `mitchell-d00/B-Tests@84716b29c929b5d32c52c77a623233c99fba4f8a` �
 
 [Retained snapshot](sources/R28.json) · SHA-256 `b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd`.
 
+<a id="source-r29"></a>
+### R29. GitEffect lab — frozen admission and effect policy
+
+[Public original](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/POLICY.md)
+
+A trusted host supplies capabilities, grants, applied reports, receipts, custody and phase. Only a disposable local canary has an executor; merge/deploy/test actions are shadow decisions. Other writers, authentication and production dispatch remain outside this controller.
+
+Access/evidence: `PINNED_BYTES_FETCHED`.
+
+Pinned source: `mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages@32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a` · `evaluation/comparative-tests/workflow-controller/POLICY.md`.
+
+Qualification role: `TESTED_LAB_EDITION_REFERENCED_BY_R32`.
+
+[Retained snapshot](sources/R29.txt) · SHA-256 `cd184b96e6d404808c8d30194548f3558c5ddccbddf6de01a602d0cb3bbbab2e`.
+
+<a id="source-r30"></a>
+### R30. GitEffect lab — controller implementation
+
+[Public original](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/controller.mjs)
+
+Rechecks host state after the hook, reserves the action/revision in memory, and invokes the fixed canary writer. The proposal cannot supply arbitrary Git commands, paths or content.
+
+Access/evidence: `PINNED_BYTES_FETCHED`.
+
+Pinned source: `mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages@32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a` · `evaluation/comparative-tests/workflow-controller/controller.mjs`.
+
+Qualification role: `TESTED_LAB_EDITION_REFERENCED_BY_R32`.
+
+[Retained snapshot](sources/R30.txt) · SHA-256 `602cb56fcd37060f99d0649376c1d5cdc53576ae7581570f5e5b84bec3b8bead`.
+
+<a id="source-r31"></a>
+### R31. GitEffect lab — actual CAS and independent readback
+
+[Public original](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/replay.mjs)
+
+The fixture calls git update-ref with an expected old value, then separately reads the ref and marker. The competing writer advances the same canary ref between checks and the controlled attempt.
+
+Access/evidence: `PINNED_BYTES_FETCHED`.
+
+Pinned source: `mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages@32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a` · `evaluation/comparative-tests/workflow-controller/replay.mjs`.
+
+Qualification role: `TESTED_LAB_EDITION_REFERENCED_BY_R32`.
+
+[Retained snapshot](sources/R31.txt) · SHA-256 `5b30d6bf35356c541f4982f7088551d5cdd70b9d99b07bdd1d5d985b7c260e66`.
+
+<a id="source-r32"></a>
+### R32. GitEffect lab — original and competing-writer results
+
+[Public original](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/evaluation/comparative-tests/workflow-controller/README.md)
+
+Retains 40 original classified cases and two matched competing-writer scenarios. In the race the stale CAS fails and preserves the competing commit/marker; same-process duplicates attempt no write. Production dispatch is inactive and the controller is not selected by the public API or release workflows.
+
+Access/evidence: `PINNED_BYTES_FETCHED`.
+
+Pinned source: `mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages@bd60fc7d460ae9324ef30c137ef037b45264f98f` · `evaluation/comparative-tests/workflow-controller/README.md`.
+
+Tested native runtime: `32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a`.
+
+Qualification role: `RETAINED_LAB_EXECUTION_NOT_RERUN_FOR_THIS_GUIDE`.
+
+[Retained snapshot](sources/R32.txt) · SHA-256 `b2481aaf453cfdb949cc31101a5802f096da5245d67c2e5e4498a91aac126a11`.
+
+[Other public edition](https://www.academia.edu/182133125/From_Workflow_Decisions_to_Git_Effects_A_Bounded_Deterministic_Controller_for_MPLPB)
+
+<a id="source-r33"></a>
+### R33. GitEffect lab — separate restart and reservation qualification
+
+[Public original](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/evaluation/comparative-tests/workflow-controller/restart/README.md)
+
+Baseline restart could redispatch an unretained duplicate, although Git prevented a duplicate effect. The separate store candidate matched six scenarios across 11 workers: tested restart/contention duplicates are withheld, while interrupted states remain indeterminate. No automatic retry or inferred completion is allowed.
+
+Access/evidence: `PINNED_BYTES_FETCHED`.
+
+Pinned source: `mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages@bd60fc7d460ae9324ef30c137ef037b45264f98f` · `evaluation/comparative-tests/workflow-controller/restart/README.md`.
+
+Tested native runtime: `0aba797739ec4787cd677397036bc1d27581c529`.
+
+Qualification role: `SEPARATE_RETAINED_LAB_EXECUTION_NOT_RERUN_FOR_THIS_GUIDE`.
+
+[Retained snapshot](sources/R33.txt) · SHA-256 `cf3429a4c7a8c3e4f3547ee497515d009213d7eddc32ebf21761e37c6dda928c`.
+
+<a id="source-r34"></a>
+### R34. GitEffect restart candidate — reservation implementation
+
+[Public original](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/0aba797739ec4787cd677397036bc1d27581c529/evaluation/comparative-tests/workflow-controller/restart/reservation.mjs)
+
+Separate durable reservation/recovery candidate for the tested local filesystem. Its identity is distinct from the original in-memory controller; distributed locking, power-loss recovery and production dispatch are not established.
+
+Access/evidence: `PINNED_BYTES_FETCHED`.
+
+Pinned source: `mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages@0aba797739ec4787cd677397036bc1d27581c529` · `evaluation/comparative-tests/workflow-controller/restart/reservation.mjs`.
+
+Qualification role: `SEPARATE_TESTED_CANDIDATE_REFERENCED_BY_R33`.
+
+[Retained snapshot](sources/R34.txt) · SHA-256 `60f97d1f3315b6f25d0c953ed5a4df1ba4a997446f0922f902d3f98048aa2253`.
+
+<a id="source-r35"></a>
+### R35. Al, Betty and the Outside — human-directed roles
+
+[Public original](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/README.md)
+
+Implementation, review and outside exploration are separate roles in a human-directed workflow. The maintainer relays and authorizes work. A model observation or role name does not itself issue a write grant.
+
+Access/evidence: `PINNED_BYTES_FETCHED`.
+
+Pinned source: `mitchell-d00/Al-Betty-and-the-Outside@bf28d1dd68e4ce85bb92f768b13ad011b1715855` · `README.md`.
+
+[Retained snapshot](sources/R35.txt) · SHA-256 `019948d83f0af68018f6fc53467985179f7177a562c4b7e79e4509a2fce8ca8d`.
+
 ## Attribution and scope
 
-The author supplies the six-step dependency account and publication authorization. Codex/Al assisted with public-source search, inspection, drafting, packaging and checks. This is an author-directed guide, not independent peer review. Use the pinned Citation and Attribution Notice (R13): label extensions and attribute metaphysical interpretations to their extending framework. No private brainstorming log, private reviews, personal memory notes or raw conversation screenshots are included.
+The author supplies the six-step dependency account and publication authorization. Outside model feedback relayed by the author informed the claim-boundary, source-pinning and three-layer safeguard requirements. Such feedback supplies no write authorization. Codex/Al assisted with public-source search, inspection, drafting, packaging and checks. This is an author-directed guide, not independent peer review. Use the pinned Citation and Attribution Notice (R13): label extensions and attribute metaphysical interpretations to their extending framework. No private brainstorming log, private reviews, personal memory notes or raw conversation screenshots are included.
 
 The dependency remains ordered; capability is cumulative; branches and revisions remain visible. The practical unit of continuity is the public record plus the declared contract and its evidence. Another person or machine can recover that unit without relying on the author’s presence or external memory.

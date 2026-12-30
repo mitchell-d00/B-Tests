@@ -42,7 +42,13 @@ def render():
                 {'repository':'mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages',
                  'commit':'7f07f59d85d4d5b4602a5861358f5702be81350e','result_sources':['R18']},
                 {'repository':'mitchell-d00/B-Tests','commit':'97f499c91c2e8787c6661f690cc944726274e43d',
-                 'repair_commit':'e0686958f0f53cfd1c08a01279ef0130d2950254','result_sources':['R21','R28']}
+                 'repair_commit':'e0686958f0f53cfd1c08a01279ef0130d2950254','result_sources':['R21','R28']},
+                {'repository':'mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages',
+                 'commit':'32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a','contract_sources':['R29'],
+                 'implementation_sources':['R30','R31'],'result_sources':['R32'],'scope':'Original lab and competing-writer follow-up; in-memory reservation.'},
+                {'repository':'mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages',
+                 'commit':'0aba797739ec4787cd677397036bc1d27581c529','implementation_sources':['R34'],
+                 'result_sources':['R33'],'scope':'Separate lab reservation/restart candidate; not production dispatch.'}
             ]}
     short = lambda s: s[:12]
     def mdrefs(ids):
@@ -71,6 +77,13 @@ def render():
     md += ['## Branches and revisions', '']
     for branch in account['branches']:
         md += [f'### {branch["title"]}', '', branch['account'], '', mdrefs(branch['source_ids']), '']
+    md += ['## Three responsibilities around a covered change', '', account['safeguard_scope'], '']
+    for layer in account['safeguards']:
+        md += [f'### {layer["id"]}: {layer["title"]}', '', '**'+layer['literal_function']+'**', '',
+               'Authority: `'+layer['authority']+'`.', '', layer['account'], '']
+        for key in ['versions','failure_retained']:
+            if key in layer:md += [layer[key], '']
+        md += [mdrefs(layer['source_ids']), '']
     md += ['## Use it without the author present', '']
     md += [f'{i}. {p}' for i,p in enumerate(account['operating_rules'],1)]
     md += ['', 'For an exact-source inspection, these commands clone and select the inspected edition. They do not run a study or authorize any write outside the new checkout.', '',
@@ -124,6 +137,13 @@ def render():
         body += ['</section>']
     body += ['<section id="branches"><h2>Branches and revisions</h2>']
     for b in account['branches']:body += ['<h3>'+esc(b['title'])+'</h3>',para(b['account']),refs(b['source_ids'])]
+    body += ['</section><section id="safeguards"><h2>Three responsibilities around a covered change</h2>',para(account['safeguard_scope'])]
+    for layer in account['safeguards']:
+        body += ['<h3>'+esc(layer['id']+': '+layer['title'])+'</h3>',para(layer['literal_function']),
+                 para('Authority: '+layer['authority']),para(layer['account'])]
+        for key in ['versions','failure_retained']:
+            if key in layer:body += [para(layer[key])]
+        body += [refs(layer['source_ids'])]
     body += ['</section><section id="operate"><h2>Use it without the author present</h2><ol>',
              *['<li>'+esc(p)+'</li>' for p in account['operating_rules']],'</ol>',
              para('Exact-source inspection (no study is run by these commands):'),
