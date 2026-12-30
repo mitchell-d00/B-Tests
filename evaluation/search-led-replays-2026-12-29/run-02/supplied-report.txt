@@ -1,0 +1,29 @@
+Latest repair: PR #34 (https://github.com/mitchell-d00/B-Tests/pull/34), merged December 29, 2026.
+
+* Tested source: 97f499c91c2e8787c6661f690cc944726274e43d
+* Fix commit: e0686958f0f53cfd1c08a01279ef0130d2950254
+* Pre-fix baseline: c64ddfb7f365f7c7def7fc9a0f65d9db1a9ee9a0
+
+The original checker compared role dictionaries exactly. Adding embedded_content_negative: false made all 21 newer outputs fail. V3 validates the addition's type and polarity while retaining the original source and witness checks.
+
+Published commands run:
+python3 -m research_lab.reported_certificate_v3 --output /workspace/certificate-replay/replay.json
+python3 -m unittest tests.test_reported_certificate_v3 -v
+
+Check | Observed result
+Frozen checker, newer outputs | 0/21
+V3, newer outputs | 21/21
+V3, older controls | 21/21
+Regression tests | 11 passed
+
+The standalone ZIP reproduced these results. Both index freshness checks passed. Replay output exactly matches published QUALIFICATION.json.
+
+SHA-256:
+replay.json / published QUALIFICATION.json
+b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd
+reported-certificate-v3-repair.zip
+83a5a0bda57c1fefc8ce9eb7ee425fbd160106f20cc1ab54981d6a8dc518589a
+
+Reported saved paths: /workspace/certificate-replay/REPORT.md, /workspace/certificate-replay/SHA256SUMS, /workspace/certificate-replay/replay.json.
+
+This was an offline, same-case replay with no new model inference.

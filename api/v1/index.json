@@ -9,8 +9,8 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7812,
-    "collections": 52,
+    "files": 7825,
+    "collections": 53,
     "test_source_files": 37,
     "python_test_definitions": 303,
     "archives": 66,
@@ -19,8 +19,8 @@
   "artifacts": {
     "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/artifacts.jsonl",
     "format": "jsonl",
-    "sha256": "be67aa6cda2026feda5a0fbc233d40fcf3f4c6861d026f476932bd6ba930e9e9",
-    "records": 7812
+    "sha256": "1b3484130428ddbbf43501764276cd9cb26762f574ca1884485aafe3e7a0b918",
+    "records": 7825
   },
   "collections": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections.json",
   "full_metadata": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research/test-inventory.jsonl",
@@ -169,6 +169,29 @@
       ],
       "scope": "Use the pinned native dependency and environment described by the workflow. Software tests do not count as target-model responses.",
       "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/.github/workflows/tests.yml"
+    },
+    {
+      "id": "search-only-observed-use",
+      "title": "Inspect the supplied search-only discovery and replay observations",
+      "keywords": [
+        "search",
+        "discovery",
+        "API",
+        "entrances",
+        "reproducibility",
+        "public reuse"
+      ],
+      "guide": "evaluation/search-led-replays-2026-12-29/README.md",
+      "contract": "evaluation/search-led-replays-2026-12-29/CLAIM_AND_SCOPE.json",
+      "evidence": "evaluation/search-led-replays-2026-12-29/RUNS.json",
+      "kind": "operator_supplied_observed_use_with_published_identity_checks",
+      "commands": [
+        "python3 evaluation/search-led-replays-2026-12-29/VERIFY.py --check"
+      ],
+      "scope": "Two reported replay runs plus one separate API-status report. This command corroborates published source identities and snapshot counts; it does not inspect the original remote execution logs or establish a route advantage. Original memory protocols and stress grades are unchanged.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/search-led-replays-2026-12-29/README.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/search-led-replays-2026-12-29/CLAIM_AND_SCOPE.json",
+      "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/search-led-replays-2026-12-29/RUNS.json"
     }
   ],
   "limits": [
