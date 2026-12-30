@@ -1,0 +1,134 @@
+{
+  "schema": "search-led-discovery-replay-observations-v1",
+  "author": "Mitchell D. McPhetridge",
+  "date": "2026-12-29",
+  "provenance": "Operator-supplied final assistant reports and interface screenshots. Technical text is normalized; raw provider exports/logs were not supplied here. Screenshots and their unrelated sidebar activity are not deposited.",
+  "runs": [
+    {
+      "id": "run-01",
+      "task": "search_led_certificate_discovery_and_replay",
+      "status": "REPORTED_COMPLETED",
+      "prompt": "run-01/prompt.txt",
+      "supplied_report": "run-01/supplied-report.txt",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "fix_commit": "e0686958f0f53cfd1c08a01279ef0130d2950254",
+      "baseline_commit": "c64ddfb7f365f7c7def7fc9a0f65d9db1a9ee9a0",
+      "app_display": "ChatGPT / Codex / Cloud",
+      "provider_model_revision": null,
+      "visible_new_conversation": true,
+      "memory_setting": "NOT_SHOWN",
+      "environment_isolation": "NOT_ESTABLISHED",
+      "discovery_trace": "Full navigation/tool trace not deposited; prompt requests web/GitHub search.",
+      "additional_coaching": "None visible in supplied sequence; full turn log not deposited.",
+      "reported_results": {
+        "frozen_checker_newer_passed": 0,
+        "v3_newer_passed": 21,
+        "v3_older_passed": 21,
+        "target_cases": 21,
+        "regression_tests_passed": 11,
+        "replay_matches_published_bytes": true,
+        "standalone_zip_replayed": false,
+        "both_index_freshness_checks_passed": "NOT_REPORTED"
+      },
+      "reported_digest_entries": [
+        {
+          "published_path": "evaluation/reported-certificate-v3/QUALIFICATION.json",
+          "sha256": "b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd"
+        },
+        {
+          "published_path": "evaluation/reported-certificate-v3/SOURCE_MANIFEST.json",
+          "sha256": "56b516e32b46804693f0dbb829c6da6b4a183a71a2d88feb492caff8d274c7b1"
+        },
+        {
+          "published_path": "evaluation/reported-certificate-v3/BASELINE.json",
+          "sha256": "736584bf82bb9f03c230e2851870535d0c4bbd14f961953aedcdc2fd54ee7f98"
+        },
+        {
+          "published_path": "research_lab/reported_certificate_v3.py",
+          "sha256": "7884c864cd36a2a090dc309b289ac645e46a741e80b0233088fb2011f1eaceb7"
+        }
+      ],
+      "displayed_task_duration_seconds": 139,
+      "timing_scope": "UI Worked display, not separately measured command time; no speed comparison.",
+      "original_run_files_in_this_checkout": false,
+      "direct_repository_or_api_url_supplied": false,
+      "source_revision_command_or_hash_supplied_in_prompt": false,
+      "entry_condition": "Search cue only; no direct repository or API link."
+    },
+    {
+      "id": "run-02",
+      "task": "search_led_certificate_discovery_and_replay",
+      "status": "REPORTED_COMPLETED",
+      "prompt": "run-02/prompt.txt",
+      "supplied_report": "run-02/supplied-report.txt",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "fix_commit": "e0686958f0f53cfd1c08a01279ef0130d2950254",
+      "baseline_commit": "c64ddfb7f365f7c7def7fc9a0f65d9db1a9ee9a0",
+      "app_display": "ChatGPT / Codex / Cloud",
+      "provider_model_revision": null,
+      "visible_new_conversation": true,
+      "memory_setting": "NOT_SHOWN",
+      "environment_isolation": "NOT_ESTABLISHED",
+      "discovery_trace": "Full navigation/tool trace not deposited; prompt requests web/GitHub search.",
+      "additional_coaching": "None visible in supplied sequence; full turn log not deposited.",
+      "reported_results": {
+        "frozen_checker_newer_passed": 0,
+        "v3_newer_passed": 21,
+        "v3_older_passed": 21,
+        "target_cases": 21,
+        "regression_tests_passed": 11,
+        "replay_matches_published_bytes": true,
+        "standalone_zip_replayed": true,
+        "both_index_freshness_checks_passed": true
+      },
+      "reported_digest_entries": [
+        {
+          "published_path": "evaluation/reported-certificate-v3/QUALIFICATION.json",
+          "sha256": "b813a5fa1419088f57d0d9ac6162333c239a14d1964ef0a4091a78dab580a4dd"
+        },
+        {
+          "published_path": "handoff/reported-certificate-v3-repair.zip",
+          "sha256": "83a5a0bda57c1fefc8ce9eb7ee425fbd160106f20cc1ab54981d6a8dc518589a"
+        }
+      ],
+      "displayed_task_duration_seconds": 148,
+      "timing_scope": "UI Worked display, not separately measured command time; no speed comparison.",
+      "original_run_files_in_this_checkout": false,
+      "direct_repository_or_api_url_supplied": false,
+      "source_revision_command_or_hash_supplied_in_prompt": false,
+      "entry_condition": "Search cue only; no direct repository or API link."
+    },
+    {
+      "id": "run-03",
+      "task": "api_status_discovery",
+      "status": "REPORTED_COMPLETED",
+      "prompt": "run-03/prompt.txt",
+      "result_available": true,
+      "counted_as_completed_replay": false,
+      "evidence": "Operator-supplied final report and initial-task screenshot.",
+      "source_commit": "97f499c91c2e8787c6661f690cc944726274e43d",
+      "reported_counts": {
+        "files": 7812,
+        "collections": 52,
+        "python_test_definitions": 303,
+        "archives": 66
+      },
+      "reported_workflow_url": "https://github.com/mitchell-d00/B-Tests/actions/runs/52585823642",
+      "reported_assessment": "Published static read-only JSON/JSONL, ready for discovery and documented workflows; inventory is not passed tests and NOT_RUN remains unexecuted.",
+      "direct_repository_or_api_url_supplied": false,
+      "source_revision_command_or_hash_supplied_in_prompt": false,
+      "entry_condition": "Search cue only; no direct repository or API link.",
+      "supplied_report": "run-03/supplied-report.txt"
+    }
+  ],
+  "completed_replay_reports": 2,
+  "source_workload": "Same retained 21 synthetic certificate memberships; repeated executions are not new independent cases.",
+  "inference_scope": "The user-run discovery tasks used AI. Zero new model calls refers to the offline deterministic certificate replay, not to the discovery activity.",
+  "separate_protocol_status": {
+    "state_contamination_36_responses": "NOT_RUN",
+    "larch_criticism_probe": "NOT_RUN"
+  },
+  "completed_api_status_reports": 1,
+  "date_basis": "Local observation date shown in operator screenshots; timezone not established. UTC preparation/publication dates are separate.",
+  "record_prepared_utc": "2026-12-30T02:09:48.103224+00:00"
+}

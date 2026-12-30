@@ -1,0 +1,486 @@
+{
+  "schema": "principles-to-enactment-link-checks-v1",
+  "checked_utc": "2026-12-30T12:39:35.335572+00:00",
+  "scope": "HTTP reachability only. Search-index excerpts, pinned snapshots and live URLs have separate identity roles. A 403 is not a missing publication. No source assertions or runtime behavior are validated by a successful HTTP response.",
+  "links": [
+    {
+      "url": "https://community.openai.com/t/uploaded-files-processing/977888/2",
+      "source_ids": [
+        "R01"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://community.openai.com/t/uploaded-files-processing/977888/2",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://medium.com/@mitchmcphetridge/fractal-flux-agi-a-new-approach-to-recursive-learning-05b9f4dcbffd",
+      "source_ids": [
+        "R02"
+      ],
+      "http_status": 403,
+      "method": "HEAD",
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://community.openai.com/t/the-critical-methodology/1073198/1",
+      "source_ids": [
+        "R03"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://community.openai.com/t/the-critical-methodology/1073198/1",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://www.academia.edu/129407662/The_Critical_Methodology_A_Framework_for_Refining_Ideas_with_Python_representation_of_my_methodology_By",
+      "source_ids": [
+        "R04"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://www.academia.edu/129407662/The_Critical_Methodology_A_Framework_for_Refining_Ideas_with_Python_representation_of_my_methodology_By",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://medium.com/@mitchmcphetridge/the-critical-methodology-a-framework-for-refining-ideas-and-python-representation-of-my-25fb37973b9d",
+      "source_ids": [
+        "R04"
+      ],
+      "http_status": 403,
+      "method": "HEAD",
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://philarchive.org/rec/MCPCSC",
+      "source_ids": [
+        "R05"
+      ],
+      "http_status": 403,
+      "method": "HEAD",
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://philarchive.org/versions/MCPCSC",
+      "source_ids": [
+        "R05"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://philarchive.org/versions/MCPCSC",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://philarchive.org/rec/MCPTDA",
+      "source_ids": [
+        "R06"
+      ],
+      "http_status": 403,
+      "method": "HEAD",
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://philarchive.org/versions/MCPTDA",
+      "source_ids": [
+        "R06"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://philarchive.org/versions/MCPTDA",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/System-A-Fractal-Flux-DREM-Generation-for-Dual-System-and-REM-Evo/blob/e3f063b5ed7dda5d461e4deda3ca25b9809ccf60/README.md",
+      "source_ids": [
+        "R07"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/System-A-Fractal-Flux-DREM-Generation-for-Dual-System-and-REM-Evo/blob/e3f063b5ed7dda5d461e4deda3ca25b9809ccf60/README.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/RRU-C-Runtime-Specification-Recursion-of-Representation-Under-Constraint-Executable-Form/blob/25816d97acf86610d0fcc2e593f5e68b6539b73f/RRU-C%20Runtime%20Specification.txt",
+      "source_ids": [
+        "R08"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/RRU-C-Runtime-Specification-Recursion-of-Representation-Under-Constraint-Executable-Form/blob/25816d97acf86610d0fcc2e593f5e68b6539b73f/RRU-C%20Runtime%20Specification.txt",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/CORPUS/05-Public-Building/Multi-Platform-Linked-Public-Building.md",
+      "source_ids": [
+        "R09"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/CORPUS/05-Public-Building/Multi-Platform-Linked-Public-Building.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/MPLPB_Separation_Precedence_v1.txt",
+      "source_ids": [
+        "R10"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/MPLPB_Separation_Precedence_v1.txt",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://philarchive.org/rec/MCPTAD-2",
+      "source_ids": [
+        "R11"
+      ],
+      "http_status": 403,
+      "method": "HEAD",
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://philarchive.org/versions/MCPTAD-2",
+      "source_ids": [
+        "R11"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://philarchive.org/versions/MCPTAD-2",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://philarchive.org/rec/MCPCSV",
+      "source_ids": [
+        "R12"
+      ],
+      "http_status": 403,
+      "method": "HEAD",
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://philpapers.org/versions/MCPCSV",
+      "source_ids": [
+        "R12"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://philpapers.org/versions/MCPCSV",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/CITATION_AND_ATTRIBUTION.txt",
+      "source_ids": [
+        "R13"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/CITATION_AND_ATTRIBUTION.txt",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://philarchive.org/versions/MCPCAL",
+      "source_ids": [
+        "R13"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://philarchive.org/versions/MCPCAL",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://philarchive.org/rec/MCPCAL",
+      "source_ids": [
+        "R13"
+      ],
+      "http_status": 403,
+      "method": "HEAD",
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site/blob/e5de7e1cade1ca40dc564c5dfdee59a824108c6d/README.md",
+      "source_ids": [
+        "R14"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site/blob/e5de7e1cade1ca40dc564c5dfdee59a824108c6d/README.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/comparative-tests/executable-gates/REPRODUCTION.md",
+      "source_ids": [
+        "R15"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/comparative-tests/executable-gates/REPRODUCTION.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6ba371ca07dd9269f28af762ed1971ad484fb6b5/mplpb_work/store.py",
+      "source_ids": [
+        "R16"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6ba371ca07dd9269f28af762ed1971ad484fb6b5/mplpb_work/store.py",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/comparative-tests/dispatch-enforcement/README.md",
+      "source_ids": [
+        "R17"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/comparative-tests/dispatch-enforcement/README.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/ba45b65ff6269c7849a09971e788558895ba19ad/evaluation/composed-boundaries-02/REPORT.md",
+      "source_ids": [
+        "R18"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/ba45b65ff6269c7849a09971e788558895ba19ad/evaluation/composed-boundaries-02/REPORT.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/README.md",
+      "source_ids": [
+        "R19"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/README.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/docs/SPECIALIST_CONTINUITY_API.md",
+      "source_ids": [
+        "R20"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/docs/SPECIALIST_CONTINUITY_API.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/reported-certificate-v3/README.md",
+      "source_ids": [
+        "R21"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/reported-certificate-v3/README.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/search-led-replays-2026-12-29/RUNS.json",
+      "source_ids": [
+        "R22"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/search-led-replays-2026-12-29/RUNS.json",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/docs/research/arc-2024-2026/sources.json",
+      "source_ids": [
+        "R23"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/docs/research/arc-2024-2026/sources.json",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/dpercent-revisit-01/REPORT.md",
+      "source_ids": [
+        "R24"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/dpercent-revisit-01/REPORT.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+      "source_ids": [
+        "R25"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/",
+      "source_ids": [
+        "R25"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/",
+      "source_ids": [
+        "R25"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/",
+      "source_ids": [
+        "R25"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/author/mitchell-d-mcphetridge/",
+      "source_ids": [
+        "R25"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/author/mitchell-d-mcphetridge/",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/docs/API_INDEX.md",
+      "source_ids": [
+        "R26"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/docs/API_INDEX.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/docs/PROVENANCE_GATE.md",
+      "source_ids": [
+        "R27"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/docs/PROVENANCE_GATE.md",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/reported-certificate-v3/QUALIFICATION.json",
+      "source_ids": [
+        "R28"
+      ],
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/B-Tests/blob/84716b29c929b5d32c52c77a623233c99fba4f8a/evaluation/reported-certificate-v3/QUALIFICATION.json",
+      "method": "HEAD",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/POLICY.md",
+      "source_ids": [
+        "R29"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.444173+00:00",
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/POLICY.md",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/controller.mjs",
+      "source_ids": [
+        "R30"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.445015+00:00",
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/controller.mjs",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/replay.mjs",
+      "source_ids": [
+        "R31"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.445590+00:00",
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/32dd7469a1e3ac1d575b355f604d2b1ec8d92e7a/evaluation/comparative-tests/workflow-controller/replay.mjs",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/evaluation/comparative-tests/workflow-controller/README.md",
+      "source_ids": [
+        "R32"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.445983+00:00",
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/evaluation/comparative-tests/workflow-controller/README.md",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://www.academia.edu/182133125/From_Workflow_Decisions_to_Git_Effects_A_Bounded_Deterministic_Controller_for_MPLPB",
+      "source_ids": [
+        "R32"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.446353+00:00",
+      "http_status": 403,
+      "interpretation": "ACCESS_LIMIT_OR_UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/evaluation/comparative-tests/workflow-controller/restart/README.md",
+      "source_ids": [
+        "R33"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.446844+00:00",
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bd60fc7d460ae9324ef30c137ef037b45264f98f/evaluation/comparative-tests/workflow-controller/restart/README.md",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/0aba797739ec4787cd677397036bc1d27581c529/evaluation/comparative-tests/workflow-controller/restart/reservation.mjs",
+      "source_ids": [
+        "R34"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.447401+00:00",
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/0aba797739ec4787cd677397036bc1d27581c529/evaluation/comparative-tests/workflow-controller/restart/reservation.mjs",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    },
+    {
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/README.md",
+      "source_ids": [
+        "R35"
+      ],
+      "method": "HEAD",
+      "checked_utc": "2026-12-30T12:47:51.448137+00:00",
+      "http_status": 200,
+      "resolved_url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/README.md",
+      "interpretation": "REACHABLE_AT_CHECK_TIME"
+    }
+  ],
+  "follow_up_checked_utc": "2026-12-30T12:47:52.126480+00:00"
+}

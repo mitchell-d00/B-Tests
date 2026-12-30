@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nabu | Public project index</title>
+  <meta name="description" content="Nabu turns public sources into selectable, evidence-linked catalog entries. Combined MPLPB is one demonstration; the ledger and cast are optional components.">
+  <meta property="og:title" content="Nabu | Public project index">
+  <meta property="og:description" content="Nabu turns public sources into selectable, evidence-linked catalog entries. Combined MPLPB is one demonstration; the ledger and cast are optional components.">
+  <meta property="og:url" content="https://nabu-observation-index.games-inc-5395.chatgpt.site/">
+  <meta property="og:image" content="https://nabu-observation-index.games-inc-5395.chatgpt.site/assets/tablet.webp">
+  <link rel="canonical" href="https://nabu-observation-index.games-inc-5395.chatgpt.site/">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/standalone-tools.css">
+  <link rel="stylesheet" href="/assets/imp.css">
+  <link rel="stylesheet" href="/assets/cast.css?v=478736d10c2f">
+  <link rel="stylesheet" href="/assets/clio.css">
+  <link rel="stylesheet" href="/assets/creator.css">
+  <link rel="stylesheet" href="/assets/looking-glass.css">
+  <link rel="alternate" type="application/json" href="/api/v1/projects.json" title="Nabu project catalog">
+
+
+
+
+  <script defer src="/assets/cast-prompts.js"></script>
+<script defer src="/api/v1/nabu.js"></script>
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/imp-ticker.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="wordmark" href="/" aria-label="Nabu home">Nabu<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="/" aria-current="page">Index</a><a href="/package/">The Package</a><a href="/connections/">Connections</a><a href="https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/">OneOwner</a><a href="/illustrations/">Illustrated catalog</a><a href="/looking-glass/">Looking Glass</a><a href="/projects/eleos/">Help</a><a href="/about/">About</a><a href="/turns/">Turns</a><a href="/archive/">Archive</a><a href="/developers/">API</a></nav>
+    <a class="github-link" href="https://github.com/mitchell-d00">GitHub</a>
+  </div></header>
+  <main id="content"><section class="hero"><div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Mitchell D. McPhetridge</p>
+        <h1>Find a way into <em>the work.</em></h1>
+        <p class="hero-lede">Games, tools and ideas you can use. Start with OneOwner to collect and organize your information.</p>
+        <p class="review-entry">Use the tools through your own task. Each entry has three forms: <strong>name, simple description and technical description</strong>. <a href="/names/">How the names work</a>.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/">Use OneOwner</a>
+          <a href="#directory">Browse the index</a>
+          <a href="/tools/">Choose a tool by task</a>
+          <a href="/package/">Understand the package</a>
+        </div>
+      </div>
+      <div class="hero-image"><img src="/assets/tablet.webp" alt="Cuneiform tablet, a visual reference to Nabu as patron of scribes" width="1200" height="800" fetchpriority="high"></div>
+    </div></section>
+    <section class="wrap featured" id="everyday-oneowner" aria-labelledby="oneowner-title"><article class="product-card"><p class="eyebrow">Start with your own project</p><h2 id="oneowner-title">OneOwner for everyday use</h2><p class="path-intro">Collect sources, organize notes and tasks, and ask cited questions about supported facts. Use OneOwner yourself or let your usual AI guide the project you build.</p><p>Start with Learn OneOwner, create a collection, and add your information. You do not need to study MPLPB, Nabu or the cast first.</p><div class="project-actions"><a class="primary-link" href="https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/">Open OneOwner</a><a href="/projects/oneowner-powered-by-mplpb/">Quick start and what to expect</a></div><p>OneOwner is the everyday application. Nabu helps you find tools and projects; Combined MPLPB supplies the underlying engine and optional system guides.</p></article></section>
+    <section class="wrap featured" id="what-is-the-product" aria-labelledby="product-title"><article class="product-card"><p class="eyebrow">A pattern you can adopt</p><h2 id="product-title">What is the product?</h2><p class="path-intro">Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.</p><h3>Example: a dice catalog</h3><p>A public collection of dice facts and images can have its own catalog. Each fact or image set becomes a standalone listing with its description, retained evidence and entry point. Someone can use one listing without the others, without the original research cast and without adopting the full method vocabulary.</p><p><strong>The modularity is the product.</strong> Choose the pieces that serve your collection. <a href="/projects/nabu/">Explore the catalog component</a> · <a href="/api/v1/product.json">Read the product definition as JSON</a></p></article></section>
+    <section class="wrap featured"><h2>The Dangers of Memory · 29 December 2026</h2><p>Prepared test protocol, methods paper and recorded software-test durations. Live memory trials remain NOT_RUN. <a href="/observations/2026-12-29-memory/">Read the dated evidence entry</a>.</p></section><section class="wrap featured" id="modular-components"><h2>A modular product; the ledger is one component</h2><p class="path-intro">Nabu is the product catalog and user guide. The ledger and strict reader are components, not the whole product. The system also includes methods, coordination, recovery, tools, games and evidence workflows. Combined MPLPB demonstrates the full system being used to build and maintain MPLPB under human direction. Take an individual role definition, tool, game or method, or combine the parts you need. Each keeps its documented dependencies and permissions.</p><p>Names and illustrations are memory aids for literal functions. <a href="/user-comfort-map/">See the function map and engineering choices</a>. Component records distinguish published artifacts, deployments and measured results.</p></section>
+    <section class="wrap featured" id="research-purpose"><details><summary>Reviewing the whole system?</summary><p class="review-entry"><strong>Reviewing the whole system?</strong> Start with Nabu’s full catalog, then <a href="/projects/mplpb/">Combined MPLPB as one project within it</a>. The ledger is one component of that project. <a href="/review/">Follow the review guide</a> before an overall rating. For ordinary use, choose the path you need.</p></details><h2>Central engineering idea</h2><p class="path-intro"><strong>Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.</strong></p><p>Research goals: traceable outcomes, visible disagreements, checkable continuation, bounded repair tests and usable evidence. A retained blocker is a diagnostic finding; an unexecuted experiment remains NOT_RUN. <a href="/projects/explore-the-method/">Read the method and research goals</a>.</p></section>
+    <section class="wrap featured" id="current-evidence"><h2>Current evidence and continuation</h2><p><a href="/observations/2026-12-28-native-growth/">28 December: native growth, 26 author papers and retained stress results</a></p><p>The December 21 update connects the native 64-configuration checks, public activity timeline and a live same-chat recovery/cleanup record.</p><p><a href="/observations/2026-12-22-catalog-refresh/">Catalog refresh and Linux repair</a> · <a href="/observations/2026-12-21-continuity/">Read the current evidence</a> · <a href="/observations/2026-12-21-continuity/activity/">Explore the activity timeline</a></p></section>
+    <section class="wrap featured" id="repair-record"><h2>Follow a fix, not just a claim</h2><p class="path-intro">Keep the first failure. Make a separate fix, repeat the failed check, then repeat earlier checks to catch behavior the change might break. Those are regression checks. Pin the tested version, inputs and receipts, and state what was published, merged or deployed.</p><p>Read an old failure with its linked fix and current results. Keeping it visible does not by itself mean the current version still fails; a later pass covers only the tested conditions. <a href="/review/#repair-record">How to inspect the repair record</a>.</p></section>
+    <div class="wrap imp-home"><section class="imp-current" data-imp-current aria-labelledby="imp-current-title">
+      <div class="imp-current-top"><div class="imp-current-illustration"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-87" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-87)"><image href="/assets/cast-reliefs-b.webp" x="-512" y="0" width="1536" height="1024"/></g></svg></div><p class="eyebrow">Imp · Published turn record</p><span class="imp-phase" data-imp-card-phase>Start</span></div>
+      <h2 id="imp-current-title" data-imp-card-title>Betty · Start</h2>
+      <p class="imp-lede" data-imp-card-summary>Verified Note 0084 packet and base pins; froze the prospective portable collection format and qualification plan before execution. Ordinary 9B implementation underway; Journey10 NOT_RUN, #241 held and #182 failure preserved.</p>
+      <dl class="imp-facts"><div><dt>Recorded turn</dt><dd data-imp-card-turn>casting-9b-01</dd></div>
+        <div><dt>Receipt observed</dt><dd><time data-imp-card-time datetime="2026-12-08T06:05:00Z">2026-12-08 06:05:00 UTC</time></dd></div>
+        <div><dt>Source evidence</dt><dd><a data-imp-card-source href="https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/9796e680be2a2c65b169c8cdc8eaf4f179eadf83">Open the pinned record</a></dd></div></dl>
+      <p class="imp-limit">This card and the receipt monitor follow the same verified public feed. A published receipt records a handoff or observation; it does not establish a running session or infer the next owner.</p>
+      <details class="imp-checkpoint"><summary>Earlier checkpoint · 2026-12-03 21:14:25Z</summary>
+        <h3>Mitchell for the next research decision</h3><p>Main #234 is merged and Pages passed. The original Mnemosyne sprint closed after Turn 9. The later #235 study stopped in setup before either operator episode ran; both are NOT_RUN with no operator score. Entry observations and Eleos help/API documentation are separate drafts.</p>
+        <dl class="imp-facts"><div><dt>Earlier assignment</dt><dd><a href="https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/235">Separately authorized fresh-session study · draft #235</a></dd></div>
+        <div><dt>Earlier return</dt><dd><a href="https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/3dae16359a7ba3e2ecc40c291a43ab2a7bb51721/HANDOFF.md">#235 · setup technical stop; both episodes NOT_RUN</a></dd></div>
+        <div><dt>Decision at that checkpoint</dt><dd>Choose any new research scope separately. Eleos help, tablet artwork and API housekeeping add no experimental execution authority. Finish the planned Google repeat before writing the paper.</dd></div></dl>
+      </details>
+      <div class="imp-current-footer"><div class="imp-monitor" data-imp-monitor>
+      <p class="imp-monitor-title">Monitored by Imp.</p>
+      <p>Latest pass · <time data-imp-receipt datetime="2026-12-08T06:05:00Z">2026-12-08 06:05:00 UTC</time></p>
+      <p class="imp-ticker-return"><span class="imp-phase" data-imp-event-phase>Start</span> <span data-imp-event-summary>Verified Note 0084 packet and base pins; froze the prospective portable collection format and qualification plan before execution. Ordinary 9B implementation underway; Journey10 NOT_RUN, #241 held and #182 failure preserved.</span> <a data-imp-event-source href="https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/9796e680be2a2c65b169c8cdc8eaf4f179eadf83">Receipt evidence</a></p>
+      <p class="imp-phase-key">Assignment · Acknowledgment · Start · Return · Review · Stop</p>
+      <p class="imp-monitor-scope">Imp monitors published turn receipts; activity outside that route remains unobserved. Blind material stays out. <a href="/looking-glass/#status-words" title="The intended execution has not taken place, including a setup block.">NOT_RUN and other outcome words mean the same here and in Looking Glass.</a></p>
+      <p class="imp-refresh" data-imp-refresh aria-live="polite">Saved receipt loaded; connecting to the public feed.</p>
+      <button class="imp-refresh-button" type="button" data-imp-refresh-button>Refresh receipts</button>
+    </div><a href="/turns/">Open the turn tracker</a></div>
+    </section></div>
+    <nav class="wrap featured" id="paths" aria-labelledby="paths-title">
+      <div class="section-heading"><h2 id="paths-title">Choose a route</h2><a href="/projects/meet-the-cast/">Meet the Cast</a></div>
+      <p class="path-intro">Find a project or tool in the public catalog, use your documents, or choose the optional research and method routes. Each entry has its own help and prerequisites. You can browse or use one part without learning the cast.</p>
+      <p class="comfort-entry"><a href="/user-comfort-map/">User Comfort Map</a> — short names, plain jobs and prompts that explain each part. Basic ledger use does not require learning the full cast.</p>
+      <p class="path-intro">Repository and archive counts describe optional reading scopes, not required installation sizes. <a href="/repository-map/">See the physical parts, sizes and smaller delivery options</a>.</p>
+      <ul class="card-grid path-grid">
+        <li class="card"><a href="/projects/nabu/"><div class="cast-mini"><img class="cast-art" src="/assets/tablet.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="card-type">Look</span>
+          <h3>Find something useful and explore it</h3><p class="card-type">Catalog and guide · Optional name: Nabu</p>
+          <p>Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement. The catalog is itself a selectable module in its own catalog.</p>
+          <p>Nabu’s name and tablet are optional memory aids for keeping the record.</p>
+        </a></li>
+        <li class="card"><a href="/projects/shamash/"><div class="cast-mini"><img class="cast-art" src="/assets/shamash-sun-disk.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="card-type">Use</span>
+          <h3>Use your documents and check answers</h3><p class="card-type">Read the ledger · Optional name: Shamash</p>
+          <p>For installation, importing documents and checking citations.</p>
+          <p>Use the guide and examples to inspect the source behind an answer.</p>
+        </a></li>
+        <li class="card"><a href="/projects/enki/"><div class="cast-mini"><img class="cast-art" src="/assets/enki-flowing-water.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="card-type">Experiment</span>
+          <h3>Build, test or inspect experiments</h3><p class="card-type">Optional research and development · Optional name: Enki</p>
+          <p>For developers and researchers who want implementation details, experiments and tooling. Optional for ordinary catalog use.</p>
+          <p>The retained evaluation archive is separate from compact application installation.</p>
+        </a></li>
+        <li class="card"><a href="/projects/explore-the-method/"><div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-88" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-88)"><image href="/assets/cast-reliefs-a.webp" x="0" y="0" width="1536" height="1024"/></g></svg></div>
+          <span class="card-type">Method</span><h3>Understand the approach and its limits</h3><p class="card-type">Optional method guide · Optional name: Nisaba</p>
+          <p>Follow the frozen tests, retained failures and limits of each claim.</p>
+          <p>Choose this route when you want the research method and its evidence.</p>
+        </a></li>
+      </ul>
+    </nav>
+    <section class="wrap featured" aria-labelledby="eleos-title"><div class="section-heading"><h2 id="eleos-title">Help at your pace</h2><a href="/projects/eleos/">Meet Eleos</a></div><p class="path-intro">Ask in your own words. Eleos explains the project, helps you find a route and teaches one step at a time. Choose a shorter answer, an example or a slower walkthrough.</p></section>
+    <section class="wrap featured" aria-labelledby="pruning-title">
+      <div class="section-heading"><h2 id="pruning-title">Explore the method</h2></div>
+      <p class="path-intro">Follow how Mitchell turns outside criticism into a test, improves the system, and keeps the earlier results available for another reader to examine.</p>
+      <ul class="source-list">
+        <li><a href="/projects/explore-the-method/">Nisaba — Guide to the Method</a></li>
+        <li><a href="/projects/pruning/">Pruning and decision recovery</a></li>
+      </ul>
+    </section>
+    <section class="wrap featured" aria-labelledby="featured-title">
+      <div class="section-heading"><h2 id="featured-title">Entry points</h2><a href="/archive/">Browse the archive</a></div>
+      <ul class="card-grid"><li class="card">
+      <a href="/projects/oneowner-powered-by-mplpb/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-89" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-89)"><image href="/assets/project-reliefs-d.webp" x="-512" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Other tools</span>
+        <h3><span class="form-label">Name / handle</span>OneOwner</h3>
+        <p><strong>Simple:</strong> Collect sources, organize notes and projects, and ask cited questions.</p>
+        <span class="status">Everyday product</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Its UI and page-local API delegate source queries, writes and collection transfer to the pinned native MPLPB engine, while external AI guidance uses user-selected context.</p></details>
+      <a class="live-site-link" href="https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/">Use OneOwner</a>
+    </li><li class="card">
+      <a href="/projects/gremlin/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-90" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-90)"><image href="/assets/cast-reliefs-a.webp" x="-1024" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Gremlin</h3>
+        <p><strong>Simple:</strong> See what depends on what and what needs revisiting.</p>
+        <span class="status">Lab tool</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Builds a source-pinned map from declared component relationships, tests and revisit records, then checks that map for drift.</p></details>
+
+    </li><li class="card">
+      <a href="/projects/chronos/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-91" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-91)"><image href="/assets/cast-reliefs-a.webp" x="0" y="-512" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Chronos</h3>
+        <p><strong>Simple:</strong> Find when work happened and which revision it used.</p>
+        <span class="status">Lab tool</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Indexes source-linked events and explicit date roles so event, publication and observation times retain their distinct meanings.</p></details>
+
+    </li><li class="card card-dark">
+      <a href="/projects/tartarus/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-92" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-92)"><image href="/assets/cast-reliefs-b.webp" x="0" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Tartarus</h3>
+        <p><strong>Simple:</strong> Keep study stages and unreleased material separate.</p>
+        <span class="status">Merged lab</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Uses declared custody rules, pinned packets and retained first returns to gate stage transitions and score reveal under the authorized protocol.</p></details>
+
+    </li><li class="card">
+      <a href="/projects/pantheon/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-93" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-93)"><image href="/assets/project-reliefs-c.webp" x="0" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Experiments</span>
+        <h3><span class="form-label">Name / handle</span>Pantheon</h3>
+        <p><strong>Simple:</strong> See how a fixed reading task behaves as its collection grows.</p>
+        <span class="status">Recorded experiment</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Replays a frozen FRUS question set against successive corpus tiers while retaining exact witnesses, read budgets and stopping results.</p></details>
+
+    </li><li class="card">
+      <a href="/projects/mplpb/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-94" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-94)"><image href="/assets/project-reliefs-c.webp" x="-512" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Combined MPLPB</h3>
+        <p><strong>Simple:</strong> Choose tools and methods for building and maintaining evidence-based projects.</p>
+        <span class="status">Released product</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Combines the native source ledger with separately scoped mapping, recovery, coordination and audit components whose interfaces and result pins remain explicit.</p></details>
+      <a class="live-site-link" href="https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/">Open the browser site</a>
+    </li><li class="card">
+      <a href="/projects/mitchell-tech/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-95" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-95)"><image href="/assets/project-reliefs-e.webp" x="0" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Other tools</span>
+        <h3><span class="form-label">Name / handle</span>Mitchell Tech V120.2</h3>
+        <p><strong>Simple:</strong> Calculate, graph and learn the steps in your browser.</p>
+        <span class="status">Public repository</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Runs a scientific and graphing calculator with teaching controls inside a single HTML application.</p></details>
+      <a class="live-site-link" href="https://mitchell-d00.github.io/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/">Open the browser site</a>
+    </li><li class="card">
+      <a href="/projects/mitchell-chess/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-96" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-96)"><image href="/assets/project-reliefs-e.webp" x="-512" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Games</span>
+        <h3><span class="form-label">Name / handle</span>Mitchell D. Chess</h3>
+        <p><strong>Simple:</strong> Play chess with a computer or another person.</p>
+        <span class="status">Public repository</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Applies chess rules in a single browser application with selectable computer difficulty, local two-player play and board settings.</p></details>
+      <a class="live-site-link" href="https://mitchell-d00.github.io/Mitchell-D-Chess-/">Play in your browser</a>
+    </li><li class="card">
+      <a href="/projects/pruning/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-97" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-97)"><image href="/assets/project-reliefs-c.webp" x="0" y="-512" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Pruning</h3>
+        <p><strong>Simple:</strong> Keep the reason a candidate was rejected so it can be reconsidered.</p>
+        <span class="status">Documented method</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Records the tested conditions, failure, disposition and evidence links, then treats a later repair or changed condition as a separate evaluation.</p></details>
+
+    </li><li class="card">
+      <a href="/projects/clio/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 627 627" width="627" height="627" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-98" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="627" height="627"/></clipPath></defs><g clip-path="url(#tablet-panel-98)"><image href="/assets/project-reliefs-f.webp" x="0" y="0" width="1254" height="1254"/></g></svg></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Clio</h3>
+        <p><strong>Simple:</strong> Follow the project&#x27;s history and recover earlier decisions.</p>
+        <span class="status">Historical guide · dated snapshot</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Projects dated PR, note and handoff records into a source-linked history without converting a reported result into a new execution.</p></details>
+
+    </li><li class="card">
+      <a href="/projects/eleos/">
+        <div class="cast-mini"><svg class="cast-art" viewBox="0 0 512 512" width="512" height="512" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="tablet-panel-99" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="512" height="512"/></clipPath></defs><g clip-path="url(#tablet-panel-99)"><image href="/assets/project-tablets-j.webp" x="0" y="0" width="1536" height="1024"/></g></svg></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Eleos</h3>
+        <p><strong>Simple:</strong> Get an explanation or walkthrough at your own pace.</p>
+        <span class="status">Help guide</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Publishes help topics and role starters for a separate assistant, with implementation and tool use governed by the actual session&#x27;s permissions.</p></details>
+
+    </li><li class="card">
+      <a href="/projects/themis/">
+        <div class="cast-mini"><img class="cast-art" src="/assets/themis-tablet.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></div>
+        <span class="card-type">Research tools</span>
+        <h3><span class="form-label">Name / handle</span>Themis</h3>
+        <p><strong>Simple:</strong> Trace unfinished work, repairs and audit gaps back to evidence.</p>
+        <span class="status">Released native audit tools · human-directed</span>
+      </a>
+      <details class="entry-technical"><summary>Technical description</summary><p>Compares complete declared PR-or-issue inventories and typed disposition records, returning unknown when coverage or currentness evidence is incomplete.</p></details>
+
+    </li></ul>
+      <p class="illustration-link"><a href="/illustrations/">Browse all illustrated projects</a><span>79 of 81 projects illustrated</span></p>
+    </section>
+    <section class="wrap creator-section" aria-labelledby="creator-title"><div class="creator-card"><a class="creator-art" href="/about/" aria-label="About Mitchell D. McPhetridge"><img class="creator-tablet" src="/assets/creator-signature-tablet.webp" width="1254" height="1254" alt="A weathered clay tablet showing a rabbit, infinity loop, heart, four-leaf clover and repeat arrows." loading="lazy"></a><div class="creator-copy"><p class="eyebrow">About the creator</p><h2 id="creator-title">Mitchell D. McPhetridge</h2><p>Mitchell D. McPhetridge builds local software and games, researches constraints and continuity, and writes poems and music. Nabu brings that growing body of work into one catalog and guide. Explore an individual tool, follow the research, read a poem or listen on Suno.</p><p class="creator-signature">Thank You MDM 🐰♾️❤️🍀🔁</p><p class="creator-quick-links"><a href="https://github.com/mitchell-d00">Software</a><a href="https://philpeople.org/profiles/mitchell-d-mcphetridge">Research</a><a href="https://medium.com/@mitchmcphetridge">Poetry & essays</a><a href="https://suno.com/@mitchell_d_mcphetridge">Music</a></p><a class="creator-more" href="/author/mitchell-d-mcphetridge/">Author profile, research & public links</a></div></div></section>
+    <section class="wrap directory" id="directory" aria-labelledby="directory-title">
+      <div class="section-heading"><h2 id="directory-title">Project index</h2><span id="result-count" aria-live="polite">81 projects</span></div>
+      <p class="illustration-link"><a href="/illustrations/">Open the illustrated catalog</a><span>Browse the projects as clay-tablet cards.</span></p>
+      <form class="search-form" role="search" hidden>
+        <label class="search-box"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Search projects</span><input type="search" name="q" placeholder="Search projects, topics, or evidence" autocomplete="off"></label>
+        <label class="category-box"><span class="sr-only">Filter by category</span><select name="category"><option value="">All categories</option><option value="Research tools">Research tools</option><option value="Experiments">Experiments</option><option value="Papers">Papers</option><option value="Games">Games</option><option value="Other tools">Other tools</option></select></label>
+      </form>
+      <p id="no-results" class="empty-search" hidden>No projects match this search. <button type="button" id="clear-search">Clear filters</button></p>
+      <p><strong>Name / handle · Simple description · Technical description.</strong> Three forms of one entry. <a href="/names/">Read the naming guide</a>.</p><ul class="directory-list"><li class="directory-row" data-project="advanced-mplpb-provenance-gated-refusal-ledger">
+      <a href="/projects/advanced-mplpb-provenance-gated-refusal-ledger/"><span class="form-label">Name / handle</span>Advanced MPLPB</a>
+      <p><strong>Simple:</strong> Try several project APIs in one browser workspace.<span class="technical-line"><strong>Technical:</strong> The separately deployed browser hub bundles a pinned Combined engine with calculator and pendulum APIs and an evidence console.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Advanced-MPLPB-Provenance-Gated-Refusal-Ledger/">Open the browser site</a></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="adventure-seed">
+      <a href="/projects/adventure-seed/"><span class="form-label">Name / handle</span>Adventure Seed</a>
+      <p><strong>Simple:</strong> Explore a seeded galaxy in a browser roguelike.<span class="technical-line"><strong>Technical:</strong> A single HTML game turns a seed and character choices into a galaxy adventure with persistent consequences and permanent death.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Adventure-Seed/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="ai-gogo">
+      <a href="/projects/ai-gogo/"><span class="form-label">Name / handle</span>AI GoGo</a>
+      <p><strong>Simple:</strong> Play Go with a computer or another person on one screen.<span class="technical-line"><strong>Technical:</strong> A single HTML game applies Go turns with computer or local two-player control, using AI names as piece tokens rather than remote model calls.</span><a class="live-site-link" href="https://mitchell-d00.github.io/AI-GoGo/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="ai-othello">
+      <a href="/projects/ai-othello/"><span class="form-label">Name / handle</span>AI Othello</a>
+      <p><strong>Simple:</strong> Play Othello in your browser.<span class="technical-line"><strong>Technical:</strong> The local browser game applies Othello board rules and uses selected AI names as side tokens rather than evidence of an external AI service.</span><a class="live-site-link" href="https://mitchell-d00.github.io/AI-Othello/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="al-betty-outside">
+      <a href="/projects/al-betty-outside/"><span class="form-label">Name / handle</span>BOA</a>
+      <p><strong>Simple:</strong> Direct implementation, review and critical discussion across sessions.<span class="technical-line"><strong>Technical:</strong> M assigns scope, Betty retains implementation and check outputs, Al reviews the pinned evidence, and Outside supplies separately scoped scrutiny.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="apple-onion-gate-and-everything">
+      <a href="/projects/apple-onion-gate-and-everything/"><span class="form-label">Name / handle</span>Apple Onion Gate and Everything</a>
+      <p><strong>Simple:</strong> Read the constraint-work ideas collected in this paper.<span class="technical-line"><strong>Technical:</strong> The linked publication is the technical source for its constraint-work concepts; this catalog metadata does not declare a runtime API.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="arachne">
+      <a href="/projects/arachne/"><span class="form-label">Name / handle</span>Arachne</a>
+      <p><strong>Simple:</strong> Find questions your sources may be able to answer.<span class="technical-line"><strong>Technical:</strong> Scans eligible source text in bounded overlapping spans to propose finite question families and pinned review notices, leaving answer support to native verification.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="argus">
+      <a href="/projects/argus/"><span class="form-label">Name / handle</span>Argus</a>
+      <p><strong>Simple:</strong> Inspect connections and the evidence behind them.<span class="technical-line"><strong>Technical:</strong> The PR watcher checks declared Gremlin relationships at a pinned PR head, while chunk-navigation and Eyes Open trials retain their separate protocols and results.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="art-studio-shell">
+      <a href="/projects/art-studio-shell/"><span class="form-label">Name / handle</span>Art Studio Shell</a>
+      <p><strong>Simple:</strong> Generate and save images through your configured image service.<span class="technical-line"><strong>Technical:</strong> A local shell application sends prompts to a compatible image-generation API and presents returned images in a grid and save-to-disk workflow.</span></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="b-tests">
+      <a href="/projects/b-tests/"><span class="form-label">Name / handle</span>B-Tests</a>
+      <p><strong>Simple:</strong> Test a system critically and retain the evidence for a repair.<span class="technical-line"><strong>Technical:</strong> Runs declared harness cases and adapters, scores retained outputs and checks actual effects while keeping unavailable comparison arms explicitly unrun.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="book-club">
+      <a href="/projects/book-club/"><span class="form-label">Name / handle</span>Book Club</a>
+      <p><strong>Simple:</strong> Explore books and the evidence from bounded reading studies.<span class="technical-line"><strong>Technical:</strong> Uses source quotations, provenance controls and retained reading or blind-relay records under each study&#x27;s declared scope.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="boundary-test-protocol">
+      <a href="/projects/boundary-test-protocol/"><span class="form-label">Name / handle</span>Boundary Test Protocol</a>
+      <p><strong>Simple:</strong> Try a documented boundary experiment in a chatbot&#x27;s normal window.<span class="technical-line"><strong>Technical:</strong> The protocol supplies copyable prompts and an observation procedure for retaining what the chosen chatbot actually returns.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="brute-flies">
+      <a href="/projects/brute-flies/"><span class="form-label">Name / handle</span>Brute Flies</a>
+      <p><strong>Simple:</strong> Watch two unpredictable flies duel in a browser arena.<span class="technical-line"><strong>Technical:</strong> A single HTML simulation applies movement, collision and between-round upgrade behavior to two partially autonomous flies in a three-dimensional arena.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Brute-Flies/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="calendar-calculator">
+      <a href="/projects/calendar-calculator/"><span class="form-label">Name / handle</span>Calendar Calculator</a>
+      <p><strong>Simple:</strong> Calculate dates from explicit cited date fields.<span class="technical-line"><strong>Technical:</strong> The strict verifier admits complete source Date fields before calendar arithmetic applies the user&#x27;s selected roles and counting or overflow policy.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="channel-wars">
+      <a href="/projects/channel-wars/"><span class="form-label">Name / handle</span>channel wars</a>
+      <p><strong>Simple:</strong> Build and manage a television network in a browser game.<span class="technical-line"><strong>Technical:</strong> A single offline HTML game combines programme scheduling, advertising, rival channels and editable station or show names.</span><a class="live-site-link" href="https://mitchell-d00.github.io/channel-wars/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="charon">
+      <a href="/projects/charon/"><span class="form-label">Name / handle</span>Charon</a>
+      <p><strong>Simple:</strong> Pick up work in a new session.<span class="technical-line"><strong>Technical:</strong> Routes a fresh session through permitted goals, role definitions, source pins, applied handoffs and open decisions without restoring hidden model context.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="chronos">
+      <a href="/projects/chronos/"><span class="form-label">Name / handle</span>Chronos</a>
+      <p><strong>Simple:</strong> Find when work happened and which revision it used.<span class="technical-line"><strong>Technical:</strong> Indexes source-linked events and explicit date roles so event, publication and observation times retain their distinct meanings.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="clio">
+      <a href="/projects/clio/"><span class="form-label">Name / handle</span>Clio</a>
+      <p><strong>Simple:</strong> Follow the project&#x27;s history and recover earlier decisions.<span class="technical-line"><strong>Technical:</strong> Projects dated PR, note and handoff records into a source-linked history without converting a reported result into a new execution.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="combat-cats">
+      <a href="/projects/combat-cats/"><span class="form-label">Name / handle</span>Combat Cats</a>
+      <p><strong>Simple:</strong> Equip a cat and fight turn-based arena battles.<span class="technical-line"><strong>Technical:</strong> A single HTML game resolves armored-cat turns on a hex-mapped arena using its own documented combat rules.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Combat-Cats/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="mplpb">
+      <a href="/projects/mplpb/"><span class="form-label">Name / handle</span>Combined MPLPB</a>
+      <p><strong>Simple:</strong> Choose tools and methods for building and maintaining evidence-based projects.<span class="technical-line"><strong>Technical:</strong> Combines the native source ledger with separately scoped mapping, recovery, coordination and audit components whose interfaces and result pins remain explicit.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/">Open the browser site</a></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="concordance">
+      <a href="/projects/concordance/"><span class="form-label">Name / handle</span>Concordance</a>
+      <p><strong>Simple:</strong> Find the exact passage behind a reference.<span class="technical-line"><strong>Technical:</strong> Offers reference hints across source chunks while preserving the shared read budget and the requirement to inspect an exact witness.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="continuous-empirical-development">
+      <a href="/projects/continuous-empirical-development/"><span class="form-label">Name / handle</span>Continuous Empirical Development</a>
+      <p><strong>Simple:</strong> Check a claimed result against what was actually retained.<span class="technical-line"><strong>Technical:</strong> Preserves the first output and observation, records their mismatch, and evaluates a separate repair against frozen inputs and regression checks.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="eleos">
+      <a href="/projects/eleos/"><span class="form-label">Name / handle</span>Eleos</a>
+      <p><strong>Simple:</strong> Get an explanation or walkthrough at your own pace.<span class="technical-line"><strong>Technical:</strong> Publishes help topics and role starters for a separate assistant, with implementation and tool use governed by the actual session&#x27;s permissions.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="emergence-lab">
+      <a href="/projects/emergence-lab/"><span class="form-label">Name / handle</span>Emergence Lab</a>
+      <p><strong>Simple:</strong> Make music with cells, manage a tiny ecosystem, explore seeded worlds and play a harmonic instrument.<span class="technical-line"><strong>Technical:</strong> Runs seeded cellular, finite-population, world-exploration, pinned tile-constraint and 3D standing-wave engines on Canvas, with local guidance, touch play, validated save files and gesture-gated instruments.</span><a class="live-site-link" href="https://mitchell-d00.github.io/emergence-lab/">Open the browser lab</a></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="enki">
+      <a href="/projects/enki/"><span class="form-label">Name / handle</span>Enki</a>
+      <p><strong>Simple:</strong> Build changes and inspect experiments when you want the research route.<span class="technical-line"><strong>Technical:</strong> The documented development path links source revisions, frozen experiment inputs, original outputs and separate repair or retest records.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="eshu">
+      <a href="/projects/eshu/"><span class="form-label">Name / handle</span>Eshu</a>
+      <p><strong>Simple:</strong> Inspect a missed passage and the separate tests of its repair.<span class="technical-line"><strong>Technical:</strong> Retains request-boundary results, a bounded literal-location candidate and a fresh-session recovery comparison at their own source and result pins.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="faserip-blackout">
+      <a href="/projects/faserip-blackout/"><span class="form-label">Name / handle</span>FASERIP Blackout</a>
+      <p><strong>Simple:</strong> Create a superhero and play a solo browser adventure.<span class="technical-line"><strong>Technical:</strong> The browser game applies the credited FASERIP rules to hero generation, power selection and the Harbor City adventure.</span><a class="live-site-link" href="https://mitchell-d00.github.io/FASERIP-Blackout/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="ghidra-browser-lab">
+      <a href="/projects/ghidra-browser-lab/"><span class="form-label">Name / handle</span>ghidra browser lab</a>
+      <p><strong>Simple:</strong> Explore binary inspection through browser exercises.<span class="technical-line"><strong>Technical:</strong> The HTML and JavaScript workbench presents hex editing, disassembly and binary-analysis exercises; its catalog description identifies an inspired implementation rather than the original Ghidra application.</span><a class="live-site-link" href="https://mitchell-d00.github.io/ghidra-browser-lab/">Open the browser site</a></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="give-it-back-an-infinite-idle-game">
+      <a href="/projects/give-it-back-an-infinite-idle-game/"><span class="form-label">Name / handle</span>Give It Back An Infinite Idle Game</a>
+      <p><strong>Simple:</strong> Run an endless idle adventure about retrieving a stolen treasure.<span class="technical-line"><strong>Technical:</strong> A single HTML game maintains the party&#x27;s idle progression and repeated attempts under its own game-state rules.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Give-It-Back-An-Infinite-Idle-Game/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="give-it-back-dice-battles">
+      <a href="/projects/give-it-back-dice-battles/"><span class="form-label">Name / handle</span>Give It Back Dice Battles</a>
+      <p><strong>Simple:</strong> Build a dice army and play browser battles.<span class="technical-line"><strong>Technical:</strong> A single HTML game organizes collected dice by colour and formation and resolves battles through its documented dice rules.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Give-It-Back-Dice-Battles/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="give-it-back-the-rpg">
+      <a href="/projects/give-it-back-the-rpg/"><span class="form-label">Name / handle</span>Give It Back The RPG</a>
+      <p><strong>Simple:</strong> Explore a galaxy through choices and consequences.<span class="technical-line"><strong>Technical:</strong> A single HTML role-playing game generates its galaxy from a seed and records player choices that affect the journey&#x27;s outcome.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Give-It-Back-The-RPG/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="gremlin">
+      <a href="/projects/gremlin/"><span class="form-label">Name / handle</span>Gremlin</a>
+      <p><strong>Simple:</strong> See what depends on what and what needs revisiting.<span class="technical-line"><strong>Technical:</strong> Builds a source-pinned map from declared component relationships, tests and revisit records, then checks that map for drift.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="hollow-king-a-roguelike-that-runs-right-in-your-browser">
+      <a href="/projects/hollow-king-a-roguelike-that-runs-right-in-your-browser/"><span class="form-label">Name / handle</span>Hollow King</a>
+      <p><strong>Simple:</strong> Fight through generated dungeon floors in your browser.<span class="technical-line"><strong>Technical:</strong> A single HTML roguelike combines selectable classes, twenty generated floors and permanent death under its game rules.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Hollow-King-A-roguelike-that-runs-right-in-your-browser.-/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="imp">
+      <a href="/projects/imp/"><span class="form-label">Name / handle</span>Imp</a>
+      <p><strong>Simple:</strong> Check the latest published turn receipt.<span class="technical-line"><strong>Technical:</strong> Validates the public receipt feed&#x27;s sequence and hash chain and refreshes its display while visible, with unreported activity left unknown.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="janus">
+      <a href="/projects/janus/"><span class="form-label">Name / handle</span>Janus</a>
+      <p><strong>Simple:</strong> Keep useful alternatives available for later reconsideration.<span class="technical-line"><strong>Technical:</strong> Records candidate paths with evidence, prerequisites, dispositions and revisit conditions so a rejected path can be examined under changed conditions.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="looking-glass">
+      <a href="/projects/looking-glass/"><span class="form-label">Name / handle</span>Looking Glass</a>
+      <p><strong>Simple:</strong> See what we changed, why, and what we learned.<span class="technical-line"><strong>Technical:</strong> Publishes curated, dated public work entries with operator and seat, source revisions, checks and publication status as readable pages, JSON and subscription feeds.</span></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="lords-and-domains">
+      <a href="/projects/lords-and-domains/"><span class="form-label">Name / handle</span>Lords and Domains</a>
+      <p><strong>Simple:</strong> Find rival hidden Lords through strategy, alliances and bluffing.<span class="technical-line"><strong>Technical:</strong> The browser board game maintains hidden piece identities and resolves moves under its own rules, with a separately described world-conquest prequel.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Lords-and-Domains/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="m-notes">
+      <a href="/projects/m-notes/"><span class="form-label">Name / handle</span>M Notes</a>
+      <p><strong>Simple:</strong> Find the record you need and understand what it establishes.<span class="technical-line"><strong>Technical:</strong> Documents the human user&#x27;s direction and evidence-navigation practices, with work authority supplied by the actual assignment and permissions.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="machine-consumption-governance-governing-admissibility-rather-than-capability">
+      <a href="/projects/machine-consumption-governance-governing-admissibility-rather-than-capability/"><span class="form-label">Name / handle</span>Machine Consumption Governance</a>
+      <p><strong>Simple:</strong> Examine rules for admitting machine participation.<span class="technical-line"><strong>Technical:</strong> The paper frames governance around admissibility and participation rules rather than treating a published argument as an operating access-control service.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="mitchell-chess">
+      <a href="/projects/mitchell-chess/"><span class="form-label">Name / handle</span>Mitchell D. Chess</a>
+      <p><strong>Simple:</strong> Play chess with a computer or another person.<span class="technical-line"><strong>Technical:</strong> Applies chess rules in a single browser application with selectable computer difficulty, local two-player play and board settings.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Mitchell-D-Chess-/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="mitchell-shogi">
+      <a href="/projects/mitchell-shogi/"><span class="form-label">Name / handle</span>Mitchell D. Shogi</a>
+      <p><strong>Simple:</strong> Play Japanese chess with readable piece names.<span class="technical-line"><strong>Technical:</strong> Runs browser-based Shogi turns with kanji and English piece labels under the game&#x27;s documented rules.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Mitchell-D-Shogi/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="mitchell-tech">
+      <a href="/projects/mitchell-tech/"><span class="form-label">Name / handle</span>Mitchell Tech V120.2</a>
+      <p><strong>Simple:</strong> Calculate, graph and learn the steps in your browser.<span class="technical-line"><strong>Technical:</strong> Runs a scientific and graphing calculator with teaching controls inside a single HTML application.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/">Open the browser site</a></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="mnemosyne">
+      <a href="/projects/mnemosyne/"><span class="form-label">Name / handle</span>Mnemosyne</a>
+      <p><strong>Simple:</strong> Check whether a saved output is ready to use now.<span class="technical-line"><strong>Technical:</strong> The native current_output_report rereads bounded output bytes and trusted supporting records before reporting readiness, preserving historical execution separately.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="mplpb-image-a-signed-retrieval-bounded-wall-for-generated-and-captured-pictures">
+      <a href="/projects/mplpb-image-a-signed-retrieval-bounded-wall-for-generated-and-captured-pictures/"><span class="form-label">Name / handle</span>MPLPB Image</a>
+      <p><strong>Simple:</strong> Keep images with evidence about their origin.<span class="technical-line"><strong>Technical:</strong> Retains signed image pages, provenance records and human-attestation fields under the linked image admission and verification rules.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="the-local-mirror-mplpb-as-a-self-contained-offline-site">
+      <a href="/projects/the-local-mirror-mplpb-as-a-self-contained-offline-site/"><span class="form-label">Name / handle</span>MPLPB Local Mirror</a>
+      <p><strong>Simple:</strong> Package a collection as an offline website.<span class="technical-line"><strong>Technical:</strong> Publishes a portable HTML collection with local reading, search and the linked Python crawl or validation utilities.</span><a class="live-site-link" href="https://mitchell-d00.github.io/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site/">Open the browser site</a></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="mplpb-residual-experiment">
+      <a href="/projects/mplpb-residual-experiment/"><span class="form-label">Name / handle</span>MPLPB Residual Experiment</a>
+      <p><strong>Simple:</strong> Inspect a reproducible recovery and revision comparison.<span class="technical-line"><strong>Technical:</strong> Runs the repository&#x27;s declared comparison protocol against a pinned Combined revision while retaining recovery inputs, outputs and evaluation scope.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="multi-platform-linked-public-building-as-a-cognitive-strategy">
+      <a href="/projects/multi-platform-linked-public-building-as-a-cognitive-strategy/"><span class="form-label">Name / handle</span>Linked Public Building</a>
+      <p><strong>Simple:</strong> Explore linked public records as a way to develop and stabilize ideas.<span class="technical-line"><strong>Technical:</strong> The paper uses Mitchell&#x27;s published and private corpus as its stated case material for a constraint-first account of linked public building.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="a-modular-mode-switching-architecture-for-a-mythic-logic-gpt-ai-companion-system-formal-spec-v2">
+      <a href="/projects/a-modular-mode-switching-architecture-for-a-mythic-logic-gpt-ai-companion-system-formal-spec-v2/"><span class="form-label">Name / handle</span>Mythic Logic Companion</a>
+      <p><strong>Simple:</strong> Explore a proposed assistant that can teach, use tools and tell stories.<span class="technical-line"><strong>Technical:</strong> The specification separates tutor, tool and narrative modes with declared boundaries and source filtering; the paper alone does not establish a running deployment.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="nabu">
+      <a href="/projects/nabu/"><span class="form-label">Name / handle</span>Nabu</a>
+      <p><strong>Simple:</strong> Find projects, tools and the evidence behind them.<span class="technical-line"><strong>Technical:</strong> Builds human pages and read-only JSON discovery from curated project records and public source snapshots while preserving each entry&#x27;s identifiers and evidence links.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="networked-mplpb">
+      <a href="/projects/networked-mplpb/"><span class="form-label">Name / handle</span>Networked MPLPB</a>
+      <p><strong>Simple:</strong> Discover separately maintained collections and their provenance.<span class="technical-line"><strong>Technical:</strong> Uses seed, node and hub discovery records with signed provenance under the linked network protocol.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="explore-the-method">
+      <a href="/projects/explore-the-method/"><span class="form-label">Name / handle</span>Nisaba</a>
+      <p><strong>Simple:</strong> Understand the method and what its results establish.<span class="technical-line"><strong>Technical:</strong> Links the published protocols, source revisions, retained first failures and separate retests needed to assess a scoped research claim.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="oneowner-powered-by-mplpb">
+      <a href="/projects/oneowner-powered-by-mplpb/"><span class="form-label">Name / handle</span>OneOwner</a>
+      <p><strong>Simple:</strong> Collect sources, organize notes and projects, and ask cited questions.<span class="technical-line"><strong>Technical:</strong> Its UI and page-local API delegate source queries, writes and collection transfer to the pinned native MPLPB engine, while external AI guidance uses user-selected context.</span><a class="live-site-link" href="https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/">Use OneOwner</a></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="ownergate">
+      <a href="/projects/ownergate/"><span class="form-label">Name / handle</span>OwnerGate</a>
+      <p><strong>Simple:</strong> Manage which machines may access particular web resources.<span class="technical-line"><strong>Technical:</strong> The documented gateway combines cryptographic machine identity, resource permissions and tamper-evident audit records, with browser demonstration and server enforcement kept distinct.</span><a class="live-site-link" href="https://mitchell-d00.github.io/OwnerGate/">Open the browser site</a></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="pantheon">
+      <a href="/projects/pantheon/"><span class="form-label">Name / handle</span>Pantheon</a>
+      <p><strong>Simple:</strong> See how a fixed reading task behaves as its collection grows.<span class="technical-line"><strong>Technical:</strong> Replays a frozen FRUS question set against successive corpus tiers while retaining exact witnesses, read budgets and stopping results.</span></p>
+      <span class="directory-kind">Experiments</span>
+    </li><li class="directory-row" data-project="pendulums">
+      <a href="/projects/pendulums/"><span class="form-label">Name / handle</span>Pendulums</a>
+      <p><strong>Simple:</strong> Experiment with pendulum motion and see the paths it produces.<span class="technical-line"><strong>Technical:</strong> The browser simulation integrates configurable spherical-pendulum motion and draws the resulting trajectories on a virtual sand map.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Pendulums/">Open the browser site</a></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="portable-evidence-runtime">
+      <a href="/projects/portable-evidence-runtime/"><span class="form-label">Name / handle</span>portable evidence runtime</a>
+      <p><strong>Simple:</strong> Carry evidence and verification rules in an offline package.<span class="technical-line"><strong>Technical:</strong> The repository packages executable browser verification, integrity checks and retained recovery experiments into a transferable archive.</span><a class="live-site-link" href="https://mitchell-d00.github.io/portable-evidence-runtime/">Open the browser site</a></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="pruning">
+      <a href="/projects/pruning/"><span class="form-label">Name / handle</span>Pruning</a>
+      <p><strong>Simple:</strong> Keep the reason a candidate was rejected so it can be reconsidered.<span class="technical-line"><strong>Technical:</strong> Records the tested conditions, failure, disposition and evidence links, then treats a later repair or changed condition as a separate evaluation.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="puzzle-parlour">
+      <a href="/projects/puzzle-parlour/"><span class="form-label">Name / handle</span>Puzzle Parlour</a>
+      <p><strong>Simple:</strong> Play touch-friendly puzzles and learn a solving method.<span class="technical-line"><strong>Technical:</strong> A single HTML application implements several puzzle state machines with hints, teaching controls and local settings.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Puzzle-Parlour/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="python-animation">
+      <a href="/projects/python-animation/"><span class="form-label">Name / handle</span>Python Animation</a>
+      <p><strong>Simple:</strong> Explore Python animation experiments.<span class="technical-line"><strong>Technical:</strong> The linked repository contains Python animation work; a stable input-output interface is not specified in this catalog record.</span></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="rabbit-hole-internet-indexer-conceptual-blueprint-v2">
+      <a href="/projects/rabbit-hole-internet-indexer-conceptual-blueprint-v2/"><span class="form-label">Name / handle</span>Rabbit Hole Internet Indexer</a>
+      <p><strong>Simple:</strong> Read a conceptual design for a searchable file and content index.<span class="technical-line"><strong>Technical:</strong> The blueprint describes crawling path trees into a searchable catalog, with implementation and deployment claims scoped to the linked sources.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="recursive-failure-and-resilience-a-proposed-diagnostic-framework-and-research-program">
+      <a href="/projects/recursive-failure-and-resilience-a-proposed-diagnostic-framework-and-research-program/"><span class="form-label">Name / handle</span>Recursive Failure and Resilience</a>
+      <p><strong>Simple:</strong> Explore a proposed framework for diagnosing failure and repair.<span class="technical-line"><strong>Technical:</strong> The paper describes Onion, Apple, Gate and Stack as diagnostic architectures, with any extension and validation claims bounded by its own linked source.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="recursive-failure-and-resilience-a-proposed-diagnostic-framework-and-research-program-extending-the">
+      <a href="/projects/recursive-failure-and-resilience-a-proposed-diagnostic-framework-and-research-program-extending-the/"><span class="form-label">Name / handle</span>Recursive Failure and Resilience — Extension</a>
+      <p><strong>Simple:</strong> Explore a proposed framework for diagnosing failure and repair.<span class="technical-line"><strong>Technical:</strong> The linked extension is a proposed diagnostic research document whose exact claims and validation status remain bounded by that source.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="rru-c-runtime-specification-recursion-of-representation-under-constraint-executable-form">
+      <a href="/projects/rru-c-runtime-specification-recursion-of-representation-under-constraint-executable-form/"><span class="form-label">Name / handle</span>RRU-C Runtime Specification</a>
+      <p><strong>Simple:</strong> Read the specification for recursion under constraints.<span class="technical-line"><strong>Technical:</strong> The published RRU-C specification defines the proposed constrained-recursion model; its exact executable status must be checked in the linked source.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="scope-run-time">
+      <a href="/projects/scope-run-time/"><span class="form-label">Name / handle</span>Scope Run Time</a>
+      <p><strong>Simple:</strong> Inspect the SCOPE runtime project.<span class="technical-line"><strong>Technical:</strong> The retained repository metadata identifies a SCOPE runtime but does not specify its inputs, gates or outputs, so the linked source is required for those details.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="scope-scan">
+      <a href="/projects/scope-scan/"><span class="form-label">Name / handle</span>Scope Scan</a>
+      <p><strong>Simple:</strong> Measure telemetry and test competing candidate readings.<span class="technical-line"><strong>Technical:</strong> The linked Python tools apply documented operator patterns and executable candidate checks to telemetry, retaining ambiguity and JSON evidence reports.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="shamash">
+      <a href="/projects/shamash/"><span class="form-label">Name / handle</span>Shamash</a>
+      <p><strong>Simple:</strong> Read your sources and inspect the citations behind an answer.<span class="technical-line"><strong>Technical:</strong> The native reader checks currently eligible sealed source bytes and citations before returning a bounded answer, ambiguity or refusal.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="smart-local-mplpb-a-retrieval-bounded-front-end-for-a-local-web">
+      <a href="/projects/smart-local-mplpb-a-retrieval-bounded-front-end-for-a-local-web/"><span class="form-label">Name / handle</span>Smart Local MPLPB</a>
+      <p><strong>Simple:</strong> Ask bounded questions about a local collection of pages.<span class="technical-line"><strong>Technical:</strong> Routes retrieval within declared scopes and returns citations to local pages under the implementation&#x27;s documented support limits.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="mplpb-swarm-scale">
+      <a href="/projects/mplpb-swarm-scale/"><span class="form-label">Name / handle</span>Swarm MPLPB</a>
+      <p><strong>Simple:</strong> Coordinate writers and collections under explicit ownership rules.<span class="technical-line"><strong>Technical:</strong> The linked implementation uses leases, fencing, provenance depth and deployment profiles to bound multi-writer collection operations.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="switch-test-api">
+      <a href="/projects/switch-test-api/"><span class="form-label">Name / handle</span>Switch Test/API</a>
+      <p><strong>Simple:</strong> Run a frozen diagnostic and compare its result with a separate retest.<span class="technical-line"><strong>Technical:</strong> The local diagnostic API retains corpus, queries, errors and raw outputs and checks a success claim against independent target-file readback.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="synthetic-users">
+      <a href="/projects/synthetic-users/"><span class="form-label">Name / handle</span>Synthetic Users</a>
+      <p><strong>Simple:</strong> Prepare synthetic user journeys and blind test packets.<span class="technical-line"><strong>Technical:</strong> The guide supplies seeded trials, mixed-document workflows and native-effect checks with pinned commands and reported results.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="system-a-fractal-flux-drem-generation-for-dual-system-and-rem-evo">
+      <a href="/projects/system-a-fractal-flux-drem-generation-for-dual-system-and-rem-evo/"><span class="form-label">Name / handle</span>System A</a>
+      <p><strong>Simple:</strong> Explore a proposed method for generating constrained candidate models.<span class="technical-line"><strong>Technical:</strong> The paper specifies seed structures, recursive continuation, scale transformation and admissibility conditions for candidate generation.</span></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="tartarus">
+      <a href="/projects/tartarus/"><span class="form-label">Name / handle</span>Tartarus</a>
+      <p><strong>Simple:</strong> Keep study stages and unreleased material separate.<span class="technical-line"><strong>Technical:</strong> Uses declared custody rules, pinned packets and retained first returns to gate stage transitions and score reveal under the authorized protocol.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="meet-the-cast">
+      <a href="/projects/meet-the-cast/"><span class="form-label">Name / handle</span>The Cast</a>
+      <p><strong>Simple:</strong> Use short names while keeping each tool&#x27;s actual job clear.<span class="technical-line"><strong>Technical:</strong> Pairs names with plain and technical descriptions while preserving the underlying function, prerequisites, evidence and version pins across renaming.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="the-instance-is-not-the-model-the-mayfly-process-and-why-a-single-conversation-is-its-own-object">
+      <a href="/projects/the-instance-is-not-the-model-the-mayfly-process-and-why-a-single-conversation-is-its-own-object/"><span class="form-label">Name / handle</span>Mayfly Process</a>
+      <p><strong>Simple:</strong> Examine why one conversation is a distinct object from its model.<span class="technical-line"><strong>Technical:</strong> The paper treats the conversation instance as the unit of analysis and distinguishes its local process from the reusable model.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="the-operator-algebra-scanner-grounding-recursion-scale-flow-and-entropy-in-measured-telemetry">
+      <a href="/projects/the-operator-algebra-scanner-grounding-recursion-scale-flow-and-entropy-in-measured-telemetry/"><span class="form-label">Name / handle</span>Operator Algebra</a>
+      <p><strong>Simple:</strong> Inspect named operators defined on measurable state variables.<span class="technical-line"><strong>Technical:</strong> The linked work defines twelve clamped-affine operators on a four-dimensional bounded state space and retains its mathematical claims and telemetry interpretation.</span></p>
+      <span class="directory-kind">Other tools</span>
+    </li><li class="directory-row" data-project="the-seat-is-not-a-costume-enforced-and-requested-contracts-in-multi-seat-language-model-play">
+      <a href="/projects/the-seat-is-not-a-costume-enforced-and-requested-contracts-in-multi-seat-language-model-play/"><span class="form-label">Name / handle</span>The Seat Is Not a Costume</a>
+      <p><strong>Simple:</strong> Compare role labels with enforced separation in multi-seat AI play.<span class="technical-line"><strong>Technical:</strong> The paper and harness distinguish requested roles from stronger enforcement levels through declared constraints and retained tests.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="the-watcher-is-not-a-thing">
+      <a href="/projects/the-watcher-is-not-a-thing/"><span class="form-label">Name / handle</span>The Watcher Is Not a Thing</a>
+      <p><strong>Simple:</strong> Examine what it means for one process to observe another.<span class="technical-line"><strong>Technical:</strong> The paper defines observation through causal availability, effects on subsequent action, retained usability and the possibility of error.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="themis">
+      <a href="/projects/themis/"><span class="form-label">Name / handle</span>Themis</a>
+      <p><strong>Simple:</strong> Trace unfinished work, repairs and audit gaps back to evidence.<span class="technical-line"><strong>Technical:</strong> Compares complete declared PR-or-issue inventories and typed disposition records, returning unknown when coverage or currentness evidence is incomplete.</span></p>
+      <span class="directory-kind">Research tools</span>
+    </li><li class="directory-row" data-project="unknown-traffic-the-emergence-of-identity-incentives-in-machine-participation-governance">
+      <a href="/projects/unknown-traffic-the-emergence-of-identity-incentives-in-machine-participation-governance/"><span class="form-label">Name / handle</span>Unknown Traffic</a>
+      <p><strong>Simple:</strong> Explore incentives and identity in machine participation.<span class="technical-line"><strong>Technical:</strong> The paper relates admissibility governance to verifiable machine identities and asks what would motivate participants to adopt them.</span></p>
+      <span class="directory-kind">Papers</span>
+    </li><li class="directory-row" data-project="vegas-baby">
+      <a href="/projects/vegas-baby/"><span class="form-label">Name / handle</span>Vegas Baby</a>
+      <p><strong>Simple:</strong> Play casino games with play money and optional strategy guidance.<span class="technical-line"><strong>Technical:</strong> A single HTML application implements nine casino-game tables with displayed house-edge information and local strategy coaching.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Vegas-Baby/">Play in your browser</a></p>
+      <span class="directory-kind">Games</span>
+    </li><li class="directory-row" data-project="virtual-dmv-bot-traffic-research-rig">
+      <a href="/projects/virtual-dmv-bot-traffic-research-rig/"><span class="form-label">Name / handle</span>Virtual DMV</a>
+      <p><strong>Simple:</strong> Experiment with machine identity and traffic governance.<span class="technical-line"><strong>Technical:</strong> The research rig combines a Python engine, browser test bench and traffic simulation for checking identity, ownership and permission rules.</span><a class="live-site-link" href="https://mitchell-d00.github.io/Virtual-DMV-Bot-Traffic-Research-Rig/">Open the browser site</a></p>
+      <span class="directory-kind">Experiments</span>
+    </li></ul>
+    </section></main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <div><a class="wordmark" href="/" aria-label="Nabu home">Nabu<span>.</span></a><p>Public component hub and evidence index of Mitchell D. McPhetridge.</p></div>
+    <nav aria-label="Archive formats"><a href="/author/mitchell-d-mcphetridge/">Author profile</a><a href="/looking-glass/">Looking Glass</a><a href="/names/">How names work</a><a href="/illustrations/">Illustrations</a><a href="/archive/">Archive</a><a href="/llms.txt">AI index</a><a href="/api/v1/projects.json">JSON catalog</a></nav>
+  </div></footer>
+</body>
+</html>

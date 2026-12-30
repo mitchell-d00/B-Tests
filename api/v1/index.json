@@ -9,18 +9,18 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7826,
+    "files": 7869,
     "collections": 53,
     "test_source_files": 37,
     "python_test_definitions": 303,
-    "archives": 66,
-    "archive_member_files": 12797
+    "archives": 67,
+    "archive_member_files": 12839
   },
   "artifacts": {
     "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/artifacts.jsonl",
     "format": "jsonl",
-    "sha256": "6bc51538907560463d91c3132eb09426060cab777b7a4407cb13e694865348db",
-    "records": 7826
+    "sha256": "b2e848fa0a2f57eda4f16ebd757f7a1b602c11f744e4ad64b5b62bb7e228be44",
+    "records": 7869
   },
   "collections": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections.json",
   "full_metadata": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research/test-inventory.jsonl",
@@ -192,6 +192,37 @@
       "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/search-led-replays-2026-12-29/README.md",
       "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/search-led-replays-2026-12-29/CLAIM_AND_SCOPE.json",
       "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/evaluation/search-led-replays-2026-12-29/RUNS.json"
+    },
+    {
+      "id": "principles-to-enactment",
+      "title": "Follow the six-step dependency from perspective and principles to pinned enactment",
+      "keywords": [
+        "principles",
+        "perspective",
+        "method",
+        "lineage",
+        "Fractal Flux",
+        "Critical Methodology",
+        "System A",
+        "System B",
+        "pruning",
+        "MPLPB",
+        "gates",
+        "Nabu"
+      ],
+      "guide": "docs/research/principles-to-enactment/README.md",
+      "contract": "docs/research/principles-to-enactment/account.json",
+      "evidence": "docs/research/principles-to-enactment/ledger.json",
+      "input": "docs/research/principles-to-enactment/index.html",
+      "kind": "author_dependency_account_with_retained_public_sources",
+      "commands": [
+        "python3 -B docs/research/principles-to-enactment/VERIFY.py"
+      ],
+      "scope": "Offline document/source identity and dependency checks only. Six steps, separate branches, exact source and tested-runtime pin roles. Unpinned editions and NOT_RUN gaps remain labeled. No new model call, native qualification or universal historical/physical claim.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/principles-to-enactment/README.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/principles-to-enactment/account.json",
+      "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/principles-to-enactment/ledger.json",
+      "input_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/principles-to-enactment/index.html"
     }
   ],
   "limits": [
