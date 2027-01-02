@@ -162,6 +162,29 @@
         "python3 -B docs/research/principles-to-enactment/VERIFY.py"
       ],
       "scope": "Offline document/source identity and dependency checks only. Six steps, separate branches, exact source and tested-runtime pin roles. Unpinned editions and NOT_RUN gaps remain labeled. No new model call, native qualification or universal historical/physical claim."
+    },
+    {
+      "id": "boa-archive-adoption",
+      "title": "Adopt BOA with the pinned portable archive core",
+      "keywords": [
+        "BOA",
+        "Betty",
+        "archive",
+        "orchestration",
+        "gates",
+        "read",
+        "write",
+        "MPLPB"
+      ],
+      "guide": "papers/boa-archive-orchestration-2027-01-02/ADOPT.md",
+      "contract": "papers/boa-archive-orchestration-2027-01-02/adoption.json",
+      "evidence": "papers/boa-archive-orchestration-2027-01-02/validation.json",
+      "input": "papers/boa-archive-orchestration-2027-01-02/runtime/BOA-Archive-Core-0.1.zip",
+      "kind": "native_adoption_reference_and_historical_evidence_synthesis",
+      "commands": [
+        "python3 papers/boa-archive-orchestration-2027-01-02/verify_package.py"
+      ],
+      "scope": "Metadata and local package verification do not grant archive access or run an LLM. Extract the unchanged kit and use ADOPT.md for the owned native demo; the boa module is inside the extracted kit, not installed at B-Tests root. Memory/SQLite only; other adapters and worker automation remain unimplemented. Preserve same-host/custody limits and historical denominators."
     }
   ]
 }

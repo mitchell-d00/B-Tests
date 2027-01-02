@@ -36,6 +36,8 @@ jobs:
           python comparative-tests/criticism-probe-v1/selfcheck.py
       - name: Verify certificate compatibility without rewriting the frozen failure
         run: python -m research_lab.reported_certificate_v3 --output "$RUNNER_TEMP/certificate-v3.json"
+      - name: Verify the BOA paper and portable adoption package
+        run: python -B papers/boa-archive-orchestration-2027-01-02/verify_package.py
       - name: Verify API discovery and archive indexes are current
         run: |
           python -m tools.build_test_index --check

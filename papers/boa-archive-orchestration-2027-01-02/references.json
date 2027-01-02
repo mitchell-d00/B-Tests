@@ -1,0 +1,472 @@
+{
+  "schema": "boa-paper-references-v1",
+  "as_of": "2027-01-02",
+  "implementation_revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+  "sources": [
+    {
+      "id": "R1",
+      "title": "Al, Betty, and the Outside: A human-directed review and implementation pipeline (25 November 2026)",
+      "scope": "Historical original methods paper; the supplied user PDF is a distinct byte variant, not republished here.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/papers/archive/Al-Betty-and-the-Outside-2026-11-25.pdf",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "papers/archive/Al-Betty-and-the-Outside-2026-11-25.pdf",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/papers/archive/Al-Betty-and-the-Outside-2026-11-25.pdf",
+          "sha256": "f0a5b771351d60a0cf207b68fdc341f58c4b1a14f1faeb6626b9de3cb7489525",
+          "bytes": 137206
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "BOA archive orchestration: portable core 0.1",
+      "scope": "General archive method, implemented adapters, contract and deployment limits.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/ARCHIVE-ORCHESTRATION.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/ARCHIVE-ORCHESTRATION.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/ARCHIVE-ORCHESTRATION.md",
+          "sha256": "56c85148b5c272b6196bf51fdb88d9085a93d75eaf46df97161cedccf2678dc6",
+          "bytes": 9967
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "BOA workflow and versioned Al Notes",
+      "scope": "Responsibilities, entry paths and the existing Git-specific advice/authorization/acknowledgment relay.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/WORKFLOW.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/WORKFLOW.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/WORKFLOW.md",
+          "sha256": "43a0d94e04bd44867f3d456800ebe8384a9df0130e04733137b4d6d696f3cc83",
+          "bytes": 8684
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "al-notes/README.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/al-notes/README.md",
+          "sha256": "e4a0edee1b1d3ffdecb3db7c613431ab64b05ceb212d22c6a785e53db32b6c12",
+          "bytes": 4583
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "title": "BOA native controller, archives and journal",
+      "scope": "Actual standard-library read/write mediation; host-bound configuration and explicit batch.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/boa/gates.py",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "boa/gates.py",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/boa/gates.py",
+          "sha256": "46b3a6be23a54245149b601903ab818244a66384d698fb79bf5160f61f7c949d",
+          "bytes": 10473
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "boa/archives.py",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/boa/archives.py",
+          "sha256": "e77c39ce5abaf0cc4285f73bc3cb4ad6437fcc281cf9d87f38f1cf8ba9e8bf6b",
+          "bytes": 4397
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "boa/journal.py",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/boa/journal.py",
+          "sha256": "4de3986e0c24fbf81c2aaada361518fbeece13a7f1a64a0d8ccb116792d986fc",
+          "bytes": 2776
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "boa/__main__.py",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/boa/__main__.py",
+          "sha256": "f4b922c88f0308892a486e57e8460181acc0587c33c74b94d78cf6e11214fde4",
+          "bytes": 2801
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "title": "Portable MPLPB-Swarm source identity",
+      "scope": "Exact upstream file/blob hashes and original MIT notice.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/mplpb_swarm/UPSTREAM.json",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "mplpb_swarm/UPSTREAM.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/mplpb_swarm/UPSTREAM.json",
+          "sha256": "02866223987d35c8c0b1865391b6bdb6b6630873008ef9563e1914bfbfe602cb",
+          "bytes": 941
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "mplpb_swarm/LICENSE",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/mplpb_swarm/LICENSE",
+          "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3",
+          "bytes": 1080
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "title": "MPLPB-Swarm portable profile and provenance gates",
+      "scope": "Unmodified reused upstream modules; classification remains a serving filter, not access control.",
+      "url": "https://github.com/mitchell-d00/mplpb-swarm-scale/tree/7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/mplpb-swarm-scale",
+          "revision": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+          "path": "mplpb_swarm/page.py",
+          "url": "https://github.com/mitchell-d00/mplpb-swarm-scale/blob/7924f9ab0ae13fa5134ddd0b363c1f1d2416e047/mplpb_swarm/page.py",
+          "sha256": "0628025ba8d02a0b82a19c69b2a89ca027fc2943600ae4163e60b58b63418750"
+        },
+        {
+          "repository": "mitchell-d00/mplpb-swarm-scale",
+          "revision": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+          "path": "mplpb_swarm/profiles.py",
+          "url": "https://github.com/mitchell-d00/mplpb-swarm-scale/blob/7924f9ab0ae13fa5134ddd0b363c1f1d2416e047/mplpb_swarm/profiles.py",
+          "sha256": "24af559775c72037a3c246d5b271b0831db40c5c68be208cafcee7089541605d"
+        },
+        {
+          "repository": "mitchell-d00/mplpb-swarm-scale",
+          "revision": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+          "path": "mplpb_swarm/origin.py",
+          "url": "https://github.com/mitchell-d00/mplpb-swarm-scale/blob/7924f9ab0ae13fa5134ddd0b363c1f1d2416e047/mplpb_swarm/origin.py",
+          "sha256": "9009248026d65fc5fa3d59c33e35962c30646cbee74e7eae2ee20ea65e6a9c6e"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "title": "Archive-core qualification, unit controls and eight-action demonstration",
+      "scope": "Original pre-publication local receipt; 31 native unit tests and eight-action demonstration repeated across runtimes/extraction, not independent samples.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/history/cloud-betty-20270102/qualification.json",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/history/cloud-betty-20270102/qualification.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/history/cloud-betty-20270102/qualification.json",
+          "sha256": "ce82c8cc69edd935afa81ed57eff489fe1ed7f025fade5ba0e328f9ab613beb6",
+          "bytes": 9139
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "tests/test_orchestration.py",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/tests/test_orchestration.py",
+          "sha256": "aa714a148171bd1ea3da64dd93172636da47c68164838d68fcf48eadb8b1f121",
+          "bytes": 15648
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/history/cloud-betty-20270102/evidence/demo-REPORT.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/history/cloud-betty-20270102/evidence/demo-REPORT.json",
+          "sha256": "a967b48075157615e9fd916b2e276d22f5f246096e0f5910af8046efc7dfa7cc",
+          "bytes": 675
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/history/cloud-betty-20270102/evidence/demo-returns.jsonl",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/history/cloud-betty-20270102/evidence/demo-returns.jsonl",
+          "sha256": "24e80188fe6289078856d0946f8ec59125486d0ef1df9867ed6353f0b608adf0",
+          "bytes": 3164
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "title": "BOA synthetic development experiments",
+      "scope": "27 frozen software cases; same Betty prepared and scored them. Not a new participant study.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/experiments/README.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "experiments/README.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/experiments/README.md",
+          "sha256": "972c0d10c8442adc486c032fbe2f7c5ae270d09ab7dc79454dcce135acb489ba",
+          "bytes": 3696
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "experiments/checked-results.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/experiments/checked-results.json",
+          "sha256": "a00b0d1128ab6b416f6b2501f8819d5be5e4df20887285f5f47aaf2f49f83751",
+          "bytes": 10370
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "title": "Existing turn and error evidence: Calendar, OneOwner and Nabu",
+      "scope": "Actual earlier source-changing turns and functional parity with distinct context counts.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/testing/notes/prior-turn-and-error-evidence.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/testing/notes/prior-turn-and-error-evidence.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/testing/notes/prior-turn-and-error-evidence.md",
+          "sha256": "bcb085bf8860c34d838cf3a11c48cd9d5f4b1b71b5cd2c9c197c9234301d6f36",
+          "bytes": 5527
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/testing/notes/prior-turn-and-error-evidence.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/testing/notes/prior-turn-and-error-evidence.json",
+          "sha256": "b597b94ea2797c01058da8861075d8b47eeb3bf51d1c41e6e462352f854b6184",
+          "bytes": 5296
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "title": "Portable handoff01: completed recovery assessment",
+      "scope": "Bounded content parity, original missing-input stops, later recoveries and process breaches.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/results/portable-handoff-01-final-assessment/REPORT.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "results/portable-handoff-01-final-assessment/REPORT.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/results/portable-handoff-01-final-assessment/REPORT.md",
+          "sha256": "1e065c3f7a4fe3c18cef50768e1988cb6e1d9bb0db27de4ddeb5077d7162e85d",
+          "bytes": 5623
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "results/portable-handoff-01-final-assessment/assessment.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/results/portable-handoff-01-final-assessment/assessment.json",
+          "sha256": "1424b63b526b6c93092d574eb54351a36678442251d8dc14df0859a3b303919a",
+          "bytes": 15029
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "title": "Betty executes, Mitchell relays, Al reviews: 21 December worked relay",
+      "scope": "Actual execution/review relay around 19 native cases; missing-readback distinction retained.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/testing/2026-12-21-open-cast-gates.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/testing/2026-12-21-open-cast-gates.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/testing/2026-12-21-open-cast-gates.md",
+          "sha256": "237ee55b549ccd89700ebb9fce979fa786d40c199acd9e7f229da16b5e968792",
+          "bytes": 4987
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "title": "Scoped Betty recorder return and approved scope (23 December 2026)",
+      "scope": "Published delegated recorder turn; continuing Al is parent/coordinator. Not an independent recorder review.",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/RECORDER_ENTRY.json",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+          "revision": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+          "path": "handoff/reviews/software-interlock-20261223/RECORDER_ENTRY.json",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/RECORDER_ENTRY.json",
+          "sha256": "e6bec86898d2c60715804fea6bd15c2eff90e6fc1cc3f7c66bff3be43996b8c2",
+          "bytes": 1785
+        },
+        {
+          "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+          "revision": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+          "path": "handoff/reviews/software-interlock-20261223/RECORDING.md",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/RECORDING.md",
+          "sha256": "80c715247555c9cbd951129b78161d23134e15761acc60ac03916699e80ef50e",
+          "bytes": 4670
+        },
+        {
+          "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+          "revision": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+          "path": "handoff/reviews/software-interlock-20261223/APPROVED_SCOPE.json",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/APPROVED_SCOPE.json",
+          "sha256": "5c798be725508ccd65614b81a9f9c7c8cc9187179d1ccbc606ef08574eeaf917",
+          "bytes": 801
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "title": "The Witness Inside the Machine: Internal Witness Collapse and the Evidence for AI Execution Claims",
+      "scope": "Actor-account diagnostic, directly observed effects, evaluator/custody distinctions.",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/26ee769f55fbb2e9ec8f0c53db2ee44898ca9997/docs/paper/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/B-Tests",
+          "revision": "26ee769f55fbb2e9ec8f0c53db2ee44898ca9997",
+          "path": "docs/paper/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md",
+          "url": "https://github.com/mitchell-d00/B-Tests/blob/26ee769f55fbb2e9ec8f0c53db2ee44898ca9997/docs/paper/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md",
+          "sha256": "3a98ba87bff8b2c4b4b2a9dc431ca316ecbdda8b431338f87a83cd716a792291",
+          "bytes": 23025
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "title": "Cloud Betty and archive-agnostic BOA",
+      "scope": "Scoped prior delegation, bounded automation shape and same-host witness limits.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/CLOUD-BETTY.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/CLOUD-BETTY.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/CLOUD-BETTY.md",
+          "sha256": "e83cd137b25fc4b3171e98ab9be715146a7abfe749a8852d0dcc965be54da132",
+          "bytes": 6455
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "title": "MPLPB/Nabu/Cast evidence consolidation",
+      "scope": "Public evidence map; continuity, turn roles, operational use, comparisons and remaining questions remain distinct.",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/research/evidence-consolidation/README.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/research/evidence-consolidation/README.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/research/evidence-consolidation/README.md",
+          "sha256": "0c957379c7ffabd43d707e5c4b625a4846768a67670a5b6bd4a9fe2290c60b53",
+          "bytes": 25589
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/research/evidence-consolidation/claims.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/research/evidence-consolidation/claims.json",
+          "sha256": "e14f1789b37e7e94c7454b4b8c6cf0c07e4b622a95e0188820e0ade25f869b4d",
+          "bytes": 35684
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "title": "BOA PR16 merged archive-core release and successful source checks",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/pull/16",
+      "scope": "Publication identity, not a new scientific result.",
+      "publication": {
+        "tested_head": "8a688e6d1dac3d5759e6d2a65b4e04094c4d5dfa",
+        "merge": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+        "tree": "82788664f7c0c8cea55ea3445f2479b1d0a8340a",
+        "successful_premerge_runs": [
+          53310023626,
+          53310012804
+        ],
+        "successful_postmerge_run": 53312301498
+      }
+    },
+    {
+      "id": "R17",
+      "title": "Continuity from an iPad",
+      "scope": "Author-approved mobile-directed work account and artifact-linked examples; not every engine executing natively on a tablet.",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/B-Tests",
+          "revision": "c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1",
+          "path": "papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad.md",
+          "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/papers/continuity-from-ipad-2026-12-12/Continuity_from_an_iPad.md",
+          "sha256": "95a592343bc593ed04efbf72baef3660f1f052596a5ee7397f7a333dacdc90d4",
+          "bytes": 33385
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "title": "MPLPB software interlock: native operations and host assumptions",
+      "scope": "Native mediation versus host/verifier/reference protection and uncertain external effects.",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/docs/SOFTWARE_INTERLOCK.md",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+          "revision": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+          "path": "docs/SOFTWARE_INTERLOCK.md",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/docs/SOFTWARE_INTERLOCK.md",
+          "sha256": "e8f0631d707dc41fcde84fab43cd351f9a03a3c7a3a888a2163619835c67aed6",
+          "bytes": 6192
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "title": "Fielding, Nottingham and Reschke (eds.), RFC 9110: HTTP Semantics, section 13.1.1 (2022)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-if-match",
+      "scope": "Primary specification for conditional HTTP requests; explanatory relation, no claim that BOA is an HTTP implementation.",
+      "version": "RFC 9110, June 2022"
+    },
+    {
+      "id": "R20",
+      "title": "Groth and Moreau (eds.), PROV-Overview, W3C Working Group Note (2013)",
+      "url": "https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/",
+      "scope": "Primary overview of provenance concepts; no claim of BOA PROV conformance.",
+      "version": "30 April 2013"
+    },
+    {
+      "id": "R21",
+      "title": "Test X entry, separate sealed A/B protocol and bounded archive inventory",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/test_x/START.md",
+      "scope": "Entry/exposure rules, unfilled formal slots and bounded discovery retain their own scope; no decryption or new participant run.",
+      "artifacts": [
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "test_x/START.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/test_x/START.md",
+          "sha256": "9143c9467590b511a14d0f0a9b418da3ee8d1a5e4cf105a5dad026d0a6c615dd",
+          "bytes": 10283
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/AB-PILOT.md",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/AB-PILOT.md",
+          "sha256": "857e190d9fdbce36ea2e9639417520b711fd54097a965e3e36f4b74945191db0",
+          "bytes": 5647
+        },
+        {
+          "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+          "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+          "path": "docs/history/cloud-betty-20270102/archive-search.json",
+          "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c/docs/history/cloud-betty-20270102/archive-search.json",
+          "sha256": "555c699b731a8f44ac92b01392afbad3dab65efea2033a3b02d0b96cb5dad641",
+          "bytes": 7917
+        }
+      ]
+    }
+  ],
+  "supplied_paper_variant": {
+    "filename": "Al_Betty_and_the_Outside_A_human_directe (2).pdf",
+    "sha256": "4f19aac4b1a3d01062d307bc8f93e7bf046129d73e2fbd64818c59de8606660b",
+    "pages": 7,
+    "custody": "User supplied; used as source, not republished. Published historical original has a separately recorded hash."
+  }
+}

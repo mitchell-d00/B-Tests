@@ -9,18 +9,18 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7869,
+    "files": 7892,
     "collections": 53,
     "test_source_files": 37,
     "python_test_definitions": 303,
-    "archives": 67,
-    "archive_member_files": 12839
+    "archives": 69,
+    "archive_member_files": 12882
   },
   "artifacts": {
     "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/artifacts.jsonl",
     "format": "jsonl",
-    "sha256": "b2e848fa0a2f57eda4f16ebd757f7a1b602c11f744e4ad64b5b62bb7e228be44",
-    "records": 7869
+    "sha256": "648dfb0ec6c2453f1067f47dc25fbd0f59ada7f71163338b3ec98055257fd091",
+    "records": 7892
   },
   "collections": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/api/v1/collections.json",
   "full_metadata": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/research/test-inventory.jsonl",
@@ -223,6 +223,33 @@
       "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/principles-to-enactment/account.json",
       "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/principles-to-enactment/ledger.json",
       "input_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/docs/research/principles-to-enactment/index.html"
+    },
+    {
+      "id": "boa-archive-adoption",
+      "title": "Adopt BOA with the pinned portable archive core",
+      "keywords": [
+        "BOA",
+        "Betty",
+        "archive",
+        "orchestration",
+        "gates",
+        "read",
+        "write",
+        "MPLPB"
+      ],
+      "guide": "papers/boa-archive-orchestration-2027-01-02/ADOPT.md",
+      "contract": "papers/boa-archive-orchestration-2027-01-02/adoption.json",
+      "evidence": "papers/boa-archive-orchestration-2027-01-02/validation.json",
+      "input": "papers/boa-archive-orchestration-2027-01-02/runtime/BOA-Archive-Core-0.1.zip",
+      "kind": "native_adoption_reference_and_historical_evidence_synthesis",
+      "commands": [
+        "python3 papers/boa-archive-orchestration-2027-01-02/verify_package.py"
+      ],
+      "scope": "Metadata and local package verification do not grant archive access or run an LLM. Extract the unchanged kit and use ADOPT.md for the owned native demo; the boa module is inside the extracted kit, not installed at B-Tests root. Memory/SQLite only; other adapters and worker automation remain unimplemented. Preserve same-host/custody limits and historical denominators.",
+      "guide_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/boa-archive-orchestration-2027-01-02/ADOPT.md",
+      "contract_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/boa-archive-orchestration-2027-01-02/adoption.json",
+      "evidence_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/boa-archive-orchestration-2027-01-02/validation.json",
+      "input_url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/main/papers/boa-archive-orchestration-2027-01-02/runtime/BOA-Archive-Core-0.1.zip"
     }
   ],
   "limits": [

@@ -53,3 +53,5 @@ python3 -m tools.build_api_index --check
 The main-branch workflow maintains both. The generated API namespace is excluded
 from the source inventory to prevent self-hash cycles; its routes are explicit
 in the discovery manifest. Paper editions and original evidence remain unchanged.
+
+The `boa-archive-adoption` workflow links the new paper, machine-readable adoption record, exact portable core kit, and local verifier. It supplies discovery/instructions rather than archive authority, a provider worker or a new research score. The native module is used from the extracted kit, not assumed installed at repository root.

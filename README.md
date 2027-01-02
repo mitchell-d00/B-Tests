@@ -1,5 +1,8 @@
 # B-Tests — Reproducible tests for Combined MPLPB
 
+**New paper · 2 January 2027: [BOA: Archive-Agnostic Orchestration for Human-Directed AI Work](papers/boa-archive-orchestration-2027-01-02/README.md).** Human-directed work over readable/writable archives, real portable MPLPB gates, scoped historical examples and a reproducible adoption kit. [PDF](papers/boa-archive-orchestration-2027-01-02/BOA_Archive_Orchestration.pdf) · [complete ZIP](handoff/BOA_Archive_Orchestration_v1.0.zip). No new live-agent/comparative study is claimed.
+
+
 **[From First Perspective to Pinned Enactment](docs/research/principles-to-enactment/README.md):** six sourced steps from generation and criticism to public MPLPB, bounded deterministic gates and reusable public records. Linear in dependency, cumulative in capability. [Closed HTML ledger](docs/research/principles-to-enactment/index.html) · [Source commits](docs/research/principles-to-enactment/COMMITS.json).
 
 **[AI API index](api/v1/index.json)** · [Discovery and application guide](docs/API_INDEX.md) · [Certificate compatibility bug and v3 repair](evaluation/reported-certificate-v3/README.md). Find papers, tests, original failures, fixes and scoped run instructions through one machine-readable entrance.

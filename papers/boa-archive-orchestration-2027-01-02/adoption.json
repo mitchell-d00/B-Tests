@@ -1,0 +1,104 @@
+{
+  "schema": "boa-paper-adoption-v1",
+  "paper": {
+    "title": "BOA: Archive-Agnostic Orchestration for Human-Directed AI Work",
+    "version": "1.0",
+    "date": "2027-01-02",
+    "author": "Mitchell D. McPhetridge",
+    "manuscript": "BOA_Archive_Orchestration.md",
+    "pdf": "BOA_Archive_Orchestration.pdf"
+  },
+  "activation": "Explicit maintainer direction required; reading/discovery grants no authority",
+  "implementation": {
+    "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+    "revision": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+    "portable_core_version": "0.1",
+    "kit": "runtime/BOA-Archive-Core-0.1.zip",
+    "kit_sha256": "94fe9203c2278135d76fb0caa672a675720d317fb539259136f5748587d8948d",
+    "python": "3.10+ standard library",
+    "adapters_implemented": [
+      "Memory",
+      "SQLite"
+    ],
+    "other_adapters": "NOT_IMPLEMENTED in core 0.1",
+    "model_provider_worker": "NOT_IMPLEMENTED",
+    "unattended_scheduler": "NOT_IMPLEMENTED"
+  },
+  "roles": {
+    "maintainer": "Authorizes scope and decides",
+    "Betty": "Implements/tests/records within granted capabilities",
+    "Al": "Inspects exact candidate/evidence and proposes bounded next step",
+    "Outside": "Explores/challenges with maintainer; no write authority from advice",
+    "identity_warning": "Role labels and inherited/fresh sessions do not authenticate a principal or establish independence"
+  },
+  "required_archive_fields": [
+    "object identity",
+    "current version/hash",
+    "status and supersession",
+    "authorization and exact read/write scope",
+    "source/criteria pins",
+    "attempt and effect evidence",
+    "failure/repair lineage",
+    "custody/context lineage",
+    "next decision"
+  ],
+  "gate_order": [
+    "Bind trusted host policy/profile/actor/observer/run",
+    "Reserve stable operation ID",
+    "Refuse denied reads before adapter metadata/body access",
+    "Check current source metadata and profile before reading body",
+    "Require own write and observer-read grants",
+    "Validate live source-read evidence and MPLPB depth",
+    "Apply actual version-conditional write",
+    "Read back actual version/metadata/bytes",
+    "Retain uncertainty and block redispatch under uncertain contract"
+  ],
+  "native_demo": {
+    "entry": [
+      "python",
+      "-B",
+      "-m",
+      "boa.demo",
+      "--output",
+      "../NEW-run-directory"
+    ],
+    "working_directory": "extracted native core",
+    "actions": 8,
+    "expected_statuses": [
+      "read",
+      "denied",
+      "denied",
+      "written",
+      "denied",
+      "conflict",
+      "written",
+      "denied"
+    ],
+    "duplicate_index_zero_based": 6,
+    "expected_new_output_versions": 1,
+    "model_calls": 0
+  },
+  "recorded_tests": {
+    "native_unit_tests_per_runtime": 31,
+    "runtimes": [
+      "3.10.22",
+      "3.12.14"
+    ],
+    "same_cases_repeated": true,
+    "new_live_ai_study": false,
+    "independent_replication": false,
+    "physical_new_core_ipad_pyodide": "NOT_RUN"
+  },
+  "host_requirements": [
+    "Protect broker/code/reference/policy/identity binding",
+    "Protect adapter credentials and audit journal",
+    "Mediate every protected effect; unrestricted equivalent credentials permit bypass",
+    "Reconcile uncertain effects externally; do not mint retry IDs",
+    "Rebind trusted session after revocation; hot revocation not supplied"
+  ],
+  "historical_evidence": "references.json; keep original units, first blockers, repairs, ties and custody. Do not pool denominators.",
+  "assignment_template": "ARCHIVE-ASSIGNMENT.json",
+  "assignment_is_authorization": false,
+  "validator": "verify_package.py",
+  "scope": "Methods/adoption artifact. Same-host readback, not OS sandbox, universal backend support, truth certificate or independently administered adjudication."
+}

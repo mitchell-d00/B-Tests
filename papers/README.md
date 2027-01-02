@@ -1,5 +1,8 @@
 # Dated papers and runnable history
 
+**New paper · 2 January 2027: [BOA: Archive-Agnostic Orchestration for Human-Directed AI Work](../papers/boa-archive-orchestration-2027-01-02/README.md).** Human-directed work over readable/writable archives, real portable MPLPB gates, scoped historical examples and a reproducible adoption kit. [PDF](../papers/boa-archive-orchestration-2027-01-02/BOA_Archive_Orchestration.pdf) · [complete ZIP](../handoff/BOA_Archive_Orchestration_v1.0.zip). No new live-agent/comparative study is claimed.
+
+
 Last reviewed: 2026-12-19.
 
 [Portable by Design — v1.0](portable-by-design-2026-12-19/README.md): public MPLPB/Nabu with the cast, five matched workflow profiles, twenty fresh AI contexts, retained scoring ambiguity, zero-inference replay, and searchable 2024–2026 timeline. PDF, editable source and complete reproducible ZIP.

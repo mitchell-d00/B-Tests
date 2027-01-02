@@ -1,5 +1,8 @@
 # Public papers and current comparison
 
+**New paper · 2 January 2027: [BOA: Archive-Agnostic Orchestration for Human-Directed AI Work](../../papers/boa-archive-orchestration-2027-01-02/README.md).** Human-directed work over readable/writable archives, real portable MPLPB gates, scoped historical examples and a reproducible adoption kit. [PDF](../../papers/boa-archive-orchestration-2027-01-02/BOA_Archive_Orchestration.pdf) · [complete ZIP](../../handoff/BOA_Archive_Orchestration_v1.0.zip). No new live-agent/comparative study is claimed.
+
+
 **[The Dangers of Memory — v2.0](archive/dangers-of-memory-v2-2026-12-29/README.md)** — Mitchell D. McPhetridge, 29 December 2026. Shared context, opaque selection and the limits of a readable memory list; architectural analysis first, supporting tests afterward. Includes a repeatable public criticism probe, with model collection NOT_RUN. [PDF](archive/dangers-of-memory-v2-2026-12-29/The_Dangers_of_Memory.pdf) · [Paper and probe ZIP](../../handoff/dangers-of-memory-v2-and-criticism-probe-v1.zip) · [Preserved v1.0](archive/dangers-of-memory-2026-12-29/README.md).
 
 **[Native growth and stress replay · 28 December 2026](../research/native-growth-20261228/README.md):** verified November 10 source pin, November 11 public-repository account, five owned MIT projects, 26 author paper editions, 5,096 completed native cases and retained compatibility failures. Hosting restrictions and original results remain explicit.

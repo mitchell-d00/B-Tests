@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "cases": 8,
+  "statuses": [
+    "read",
+    "denied",
+    "denied",
+    "written",
+    "denied",
+    "conflict",
+    "written",
+    "denied"
+  ],
+  "contract_sha256": "636dec7e5035bb0442f8a3523717b4d3c30975e8c5c13b4d31fd72e3fa895838",
+  "fresh_adapter_output_readback": {
+    "revision": 1,
+    "digest": "0888b08c602f574a74f363cb230b894b9591a372e63fea98ca6e6f3f83170c67",
+    "size": 53,
+    "origin": "taught",
+    "depth": 1,
+    "status": "current",
+    "classification": "internal"
+  },
+  "model_calls": 0,
+  "scope": "Owned native SQLite demonstration, not a live Betty cycle, independent adjudication, host sandbox or new comparative score."
+}

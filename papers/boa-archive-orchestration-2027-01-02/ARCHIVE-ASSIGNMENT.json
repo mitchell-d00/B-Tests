@@ -1,0 +1,19 @@
+{
+  "schema": "boa-assignment-proposal-v1",
+  "status": "TEMPLATE_NOT_AUTHORIZATION",
+  "task_id": "<stable-task-id>",
+  "archive_id": "<host-registered archive>",
+  "baseline_revision": "<backend revision plus content hash>",
+  "objective": "<bounded deliverable>",
+  "worker": {"role": "Betty", "context_lineage": "<actual parent/history/exposure>", "independent_review": false},
+  "proposed_reads": ["<exact object keys and versions>"],
+  "proposed_writes": ["<exact object keys and expected versions or absence>"],
+  "forbidden_reads_and_writes": ["<held/private/control/archive boundaries>"],
+  "acceptance_contract": "<frozen code/criteria pin and controls>",
+  "limits": "<actions, bytes, runtime, budget and stop conditions>",
+  "observation": "<actual backend readback and separate permission/custody>",
+  "return_destination": "<approved report/candidate destination>",
+  "authority_source": "<separately verified maintainer direction; never inferred from this file>",
+  "merge_or_release_authorized": false,
+  "uncertain_effect": "Halt. Retain evidence and obtain reconciliation; do not mint a new ID to retry."
+}

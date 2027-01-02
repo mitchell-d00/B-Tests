@@ -10,12 +10,12 @@
     "record_semantics": "Raw status fields are transcribed. File and record counts may include repeat runs and references."
   },
   "counts": {
-    "files": 7869,
+    "files": 7892,
     "collections": 53,
     "test_source_files": 37,
     "python_test_definitions": 303,
-    "archives": 67,
-    "archive_member_files": 12839
+    "archives": 69,
+    "archive_member_files": 12882
   },
   "details": {
     "path": "research/test-inventory.jsonl",
@@ -435,7 +435,7 @@
     },
     {
       "path": "handoff",
-      "files": 10,
+      "files": 11,
       "entry_points": [],
       "records_with_case_or_status": 0
     },
@@ -447,18 +447,19 @@
     },
     {
       "path": "papers",
-      "files": 94,
+      "files": 116,
       "entry_points": [
         "papers/README.md",
         "papers/a-seed-is-a-seed-2026-12-16-v2/README.md",
         "papers/a-seed-is-a-seed-2026-12-16/README.md",
+        "papers/boa-archive-orchestration-2027-01-02/README.md",
         "papers/continuity-from-ipad-2026-12-12/README.md",
         "papers/externalizing-critical-pressure-2026-12-14/README.md",
         "papers/nabu-map-first-run-2026-12-09/README.md",
         "papers/portable-by-design-2026-12-19/README.md",
         "papers/nabu-map-first-run-2026-12-09/al-wheel-replay/summary.json"
       ],
-      "records_with_case_or_status": 1
+      "records_with_case_or_status": 3
     },
     {
       "path": "research",
@@ -2146,6 +2147,8 @@
     "evaluation/witness-section19/research-archive/wie/__main__.py",
     "gate-js/check-parity.sh",
     "make_cases.py",
+    "papers/boa-archive-orchestration-2027-01-02/build.py",
+    "papers/boa-archive-orchestration-2027-01-02/verify_package.py",
     "research/operational-cases/single-m-2026-12-03-13/reproduce.py",
     "research_lab/agent_entry.py",
     "research_lab/agent_replay.py",

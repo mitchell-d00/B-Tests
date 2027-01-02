@@ -1,0 +1,11 @@
+Title: BOA: Archive-Agnostic Orchestration for Human-Directed AI Work
+Author: Mitchell D. McPhetridge
+Date: 2 January 2027
+Version: 1.0
+Type: Methods and software adoption paper
+Keywords: BOA; Al; Betty; Outside; archive orchestration; MPLPB; provenance; conditional writes; AI workflow; reproducibility
+
+Abstract
+BOA organizes human-directed AI work around three responsibilities: Betty implements and records, Al inspects evidence and proposes a bounded next step, and Outside explores possibilities with the maintainer. This paper generalizes the earlier repository-centered presentation to readable and writable archives: folders, databases, document stores, repositories, and other backends that can preserve an identifiable state. The archive carries continuity; role names allocate work; separate authorization permits an action; an observer checks its effect. A portable Python core makes part of this method executable. It carries unchanged, pinned MPLPB-Swarm profile and provenance gates, adds explicit read and write permissions, and supplies Memory and SQLite adapters with version preconditions, readback, and a durable operation journal. The retained release records 31 native unit tests and an eight-action demonstration on Python 3.10 and 3.12. These repeated software checks are distinguished from earlier actual AI relays, repair turns, snapshot comparisons, and unrun formal slots. The paper provides a minimal adoption procedure, a backend qualification checklist, machine-readable companion records, and pinned examples, including preserved failures and comparisons without a measured accuracy advantage. BOA is presented as an inspectable working method and bounded implementation, not independent adjudication, universal agent confinement, or an established productivity gain.
+
+Upload BOA_Archive_Orchestration.pdf. This text is a prepared upload aid, not an Academia.edu publication receipt. No peer-review status or DOI is claimed.

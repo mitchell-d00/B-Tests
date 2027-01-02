@@ -9,7 +9,7 @@ Native contracts are independently runnable. Their passes do not close original 
 
 [What was compared](COMPARISON_SCOPE.md) · [AI entry point (JSON)](../research/test-index.json) · [Full file inventory (JSONL)](../research/test-inventory.jsonl) · [Generator](../tools/build_test_index.py) · [Update workflow](https://github.com/mitchell-d00/B-Tests/actions/workflows/test-index.yml)
 
-Found **303 Python test definitions** in **37 files**, **7869 repository files** and **67 archives** with **12839 listed member files**.
+Found **303 Python test definitions** in **37 files**, **7892 repository files** and **69 archives** with **12882 listed member files**.
 Case records may include repeated trials, references, and unrun cases.
 
 ## Automated test definitions
@@ -531,9 +531,9 @@ Read the linked evidence for results and limitations. For example, search only W
 | [evaluation/witness-section19](../evaluation/witness-section19) | 101 | 27 | [RESULTS.md](../evaluation/witness-section19/RESULTS.md) · [live/README.md](../evaluation/witness-section19/live/README.md) · [live/REPORT.md](../evaluation/witness-section19/live/REPORT.md) · [research-archive/README.md](../evaluation/witness-section19/research-archive/README.md) · 2 more in JSON |
 | [fixtures](../fixtures) | 5 | 3 |  |
 | [gate-js](../gate-js) | 13 | 1 | [README.md](../gate-js/README.md) |
-| [handoff](../handoff) | 10 | 0 |  |
+| [handoff](../handoff) | 11 | 0 |  |
 | [oocc_lab](../oocc_lab) | 1 | 0 |  |
-| [papers](../papers) | 94 | 1 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [continuity-from-ipad-2026-12-12/README.md](../papers/continuity-from-ipad-2026-12-12/README.md) · 4 more in JSON |
+| [papers](../papers) | 116 | 3 | [README.md](../papers/README.md) · [a-seed-is-a-seed-2026-12-16-v2/README.md](../papers/a-seed-is-a-seed-2026-12-16-v2/README.md) · [a-seed-is-a-seed-2026-12-16/README.md](../papers/a-seed-is-a-seed-2026-12-16/README.md) · [boa-archive-orchestration-2027-01-02/README.md](../papers/boa-archive-orchestration-2027-01-02/README.md) · 5 more in JSON |
 | [research](../research) | 29 | 4 | [operational-cases/single-m-2026-12-03-13/README.md](../research/operational-cases/single-m-2026-12-03-13/README.md) |
 | [research_lab](../research_lab) | 33 | 0 |  |
 | [side_by_side](../side_by_side) | 7 | 1 | [README.md](../side_by_side/README.md) |
@@ -720,6 +720,8 @@ Read the linked evidence for results and limitations. For example, search only W
 - [evaluation/witness-section19/research-archive/wie/__main__.py](../evaluation/witness-section19/research-archive/wie/__main__.py)
 - [gate-js/check-parity.sh](../gate-js/check-parity.sh)
 - [make_cases.py](../make_cases.py)
+- [papers/boa-archive-orchestration-2027-01-02/build.py](../papers/boa-archive-orchestration-2027-01-02/build.py)
+- [papers/boa-archive-orchestration-2027-01-02/verify_package.py](../papers/boa-archive-orchestration-2027-01-02/verify_package.py)
 - [research/operational-cases/single-m-2026-12-03-13/reproduce.py](../research/operational-cases/single-m-2026-12-03-13/reproduce.py)
 - [research_lab/agent_entry.py](../research_lab/agent_entry.py)
 - [research_lab/agent_replay.py](../research_lab/agent_replay.py)
