@@ -1,0 +1,22 @@
+digraph BOA {
+  graph [rankdir=TB, bgcolor="white", pad=0.14, nodesep=0.30, ranksep=0.25];
+  node [shape=box, style="rounded,filled", fillcolor="#f3f6fa", color="#40576b", fontname="DejaVu Sans", fontsize=12, margin="0.16,0.10"];
+  edge [color="#526778", arrowsize=0.7, fontname="DejaVu Sans", fontsize=9];
+  direction [label="Maintainer direction\nRole loop: build · review · explore", fillcolor="#dfeef2"];
+  assignment [label="Pinned assignment and archive state\nScope · versions · grants · checks"];
+  gate [label="Mediated read and candidate gates\nPermission · eligibility · provenance"];
+  effect [label="Conditional archive write\nExpected version must still match"];
+  observation [label="Actual readback\nCompare version, metadata and bytes", fillcolor="#dfeef2"];
+  record [label="Retain attempts, effects and decision\nNext reader recovers from this archive"];
+  stop [label="Refusal / conflict / uncertainty\nRetain the stop; no silent retry", fillcolor="#f8ece1", color="#9b683e"];
+  direction -> assignment;
+  assignment -> gate;
+  gate -> effect;
+  effect -> observation;
+  observation -> record;
+  gate -> stop [style=dashed];
+  effect -> stop [style=dashed];
+  observation -> stop [style=dashed];
+  stop -> record [style=dashed];
+  {rank=same; effect; stop}
+}

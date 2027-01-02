@@ -1,0 +1,36 @@
+test_cli_gate_and_fresh_process_duplicate (test_orchestration.DurableAdapterTests.test_cli_gate_and_fresh_process_duplicate) ... ok
+test_same_interface_on_memory_and_sqlite_with_retained_versions (test_orchestration.DurableAdapterTests.test_same_interface_on_memory_and_sqlite_with_retained_versions) ... ok
+test_two_sqlite_writers_have_one_cas_winner (test_orchestration.DurableAdapterTests.test_two_sqlite_writers_have_one_cas_winner) ... ok
+test_crash_reservation_survives_fresh_controller (test_orchestration.GateTests.test_crash_reservation_survives_fresh_controller) ... ok
+test_duplicate_and_changed_request_do_not_dispatch (test_orchestration.GateTests.test_duplicate_and_changed_request_do_not_dispatch) ... ok
+test_explicit_deny_overrides_allow (test_orchestration.GateTests.test_explicit_deny_overrides_allow) ... ok
+test_finish_failure_retains_effect_and_pending_reservation (test_orchestration.GateTests.test_finish_failure_retains_effect_and_pending_reservation) ... ok
+test_frozen_upstream_invariant (test_orchestration.GateTests.test_frozen_upstream_invariant) ... ok
+test_grounded_write_uses_real_source_read_and_native_mplpb_depth (test_orchestration.GateTests.test_grounded_write_uses_real_source_read_and_native_mplpb_depth) ... ok
+test_indeterminate_blocks_new_ids_after_restart (test_orchestration.GateTests.test_indeterminate_blocks_new_ids_after_restart) ... ok
+test_journal_reservation_failure_precedes_adapter (test_orchestration.GateTests.test_journal_reservation_failure_precedes_adapter) ... ok
+test_lying_success_has_no_written_verdict (test_orchestration.GateTests.test_lying_success_has_no_written_verdict) ... ok
+test_malformed_metadata_does_not_inherit_upstream_defaults (test_orchestration.GateTests.test_malformed_metadata_does_not_inherit_upstream_defaults) ... ok
+test_missing_observer_grant_refuses_before_write (test_orchestration.GateTests.test_missing_observer_grant_refuses_before_write) ... ok
+test_no_automatic_ratification_or_external_teaching (test_orchestration.GateTests.test_no_automatic_ratification_or_external_teaching) ... ok
+test_old_read_version_withholds_body (test_orchestration.GateTests.test_old_read_version_withholds_body) ... ok
+test_partial_write_then_exception_retains_effect_and_stops_retry (test_orchestration.GateTests.test_partial_write_then_exception_retains_effect_and_stops_retry) ... ok
+test_permission_denial_precedes_metadata_and_body_read (test_orchestration.GateTests.test_permission_denial_precedes_metadata_and_body_read) ... ok
+test_prompt_text_cannot_supply_a_grant (test_orchestration.GateTests.test_prompt_text_cannot_supply_a_grant) ... ok
+test_read_body_must_match_header_pin (test_orchestration.GateTests.test_read_body_must_match_header_pin) ... ok
+test_read_does_not_grant_write (test_orchestration.GateTests.test_read_does_not_grant_write) ... ok
+test_read_receipt_contains_no_body_or_write_payload (test_orchestration.GateTests.test_read_receipt_contains_no_body_or_write_payload) ... ok
+test_retired_metadata_prevents_body_read (test_orchestration.GateTests.test_retired_metadata_prevents_body_read) ... ok
+test_unknown_archive_does_not_dispatch (test_orchestration.GateTests.test_unknown_archive_does_not_dispatch) ... ok
+test_unknown_or_stale_source_refuses_write (test_orchestration.GateTests.test_unknown_or_stale_source_refuses_write) ... ok
+test_upstream_depth_gate_refuses_second_machine_generation (test_orchestration.GateTests.test_upstream_depth_gate_refuses_second_machine_generation) ... ok
+test_upstream_profile_filters_before_body (test_orchestration.GateTests.test_upstream_profile_filters_before_body) ... ok
+test_validation_is_closed_and_bounded (test_orchestration.GateTests.test_validation_is_closed_and_bounded) ... ok
+test_write_does_not_grant_actor_read (test_orchestration.GateTests.test_write_does_not_grant_actor_read) ... ok
+test_write_precondition_conflict_preserves_winner (test_orchestration.GateTests.test_write_precondition_conflict_preserves_winner) ... ok
+test_write_readback_race_is_indeterminate (test_orchestration.GateTests.test_write_readback_race_is_indeterminate) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.381s
+
+OK

@@ -1,0 +1,72 @@
+{
+  "schema": "boa-paper-validation-v1",
+  "date_utc": "2027-01-02T15:01:02.416392+00:00",
+  "paper_version": "1.0",
+  "implementation_source": "3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c",
+  "publication_status": "PRE_PUBLICATION_LOCAL_CHECKS",
+  "new_model_calls": 0,
+  "checks": [
+    {
+      "label": "core-units",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence/core-units.log"
+    },
+    {
+      "label": "core-demo",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "boa.demo",
+        "--output",
+        "/workspace/boa-paper-20270102/paper-demo-replay"
+      ],
+      "exit_code": 0,
+      "log": "evidence/core-demo.log"
+    }
+  ],
+  "same_native_cases_repeated": true,
+  "native_unit_tests": 31,
+  "demo_actions": 8,
+  "demo_matches_published_report_byte_for_byte": true,
+  "references": 21,
+  "pdf": {
+    "pages": 11,
+    "external_source_links": 21,
+    "body_margin_issues": [],
+    "metadata_title": "BOA: Archive-Agnostic Orchestration for Human-Directed AI Work",
+    "metadata_author": "Mitchell D. McPhetridge"
+  },
+  "preservation": {
+    "existing_protected_files_identical": 189,
+    "raw_private_inputs_included": false,
+    "new_held_material_opened": false,
+    "source_repository": "mitchell-d00/Al-Betty-and-the-Outside at 3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c"
+  },
+  "first_render_correction": {
+    "issue": "One inline 40-character upstream revision extended beyond the page edge; initial diagram text was too small.",
+    "before_pdf_sha256": "e00afa0a82b5ad2b167d7b4a91a9e7c348721b1861f49d245c195c4af99b0991",
+    "repair": "Placed the revision in a display block, enlarged/simplified the vector figure, and checked every final page body bounding box.",
+    "final_geometry": "PASS"
+  },
+  "not_established": [
+    "new live-agent efficacy",
+    "independently administered review",
+    "new backend adapter qualification",
+    "physical new-core iPad/Pyodide operation",
+    "Academia.edu upload"
+  ],
+  "continuity_observation": "Maintainer is observing long-task continuity. This is ongoing operational use, not a new controlled study; workspace publication/cleanup remain separate obligations."
+}
